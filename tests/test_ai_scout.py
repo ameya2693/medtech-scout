@@ -208,3 +208,17 @@ def test_ai_native_section_lists_non_grant_signals():
     lines = ai_native_section(score_signals([gh, grant], today=TODAY), {gh.dedup_key()})
     body = "\n".join(lines)
     assert "GitHub org Acme AI" in body and "| gtr |" not in body and "🆕" in body
+
+
+def test_openalex_drops_established_companies():
+    s = Signal(source="openalex", signal_type=SignalType.PUBLICATION, title="t",
+               organisations=["Big Chem (DE)", "Tiny AI (GB)", "Uni X (GB)"],
+               raw={"company_orgs": ["Big Chem (DE)", "Tiny AI (GB)"],
+                    "company_ids": {"Big Chem (DE)": "I1", "Tiny AI (GB)": "I2"},
+                    "company_regions": {"Big Chem (DE)": "EU", "Tiny AI (GB)": "UK"}, "regions": ["EU", "UK"]})
+    only_big = Signal(source="openalex", signal_type=SignalType.PUBLICATION, title="u",
+                      organisations=["Big Chem (DE)"], raw={"company_orgs": ["Big Chem (DE)"],
+                                                           "company_ids": {"Big Chem (DE)": "I1"}})
+    out = openalex.drop_established([s, only_big], {"I1": 25000, "I2": 4})
+    assert len(out) == 1 and out[0].raw["company_orgs"] == ["Tiny AI (GB)"]
+    assert out[0].raw["regions"] == ["UK"] and out[0].organisations[0] == "Tiny AI (GB)"

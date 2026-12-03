@@ -402,7 +402,9 @@ PROFILES: dict[str, dict] = {
             "J.P. MORGAN", "JPMORGAN", "GOLDMAN SACHS", "LLOYDS", "HSBC", "BARCLAYS", "FUJITSU",
             "SPOTIFY", "HONDA", "BOSTON CONSULTING", "MCKINSEY", "COHERE", "ELSEVIER", "SPRINGER",
             "SYSTEMS, APPLICATIONS", "BLOOMBERG", "THOMSON REUTERS", "PHILIPS", "NOKIA BELL",
-            "CADENCE DESIGN", "SYNOPSYS", "SIEMENS INDUSTRY SOFTWARE",
+            "CADENCE DESIGN", "SYNOPSYS", "SIEMENS INDUSTRY SOFTWARE", "MISTRAL AI", "BASF",
+            "SYNGENTA", "L'OREAL", "L'ORÉAL", "CRITEO", "CHIESI", "NORDEX", "EVONIK", "AIR LIQUIDE",
+            "SAFRAN", "BOEHRINGER", "SERVIER", "DASSAULT", "KUKA", "JOHNSON MATTHEY",
         ],
         # Research bodies specific to AI that the generic academic markers miss.
         "extra_academic_markers": [
@@ -411,6 +413,9 @@ PROFILES: dict[str, dict] = {
             "c-dac", "centre for development of advanced computing", "allen institute",
             # seen in the first live run (3 Dec 2026): hospital groups and research GmbHs
             "humanitas", "angewandte mikro", "istituto", "instituto", "fondazione",
+            "know center", "flanders make", "virtual vehicle", "cenaero", "risc software",
+            "knowledge centre", "mercator ocean", "tecnalia", "eurecat", "ikerlan", "ideko",
+            "sintef", "vito ", "imec", "cea-list", "centre tecnol", "research gmbh",
         ],
         "cpc_classes": ["G06N", "G06N3", "G06N20", "G16B40", "G16C20", "G16H50", "G06V", "G05B13"],
     },
