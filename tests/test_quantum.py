@@ -34,3 +34,15 @@ class MedtechUnchanged(unittest.TestCase):
         self.assertFalse(domain.COMPANY_LED_LIST)
         self.assertFalse(domain.is_large_corporate("IBM United Kingdom Limited"))
         self.assertFalse(domain.is_stoplisted_title("Hub for diagnostics"))
+
+
+class SharedCacheMerge(unittest.TestCase):
+    def test_union_two_levels_ours_wins(self):
+        sys.path.insert(0, str(ROOT / "scripts"))
+        from merge_json_cache import merge
+        up = {"organisations": {"a": {"name": "A"}, "b": {"name": "B"}}, "persons": {"p": "P"}}
+        ours = {"organisations": {"b": {"name": "B2", "reg_number": "1"}, "c": {"name": "C"}}}
+        m = merge(ours, up)
+        self.assertEqual(set(m["organisations"]), {"a", "b", "c"})
+        self.assertEqual(m["organisations"]["b"], {"name": "B2", "reg_number": "1"})
+        self.assertEqual(m["persons"], {"p": "P"})
