@@ -158,7 +158,11 @@
       "has_regnum": false,
       "reg_number": ""
     },
-    "50EEF0BC-3753-464C-85B9-A24293AF091F": "DURHAM UNIVERSITY",
+    "50EEF0BC-3753-464C-85B9-A24293AF091F": {
+      "name": "DURHAM UNIVERSITY",
+      "has_regnum": false,
+      "reg_number": ""
+    },
     "8B48C76E-F6F8-48CC-BE96-72CD4A646DF3": {
       "name": "AUREUM DIAGNOSTICS LIMITED",
       "has_regnum": false,
@@ -563,6 +567,16 @@
       "name": "UNIVERSITY OF ST ANDREWS",
       "has_regnum": false,
       "reg_number": ""
+    },
+    "F10C1DB7-8352-4B5E-9B34-CCB71D5C6AC5": {
+      "name": "UNIVERSITY OF MANCHESTER",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "09DF2F5A-82C7-411D-8723-60E691CF0FDC": {
+      "name": "QUEEN MARY UNIVERSITY OF LONDON",
+      "has_regnum": false,
+      "reg_number": ""
     }
   },
   "persons": {
@@ -781,6 +795,20 @@
     "029247FC-0228-4787-B8D7-8F0BA2A81C67": "Guru Aithal",
     "F8CF2F53-6378-47DE-8AD8-FA3392C3FB8F": "Sreejith Raveendran",
     "1A852771-BFEA-47EE-BF40-F90A5D60D424": "SABINE GRUSCHOW",
-    "B4C099A1-91C5-455E-AB29-19A504568F26": "Ilona Obara"
+    "B4C099A1-91C5-455E-AB29-19A504568F26": "Ilona Obara",
+    "809D28A5-9EEF-4876-8F1D-3703B0D4D810": "John Connelly",
+    "1F312EC8-3085-48C4-9260-72F5B6029B63": "William Newman",
+    "2CBA64E1-F59D-4DFA-99B4-BE9B8BD4BA96": "Matthew Dalby",
+    "7EBC2EC1-037D-49A5-AD7C-9550EECEFCDC": "Lu Shin Wong",
+    "546CC076-839C-4BAA-8B20-791AB9A17896": "Stephen Goldrick",
+    "96EA573F-BE36-4D0E-B9B3-2A30468A6463": "Antony Adamson",
+    "AB56418F-2070-4D53-B601-2AAF172CCF32": "Michael Turner",
+    "0ABE73EF-06F8-4DEB-8EE5-1475559D91EB": "Marco Marques",
+    "3E94E0DF-268B-4B88-87FC-01B62824C915": "Paul Dalby",
+    "2FD623E1-926E-4C08-B510-2675DF6CDD58": "Hazel Screen",
+    "EF181BD8-4867-491B-9218-F1C0C6DEB230": "Julien Gautrot",
+    "E786DEDF-39C5-4F9A-8314-C7604AB1EBB3": "Martin Knight",
+    "94DDABE5-8520-45DF-AD53-66CF32B94D6B": "Nicolas Szita",
+    "122E2890-0016-4F4B-8A4A-27CE59D528D1": "Xavier Griffin"
   }
 }
