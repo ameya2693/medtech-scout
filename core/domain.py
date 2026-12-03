@@ -45,6 +45,9 @@ PROFILES: dict[str, dict] = {
             "lamp assay", "microarray", "electrochemical sensor",
             "surface plasmon resonance", "nanopore", "droplet microfluidic",
             "crispr", "wearable biosensor", "cell-free",
+            # cartridge implies a microfluidic / lab-on-chip consumable
+            "in vitro cartridge", "diagnostic cartridge", "test cartridge",
+            "assay cartridge", "microfluidic cartridge", "cartridge-based",
         ],
         "application_terms": [
             "diagnostic", "diagnosis", "in vitro diagnostic", "ivd",
@@ -54,6 +57,9 @@ PROFILES: dict[str, dict] = {
             "rapid test", "antigen test", "antibody test", "sepsis",
             "antimicrobial resistance", "amr",
             "therapeutic", "drug discovery", "drug screening", "drug delivery",
+            # home / consumer diagnostics
+            "hormone monitoring", "in-home monitoring", "at-home test",
+            "home testing", "saliva test", "women's health",
         ],
         "strong_terms": [
             "microfluidic diagnostic", "lab-on-chip diagnostic",
@@ -69,6 +75,10 @@ PROFILES: dict[str, dict] = {
             "CRISPR diagnostic", "isothermal amplification", "digital PCR",
             "wearable biosensor", "sepsis diagnostic",
             "antimicrobial resistance diagnostic", "drug delivery microfluidic",
+            # home / consumer diagnostics and cartridges
+            "in-home monitoring", "at-home test", "home testing", "hormone monitoring",
+            "saliva test", "women's health diagnostic", "in vitro cartridge",
+            "diagnostic cartridge", "microfluidic cartridge",
         ],
         "priority_funders": {"MRC", "EPSRC", "Innovate UK", "BBSRC", "NIHR"},
     },
