@@ -1,0 +1,3409 @@
+{
+ "_names": {
+  "INNVOTEK": {
+   "fetched": "2026-12-03",
+   "number": "07154455"
+  },
+  "INSPECTAHIRE INSTRUMENT CO": {
+   "fetched": "2026-12-03",
+   "number": "SC040040"
+  },
+  "DOGTOOTH TECHNOLOGIES": {
+   "fetched": "2026-12-03",
+   "number": "09079342"
+  },
+  "APS PRODUCE": {
+   "fetched": "2026-12-03",
+   "number": "03394705"
+  },
+  "WOOTZANO": {
+   "fetched": "2026-12-03",
+   "number": "SC597126"
+  },
+  "SAGA ROBOTICS": {
+   "fetched": "2026-12-03",
+   "number": "05142482"
+  },
+  "EXTEND ROBOTICS": {
+   "fetched": "2026-12-03",
+   "number": "12171849"
+  },
+  "MUDDY MACHINES": {
+   "fetched": "2026-12-03",
+   "number": "12651176"
+  },
+  "XIHELM": {
+   "fetched": "2026-12-03",
+   "number": "10184001"
+  },
+  "OLO ROBOTICS": {
+   "fetched": "2026-12-03",
+   "number": "12516316"
+  },
+  "ACUA OCEAN": {
+   "fetched": "2026-12-03",
+   "number": "13021977"
+  },
+  "UK AGRITECH CENTRE": {
+   "fetched": "2026-12-03",
+   "number": "15297794"
+  },
+  "AGRIEPI CENTRE": {
+   "fetched": "2026-12-03",
+   "number": "09922991"
+  },
+  "CROP HEALTH AND PROTECTION": {
+   "fetched": "2026-12-03",
+   "number": "09922979"
+  },
+  "TJSMITH AND NEPHEWLIMITED": {
+   "fetched": "2026-12-03",
+   "number": "00093994"
+  },
+  "MARTURION ELECTRONICS": {
+   "fetched": "2026-12-03",
+   "number": "NI610597"
+  },
+  "AUTOPICKR": {
+   "fetched": "2026-12-03",
+   "number": "14049040"
+  },
+  "CAMBRIDGE ASPARAGUS": {
+   "fetched": "2026-12-03",
+   "number": "10496278"
+  },
+  "WINES OF GREAT BRITAIN": {
+   "fetched": "2026-12-03",
+   "number": "03211716"
+  },
+  "ST ROBOTICS": {
+   "fetched": "2026-12-03",
+   "number": "09035479"
+  },
+  "I3D ROBOTICS": {
+   "fetched": "2026-12-03",
+   "number": "08438828"
+  },
+  "TUNNEL ENGINEERING SERVICES UK": {
+   "fetched": "2026-12-03",
+   "number": "02696865"
+  },
+  "MILNE RESEARCH": {
+   "fetched": "2026-12-03",
+   "number": "07178644"
+  },
+  "NEURABOTICS": {
+   "fetched": "2026-12-03",
+   "number": "14568297"
+  },
+  "HAYGROVE": {
+   "fetched": "2026-12-03",
+   "number": "03266992"
+  },
+  "PLACE UK": {
+   "fetched": "2026-12-03",
+   "number": "04155171"
+  },
+  "LITTYWOOD FARM": {
+   "fetched": "2026-12-03",
+   "number": "06133635"
+  },
+  "FIELDWORK ROBOTICS": {
+   "fetched": "2026-12-03",
+   "number": "10432153"
+  },
+  "PERFORMANCE PROJECTS": {
+   "fetched": "2026-12-03",
+   "number": "07273226"
+  },
+  "OXDRIVE": {
+   "fetched": "2026-12-03",
+   "number": "13461231"
+  },
+  "ARREVOLUTION": {
+   "fetched": "2026-12-03",
+   "number": "11753520"
+  },
+  "HUDSON SANDERS": {
+   "fetched": "2026-12-03",
+   "number": "04415152"
+  },
+  "BIOCARE UV": {
+   "fetched": "2026-12-03",
+   "number": "13253620"
+  },
+  "PONDUS": {
+   "fetched": "2026-12-03",
+   "number": "12461073"
+  },
+  "HONUWORX": {
+   "fetched": "2026-12-03",
+   "number": "SC663393"
+  },
+  "CELLULA ROBOTICS": {
+   "fetched": "2026-12-03",
+   "number": null
+  },
+  "SAFFRON GRANGE VINEYARD": {
+   "fetched": "2026-12-03",
+   "number": "06734715"
+  },
+  "HOUSEHAM SPRAYERS": {
+   "fetched": "2026-12-03",
+   "number": "02651880"
+  },
+  "SMART SURGICAL APPLIANCES": {
+   "fetched": "2026-12-03",
+   "number": "05900659"
+  },
+  "CYCLOPIC": {
+   "fetched": "2026-12-03",
+   "number": "11307075"
+  },
+  "ATLAS ENDOSCOPY": {
+   "fetched": "2026-12-03",
+   "number": "13408099"
+  },
+  "THE OPEN GROUP": {
+   "fetched": "2026-12-03",
+   "number": "02134862"
+  },
+  "VERSATILE ROBOTX": {
+   "fetched": "2026-12-03",
+   "number": "15789824"
+  },
+  "OMNISCIENT INNOVATIONS": {
+   "fetched": "2026-12-03",
+   "number": "14735704"
+  },
+  "UPCYCLED PLANT POWER UPP": {
+   "fetched": "2026-12-03",
+   "number": "14171122"
+  },
+  "CROVER": {
+   "fetched": "2026-12-03",
+   "number": "SC597529"
+  },
+  "MORLEY FARMS": {
+   "fetched": "2026-12-03",
+   "number": "04873909"
+  },
+  "HOLKHAM FARMING COMPANY": {
+   "fetched": "2026-12-03",
+   "number": "03161187"
+  },
+  "CAMGRAIN STORES": {
+   "fetched": "2026-12-03",
+   "number": "IP23885R"
+  },
+  "LEAP AUTOMATION": {
+   "fetched": "2026-12-03",
+   "number": "SC683344"
+  },
+  "M WMACK": {
+   "fetched": "2026-12-03",
+   "number": "00447404"
+  },
+  "BRADLEY FARMS": {
+   "fetched": "2026-12-03",
+   "number": null
+  },
+  "BIOLIBERTY": {
+   "fetched": "2026-12-03",
+   "number": "SC663888"
+  },
+  "BROMPTON BICYCLE": {
+   "fetched": "2026-12-03",
+   "number": "01261512"
+  },
+  "ABB": {
+   "fetched": "2026-12-03",
+   "number": "03780764"
+  },
+  "ANTOBOT": {
+   "fetched": "2026-12-03",
+   "number": "10033314"
+  },
+  "RIDESCAN": {
+   "fetched": "2026-12-03",
+   "number": "SC820262"
+  },
+  "HYPERVISION SURGICAL": {
+   "fetched": "2026-12-03",
+   "number": "12614766"
+  },
+  "INTELLIDIGEST": {
+   "fetched": "2026-12-03",
+   "number": "SC544884"
+  },
+  "CRAIGIES FARMING": {
+   "fetched": "2026-12-03",
+   "number": "SC824237"
+  },
+  "ARWAC": {
+   "fetched": "2026-12-03",
+   "number": "11608523"
+  },
+  "FARMB LABS": {
+   "fetched": "2026-12-03",
+   "number": "15440866"
+  },
+  "FOX ROBOTICS": {
+   "fetched": "2026-12-03",
+   "number": "11042745"
+  },
+  "FASECRETTLIMITED": {
+   "fetched": "2026-12-03",
+   "number": "00427249"
+  },
+  "LUTTON FARMS": {
+   "fetched": "2026-12-03",
+   "number": "08102885"
+  },
+  "SONODOT": {
+   "fetched": "2026-12-03",
+   "number": "10667089"
+  },
+  "INTELIPORTS": {
+   "fetched": "2026-12-03",
+   "number": "13717639"
+  },
+  "MOTION ROBOTICS": {
+   "fetched": "2026-12-03",
+   "number": "08729377"
+  },
+  "INDUSTRIAL ROBOTIC SOLUTIONS": {
+   "fetched": "2026-12-03",
+   "number": "11711528"
+  },
+  "AROUND NOON": {
+   "fetched": "2026-12-03",
+   "number": "NI067491"
+  },
+  "RAYNOR FOODS": {
+   "fetched": "2026-12-03",
+   "number": "03713964"
+  },
+  "CASTALIA INNOVATION": {
+   "fetched": "2026-12-03",
+   "number": "11468090"
+  },
+  "NAMI SURGICAL": {
+   "fetched": "2026-12-03",
+   "number": "SC716603"
+  },
+  "BROADWELL MANOR FARM": {
+   "fetched": "2026-12-03",
+   "number": null
+  },
+  "AXONCTRL": {
+   "fetched": "2026-12-03",
+   "number": "16315527"
+  },
+  "CHITEXO": {
+   "fetched": "2026-12-03",
+   "number": "16129830"
+  },
+  "SMART SURGICAL SOLUTIONS": {
+   "fetched": "2026-12-03",
+   "number": "13925044"
+  },
+  "WILKIN SONS": {
+   "fetched": "2026-12-03",
+   "number": "00026233"
+  },
+  "ANTHROTEK": {
+   "fetched": "2026-12-03",
+   "number": "15811411"
+  },
+  "UNHINDR": {
+   "fetched": "2026-12-03",
+   "number": "11628628"
+  },
+  "MONTESNOWDON": {
+   "fetched": "2026-12-03",
+   "number": "11294625"
+  },
+  "RIVERSIDE FARM JK": {
+   "fetched": "2026-12-03",
+   "number": "14134891"
+  },
+  "REGENUS": {
+   "fetched": "2026-12-03",
+   "number": "16214288"
+  },
+  "LOWLAND MEADOWS": {
+   "fetched": "2026-12-03",
+   "number": "13686077"
+  },
+  "SHS ONE TECHNOLOGIES": {
+   "fetched": "2026-12-03",
+   "number": "16047146"
+  },
+  "AGRISYNTH": {
+   "fetched": "2026-12-03",
+   "number": "13456358"
+  },
+  "ROSS INNOVATION": {
+   "fetched": "2026-12-03",
+   "number": "14676855"
+  },
+  "AGARICUS ROBOTICS": {
+   "fetched": "2026-12-03",
+   "number": "13561943"
+  },
+  "SKYSHIPS AUTOMOTIVE": {
+   "fetched": "2026-12-03",
+   "number": "03546846"
+  },
+  "FRUITCAST": {
+   "fetched": "2026-12-03",
+   "number": "13576684"
+  },
+  "W B CHAMBERS FARMS": {
+   "fetched": "2026-12-03",
+   "number": "10457515"
+  },
+  "SULMARA SUBSEA": {
+   "fetched": "2026-12-03",
+   "number": "SC606923"
+  },
+  "EXACTA ROBOTS": {
+   "fetched": "2026-12-03",
+   "number": "13065770"
+  },
+  "MACHINES FOR HUMANS": {
+   "fetched": "2026-12-03",
+   "number": "15142598"
+  },
+  "AUTODISCOVERY": {
+   "fetched": "2026-12-03",
+   "number": "12525628"
+  },
+  "CAMBRIAN ROBOTICS": {
+   "fetched": "2026-12-03",
+   "number": "13150490"
+  },
+  "TRUE POSITION ROBOTICS": {
+   "fetched": "2026-12-03",
+   "number": "05476116"
+  },
+  "ROBOTRIKS": {
+   "fetched": "2026-12-03",
+   "number": "11141665"
+  },
+  "INTELLIGENTUM": {
+   "fetched": "2026-12-03",
+   "number": "14758765"
+  },
+  "MISSION AUTONOMY": {
+   "fetched": "2026-12-03",
+   "number": "13125498"
+  },
+  "LISTTIO": {
+   "fetched": "2026-12-03",
+   "number": "14247156"
+  },
+  "SENSONICS": {
+   "fetched": "2026-12-03",
+   "number": "03346114"
+  },
+  "THE NATURAL POWER CONSULTANTS": {
+   "fetched": "2026-12-03",
+   "number": "SC177881"
+  },
+  "3B ADVISORY": {
+   "fetched": "2026-12-03",
+   "number": "17085756"
+  },
+  "CAMBRIDGE PROSTHETICS INNOVATIONS": {
+   "fetched": "2026-12-03",
+   "number": "12695370"
+  },
+  "BLADEBUG": {
+   "fetched": "2026-12-03",
+   "number": "09347013"
+  },
+  "ACOUSTOFAB": {
+   "fetched": "2026-12-03",
+   "number": "15182244"
+  },
+  "SPACE SOLAR ENGINEERING": {
+   "fetched": "2026-12-03",
+   "number": "14588523"
+  },
+  "AUTOMATED ARCHITECTURE": {
+   "fetched": "2026-12-03",
+   "number": "11852002"
+  },
+  "JEPCO GLEBE": {
+   "fetched": "2026-12-03",
+   "number": "11317830"
+  },
+  "NK TECHNOLOGY": {
+   "fetched": "2026-12-03",
+   "number": "12906921"
+  },
+  "ILOSTA": {
+   "fetched": "2026-12-03",
+   "number": "SC620068"
+  },
+  "FOSTER PARTNERS": {
+   "fetched": "2026-12-03",
+   "number": "01644989"
+  },
+  "MAKESENSE TECHNOLOGY": {
+   "fetched": "2026-12-03",
+   "number": "13462567"
+  },
+  "MAGDRIVE": {
+   "fetched": "2026-12-03",
+   "number": "12206174"
+  },
+  "MANCHESTER ROBOTICS": {
+   "fetched": "2026-12-03",
+   "number": "12722232"
+  },
+  "FORTH ENGINEERING CUMBRIA": {
+   "fetched": "2026-12-03",
+   "number": "04106328"
+  },
+  "CARBON KAPTURE MULROY BAY": {
+   "fetched": "2026-12-03",
+   "number": "14789630"
+  },
+  "F6S NETWORK": {
+   "fetched": "2026-12-03",
+   "number": "08522020"
+  },
+  "HEADLIGHT AI": {
+   "fetched": "2026-12-03",
+   "number": "11085480"
+  },
+  "BAE SYSTEMS": {
+   "fetched": "2026-12-03",
+   "number": "01470151"
+  },
+  "FRED PILBROW PARTNERS": {
+   "fetched": "2026-12-03",
+   "number": "09900513"
+  },
+  "THE STONEMASONRY COMPANY": {
+   "fetched": "2026-12-03",
+   "number": "07019807"
+  },
+  "CAERULEUS GENOMICS": {
+   "fetched": "2026-12-03",
+   "number": "14481675"
+  },
+  "NCC OPERATIONS": {
+   "fetched": "2026-12-03",
+   "number": "07304890"
+  },
+  "AIRBUS DEFENCE AND SPACE": {
+   "fetched": "2026-12-03",
+   "number": "02449259"
+  },
+  "ENTELEA": {
+   "fetched": "2026-12-03",
+   "number": "14859780"
+  },
+  "HYPROMAG": {
+   "fetched": "2026-12-03",
+   "number": "11473586"
+  },
+  "EMR GROUP": {
+   "fetched": "2026-12-03",
+   "number": "02954623"
+  },
+  "OCADO INNOVATION": {
+   "fetched": "2026-12-03",
+   "number": "08813912"
+  },
+  "BE AEROSPACE UK": {
+   "fetched": "2026-12-03",
+   "number": "03599118"
+  },
+  "MPAI STORE": {
+   "fetched": "2026-12-03",
+   "number": "SC740055"
+  },
+  "VISIONMETRIC": {
+   "fetched": "2026-12-03",
+   "number": "03536953"
+  },
+  "ATS APPLIED TECH SYSTEMS": {
+   "fetched": "2026-12-03",
+   "number": "02601465"
+  },
+  "ABOVE SURVEYING": {
+   "fetched": "2026-12-03",
+   "number": "08790960"
+  },
+  "ICOMAT": {
+   "fetched": "2026-12-03",
+   "number": "11771620"
+  },
+  "RINA TECH UK": {
+   "fetched": "2026-12-03",
+   "number": "07419599"
+  },
+  "ASTRAZENECA UK": {
+   "fetched": "2026-12-03",
+   "number": "03674842"
+  },
+  "DEIMOS SPACE UK": {
+   "fetched": "2026-12-03",
+   "number": "08582115"
+  },
+  "SIEMENS ELECTRONIC DESIGN AUTOMATION": {
+   "fetched": "2026-12-03",
+   "number": "01694833"
+  },
+  "ARM": {
+   "fetched": "2026-12-03",
+   "number": "02557590"
+  },
+  "COOKE OPTICS": {
+   "fetched": "2026-12-03",
+   "number": "03579622"
+  },
+  "NEURANICS": {
+   "fetched": "2026-12-03",
+   "number": "SC704076"
+  },
+  "CHILTON COMPUTING": {
+   "fetched": "2026-12-03",
+   "number": "11246679"
+  },
+  "FIS360": {
+   "fetched": "2026-12-03",
+   "number": "08482284"
+  },
+  "SELLAFIELD": {
+   "fetched": "2026-12-03",
+   "number": "01002607"
+  }
+ },
+ "07154455": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "07154455",
+   "name": "INNVOTEK LTD",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2010-02-11",
+   "sic_codes": [
+    "62090",
+    "71122",
+    "72190"
+   ],
+   "place": "Birmingham, B25",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Mr Shahid Nadeem Mughal",
+     "type": "individual",
+     "control": "75-100% shares, 75-100% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "MUGHAL, Shahid Nadeem",
+     "role": "director",
+     "appointed": "2014-06-01"
+    }
+   ],
+   "active_officer_count": 1
+  }
+ },
+ "SC040040": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "SC040040",
+   "name": "INSPECTAHIRE INSTRUMENT CO. LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "1964-03-13",
+   "sic_codes": [
+    "74909"
+   ],
+   "place": "G84",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Mr Cailean Forrester",
+     "type": "individual",
+     "control": "75-100% shares, 75-100% votes"
+    }
+   ],
+   "officers": [
+    {
+     "name": "FORRESTER, Cailean",
+     "role": "director",
+     "appointed": "2001-04-06"
+    },
+    {
+     "name": "RENNIE, John Charles Alexander",
+     "role": "director",
+     "appointed": "2004-12-09"
+    }
+   ],
+   "active_officer_count": 2
+  }
+ },
+ "09079342": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "09079342",
+   "name": "DOGTOOTH TECHNOLOGIES LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2014-06-10",
+   "sic_codes": [
+    "71129"
+   ],
+   "place": "Royston, SG8",
+   "has_charges": false,
+   "psc": [],
+   "officers": [
+    {
+     "name": "VAN DER WALT, Paul",
+     "role": "secretary",
+     "appointed": "2022-10-14"
+    },
+    {
+     "name": "AU, Kelvin Wing-Wah",
+     "role": "director",
+     "appointed": "2016-10-18"
+    },
+    {
+     "name": "HERAUD, Jorge Andres",
+     "role": "director",
+     "appointed": "2025-02-17"
+    },
+    {
+     "name": "HERBERT, Edward Benjamin Sladen",
+     "role": "director",
+     "appointed": "2014-06-10"
+    },
+    {
+     "name": "MORGAN, Zoe Jeanette, Mrs.",
+     "role": "director",
+     "appointed": "2021-10-07"
+    },
+    {
+     "name": "ROBERTSON, Duncan Paul, Dr",
+     "role": "director",
+     "appointed": "2015-05-11"
+    }
+   ],
+   "active_officer_count": 6
+  }
+ },
+ "03394705": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "03394705",
+   "name": "APS PRODUCE LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "1997-06-27",
+   "sic_codes": [
+    "01190"
+   ],
+   "place": "Chichester, PO20",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "A Pearson Holdings Ltd",
+     "type": "company",
+     "control": "75-100% shares, 75-100% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "FROGLEY, Nicolette Ann",
+     "role": "secretary",
+     "appointed": "2026-07-17"
+    },
+    {
+     "name": "HUSSAIN, Nasair",
+     "role": "director",
+     "appointed": "2026-01-20"
+    }
+   ],
+   "active_officer_count": 2
+  }
+ },
+ "SC597126": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "SC597126",
+   "name": "WOOTZANO LIMITED",
+   "status": "liquidation",
+   "type": "ltd",
+   "incorporated": "2018-05-14",
+   "sic_codes": [
+    "26110",
+    "26400",
+    "32990",
+    "72190"
+   ],
+   "place": "Edinburgh, EH3",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Dr Atif Syed",
+     "type": "individual",
+     "control": "50-75% shares, 50-75% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "MFMAC SECRETARIES LIMITED",
+     "role": "corporate-secretary",
+     "appointed": "2021-06-01"
+    },
+    {
+     "name": "PAINE, Samuel John Baumann",
+     "role": "director",
+     "appointed": "2026-06-03"
+    }
+   ],
+   "active_officer_count": 2
+  }
+ },
+ "05142482": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "05142482",
+   "name": "SAGA ROBOTICS LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2004-06-01",
+   "sic_codes": [
+    "77310"
+   ],
+   "place": "Lincoln, LN6",
+   "has_charges": false,
+   "psc": [],
+   "officers": [
+    {
+     "name": "DE LA NOE, Sacha Marc Christophe",
+     "role": "director",
+     "appointed": "2025-07-16"
+    },
+    {
+     "name": "FROM, Pal Johan",
+     "role": "director",
+     "appointed": "2024-12-04"
+    }
+   ],
+   "active_officer_count": 2
+  }
+ },
+ "12171849": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "12171849",
+   "name": "EXTEND ROBOTICS LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2019-08-23",
+   "sic_codes": [
+    "74909"
+   ],
+   "place": "London, WC2H",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Chang Liu",
+     "type": "individual",
+     "control": "50-75% shares"
+    }
+   ],
+   "officers": [
+    {
+     "name": "KEEN, Dominic John",
+     "role": "director",
+     "appointed": "2020-04-03"
+    },
+    {
+     "name": "LIU, Chang",
+     "role": "director",
+     "appointed": "2019-08-23"
+    }
+   ],
+   "active_officer_count": 2
+  }
+ },
+ "12651176": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "12651176",
+   "name": "MUDDY MACHINES LTD",
+   "status": "liquidation",
+   "type": "ltd",
+   "incorporated": "2020-06-08",
+   "sic_codes": [
+    "71121"
+   ],
+   "place": "Cambridge, CB1",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Regenerate Ventures Limited",
+     "type": "company",
+     "control": "significant influence or control"
+    },
+    {
+     "name": "Mr Christopher Bernard Chavasse",
+     "type": "individual",
+     "control": "25-50% shares, 25-50% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "CHAVASSE, Christopher Bernard",
+     "role": "director",
+     "appointed": "2020-06-08"
+    },
+    {
+     "name": "KEEN, Dominic John",
+     "role": "director",
+     "appointed": "2023-11-23"
+    }
+   ],
+   "active_officer_count": 2
+  }
+ },
+ "10184001": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "10184001",
+   "name": "XIHELM LIMITED",
+   "status": "dissolved",
+   "type": "ltd",
+   "incorporated": "2016-05-17",
+   "sic_codes": [
+    "62012"
+   ],
+   "place": "Leeds, LS1",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Mr Alexander Gerko",
+     "type": "individual",
+     "control": "25-50% shares, 25-50% votes"
+    }
+   ],
+   "officers": [
+    {
+     "name": "DIGHERO, Robert Simon",
+     "role": "director",
+     "appointed": "2016-12-02"
+    },
+    {
+     "name": "KENT, James",
+     "role": "director",
+     "appointed": "2016-05-17"
+    }
+   ],
+   "active_officer_count": 2
+  }
+ },
+ "12516316": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "12516316",
+   "name": "OLO ROBOTICS LTD",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2020-03-13",
+   "sic_codes": [
+    "62012"
+   ],
+   "place": "Sheffield, S1 2",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Northern Gritstone Limited",
+     "type": "company",
+     "control": "25-50% shares, 25-50% votes"
+    }
+   ],
+   "officers": [
+    {
+     "name": "KAYE, Thomas Samuel",
+     "role": "director",
+     "appointed": "2026-04-02"
+    },
+    {
+     "name": "TANG-SMITH, Eleanor",
+     "role": "director",
+     "appointed": "2024-04-24"
+    },
+    {
+     "name": "THOMPSON, Nick",
+     "role": "director",
+     "appointed": "2024-04-25"
+    },
+    {
+     "name": "UPTON, Elizabeth Frances Cheng Siew",
+     "role": "director",
+     "appointed": "2024-12-19"
+    }
+   ],
+   "active_officer_count": 4
+  }
+ },
+ "13021977": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "13021977",
+   "name": "ACUA OCEAN LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2020-11-15",
+   "sic_codes": [
+    "30110"
+   ],
+   "place": "Plymouth, PL9",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Mr Neil Tinmouth",
+     "type": "individual",
+     "control": "25-50% shares, 25-50% votes"
+    },
+    {
+     "name": "Mr Michael Tinmouth",
+     "type": "individual",
+     "control": "appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "LUHOVY, Matej",
+     "role": "director",
+     "appointed": "2026-09-10"
+    },
+    {
+     "name": "SHEPHERD, Michael",
+     "role": "director",
+     "appointed": "2024-06-06"
+    },
+    {
+     "name": "TINMOUTH, Michael",
+     "role": "director",
+     "appointed": "2020-11-15"
+    },
+    {
+     "name": "TINMOUTH, Neil",
+     "role": "director",
+     "appointed": "2021-07-20"
+    },
+    {
+     "name": "WOODS, Timothy Christopher, Rear Adm.",
+     "role": "director",
+     "appointed": "2026-09-10"
+    }
+   ],
+   "active_officer_count": 5
+  }
+ },
+ "15297794": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "15297794",
+   "name": "UK AGRI-TECH CENTRE LIMITED",
+   "status": "active",
+   "type": "private-limited-guarant-nsc",
+   "incorporated": "2023-11-21",
+   "sic_codes": [
+    "01610",
+    "01629",
+    "72110",
+    "72190"
+   ],
+   "place": "York, YO10",
+   "has_charges": false,
+   "psc": [],
+   "officers": [
+    {
+     "name": "BENNETT, Timothy Mark",
+     "role": "director",
+     "appointed": "2023-11-21"
+    },
+    {
+     "name": "CARTER, Jacqueline Sian",
+     "role": "director",
+     "appointed": "2026-05-01"
+    },
+    {
+     "name": "COOK, Dean Alexander",
+     "role": "director",
+     "appointed": "2025-08-07"
+    },
+    {
+     "name": "DURNO, Mark Lloyd",
+     "role": "director",
+     "appointed": "2026-01-01"
+    },
+    {
+     "name": "LEA, Jonathan David",
+     "role": "director",
+     "appointed": "2023-11-21"
+    },
+    {
+     "name": "MCLEAN, Steven James",
+     "role": "director",
+     "appointed": "2026-01-27"
+    }
+   ],
+   "active_officer_count": 10
+  }
+ },
+ "09922991": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "09922991",
+   "name": "AGRI-EPI CENTRE LIMITED",
+   "status": "active",
+   "type": "private-limited-guarant-nsc",
+   "incorporated": "2015-12-18",
+   "sic_codes": [
+    "01610",
+    "01629",
+    "72110",
+    "72190"
+   ],
+   "place": "York, YO10",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Uk Agri-Tech Centre Limited",
+     "type": "company",
+     "control": "75-100% shares, 75-100% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "LEA, Jonathan David",
+     "role": "director",
+     "appointed": "2025-03-28"
+    },
+    {
+     "name": "MCLEAN, Steven James",
+     "role": "director",
+     "appointed": "2026-01-27"
+    },
+    {
+     "name": "QUINN, Peter",
+     "role": "director",
+     "appointed": "2024-03-18"
+    }
+   ],
+   "active_officer_count": 3
+  }
+ },
+ "09922979": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "09922979",
+   "name": "CROP HEALTH AND PROTECTION LIMITED",
+   "status": "active",
+   "type": "private-limited-guarant-nsc",
+   "incorporated": "2015-12-18",
+   "sic_codes": [
+    "01610"
+   ],
+   "place": "York, YO10",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Uk Agri-Tech Centre Limited",
+     "type": "company",
+     "control": "75-100% shares, 75-100% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "LEA, Jonathan David",
+     "role": "director",
+     "appointed": "2025-03-28"
+    },
+    {
+     "name": "MCLEAN, Steven James",
+     "role": "director",
+     "appointed": "2026-01-27"
+    },
+    {
+     "name": "QUINN, Peter",
+     "role": "director",
+     "appointed": "2020-09-02"
+    }
+   ],
+   "active_officer_count": 3
+  }
+ },
+ "00093994": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "00093994",
+   "name": "T.J.SMITH AND NEPHEW,LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "1907-07-02",
+   "sic_codes": [
+    "20590",
+    "32500"
+   ],
+   "place": "England, HU3",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Smith & Nephew Trading Group Limited",
+     "type": "company",
+     "control": "75-100% shares, 75-100% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "BARRACLOUGH, Helen Louise",
+     "role": "director",
+     "appointed": "2022-04-01"
+    },
+    {
+     "name": "MACKINNON, John Roderick",
+     "role": "director",
+     "appointed": "2016-01-15"
+    },
+    {
+     "name": "SMITH, Alex",
+     "role": "director",
+     "appointed": "2022-05-27"
+    },
+    {
+     "name": "TARRY, Simon Charles Clement",
+     "role": "director",
+     "appointed": "2017-10-16"
+    }
+   ],
+   "active_officer_count": 4
+  }
+ },
+ "NI610597": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "NI610597",
+   "name": "MARTURION ELECTRONICS LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2012-01-09",
+   "sic_codes": [
+    "74100"
+   ],
+   "place": "Lisburn, BT28",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Mrs Linda Anne Barr",
+     "type": "individual",
+     "control": "25-50% shares"
+    },
+    {
+     "name": "Dr David Andrew Barr",
+     "type": "individual",
+     "control": "25-50% shares"
+    }
+   ],
+   "officers": [
+    {
+     "name": "BARR, David Andrew, Dr",
+     "role": "director",
+     "appointed": "2013-12-09"
+    }
+   ],
+   "active_officer_count": 1
+  }
+ },
+ "14049040": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "14049040",
+   "name": "AUTOPICKR LTD",
+   "status": "liquidation",
+   "type": "ltd",
+   "incorporated": "2022-04-14",
+   "sic_codes": [
+    "71129"
+   ],
+   "place": "Norwich, NR2",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Dr David Norman Sands",
+     "type": "individual",
+     "control": "25-50% shares, 25-50% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "SANDS, David Norman, Dr",
+     "role": "director",
+     "appointed": "2022-04-14"
+    }
+   ],
+   "active_officer_count": 1
+  }
+ },
+ "10496278": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "10496278",
+   "name": "CAMBRIDGE ASPARAGUS LTD",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2016-11-24",
+   "sic_codes": [
+    "01130"
+   ],
+   "place": "Cambridge, CB22",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Mr Nicholas Harman Rumble",
+     "type": "individual",
+     "control": "25-50% shares, 25-50% votes"
+    },
+    {
+     "name": "Mrs Julia Rumble",
+     "type": "individual",
+     "control": "25-50% votes"
+    },
+    {
+     "name": "Mr Scott Rumble",
+     "type": "individual",
+     "control": "25-50% shares, 25-50% votes"
+    }
+   ],
+   "officers": [
+    {
+     "name": "RUMBLE, Julia",
+     "role": "director",
+     "appointed": "2016-11-24"
+    },
+    {
+     "name": "RUMBLE, Nicholas Harman",
+     "role": "director",
+     "appointed": "2016-11-24"
+    },
+    {
+     "name": "RUMBLE, Scott",
+     "role": "director",
+     "appointed": "2016-11-24"
+    }
+   ],
+   "active_officer_count": 3
+  }
+ },
+ "03211716": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "03211716",
+   "name": "WINES OF GREAT BRITAIN LIMITED",
+   "status": "active",
+   "type": "private-limited-guarant-nsc",
+   "incorporated": "1996-06-13",
+   "sic_codes": [
+    "94990"
+   ],
+   "place": "Louth, LN11",
+   "has_charges": false,
+   "psc": [],
+   "officers": [
+    {
+     "name": "JORDAN, Gillian",
+     "role": "secretary",
+     "appointed": "2025-12-18"
+    },
+    {
+     "name": "AWTY, Edward Wreford",
+     "role": "director",
+     "appointed": "2021-08-10"
+    },
+    {
+     "name": "GEORGE, Jane",
+     "role": "director",
+     "appointed": "2026-08-10"
+    },
+    {
+     "name": "HOLLAND, Charles Edward",
+     "role": "director",
+     "appointed": "2025-07-23"
+    },
+    {
+     "name": "KENNEDY, Michael James",
+     "role": "director",
+     "appointed": "2025-07-23"
+    },
+    {
+     "name": "RICE, Emma Mary",
+     "role": "director",
+     "appointed": "2023-11-15"
+    }
+   ],
+   "active_officer_count": 12
+  }
+ },
+ "09035479": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "09035479",
+   "name": "ST ROBOTICS LTD",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2014-05-12",
+   "sic_codes": [
+    "74100"
+   ],
+   "place": "Downham Market, PE38",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Dr David Norman Sands",
+     "type": "individual",
+     "control": "75-100% shares, 75-100% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "SANDS, David Norman, Dr",
+     "role": "director",
+     "appointed": "2014-05-12"
+    }
+   ],
+   "active_officer_count": 1
+  }
+ },
+ "08438828": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "08438828",
+   "name": "I3D ROBOTICS LTD",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2013-03-11",
+   "sic_codes": [
+    "26511",
+    "26512",
+    "72190"
+   ],
+   "place": "Tonbridge, TN11",
+   "has_charges": false,
+   "psc": [],
+   "officers": [
+    {
+     "name": "BANTIN, Nicholas Andrew",
+     "role": "director",
+     "appointed": "2013-03-11"
+    },
+    {
+     "name": "FOSTER, Michael, Dr",
+     "role": "director",
+     "appointed": "2021-03-01"
+    },
+    {
+     "name": "STOREY, Jonathan",
+     "role": "director",
+     "appointed": "2021-03-01"
+    }
+   ],
+   "active_officer_count": 3
+  }
+ },
+ "02696865": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "02696865",
+   "name": "TUNNEL ENGINEERING SERVICES (U.K.) LTD.",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "1992-03-13",
+   "sic_codes": [
+    "28921",
+    "28960"
+   ],
+   "place": "Heywood, OL10",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Mrs Lynda Clarke",
+     "type": "individual",
+     "control": "50-75% shares, 50-75% votes"
+    }
+   ],
+   "officers": [
+    {
+     "name": "CLARKE, Lynda Anne",
+     "role": "secretary",
+     "appointed": ""
+    },
+    {
+     "name": "TOWNSEND, Stephanie Louise",
+     "role": "director",
+     "appointed": "2024-05-31"
+    },
+    {
+     "name": "WORSLEY, Alan Keith",
+     "role": "director",
+     "appointed": "2024-05-31"
+    },
+    {
+     "name": "WORSLEY, Amanda Jane",
+     "role": "director",
+     "appointed": "2024-05-31"
+    }
+   ],
+   "active_officer_count": 4
+  }
+ },
+ "07178644": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "07178644",
+   "name": "MILNE RESEARCH LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2010-03-04",
+   "sic_codes": [
+    "72190"
+   ],
+   "place": "Huddersfield, HD1",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Professor Roger John Bromley",
+     "type": "individual",
+     "control": "25-50% shares, ownership of shares 50 to 75 percent as firm, 25-50% votes"
+    }
+   ],
+   "officers": [
+    {
+     "name": "BROMLEY, Roger John, Professor",
+     "role": "director",
+     "appointed": "2012-01-01"
+    }
+   ],
+   "active_officer_count": 1
+  }
+ },
+ "14568297": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "14568297",
+   "name": "NEURABOTICS LTD",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2023-01-03",
+   "sic_codes": [
+    "28302",
+    "72190"
+   ],
+   "place": "Aberystwyth, SY23",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Mr Marcus George Burnham",
+     "type": "individual",
+     "control": "75-100% shares, 75-100% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "BURNHAM, Marcus George",
+     "role": "director",
+     "appointed": "2023-01-03"
+    }
+   ],
+   "active_officer_count": 1
+  }
+ },
+ "03266992": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "03266992",
+   "name": "HAYGROVE LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "1996-10-22",
+   "sic_codes": [
+    "01250",
+    "25110",
+    "46610"
+   ],
+   "place": "Herefordshire, HR8",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Haygrove Summit Supervisory Ltd",
+     "type": "company",
+     "control": "75-100% shares, 75-100% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "FRANCIS, Sarah Jane",
+     "role": "secretary",
+     "appointed": "2018-10-01"
+    },
+    {
+     "name": "DAVISON, Angus James",
+     "role": "director",
+     "appointed": "1996-10-22"
+    },
+    {
+     "name": "DIXON, Beverly Joan",
+     "role": "director",
+     "appointed": "2023-11-01"
+    },
+    {
+     "name": "MUSK, Michael John",
+     "role": "director",
+     "appointed": "2019-01-15"
+    },
+    {
+     "name": "WILLIAMS, Ian David",
+     "role": "director",
+     "appointed": "1996-10-22"
+    }
+   ],
+   "active_officer_count": 5
+  }
+ },
+ "04155171": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "04155171",
+   "name": "PLACE UK LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2001-02-07",
+   "sic_codes": [
+    "01250",
+    "01290",
+    "10390",
+    "46310"
+   ],
+   "place": "Norwich, NR12",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "R & Jm Place Limited",
+     "type": "company",
+     "control": "75-100% shares, 75-100% votes"
+    }
+   ],
+   "officers": [
+    {
+     "name": "BARTRAM, Noel Frederick",
+     "role": "director",
+     "appointed": "2017-07-01"
+    },
+    {
+     "name": "SIMONS, Linda Sarah",
+     "role": "director",
+     "appointed": "2026-05-28"
+    },
+    {
+     "name": "SMITH, Matthew",
+     "role": "director",
+     "appointed": "2024-08-01"
+    }
+   ],
+   "active_officer_count": 3
+  }
+ },
+ "06133635": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "06133635",
+   "name": "LITTYWOOD FARM LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2007-03-01",
+   "sic_codes": [
+    "01240",
+    "01250"
+   ],
+   "place": "Stafford, ST18",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Steven William Busby",
+     "type": "individual",
+     "control": "50-75% shares, 50-75% votes, appoints directors"
+    },
+    {
+     "name": "Mr George Francis Busby",
+     "type": "individual",
+     "control": "25-50% shares, 25-50% votes"
+    }
+   ],
+   "officers": [
+    {
+     "name": "BUSBY, George Francis",
+     "role": "director",
+     "appointed": "2007-03-01"
+    },
+    {
+     "name": "BUSBY, Steven William",
+     "role": "director",
+     "appointed": "2007-03-01"
+    }
+   ],
+   "active_officer_count": 2
+  }
+ },
+ "10432153": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "10432153",
+   "name": "FIELDWORK ROBOTICS LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2016-10-17",
+   "sic_codes": [
+    "28302"
+   ],
+   "place": "Exmouth, EX8",
+   "has_charges": false,
+   "psc": [],
+   "officers": [
+    {
+     "name": "CRAWFORD, Seth Howard",
+     "role": "director",
+     "appointed": "2025-12-03"
+    },
+    {
+     "name": "FULTON, David Brian",
+     "role": "director",
+     "appointed": "2023-07-18"
+    },
+    {
+     "name": "POLLOCK, Jonathan William Campbell",
+     "role": "director",
+     "appointed": "2022-09-16"
+    },
+    {
+     "name": "SHAIKH, Mohammed Siddique",
+     "role": "director",
+     "appointed": "2026-04-16"
+    }
+   ],
+   "active_officer_count": 4
+  }
+ },
+ "07273226": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "07273226",
+   "name": "PERFORMANCE PROJECTS LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2010-06-04",
+   "sic_codes": [
+    "74909"
+   ],
+   "place": "Silverstone, NN12",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Mr Christopher Douglas John Horton",
+     "type": "individual",
+     "control": "25-50% shares"
+    },
+    {
+     "name": "Mr. Terence Edward Anthony Goad",
+     "type": "individual",
+     "control": "25-50% shares"
+    }
+   ],
+   "officers": [
+    {
+     "name": "GOAD, Terence Edward Anthony, Mr.",
+     "role": "director",
+     "appointed": "2010-06-04"
+    },
+    {
+     "name": "HORTON, Christopher Douglas John",
+     "role": "director",
+     "appointed": "2010-06-04"
+    }
+   ],
+   "active_officer_count": 2
+  }
+ },
+ "13461231": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "13461231",
+   "name": "OXDRIVE LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2021-06-17",
+   "sic_codes": [
+    "27110"
+   ],
+   "place": "Towcester, NN12",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Mr. Christopher Douglas John Horton",
+     "type": "individual",
+     "control": "25-50% shares"
+    },
+    {
+     "name": "Mr. Terence Edward Anthony Goad",
+     "type": "individual",
+     "control": "25-50% shares"
+    }
+   ],
+   "officers": [
+    {
+     "name": "GOAD, Terence Edward Anthony, Mr.",
+     "role": "director",
+     "appointed": "2021-06-17"
+    },
+    {
+     "name": "HORTON, Christopher Douglas John, Mr.",
+     "role": "director",
+     "appointed": "2021-06-17"
+    }
+   ],
+   "active_officer_count": 2
+  }
+ },
+ "11753520": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "11753520",
+   "name": "ARREVOLUTION LTD",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2019-01-07",
+   "sic_codes": [
+    "28302"
+   ],
+   "place": "Swadlincote, DE12",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Mr Dale Holloway",
+     "type": "individual",
+     "control": "75-100% shares, 75-100% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "HOLLOWAY, Dale",
+     "role": "director",
+     "appointed": "2019-01-07"
+    }
+   ],
+   "active_officer_count": 1
+  }
+ },
+ "04415152": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "04415152",
+   "name": "HUDSON & SANDERS LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2002-04-11",
+   "sic_codes": [
+    "01629"
+   ],
+   "place": "Chesterfield, S40",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Applied Holdings Ltd",
+     "type": "company",
+     "control": "75-100% shares, 75-100% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "SPELLER, David James",
+     "role": "director",
+     "appointed": "2002-09-23"
+    }
+   ],
+   "active_officer_count": 1
+  }
+ },
+ "13253620": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "13253620",
+   "name": "BIOCARE UV LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2021-03-09",
+   "sic_codes": [
+    "28990"
+   ],
+   "place": "Warrington, WA3",
+   "has_charges": false,
+   "psc": [],
+   "officers": [
+    {
+     "name": "HICKSON, David",
+     "role": "director",
+     "appointed": "2021-03-09"
+    },
+    {
+     "name": "HICKSON, Jason",
+     "role": "director",
+     "appointed": "2021-08-27"
+    },
+    {
+     "name": "HUMPHREYS, Michael Stafford",
+     "role": "director",
+     "appointed": "2021-08-27"
+    }
+   ],
+   "active_officer_count": 3
+  }
+ },
+ "12461073": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "12461073",
+   "name": "PONDUS LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2020-02-13",
+   "sic_codes": [
+    "62090"
+   ],
+   "place": "Stamford, PE9",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Mrs Claire Jayne Lewis",
+     "type": "individual",
+     "control": "75-100% shares, 75-100% votes"
+    }
+   ],
+   "officers": [
+    {
+     "name": "LEWIS, Claire Jayne",
+     "role": "director",
+     "appointed": "2020-02-13"
+    }
+   ],
+   "active_officer_count": 1
+  }
+ },
+ "SC663393": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "SC663393",
+   "name": "HONUWORX LTD",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2020-06-08",
+   "sic_codes": [
+    "74909"
+   ],
+   "place": "Aberdeen, AB10",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Mr Lee Wilson",
+     "type": "individual",
+     "control": "25-50% shares, 25-50% votes"
+    }
+   ],
+   "officers": [
+    {
+     "name": "MCMASTER, Malcolm",
+     "role": "director",
+     "appointed": "2024-07-30"
+    },
+    {
+     "name": "WILSON, Lee",
+     "role": "director",
+     "appointed": "2020-06-08"
+    }
+   ],
+   "active_officer_count": 2
+  }
+ },
+ "06734715": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "06734715",
+   "name": "SAFFRON GRANGE VINEYARD LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2008-10-28",
+   "sic_codes": [
+    "11020"
+   ],
+   "place": "Cambridge, CB25",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Mrs Rossalyn Gratton Edwards",
+     "type": "individual",
+     "control": "25-50% shares, 25-50% votes"
+    },
+    {
+     "name": "Mr Paul Anthony Edwards",
+     "type": "individual",
+     "control": "25-50% shares, 25-50% votes"
+    }
+   ],
+   "officers": [
+    {
+     "name": "EDWARDS, Paul Anthony",
+     "role": "director",
+     "appointed": "2008-10-28"
+    },
+    {
+     "name": "EDWARDS, Rossalyn Gratton",
+     "role": "director",
+     "appointed": "2008-10-28"
+    }
+   ],
+   "active_officer_count": 2
+  }
+ },
+ "02651880": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "02651880",
+   "name": "HOUSEHAM SPRAYERS LIMITED",
+   "status": "administration",
+   "type": "ltd",
+   "incorporated": "1991-10-07",
+   "sic_codes": [
+    "28302"
+   ],
+   "place": "Southampton, SO14",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Mr Robert James Willey",
+     "type": "individual",
+     "control": "75-100% shares, 75-100% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "WILLEY, Robert James",
+     "role": "director",
+     "appointed": "1992-03-18"
+    }
+   ],
+   "active_officer_count": 1
+  }
+ },
+ "05900659": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "05900659",
+   "name": "SMART SURGICAL APPLIANCES LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2006-08-09",
+   "sic_codes": [
+    "32500"
+   ],
+   "place": "London, NW1",
+   "has_charges": false,
+   "psc": [],
+   "officers": [
+    {
+     "name": "AHMEDANI, Mohammad Tahir",
+     "role": "secretary",
+     "appointed": "2008-03-10"
+    },
+    {
+     "name": "AZIZ, Omer, Dr",
+     "role": "director",
+     "appointed": "2007-09-21"
+    },
+    {
+     "name": "JAMES, Adam",
+     "role": "director",
+     "appointed": "2007-09-21"
+    }
+   ],
+   "active_officer_count": 3
+  }
+ },
+ "11307075": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "11307075",
+   "name": "CYCLOPIC LTD",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2018-04-12",
+   "sic_codes": [
+    "30920"
+   ],
+   "place": "Dorchester, DT2",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Cyclopic Holdings Limited",
+     "type": "company",
+     "control": "75-100% shares, 75-100% votes"
+    }
+   ],
+   "officers": [
+    {
+     "name": "HARANIYA, Rishi Jayantilal",
+     "role": "director",
+     "appointed": "2019-09-12"
+    },
+    {
+     "name": "RALLINGS, Alan",
+     "role": "director",
+     "appointed": "2018-04-12"
+    },
+    {
+     "name": "RALLINGS, Carol Patricia",
+     "role": "director",
+     "appointed": "2018-04-12"
+    }
+   ],
+   "active_officer_count": 3
+  }
+ },
+ "13408099": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "13408099",
+   "name": "ATLAS ENDOSCOPY LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2021-05-19",
+   "sic_codes": [
+    "26600"
+   ],
+   "place": "Leeds, LS2",
+   "has_charges": false,
+   "psc": [],
+   "officers": [
+    {
+     "name": "D'SILVA, Kevin Alphonso",
+     "role": "director",
+     "appointed": "2024-05-10"
+    },
+    {
+     "name": "HERCEGFI, Timo",
+     "role": "director",
+     "appointed": "2025-01-02"
+    },
+    {
+     "name": "PASQUINI, Filippo Nello",
+     "role": "director",
+     "appointed": "2024-05-10"
+    },
+    {
+     "name": "VALDASTRI, Pietro",
+     "role": "director",
+     "appointed": "2021-05-19"
+    }
+   ],
+   "active_officer_count": 4
+  }
+ },
+ "02134862": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "02134862",
+   "name": "THE OPEN GROUP LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "1987-05-28",
+   "sic_codes": [
+    "62020"
+   ],
+   "place": "Reading, RG1",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Mr Steven David Nunn",
+     "type": "individual",
+     "control": "significant influence or control"
+    }
+   ],
+   "officers": [
+    {
+     "name": "SCOTT, James Richard",
+     "role": "secretary",
+     "appointed": "2016-03-31"
+    },
+    {
+     "name": "NUNN, Steven David",
+     "role": "director",
+     "appointed": "2016-03-31"
+    }
+   ],
+   "active_officer_count": 2
+  }
+ },
+ "15789824": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "15789824",
+   "name": "VERSATILE ROBOTX LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2024-06-20",
+   "sic_codes": [
+    "32990",
+    "62090",
+    "72190"
+   ],
+   "place": "Wivenhoe, CO4",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Vishwanathan Mohan",
+     "type": "individual",
+     "control": "25-50% shares, 25-50% votes"
+    },
+    {
+     "name": "Professor Klaus Dieter Mcdonald-Maier",
+     "type": "individual",
+     "control": "25-50% shares, 25-50% votes"
+    },
+    {
+     "name": "University Of Essex Enterprises Limited",
+     "type": "company",
+     "control": "25-50% shares, 25-50% votes"
+    }
+   ],
+   "officers": [
+    {
+     "name": "MOHAN, Vishwanathan, Dr",
+     "role": "secretary",
+     "appointed": "2024-09-30"
+    },
+    {
+     "name": "SINGH, Robert James Ramon, Dr",
+     "role": "secretary",
+     "appointed": "2024-06-20"
+    },
+    {
+     "name": "MCDONALD-MAIER, Klaus Dieter, Professor",
+     "role": "director",
+     "appointed": "2024-06-20"
+    }
+   ],
+   "active_officer_count": 3
+  }
+ },
+ "14735704": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "14735704",
+   "name": "OMNISCIENT INNOVATIONS LTD",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2023-03-16",
+   "sic_codes": [
+    "62012",
+    "62020"
+   ],
+   "place": "Buckingham, MK18",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Mr Mark James Barnett",
+     "type": "individual",
+     "control": "75-100% shares, 75-100% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "BARNETT, Mark James",
+     "role": "director",
+     "appointed": "2023-03-16"
+    }
+   ],
+   "active_officer_count": 1
+  }
+ },
+ "14171122": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "14171122",
+   "name": "UPCYCLED PLANT POWER (UPP) LTD",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2022-06-14",
+   "sic_codes": [
+    "10890"
+   ],
+   "place": "Newport, TF10",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Elbow Beach Investments Limited",
+     "type": "company",
+     "control": "75-100% shares, 75-100% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "CHARMAN, Nicholas",
+     "role": "director",
+     "appointed": "2025-01-08"
+    },
+    {
+     "name": "EVANS, Mark Andrew",
+     "role": "director",
+     "appointed": "2023-09-29"
+    },
+    {
+     "name": "SUMMERFIELD, Andrew Michael",
+     "role": "director",
+     "appointed": "2022-11-22"
+    }
+   ],
+   "active_officer_count": 3
+  }
+ },
+ "SC597529": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "SC597529",
+   "name": "CROVER LTD",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2018-05-17",
+   "sic_codes": [
+    "71129",
+    "72190",
+    "74100"
+   ],
+   "place": "Edinburgh, EH14",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Dr Lorenzo Conti",
+     "type": "individual",
+     "control": "75-100% shares, 75-100% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "CONTI, Lorenzo, Dr",
+     "role": "director",
+     "appointed": "2018-05-17"
+    },
+    {
+     "name": "KNIGHT, Jonathan David, Dr",
+     "role": "director",
+     "appointed": "2021-05-25"
+    }
+   ],
+   "active_officer_count": 2
+  }
+ },
+ "04873909": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "04873909",
+   "name": "MORLEY FARMS LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2003-08-21",
+   "sic_codes": [
+    "01110"
+   ],
+   "place": "Wymondham, NR18",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "The Morley Agricultural Foundation",
+     "type": "company",
+     "control": "75-100% shares"
+    }
+   ],
+   "officers": [
+    {
+     "name": "CANHAM, Michaela Elizabeth",
+     "role": "secretary",
+     "appointed": "2017-10-19"
+    },
+    {
+     "name": "HADINGHAM, Ben",
+     "role": "director",
+     "appointed": "2023-02-02"
+    },
+    {
+     "name": "WILBOURN, Richard",
+     "role": "director",
+     "appointed": "2022-02-03"
+    }
+   ],
+   "active_officer_count": 3
+  }
+ },
+ "03161187": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "03161187",
+   "name": "HOLKHAM FARMING COMPANY LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "1996-02-19",
+   "sic_codes": [
+    "01110"
+   ],
+   "place": "Norfolk, NR23",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Lord Thomas Edward Leicester",
+     "type": "individual",
+     "control": "75-100% shares, 75-100% votes"
+    }
+   ],
+   "officers": [
+    {
+     "name": "BARNETT, Harry Frank",
+     "role": "director",
+     "appointed": "2026-03-05"
+    },
+    {
+     "name": "BEAMISH, James",
+     "role": "director",
+     "appointed": "2021-04-01"
+    },
+    {
+     "name": "COKE, Rupert John, The Hon",
+     "role": "director",
+     "appointed": "1997-03-08"
+    },
+    {
+     "name": "COKE, Thomas Edward, The Earl Of Leicester",
+     "role": "director",
+     "appointed": "1997-03-08"
+    },
+    {
+     "name": "MITCHELL, Peter Charles",
+     "role": "director",
+     "appointed": "2021-05-01"
+    },
+    {
+     "name": "TYCE, Luke Charles",
+     "role": "director",
+     "appointed": "2024-11-18"
+    }
+   ],
+   "active_officer_count": 6
+  }
+ },
+ "IP23885R": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "IP23885R",
+   "name": "CAMGRAIN STORES LIMITED",
+   "status": "active",
+   "type": "registered-society-non-jurisdictional",
+   "incorporated": "",
+   "sic_codes": [],
+   "place": "",
+   "has_charges": false,
+   "psc": [],
+   "officers": [],
+   "active_officer_count": 0
+  }
+ },
+ "SC683344": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "SC683344",
+   "name": "LEAP AUTOMATION LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2020-12-10",
+   "sic_codes": [
+    "28990"
+   ],
+   "place": "Aberdeen, AB10",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Quantum Leap Technologies (Holdings) Limited",
+     "type": "company",
+     "control": "75-100% shares, 75-100% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "STRONACHS SECRETARIES LIMITED",
+     "role": "corporate-secretary",
+     "appointed": "2020-12-10"
+    },
+    {
+     "name": "PEEL, Alan",
+     "role": "director",
+     "appointed": "2025-08-19"
+    },
+    {
+     "name": "STUART, Benjamin James",
+     "role": "director",
+     "appointed": "2021-02-25"
+    }
+   ],
+   "active_officer_count": 3
+  }
+ },
+ "00447404": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "00447404",
+   "name": "M.& W.MACK LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "1948-01-02",
+   "sic_codes": [
+    "46310"
+   ],
+   "place": "Paddock Wood, TN12",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Fresca Group Limited",
+     "type": "company",
+     "control": "75-100% shares, 75-100% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "EVISON, Laura Jane",
+     "role": "director",
+     "appointed": "2024-12-23"
+    },
+    {
+     "name": "FLETCHER, Martyn Paul",
+     "role": "director",
+     "appointed": "2020-08-17"
+    },
+    {
+     "name": "MACK, Christopher Peter",
+     "role": "director",
+     "appointed": ""
+    }
+   ],
+   "active_officer_count": 3
+  }
+ },
+ "SC663888": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "SC663888",
+   "name": "BIOLIBERTY LTD",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2020-06-11",
+   "sic_codes": [
+    "72190"
+   ],
+   "place": "Edinburgh, EH3",
+   "has_charges": false,
+   "psc": [],
+   "officers": [
+    {
+     "name": "HEXTALL, Barry Kenneth",
+     "role": "secretary",
+     "appointed": "2026-06-19"
+    },
+    {
+     "name": "MBM SECRETARIAL SERVICES LIMITED",
+     "role": "corporate-secretary",
+     "appointed": "2023-02-28"
+    },
+    {
+     "name": "ARMSTRONG, Rowan",
+     "role": "director",
+     "appointed": "2021-03-01"
+    },
+    {
+     "name": "BAILEY, Russell",
+     "role": "director",
+     "appointed": "2026-03-17"
+    },
+    {
+     "name": "BRADLEY, Conan",
+     "role": "director",
+     "appointed": "2021-10-12"
+    },
+    {
+     "name": "EL-MADANY, Ramy",
+     "role": "director",
+     "appointed": "2022-04-01"
+    }
+   ],
+   "active_officer_count": 11
+  }
+ },
+ "01261512": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "01261512",
+   "name": "BROMPTON BICYCLE LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "1976-06-03",
+   "sic_codes": [
+    "30920"
+   ],
+   "place": "Greenford, UB6",
+   "has_charges": false,
+   "psc": [],
+   "officers": [
+    {
+     "name": "HINE, Charlotte Sarah",
+     "role": "secretary",
+     "appointed": "2023-04-27"
+    },
+    {
+     "name": "BUTLER ADAMS, William",
+     "role": "director",
+     "appointed": "2005-12-06"
+    },
+    {
+     "name": "BYNG, Patrick James John",
+     "role": "director",
+     "appointed": "2019-11-27"
+    },
+    {
+     "name": "CARLEYSMITH, William Geoffrey",
+     "role": "director",
+     "appointed": "2014-07-24"
+    },
+    {
+     "name": "CHAMPION, Thomas Michael",
+     "role": "director",
+     "appointed": "2026-08-04"
+    },
+    {
+     "name": "KENDALL, Robert Bradley",
+     "role": "director",
+     "appointed": "2015-09-24"
+    }
+   ],
+   "active_officer_count": 9
+  }
+ },
+ "03780764": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "03780764",
+   "name": "ABB LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "1999-06-01",
+   "sic_codes": [
+    "27120",
+    "43210",
+    "46520",
+    "70100"
+   ],
+   "place": "Warrington, WA4",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Abb Holdings Limited",
+     "type": "company",
+     "control": "75-100% shares, 75-100% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "MAC LEAN, Victoria Ann",
+     "role": "secretary",
+     "appointed": "2014-03-01"
+    },
+    {
+     "name": "MOUSSA, Malgorzata Elzbieta",
+     "role": "director",
+     "appointed": "2019-12-02"
+    },
+    {
+     "name": "PRENDERGAST, Craig",
+     "role": "director",
+     "appointed": "2025-10-23"
+    }
+   ],
+   "active_officer_count": 3
+  }
+ },
+ "10033314": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "10033314",
+   "name": "ANTOBOT LTD.",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2016-02-29",
+   "sic_codes": [
+    "32990",
+    "62090",
+    "72190"
+   ],
+   "place": "Cambridge, CB1",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Dr Hao Wu",
+     "type": "individual",
+     "control": "25-50% shares, 25-50% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "QIN, Chen",
+     "role": "director",
+     "appointed": "2026-06-30"
+    },
+    {
+     "name": "WU, Hao, Dr",
+     "role": "director",
+     "appointed": "2019-06-24"
+    }
+   ],
+   "active_officer_count": 2
+  }
+ },
+ "SC820262": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "SC820262",
+   "name": "RIDESCAN LTD",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2024-08-22",
+   "sic_codes": [
+    "62020",
+    "63110"
+   ],
+   "place": "Edinburgh, EH2",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Mr Shivoh Chirayil Nandakumar",
+     "type": "individual",
+     "control": "75-100% shares, 75-100% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "CHIRAYIL NANDAKUMAR, Shivoh",
+     "role": "director",
+     "appointed": "2024-08-22"
+    }
+   ],
+   "active_officer_count": 1
+  }
+ },
+ "12614766": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "12614766",
+   "name": "HYPERVISION SURGICAL LTD",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2020-05-20",
+   "sic_codes": [
+    "74909"
+   ],
+   "place": "London, SE1",
+   "has_charges": false,
+   "psc": [],
+   "officers": [
+    {
+     "name": "DOWE, Tanja",
+     "role": "director",
+     "appointed": "2026-02-18"
+    },
+    {
+     "name": "EBNER, Michael, Dr",
+     "role": "director",
+     "appointed": "2020-05-20"
+    },
+    {
+     "name": "FROST, Martin John",
+     "role": "director",
+     "appointed": "2023-05-04"
+    },
+    {
+     "name": "MANGAT, Gurpreet Singh",
+     "role": "director",
+     "appointed": "2026-02-18"
+    },
+    {
+     "name": "MOESSER, Marc Alexander",
+     "role": "director",
+     "appointed": "2026-09-23"
+    },
+    {
+     "name": "OURSELIN, Sebastien Roger Gustave, Professor",
+     "role": "director",
+     "appointed": "2021-12-20"
+    }
+   ],
+   "active_officer_count": 7
+  }
+ },
+ "SC544884": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "SC544884",
+   "name": "INTELLIDIGEST LTD",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2016-09-08",
+   "sic_codes": [
+    "28990",
+    "47910",
+    "82990"
+   ],
+   "place": "Edinburgh, EH8",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Mrs Ifeyinwa Rita Kanu",
+     "type": "individual",
+     "control": "75-100% shares"
+    }
+   ],
+   "officers": [
+    {
+     "name": "KANU, Ifeyinwa Rita, Dr",
+     "role": "director",
+     "appointed": "2016-09-08"
+    }
+   ],
+   "active_officer_count": 1
+  }
+ },
+ "SC824237": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "SC824237",
+   "name": "CRAIGIES FARMING LTD",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2024-09-30",
+   "sic_codes": [
+    "01500",
+    "47290",
+    "56101",
+    "93290"
+   ],
+   "place": "Edinburgh, EH30",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Mrs Kirsteen Scott Hamilton Sinclair",
+     "type": "individual",
+     "control": "50-75% shares, 50-75% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "CAMERON, Gordon David",
+     "role": "director",
+     "appointed": "2026-06-01"
+    },
+    {
+     "name": "SINCLAIR, John George",
+     "role": "director",
+     "appointed": "2024-09-30"
+    },
+    {
+     "name": "SINCLAIR, Kirsteen Scott Hamilton",
+     "role": "director",
+     "appointed": "2026-06-01"
+    },
+    {
+     "name": "SINCLAIR, Sophie Christina",
+     "role": "director",
+     "appointed": "2026-06-01"
+    }
+   ],
+   "active_officer_count": 4
+  }
+ },
+ "11608523": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "11608523",
+   "name": "ARWAC LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2018-10-08",
+   "sic_codes": [
+    "28302"
+   ],
+   "place": "Peterborough, PE3",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Mr Nicholas Peter Webster",
+     "type": "individual",
+     "control": "75-100% shares, 75-100% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "BREWSTER, Philip Jeffrey",
+     "role": "director",
+     "appointed": "2019-08-27"
+    },
+    {
+     "name": "DUDLEY, Rachael Mary",
+     "role": "director",
+     "appointed": "2019-04-01"
+    },
+    {
+     "name": "WEBSTER, Nicholas Peter",
+     "role": "director",
+     "appointed": "2018-10-08"
+    }
+   ],
+   "active_officer_count": 3
+  }
+ },
+ "15440866": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "15440866",
+   "name": "FARMB LABS LTD",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2024-01-24",
+   "sic_codes": [
+    "72190"
+   ],
+   "place": "Lincoln, LN2",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Farmb Psifiaki Georgia S.A.",
+     "type": "company",
+     "control": "75-100% shares, 75-100% votes"
+    }
+   ],
+   "officers": [
+    {
+     "name": "BOCHTIS, Dionysios",
+     "role": "director",
+     "appointed": "2024-01-24"
+    }
+   ],
+   "active_officer_count": 1
+  }
+ },
+ "11042745": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "11042745",
+   "name": "FOX ROBOTICS LIMITED",
+   "status": "liquidation",
+   "type": "ltd",
+   "incorporated": "2017-11-01",
+   "sic_codes": [
+    "28990",
+    "72190"
+   ],
+   "place": "84-87 Queens Road, BN1",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Mr Henry Orlando Acevedo Lopez",
+     "type": "individual",
+     "control": "significant influence or control"
+    }
+   ],
+   "officers": [
+    {
+     "name": "LOPEZ, Henry Orlando Acevedo",
+     "role": "director",
+     "appointed": "2024-04-22"
+    },
+    {
+     "name": "SOANES, Paul Henry",
+     "role": "director",
+     "appointed": "2021-04-21"
+    }
+   ],
+   "active_officer_count": 2
+  }
+ },
+ "00427249": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "00427249",
+   "name": "F.A.SECRETT,LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "1947-01-09",
+   "sic_codes": [
+    "01130",
+    "47290"
+   ],
+   "place": "Godalming, GU8",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Fas Holdings Ltd",
+     "type": "company",
+     "control": "75-100% shares, 75-100% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "LAUNDY, Naomi Jane Secrett",
+     "role": "director",
+     "appointed": "1994-10-01"
+    },
+    {
+     "name": "SECRETT, Charles Lincoln",
+     "role": "director",
+     "appointed": ""
+    },
+    {
+     "name": "SECRETT, Gregory",
+     "role": "director",
+     "appointed": "2009-06-29"
+    },
+    {
+     "name": "SECRETT, John Berners",
+     "role": "director",
+     "appointed": ""
+    }
+   ],
+   "active_officer_count": 4
+  }
+ },
+ "08102885": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "08102885",
+   "name": "LUTTON FARMS LIMITED",
+   "status": "liquidation",
+   "type": "ltd",
+   "incorporated": "2012-06-13",
+   "sic_codes": [
+    "01250"
+   ],
+   "place": "Birmingham, B3 3",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Mr Patrick James Long",
+     "type": "individual",
+     "control": "25-50% shares, 25-50% votes"
+    },
+    {
+     "name": "Mr William Stephen Long",
+     "type": "individual",
+     "control": "25-50% shares, 25-50% votes"
+    }
+   ],
+   "officers": [
+    {
+     "name": "LONG, Patrick James",
+     "role": "director",
+     "appointed": "2012-06-13"
+    },
+    {
+     "name": "LONG, William Stephen",
+     "role": "director",
+     "appointed": "2012-06-13"
+    }
+   ],
+   "active_officer_count": 2
+  }
+ },
+ "10667089": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "10667089",
+   "name": "SONODOT LTD",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2017-03-13",
+   "sic_codes": [
+    "33200",
+    "63110",
+    "72190"
+   ],
+   "place": "London, W1W",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Dr Niccolo Corsini",
+     "type": "individual",
+     "control": "75-100% shares, 75-100% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "CORSINI, Niccolo, Dr",
+     "role": "director",
+     "appointed": "2017-03-13"
+    }
+   ],
+   "active_officer_count": 1
+  }
+ },
+ "13717639": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "13717639",
+   "name": "INTELIPORTS LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2021-11-02",
+   "sic_codes": [
+    "30300",
+    "71200"
+   ],
+   "place": "Southampton, SO31",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Dr Dennis Majoe",
+     "type": "individual",
+     "control": "75-100% shares, 75-100% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "MAJOE, Dennis, Dr",
+     "role": "secretary",
+     "appointed": "2021-11-02"
+    },
+    {
+     "name": "MAJOE, David",
+     "role": "director",
+     "appointed": "2025-12-20"
+    }
+   ],
+   "active_officer_count": 2
+  }
+ },
+ "08729377": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "08729377",
+   "name": "MOTION ROBOTICS LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2013-10-11",
+   "sic_codes": [
+    "74909"
+   ],
+   "place": "Southampton, SO31",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Dr Dennis Majoe",
+     "type": "individual",
+     "control": "75-100% shares"
+    }
+   ],
+   "officers": [
+    {
+     "name": "MAJOE, Dennis, Dr",
+     "role": "director",
+     "appointed": "2013-10-11"
+    }
+   ],
+   "active_officer_count": 1
+  }
+ },
+ "11711528": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "11711528",
+   "name": "INDUSTRIAL ROBOTIC SOLUTIONS LTD",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2018-12-04",
+   "sic_codes": [
+    "71129"
+   ],
+   "place": "Milton Keynes, MK1",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Brandenburg Ip Limited",
+     "type": "company",
+     "control": "75-100% shares, 75-100% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "SCHWABACH, Peter John",
+     "role": "director",
+     "appointed": "2018-12-04"
+    }
+   ],
+   "active_officer_count": 1
+  }
+ },
+ "NI067491": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "NI067491",
+   "name": "AROUND NOON LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2007-12-12",
+   "sic_codes": [
+    "46390",
+    "47290"
+   ],
+   "place": "Newry, BT34",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Around Noon Foods Limited",
+     "type": "company",
+     "control": "75-100% shares"
+    }
+   ],
+   "officers": [
+    {
+     "name": "CHAMBERS, Gareth",
+     "role": "director",
+     "appointed": "2016-10-18"
+    }
+   ],
+   "active_officer_count": 1
+  }
+ },
+ "03713964": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "03713964",
+   "name": "RAYNOR FOODS LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "1999-02-16",
+   "sic_codes": [
+    "10890",
+    "52103"
+   ],
+   "place": "Chelmsford, CM1",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Raynor Foods Trustee Limited",
+     "type": "company",
+     "control": "75-100% shares, 75-100% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "ASTON, Ian",
+     "role": "director",
+     "appointed": "2023-10-20"
+    },
+    {
+     "name": "BELL, Heather Ann",
+     "role": "director",
+     "appointed": "2008-04-23"
+    },
+    {
+     "name": "HOLLANDS, Thomas Aelfric Martin",
+     "role": "director",
+     "appointed": "2017-09-16"
+    },
+    {
+     "name": "NEWLAND, Adam Peter",
+     "role": "director",
+     "appointed": "2011-07-29"
+    },
+    {
+     "name": "RAYNOR, Matthew Anthony",
+     "role": "director",
+     "appointed": "2008-04-23"
+    },
+    {
+     "name": "THURGOOD, Anton Keith",
+     "role": "director",
+     "appointed": "2026-05-01"
+    }
+   ],
+   "active_officer_count": 6
+  }
+ },
+ "11468090": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "11468090",
+   "name": "CASTALIA INNOVATION LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2018-07-17",
+   "sic_codes": [
+    "62020"
+   ],
+   "place": "London, EC2Y",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Ofealia Ltd",
+     "type": "company",
+     "control": "75-100% shares, 75-100% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "SKEMPRIS, Angelos Saverios",
+     "role": "secretary",
+     "appointed": "2018-07-17"
+    },
+    {
+     "name": "SKEMPRIS, Angelos-Saverios",
+     "role": "director",
+     "appointed": "2019-09-05"
+    }
+   ],
+   "active_officer_count": 2
+  }
+ },
+ "SC716603": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "SC716603",
+   "name": "NAMI SURGICAL LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2021-12-02",
+   "sic_codes": [
+    "72110"
+   ],
+   "place": "Glasgow, G52",
+   "has_charges": false,
+   "psc": [],
+   "officers": [
+    {
+     "name": "MBM SECRETARIAL SERVICES LIMITED",
+     "role": "corporate-secretary",
+     "appointed": "2023-02-22"
+    },
+    {
+     "name": "CLEARY, Rebecca",
+     "role": "director",
+     "appointed": "2024-04-22"
+    },
+    {
+     "name": "FENU, Nicola Giuseppe, Dr",
+     "role": "director",
+     "appointed": "2021-12-02"
+    },
+    {
+     "name": "FRIEDRICH, Michael",
+     "role": "director",
+     "appointed": "2026-09-21"
+    },
+    {
+     "name": "NICHOLL, Albert",
+     "role": "director",
+     "appointed": "2024-04-02"
+    },
+    {
+     "name": "O'REILLY, David",
+     "role": "director",
+     "appointed": "2025-12-24"
+    }
+   ],
+   "active_officer_count": 7
+  }
+ },
+ "16315527": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "16315527",
+   "name": "AXONCTRL LTD",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2025-03-14",
+   "sic_codes": [
+    "82990"
+   ],
+   "place": "London, N21",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Dr Christos Kapatos",
+     "type": "individual",
+     "control": "25-50% shares, 25-50% votes"
+    },
+    {
+     "name": "Mr Dario Farina",
+     "type": "individual",
+     "control": "25-50% shares, 25-50% votes"
+    }
+   ],
+   "officers": [
+    {
+     "name": "FARINA, Dario",
+     "role": "director",
+     "appointed": "2025-03-14"
+    },
+    {
+     "name": "KAPATOS, Christos, Dr",
+     "role": "director",
+     "appointed": "2025-04-11"
+    },
+    {
+     "name": "KUNDU, Aritra",
+     "role": "director",
+     "appointed": "2025-03-14"
+    }
+   ],
+   "active_officer_count": 3
+  }
+ },
+ "16129830": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "16129830",
+   "name": "CHITEXO LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2024-12-11",
+   "sic_codes": [
+    "72110"
+   ],
+   "place": "Pwllheli, LL53",
+   "has_charges": false,
+   "psc": [],
+   "officers": [],
+   "active_officer_count": 0
+  }
+ }
+}
