@@ -71,6 +71,29 @@ with `--dry-run` while you're iterating so you don't burn through the
 
 Output lands in `reports/medtech-scout-<date>.md` by default.
 
+## Other sector profiles (SCOUT_DOMAIN)
+
+The same pipeline runs for other sectors by setting `SCOUT_DOMAIN` (profiles live in
+`core/domain.py`). Non-medtech profiles write to their own folders, so reports and
+"new since last run" state never mix: `reports/<domain>/` and `state/<domain>/history.json`.
+The GtR name cache and Companies House cache are shared.
+
+- `climate`: storage, hydrogen, carbon removal, heat, grid, solar
+- `semis`: semiconductors and photonics. 12 GtR terms (compound semiconductor, silicon
+  carbide, gallium nitride, silicon photonics, photonic integrated circuit, RISC-V, chip
+  design, MEMS, power electronics, semiconductor packaging, neuromorphic, 2D materials).
+  Sector bodies (CSA Catapult, Compound Semiconductor Centre, photonics networks such as
+  PhotonDelta / Photonics21 / EPIC, imec, CEA-Leti, Tyndall) are never treated as
+  companies; Arm, Intel, TSMC, Infineon, NXP, STMicroelectronics, Samsung, Wolfspeed and
+  other incumbents get no company bonus. Runs weekly via `.github/workflows/semis-scout.yml`
+  (Mondays 09:00 UTC). Its report adds a **Patent-phase priorities** section
+  (`core/ip_priority.py`) ranking which findings a patent search would tell us most about,
+  with the CPC classes to query.
+
+```bash
+SCOUT_DOMAIN=semis python run.py -v
+```
+
 ## Design notes
 
 - **`core/domain.py` is the one file to edit** if you want to widen or narrow

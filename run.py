@@ -37,6 +37,8 @@ except ImportError:
     pass
 
 from core.cluster import build_ventures
+from core.domain import DOMAIN_LABEL, DOMAIN_NAME, DOMAIN_TITLE
+from core.ip_priority import patent_priorities
 from core.score import score_signals
 from report.markdown import build_report
 from sources import companies_house
@@ -44,7 +46,18 @@ from sources import cordis, gtr
 from state.store import DEFAULT_STATE_PATH, load_seen_keys, save_seen_keys
 from synth.claude import synthesize_commentary
 
-DEFAULT_OUT_DIR = Path(__file__).resolve().parent / "reports"
+# medtech keeps its original paths; every other profile gets its own report and
+# "seen" state folders so reports and new-since-last-run diffs never mix. The GtR
+# name cache and Companies House cache stay shared (they are domain-independent).
+_ROOT = Path(__file__).resolve().parent
+if DOMAIN_NAME == "medtech":
+    DEFAULT_OUT_DIR = _ROOT / "reports"
+    REPORT_PREFIX = "medtech-scout"
+    DOMAIN_STATE_PATH = DEFAULT_STATE_PATH
+else:
+    DEFAULT_OUT_DIR = _ROOT / "reports" / DOMAIN_NAME
+    REPORT_PREFIX = f"{DOMAIN_NAME}-scout"
+    DOMAIN_STATE_PATH = DEFAULT_STATE_PATH.parent / DOMAIN_NAME / "history.json"
 
 
 def configure_logging(verbose: bool) -> None:
@@ -62,7 +75,7 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser.add_argument("--no-claude", action="store_true", help="Skip Claude synthesis")
     parser.add_argument("--no-cordis", action="store_true", help="Skip CORDIS (EU Horizon) fetch, GtR only")
     parser.add_argument("--dry-run", action="store_true", help="Don't update the seen-signals state file")
-    parser.add_argument("--state-path", type=Path, default=DEFAULT_STATE_PATH, help="Path to state JSON file")
+    parser.add_argument("--state-path", type=Path, default=DOMAIN_STATE_PATH, help="Path to state JSON file")
     parser.add_argument("-v", "--verbose", action="store_true", help="Debug logging")
     return parser.parse_args(argv)
 
@@ -72,6 +85,7 @@ def main(argv: list[str] | None = None) -> int:
     configure_logging(args.verbose)
     logger = logging.getLogger("run")
 
+    logger.info("Profile: %s (%s)", DOMAIN_NAME, DOMAIN_LABEL)
     logger.info("Fetching signals from Gateway to Research...")
     try:
         signals = gtr.fetch_signals()
@@ -157,16 +171,20 @@ def main(argv: list[str] | None = None) -> int:
     commentary = None
     if not args.no_claude:
         logger.info("Requesting analyst commentary from Claude...")
-        commentary = synthesize_commentary(scored)
+        commentary = synthesize_commentary(scored, domain_label=DOMAIN_LABEL)
         if commentary is None:
             logger.warning("Claude commentary unavailable this run -- falling back to templated notes")
     else:
         logger.info("Skipping Claude synthesis (--no-claude)")
 
     logger.info("Building report...")
-    report_text = build_report(scored, new_keys=new_keys, commentary=commentary, ventures=ventures)
+    ip_findings = patent_priorities(candidates)
+    report_text = build_report(
+        scored, new_keys=new_keys, commentary=commentary, ventures=ventures,
+        domain_label=DOMAIN_LABEL, title=DOMAIN_TITLE, ip_findings=ip_findings,
+    )
 
-    out_path = args.out or (DEFAULT_OUT_DIR / f"medtech-scout-{date.today().isoformat()}.md")
+    out_path = args.out or (DEFAULT_OUT_DIR / f"{REPORT_PREFIX}-{date.today().isoformat()}.md")
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_text(report_text, encoding="utf-8")
     logger.info("Report written to %s", out_path)

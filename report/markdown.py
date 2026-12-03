@@ -96,6 +96,44 @@ def _venture_section(ventures: list[Venture]) -> list[str]:
     return lines
 
 
+def _ip_section(company_rows: list, university_rows: list) -> list[str]:
+    """Patent-phase priorities (IP-heavy profiles only; see core/ip_priority.py)."""
+    if not company_rows and not university_rows:
+        return []
+    lines = [
+        "## 🧾 Patent-phase priorities — where a patent search would add most",
+        "",
+        "> This sector is IP-heavy, and the patents phase is not built yet. These are the findings a patent "
+        "search (EPO OPS / Google Patents) would tell us most about: mainly who owns the core IP (company "
+        "or university), and whether filings follow the grants. Device, process and packaging work ranks "
+        "above chip design, where IP is often kept as trade secret. CPC classes are the ones to query.",
+        "",
+    ]
+    if company_rows:
+        lines += ["### Companies", "",
+                  "| Priority | Company | Technology area | Why patents help | CPC to query |",
+                  "|---|---|---|---|---|"]
+        for f in company_rows:
+            why = "; ".join(f.why) or "IP-heavy technology area"
+            lines.append(
+                f"| {f.label} ({f.priority}) | {f.name} | {', '.join(f.areas[:2])} | "
+                f"{why.replace('|', '/')} | {', '.join(f.cpc[:5])} |"
+            )
+        lines.append("")
+    if university_rows:
+        lines += ["### University-led projects with no company yet", "",
+                  "| Priority | Lead institution | Project | Technology area | CPC to query |",
+                  "|---|---|---|---|---|"]
+        for f in university_rows:
+            s = f.signals[0]
+            lines.append(
+                f"| {f.label} ({f.priority}) | {f.name} | {s.title.replace('|', '/')[:80]} | "
+                f"{', '.join(f.areas[:2])} | {', '.join(f.cpc[:5])} |"
+            )
+        lines.append("")
+    return lines
+
+
 def build_report(
     signals: list[Signal],
     *,
@@ -104,12 +142,14 @@ def build_report(
     report_date: Optional[date] = None,
     domain_label: str = "diagnostics / IVD / microfluidics",
     ventures: Optional[list[Venture]] = None,
+    title: str = "Medtech Venture Scout",
+    ip_findings: Optional[tuple[list, list]] = None,
 ) -> str:
     report_date = report_date or date.today()
     commentary_by_idx = _parse_claude_commentary(commentary, len(signals))
 
     lines: list[str] = []
-    lines.append(f"# Medtech Venture Scout — {report_date.isoformat()}")
+    lines.append(f"# {title} — {report_date.isoformat()}")
     lines.append("")
     lines.append(f"**Domain:** {domain_label}  ")
     lines.append(f"**Signals this run:** {len(signals)}  ")
@@ -137,6 +177,9 @@ def build_report(
 
     if ventures:
         lines.extend(_venture_section(ventures))
+
+    if ip_findings:
+        lines.extend(_ip_section(*ip_findings))
 
     lines.append("## Full ranked list")
     lines.append("")

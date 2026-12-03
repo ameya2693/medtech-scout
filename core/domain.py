@@ -3,6 +3,20 @@
 Select a profile with the SCOUT_DOMAIN environment variable:
     SCOUT_DOMAIN=medtech   (default)  diagnostics / IVD / microfluidics (+ organ-on-chip, therapeutics-adjacent)
     SCOUT_DOMAIN=climate              climate tech: storage, hydrogen, carbon removal, heat, grid, solar
+    SCOUT_DOMAIN=semis                semiconductors / photonics: compound semis (SiC, GaN), silicon
+                                      photonics / PICs, chip design (RISC-V), MEMS, power electronics,
+                                      packaging, neuromorphic, 2D materials
+
+A profile may also carry optional keys:
+    title                    report heading
+    extra_academic_markers   sector research / catapult / network bodies (never treated as companies)
+    extra_large_corporates   sector incumbents (no company bonus, never anchor a cluster)
+    cpc_classes              CPC classes for the (not yet built) patent phase
+    ip_categories            technology areas used to flag findings for the patent phase
+
+Note: matching is substring-based (no word boundaries), so short acronyms such as
+"GaN", "SiC", "InP" or "ASIC" must only appear inside longer phrases, otherwise
+they fire on "organ", "basic", "input" and so on.
 
 Everything else (company detection, grant-track classification, scoring,
 clustering) is domain-independent.
@@ -87,6 +101,142 @@ PROFILES: dict[str, dict] = {
         ],
         "priority_funders": {"EPSRC", "Innovate UK", "NERC", "BBSRC", "STFC"},
     },
+    "semis": {
+        "label": "semiconductors / photonics (compound semis, silicon photonics, chip design, MEMS, power electronics, packaging)",
+        "title": "Semiconductor & Photonics Venture Scout",
+        "platform_terms": [
+            # compound / wide-bandgap
+            "compound semiconductor", "silicon carbide", "4h-sic", "sic mosfet", "sic power",
+            "sic device", "sic wafer", "sic substrate", "gallium nitride", "gan-on-si",
+            "gan-on-silicon", "gan hemt", "gan transistor", "gan power", "gan-based", "gan device",
+            "gallium oxide", "ga2o3", "indium phosphide", "gallium arsenide", "wide bandgap",
+            "wide-bandgap", "ultra-wide bandgap", "power semiconductor", "power device",
+            "power electronics", "power module",
+            # photonics
+            "silicon photonics", "photonic integrated circuit", "integrated photonics",
+            "photonic chip", "photonic integrated", "silicon nitride waveguide", "lithium niobate",
+            "co-packaged optics", "optical transceiver", "vcsel", "laser diode",
+            "semiconductor laser", "quantum dot laser", "micro-led", "microled", "photodetector",
+            "single-photon detector", "waveguide",
+            # chip design / compute
+            "risc-v", "chip design", "an asic", "asic design", "application-specific integrated circuit",
+            "system-on-chip", "system on chip", "chiplet", "electronic design automation",
+            "processor design", "processor architecture", "ai accelerator", "hardware accelerator",
+            "fpga", "integrated circuit", "microprocessor", "microcontroller", "cmos", "transistor",
+            "microchip", "semiconductor chip", "silicon chip",
+            # MEMS / packaging
+            "mems", "microelectromechanical", "micro-electro-mechanical",
+            "semiconductor packaging", "advanced packaging", "heterogeneous integration",
+            "3d integration", "through-silicon via", "wafer bonding", "hybrid bonding",
+            "wafer-level packaging", "flip-chip",
+            # neuromorphic / novel devices
+            "neuromorphic", "memristor", "spintronic", "in-memory computing", "phase-change memory",
+            # 2D materials / growth
+            "2d material", "two-dimensional material", "graphene", "transition metal dichalcogenide",
+            "mos2", "hexagonal boron nitride", "epitaxy", "epitaxial", "mocvd", "molecular beam epitaxy",
+            "semiconductor", "microelectronic", "nanoelectronic", "photonic", "wafer",
+        ],
+        "application_terms": [
+            "electric vehicle", "inverter", "power conversion", "charging", "high voltage",
+            "high-voltage", "data centre", "data center", "datacom", "telecom",
+            "optical communication", "optical interconnect", "interconnect", "5g", "6g",
+            "radio frequency", "rf power", "radar", "lidar", "satellite", "aerospace", "automotive",
+            "quantum computing", "quantum technolog", "artificial intelligence", "machine learning",
+            "edge computing", "computing", "low power", "low-power", "energy-efficient",
+            "energy efficient", "energy efficiency", "sensor", "sensing", "imaging", "display",
+            "foundry", "fabrication", "manufactur", "supply chain", "commercialis", "commercializ",
+            "prototype", "scale-up", "efficiency", "bandwidth", "renewable", "grid",
+        ],
+        "strong_terms": [
+            "compound semiconductor", "silicon carbide", "gallium nitride", "gallium oxide",
+            "indium phosphide", "wide bandgap semiconductor", "wide-bandgap semiconductor",
+            "power semiconductor", "silicon photonics", "photonic integrated circuit",
+            "integrated photonics", "co-packaged optics", "thin-film lithium niobate",
+            "risc-v", "chip design", "chiplet", "electronic design automation",
+            "semiconductor packaging", "advanced packaging", "heterogeneous integration",
+            "neuromorphic", "memristor", "gan-on-si", "gan hemt", "sic mosfet",
+        ],
+        "gtr_search_terms": [
+            "compound semiconductor", "silicon carbide", "gallium nitride",
+            "silicon photonics", "photonic integrated circuit", "RISC-V", "chip design",
+            "MEMS", "power electronics", "semiconductor packaging", "neuromorphic",
+            "2D materials",
+        ],
+        "priority_funders": {"EPSRC", "Innovate UK", "STFC"},
+        "cpc_classes": [
+            "H01L", "H10D", "H10H", "H10F", "H10B", "H10N", "G02B6/12", "G02F1",
+            "H01S5", "B81B", "B81C", "G06F30", "G06F15/78", "G06N3/063", "H02M", "C30B",
+        ],
+        # Sector bodies that appear on grants but are not ventures. Matched as
+        # case-insensitive substrings; 'catapult' and 'fraunhofer' are already global.
+        "extra_academic_markers": [
+            "csa catapult", "compound semiconductor applications", "compound semiconductor centre",
+            "csconnected", "cs connected", "uk semiconductor centre", "national epitaxy facility",
+            "photonics leadership group", "photondelta", "photonhub", "photonics21",
+            "european photonics industry consortium", "technology scotland", "photonics scotland",
+            "silicon catalyst", "knowledge transfer network", "innovate uk business connect",
+            "imec", "cea-leti", "commissariat a l energie", "tyndall", "silicon saxony",
+            "joanneum", "sintef", "toegepast natuurwetenschappelijk", "consiglio nazionale",
+            "facilities council", "electronics skills foundation",
+        ],
+        # Upper-case, word-bounded. A leading '^' anchors to the start of the name, so
+        # 'Arm Limited' hits but 'Robotic Arm Ltd' does not.
+        "extra_large_corporates": [
+            "^ARM LIMITED", "^ARM LTD", "^ARM HOLDINGS", "^ARM UK", "INTEL", "TSMC",
+            "TAIWAN SEMICONDUCTOR", "NXP", "STMICROELECTRONICS", "ST MICROELECTRONICS",
+            "SAMSUNG", "WOLFSPEED", "CREE",
+            # further incumbents (not in the brief, added for the same reason)
+            "ASML", "QUALCOMM", "NVIDIA", "BROADCOM", "TEXAS INSTRUMENTS", "ANALOG DEVICES",
+            "RENESAS", "ONSEMI", "ON SEMICONDUCTOR", "GLOBALFOUNDRIES", "X-FAB", "AMS OSRAM",
+            "OSRAM", "NEXPERIA", "VISHAY", "MICROCHIP TECHNOLOGY", "IQE", "OXFORD INSTRUMENTS",
+            "COHERENT", "LUMENTUM", "AIXTRON", "SPTS", "SONY", "IBM", "HUAWEI", "NOKIA",
+            "ERICSSON", "BRITISH TELECOMMUNICATIONS", "THALES", "BAE SYSTEMS", "LEONARDO",
+            "AIRBUS", "ROLLS-ROYCE", "JAGUAR LAND ROVER",
+        ],
+        "ip_categories": {
+            "wide-bandgap power devices": {
+                "terms": ["silicon carbide", "sic ", "4h-sic", "gallium nitride", "gan-", "gan ",
+                          "gallium oxide", "ga2o3", "wide bandgap", "wide-bandgap",
+                          "power semiconductor", "power device", "power module"],
+                "cpc": ["H10D", "H01L21/02", "H02M"], "weight": 1.0,
+            },
+            "photonic integration": {
+                "terms": ["photonic", "silicon nitride waveguide", "lithium niobate", "co-packaged optics",
+                          "optical transceiver", "vcsel", "laser diode", "semiconductor laser",
+                          "quantum dot laser", "indium phosphide", "micro-led", "microled", "photodetector"],
+                "cpc": ["G02B6/12", "G02F1", "H01S5", "H10H"], "weight": 1.0,
+            },
+            "packaging and heterogeneous integration": {
+                "terms": ["packaging", "heterogeneous integration", "3d integration", "through-silicon via",
+                          "wafer bonding", "hybrid bonding", "flip-chip", "chiplet"],
+                "cpc": ["H01L23", "H01L25", "H01L21/50"], "weight": 1.0,
+            },
+            "neuromorphic and novel memory": {
+                "terms": ["neuromorphic", "memristor", "spintronic", "in-memory computing", "phase-change memory"],
+                "cpc": ["G06N3/063", "H10B", "H10N"], "weight": 1.0,
+            },
+            "epitaxy and materials growth": {
+                "terms": ["epitax", "mocvd", "molecular beam epitaxy", "wafer", "substrate"],
+                "cpc": ["C30B", "C23C16", "H01L21/02"], "weight": 0.9,
+            },
+            "MEMS": {
+                "terms": ["mems", "microelectromechanical", "micro-electro-mechanical"],
+                "cpc": ["B81B", "B81C"], "weight": 0.8,
+            },
+            "2D materials": {
+                "terms": ["graphene", "2d material", "two-dimensional material",
+                          "transition metal dichalcogenide", "mos2", "hexagonal boron nitride"],
+                "cpc": ["C01B32/182", "H10K", "H01L29/16"], "weight": 0.8,
+            },
+            # Design IP is often kept as trade secret / licensed RTL rather than patented,
+            # so a patent search tells you less here.
+            "chip design and architecture": {
+                "terms": ["risc-v", "chip design", "asic", "system-on-chip", "system on chip",
+                          "electronic design automation", "processor", "accelerator", "fpga"],
+                "cpc": ["G06F30", "G06F15/78", "G06F9/30"], "weight": 0.6,
+            },
+        },
+    },
 }
 
 DOMAIN_NAME = os.environ.get("SCOUT_DOMAIN", "medtech").strip().lower() or "medtech"
@@ -97,17 +247,21 @@ if DOMAIN_NAME not in PROFILES:
 _PROFILE = PROFILES[DOMAIN_NAME]
 
 DOMAIN_LABEL = _PROFILE["label"]
+DOMAIN_TITLE = _PROFILE.get("title") or f"{DOMAIN_NAME.capitalize()} Venture Scout"
+if DOMAIN_NAME == "medtech":
+    DOMAIN_TITLE = "Medtech Venture Scout"
+IP_CATEGORIES: dict[str, dict] = _PROFILE.get("ip_categories", {})
 PLATFORM_TERMS = _PROFILE["platform_terms"]
 APPLICATION_TERMS = _PROFILE["application_terms"]
 STRONG_TERMS = _PROFILE["strong_terms"]
 PRIORITY_FUNDERS = _PROFILE["priority_funders"]
 
 # Used by the (not yet built) patent source.
-CPC_CLASSES = [
-    "G01N33", "G01N27", "B01L3", "C12Q1", "A61B5", "B01L7", "G01N21",
-] if DOMAIN_NAME == "medtech" else [
-    "H01M", "C25B", "Y02E", "Y02P", "Y02C", "F24T", "B01D53",
-]
+_DEFAULT_CPC = {
+    "medtech": ["G01N33", "G01N27", "B01L3", "C12Q1", "A61B5", "B01L7", "G01N21"],
+    "climate": ["H01M", "C25B", "Y02E", "Y02P", "Y02C", "F24T", "B01D53"],
+}
+CPC_CLASSES = list(_PROFILE.get("cpc_classes") or _DEFAULT_CPC.get(DOMAIN_NAME, []))
 
 _STRONG_RE = re.compile("|".join(re.escape(t) for t in STRONG_TERMS), re.I)
 _PLATFORM_RE = re.compile("|".join(re.escape(t) for t in PLATFORM_TERMS), re.I)
@@ -151,7 +305,7 @@ ACADEMIC_MARKERS = [
     "national physical laboratory", "npl management", "foundation", "fundacion",
     "fundacao", "stichting", "society", "alliance", "ministry",
     "tutkimuskeskus", "catapult", "centre for process innovation",
-]
+] + list(_PROFILE.get("extra_academic_markers", []))
 
 _COMPANY_SUFFIX_RE = re.compile(
     r"\b(" + "|".join(re.escape(s) for s in COMPANY_SUFFIXES) + r")\b\.?", re.I
@@ -180,9 +334,13 @@ LARGE_CORPORATE_MARKERS = [
     "JOHNSON & JOHNSON", "JOHNSON AND JOHNSON", "SANOFI", "NOVARTIS", "ASTRAZENECA",
     "GLAXOSMITHKLINE", "PFIZER", "INFINEON", "BOSCH", "BAYER", "MERCK", "BIO-RAD",
     "SYSMEX", "BECKMAN", "HOLOGIC", "PERKINELMER", "REVVITY", "CEPHEID",
-]
+] + list(_PROFILE.get("extra_large_corporates", []))
 _LARGE_CORPORATE_RE = re.compile(
-    r"\b(" + "|".join(re.escape(m) for m in LARGE_CORPORATE_MARKERS) + r")\b", re.I
+    "|".join(
+        (r"^\s*" + re.escape(m[1:]) if m.startswith("^") else r"\b" + re.escape(m)) + r"\b"
+        for m in LARGE_CORPORATE_MARKERS
+    ),
+    re.I,
 )
 
 

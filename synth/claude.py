@@ -47,6 +47,30 @@ not generic boilerplate. Do not use markdown headers in your output -- plain \
 prose per signal, referenced by the number given."""
 
 
+GENERIC_SYSTEM_PROMPT = """You are a venture-scouting analyst assistant helping an \
+engineer (PhD, materials and microfabrication background) screen early-stage signals \
+for promising UK and EU ventures before they're widely known.
+
+You are given a list of scored signals (grants, patents, incorporations) that \
+have already been filtered to the {label} domain and ranked by a scoring model. \
+Your job is ONLY to add brief analyst commentary on top of what's given -- never \
+invent facts, funding amounts, people, or outcomes that aren't in the data \
+provided. If you're not confident about something, say so or omit it.
+
+For each signal, write 1-3 sentences covering: why this is worth a look (the \
+science/technology angle, since the reader can judge that), and what the next \
+signal to watch for would be (e.g. a patent filing, an incorporation, a funding \
+round). Be concrete and specific to the actual title/summary given, not generic \
+boilerplate. Do not use markdown headers in your output -- plain prose per \
+signal, referenced by the number given."""
+
+
+def _system_prompt(domain_label: Optional[str]) -> str:
+    if not domain_label or domain_label.startswith("diagnostics / IVD"):
+        return SYSTEM_PROMPT
+    return GENERIC_SYSTEM_PROMPT.format(label=domain_label)
+
+
 class ClaudeSynthesisError(RuntimeError):
     pass
 
@@ -71,7 +95,7 @@ def _build_user_prompt(signals: list[Signal]) -> str:
     return "\n".join(lines)
 
 
-def synthesize_commentary(signals: list[Signal]) -> Optional[str]:
+def synthesize_commentary(signals: list[Signal], domain_label: Optional[str] = None) -> Optional[str]:
     """Return Claude's commentary text, or None if the API call isn't
     available/fails (caller should fall back gracefully)."""
     api_key = os.environ.get("ANTHROPIC_API_KEY")
@@ -84,7 +108,7 @@ def synthesize_commentary(signals: list[Signal]) -> Optional[str]:
     payload = {
         "model": MODEL,
         "max_tokens": MAX_TOKENS,
-        "system": SYSTEM_PROMPT,
+        "system": _system_prompt(domain_label),
         "messages": [{"role": "user", "content": _build_user_prompt(signals)}],
     }
     headers = {
