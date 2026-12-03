@@ -19,6 +19,7 @@ from typing import Optional
 
 import requests
 
+from core.domain import DOMAIN_LABEL, VENTURE_PHRASE
 from core.models import Signal
 
 logger = logging.getLogger(__name__)
@@ -45,6 +46,15 @@ next signal to watch for would be (e.g. a patent filing, an incorporation, a \
 funding round). Be concrete and specific to the actual title/summary given, \
 not generic boilerplate. Do not use markdown headers in your output -- plain \
 prose per signal, referenced by the number given."""
+
+
+# Non-medtech profiles swap the two domain phrases; medtech keeps the prompt verbatim.
+if VENTURE_PHRASE:
+    SYSTEM_PROMPT = (
+        SYSTEM_PROMPT
+        .replace("promising UK medical-device and diagnostics ventures", f"promising UK/EU {VENTURE_PHRASE}")
+        .replace("the diagnostics/IVD/microfluidics domain", f"the {DOMAIN_LABEL} domain")
+    )
 
 
 class ClaudeSynthesisError(RuntimeError):

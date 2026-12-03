@@ -42,13 +42,13 @@ import requests
 from urllib.parse import quote
 
 from core.cluster import company_key
-from core.domain import _ACADEMIC_MARKER_RE, is_company_org
+from core.domain import DOMAIN_NAME, _ACADEMIC_MARKER_RE, is_company_org
 from core.models import Signal
 
 logger = logging.getLogger(__name__)
 
 BASE_URL = "https://api.company-information.service.gov.uk"
-CACHE_PATH = Path(__file__).resolve().parent.parent / "state" / "companies_house_cache.json"
+CACHE_PATH = Path(__file__).resolve().parent.parent / "state" / DOMAIN_NAME / "companies_house_cache.json"
 CACHE_TTL_DAYS = 30
 MIN_SECONDS_BETWEEN_CALLS = 0.6      # ~500 calls / 5 min, under the 600 limit
 MAX_CALLS_PER_RUN = 450

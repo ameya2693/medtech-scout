@@ -12,9 +12,12 @@ from typing import Any
 
 logger = logging.getLogger(__name__)
 
-STATE_DIR = Path(__file__).resolve().parent
-DEFAULT_STATE_PATH = STATE_DIR / "history.json"
-DEFAULT_NAME_CACHE_PATH = STATE_DIR / "gtr_name_cache.json"
+from core.domain import DOMAIN_NAME
+
+STATE_DIR = Path(__file__).resolve().parent          # shared root (persons pipeline lives here)
+DOMAIN_STATE_DIR = STATE_DIR / DOMAIN_NAME           # per-domain: state/<domain>/
+DEFAULT_STATE_PATH = DOMAIN_STATE_DIR / "history.json"
+DEFAULT_NAME_CACHE_PATH = DOMAIN_STATE_DIR / "gtr_name_cache.json"
 
 
 def _load_json(path: Path, default: dict[str, Any]) -> dict[str, Any]:

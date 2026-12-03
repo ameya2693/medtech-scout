@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Medtech Venture Scout -- Phase 1 CLI.
+"""Venture Scout -- Phase 1 CLI (medtech by default; set SCOUT_DOMAIN=climate|robotics).
 
 Fetches grant signals from UKRI Gateway to Research (UK) and CORDIS (EU
 Horizon Europe -- covers France, Switzerland, and every other EU/associated
@@ -37,6 +37,7 @@ except ImportError:
     pass
 
 from core.cluster import build_ventures
+from core.domain import DOMAIN_LABEL, DOMAIN_NAME, DOMAIN_TITLE
 from core.score import score_signals
 from report.markdown import build_report
 from sources import companies_house
@@ -44,7 +45,7 @@ from sources import cordis, gtr
 from state.store import DEFAULT_STATE_PATH, load_seen_keys, save_seen_keys
 from synth.claude import synthesize_commentary
 
-DEFAULT_OUT_DIR = Path(__file__).resolve().parent / "reports"
+DEFAULT_OUT_DIR = Path(__file__).resolve().parent / "reports" / DOMAIN_NAME   # reports/<domain>/
 
 
 def configure_logging(verbose: bool) -> None:
@@ -71,6 +72,7 @@ def main(argv: list[str] | None = None) -> int:
     args = parse_args(argv)
     configure_logging(args.verbose)
     logger = logging.getLogger("run")
+    logger.info("Domain: %s (%s)", DOMAIN_NAME, DOMAIN_LABEL)
 
     logger.info("Fetching signals from Gateway to Research...")
     try:
@@ -164,9 +166,12 @@ def main(argv: list[str] | None = None) -> int:
         logger.info("Skipping Claude synthesis (--no-claude)")
 
     logger.info("Building report...")
-    report_text = build_report(scored, new_keys=new_keys, commentary=commentary, ventures=ventures)
+    report_text = build_report(
+        scored, new_keys=new_keys, commentary=commentary, ventures=ventures,
+        domain_label=DOMAIN_LABEL, title=DOMAIN_TITLE,
+    )
 
-    out_path = args.out or (DEFAULT_OUT_DIR / f"medtech-scout-{date.today().isoformat()}.md")
+    out_path = args.out or (DEFAULT_OUT_DIR / f"{DOMAIN_NAME}-scout-{date.today().isoformat()}.md")
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_text(report_text, encoding="utf-8")
     logger.info("Report written to %s", out_path)

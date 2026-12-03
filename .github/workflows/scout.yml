@@ -1,10 +1,16 @@
-name: Medtech Venture Scout
+name: Venture Scout
 
 on:
   schedule:
     # Every Monday at 07:00 UTC. Adjust the cron expression to change cadence.
     - cron: '0 7 * * 1'
-  workflow_dispatch: {}   # adds a manual "Run workflow" button in the Actions tab
+  workflow_dispatch:     # adds a manual "Run workflow" button in the Actions tab
+    inputs:
+      domain:
+        description: 'Which domain to run (all = every domain in the matrix)'
+        type: choice
+        options: [all, medtech, climate, robotics]
+        default: all
 
 permissions:
   contents: write   # needed so the workflow can commit the new report + state back
@@ -12,6 +18,13 @@ permissions:
 jobs:
   run-scout:
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false   # one domain failing must not cancel the others
+      matrix:
+        # Scheduled runs (no input) and "all" run every domain; otherwise just the chosen one.
+        domain: ${{ fromJSON((!inputs.domain || inputs.domain == 'all') && '["medtech","climate","robotics"]' || format('["{0}"]', inputs.domain)) }}
+    env:
+      SCOUT_DOMAIN: ${{ matrix.domain }}
     steps:
       - name: Check out repo
         uses: actions/checkout@v7
@@ -24,7 +37,7 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      - name: Run the scout
+      - name: Run the scout (${{ matrix.domain }})
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           COMPANIES_HOUSE_API_KEY: ${{ secrets.COMPANIES_HOUSE_API_KEY }}
@@ -34,6 +47,14 @@ jobs:
         run: |
           git config user.name "medtech-scout-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add reports/ state/
-          git diff --cached --quiet && echo "Nothing new to commit" || git commit -m "Automated run: $(date -u +'%Y-%m-%d')"
-          git push
+          # Each domain only touches its own folders, so parallel jobs rebase cleanly.
+          git add "reports/${SCOUT_DOMAIN}/" "state/${SCOUT_DOMAIN}/"
+          git diff --cached --quiet && echo "Nothing new to commit" && exit 0
+          git commit -m "Automated run (${SCOUT_DOMAIN}): $(date -u +'%Y-%m-%d')"
+          for attempt in 1 2 3 4 5; do
+            git pull --rebase origin "${GITHUB_REF_NAME}" || true
+            git push && exit 0
+            echo "push failed (attempt ${attempt}/5), retrying"
+            sleep $((attempt * 5))
+          done
+          exit 1

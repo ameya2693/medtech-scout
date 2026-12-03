@@ -43,6 +43,25 @@ medtech_scout/
 └── reports/                  # created on first run; dated .md reports land here
 ```
 
+## Domains
+
+One codebase, several independent scouts. Pick one with `SCOUT_DOMAIN`:
+
+| `SCOUT_DOMAIN` | Scope | State | Reports |
+|---|---|---|---|
+| `medtech` (default) | diagnostics / IVD / microfluidics | `state/medtech/` | `reports/medtech/` |
+| `climate` | storage, hydrogen, carbon removal, heat, grid, solar | `state/climate/` | `reports/climate/` |
+| `robotics` | manipulation, mobile/legged, surgical, agri, inspection, exoskeletons | `state/robotics/` | `reports/robotics/` |
+
+Each profile in `core/domain.py` sets its GtR search terms, topic term lists,
+funders, CPC classes, and sector stoplists (research bodies, large incumbents).
+The weekly workflow runs all three as a matrix; a manual run can pick one.
+The persons (seed) scout keeps its state and reports at the top level.
+
+```bash
+SCOUT_DOMAIN=robotics python run.py --dry-run
+```
+
 ## Setup
 
 ```bash
@@ -69,7 +88,7 @@ First run: everything will show as "new" (no prior state exists yet). Re-run
 with `--dry-run` while you're iterating so you don't burn through the
 "new since last run" diff before you're ready to rely on it.
 
-Output lands in `reports/medtech-scout-<date>.md` by default.
+Output lands in `reports/<domain>/<domain>-scout-<date>.md` (e.g. `reports/medtech/medtech-scout-<date>.md`).
 
 ## Design notes
 

@@ -104,12 +104,13 @@ def build_report(
     report_date: Optional[date] = None,
     domain_label: str = "diagnostics / IVD / microfluidics",
     ventures: Optional[list[Venture]] = None,
+    title: str = "Medtech Venture Scout",
 ) -> str:
     report_date = report_date or date.today()
     commentary_by_idx = _parse_claude_commentary(commentary, len(signals))
 
     lines: list[str] = []
-    lines.append(f"# Medtech Venture Scout — {report_date.isoformat()}")
+    lines.append(f"# {title} — {report_date.isoformat()}")
     lines.append("")
     lines.append(f"**Domain:** {domain_label}  ")
     lines.append(f"**Signals this run:** {len(signals)}  ")
