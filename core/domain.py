@@ -165,6 +165,8 @@ PROFILES: dict[str, dict] = {
             "NATIONAL COMPOSITES CENTRE", "ADVANCED FORMING RESEARCH CENTRE",
             # Added after first-run review (3 Dec 2026)
             "UK AGRI-TECH CENTRE", "AGRI-EPI CENTRE", "THE OPEN GROUP", "INNOVATION PARK",
+            "CROP HEALTH AND PROTECTION", "AGRIMETRICS",
+            "CENTRE FOR INNOVATION EXCELLENCE IN LIVESTOCK",
         ],
         # Trial hosts / end users on agri-robotics grants: they appear as lead or partner
         # but are not the robotics venture. Treated like the stoplist.

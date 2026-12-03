@@ -44,7 +44,7 @@ NAMES = [
     "The Manufacturing Technology Centre Limited", "ABB Limited", "KUKA Robotics UK Ltd",
     "Rolls-Royce plc", "Boston Dynamics Inc", "BAE Systems plc", "Fanuc UK Limited",
     "Shadow Robot Company Ltd", "Extend Robotics Limited",
-    "UK AGRI-TECH CENTRE LIMITED", "BRADLEY FARMS", "NP HOLLOWAY & SON",
+    "UK AGRI-TECH CENTRE LIMITED", "CROP HEALTH AND PROTECTION LIMITED", "BRADLEY FARMS", "NP HOLLOWAY & SON",
     "T.J.SMITH AND NEPHEW,LIMITED", "FARMB LABS LIMITED",
 ]
 TEXTS = [
@@ -78,7 +78,7 @@ class RoboticsProfileTest(unittest.TestCase):
             self.assertFalse(self.r["large"][n], n)
 
     def test_review_fixes(self):
-        for n in ["UK AGRI-TECH CENTRE LIMITED", "BRADLEY FARMS", "NP HOLLOWAY & SON"]:
+        for n in ["UK AGRI-TECH CENTRE LIMITED", "CROP HEALTH AND PROTECTION LIMITED", "BRADLEY FARMS", "NP HOLLOWAY & SON"]:
             self.assertFalse(self.r["company"][n], n)
         self.assertTrue(self.r["large"]["T.J.SMITH AND NEPHEW,LIMITED"])
         self.assertFalse(self.r["match"][TEXTS[3]])
