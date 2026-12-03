@@ -32,6 +32,7 @@ class MedtechUnchanged(unittest.TestCase):
         from core import domain
         self.assertEqual(domain.DOMAIN_TITLE, "Medtech Venture Scout")
         self.assertFalse(domain.COMPANY_LED_LIST)
+        self.assertEqual(domain.MAX_PROJECTS_PER_VENTURE, 12)
         self.assertFalse(domain.is_large_corporate("IBM United Kingdom Limited"))
         self.assertFalse(domain.is_stoplisted_title("Hub for diagnostics"))
 

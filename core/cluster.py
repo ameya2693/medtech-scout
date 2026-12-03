@@ -25,7 +25,7 @@ import logging
 import re
 from collections import Counter, defaultdict
 
-from core.domain import PROFILE_ORG_STOPLIST, explicit_company_orgs, is_company_org, is_large_corporate
+from core.domain import MAX_PROJECTS_PER_VENTURE as _PROFILE_MAX_PROJECTS, PROFILE_ORG_STOPLIST, explicit_company_orgs, is_company_org, is_large_corporate
 from core.models import Signal, Venture
 
 logger = logging.getLogger(__name__)
@@ -51,7 +51,7 @@ LOW_SIGNAL_NAME_PARTS = ("CONSULTING", "CONSULTANCY", " MANAGEMENT")
 
 MAX_ANCHOR_ORGS = 8
 MIN_PROJECTS_PER_VENTURE = 2
-MAX_PROJECTS_PER_VENTURE = 12   # beyond this the "company" is almost certainly a hub
+MAX_PROJECTS_PER_VENTURE = _PROFILE_MAX_PROJECTS   # beyond this the "company" is almost certainly a hub (profile key, default 12)
 CLUSTER_SIZE_BONUS_PER_EXTRA_SIGNAL = 1.0
 CLUSTER_SIZE_BONUS_CAP = 4.0
 MULTI_SOURCE_BONUS = 0.5

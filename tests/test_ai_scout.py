@@ -13,14 +13,20 @@ import sys
 from datetime import date
 from pathlib import Path
 
-import pytest
+import unittest
 
-os.environ.setdefault("SCOUT_DOMAIN", "ai")
+# Only run when explicitly asked for. Setting SCOUT_DOMAIN here (as an earlier
+# version did) leaked the 'ai' profile into every later test module under
+# `python -m unittest discover`, which the other workflows run before scouting.
+# unittest.SkipTest at import is honoured by both unittest and pytest.
+if os.environ.get("SCOUT_DOMAIN") != "ai":
+    raise unittest.SkipTest("needs SCOUT_DOMAIN=ai (run this file on its own)")
 if "core.domain" in sys.modules and sys.modules["core.domain"].DOMAIN_NAME != "ai":
-    pytest.skip("core.domain already loaded for another domain; run this file on its own",
-                allow_module_level=True)
-if os.environ["SCOUT_DOMAIN"] != "ai":
-    pytest.skip("needs SCOUT_DOMAIN=ai", allow_module_level=True)
+    raise unittest.SkipTest("core.domain already loaded for another domain; run this file on its own")
+try:
+    import pytest
+except ImportError:  # pytest is not in requirements.txt
+    raise unittest.SkipTest("needs pytest")
 
 from core.cluster import build_ventures, company_key  # noqa: E402
 from core.domain import DOMAIN_NAME, STATE_DIR, matches_domain  # noqa: E402

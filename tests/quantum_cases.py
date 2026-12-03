@@ -43,6 +43,8 @@ class ProfileTests(unittest.TestCase):
         self.assertIn("cryogenic", domain.gtr_search_terms())
         self.assertEqual(gtr.MAX_PAGES_PER_QUERY, 20)
         self.assertIn("G06N10", domain.CPC_CLASSES)
+        from core import cluster
+        self.assertEqual(cluster.MAX_PROJECTS_PER_VENTURE, 30)
 
     def test_reports_and_history_are_per_domain(self):
         import run

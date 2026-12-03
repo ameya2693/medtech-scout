@@ -24,6 +24,7 @@ A profile may also carry optional keys:
     title_stoplist           regexes; GtR/CORDIS projects whose TITLE matches are dropped
     gtr_max_pages            GtR pages (x25 records) per search term, default 8
     company_led_list         True -> also write the full list of company-led projects
+    max_projects_per_venture cluster size above which a company is treated as a hub, default 12
 
 A profile with "word_boundaries": True (climate) matches word-bounded instead, and may also carry:
     guarded_platform_terms   {ambiguous term: context regex}; counts only if the context also appears
@@ -316,6 +317,8 @@ PROFILES: dict[str, dict] = {
         "cpc_classes": ["G06N10", "H04L9", "B82Y10", "G04F5", "G01R33", "H10N60", "G01V7"],
         "gtr_max_pages": 20,
         "company_led_list": True,
+        # Leading UK quantum firms (Riverlane, M Squared) have 14-16 projects each.
+        "max_projects_per_venture": 30,
     },
     # Applied AI in deep-tech sectors: AI/ML used for science, health,
     # materials, engineering and manufacturing. Generic SaaS, marketing and
@@ -444,6 +447,8 @@ CPC_CLASSES = list(_PROFILE.get("cpc_classes") or _DEFAULT_CPC.get(DOMAIN_NAME, 
 
 GTR_MAX_PAGES = int(_PROFILE.get("gtr_max_pages", 8))
 COMPANY_LED_LIST = bool(_PROFILE.get("company_led_list", False))
+# Clusters with more projects than this are treated as hubs and skipped.
+MAX_PROJECTS_PER_VENTURE = int(_PROFILE.get("max_projects_per_venture", 12))
 
 _TITLE_STOPLIST_RE = (
     re.compile("|".join(_PROFILE["title_stoplist"]), re.I)
