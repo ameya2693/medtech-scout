@@ -48,15 +48,31 @@ jobs:
         run: python run.py -v
 
       - name: Commit and push report + state
+        # The GtR name cache and Companies House cache are shared with the other scout
+        # workflows, so a plain rebase conflicts when runs overlap (this failed the first
+        # climate run). Instead: keep this run's files aside, reset to the newest main, put
+        # back reports/climate and state/climate, and union-merge the shared caches
+        # (scripts/merge_json_cache.py). Same approach as the quantum workflow.
         run: |
           git config user.name "medtech-scout-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add reports/ state/
-          git diff --cached --quiet && echo "Nothing new to commit" && exit 0
-          git commit -m "Automated climate run: $(date -u +'%Y-%m-%d')"
+          RUN=$RUNNER_TEMP/climate-run
+          mkdir -p $RUN
+          cp -r reports/climate $RUN/reports_climate
+          cp -r state/climate $RUN/state_climate
+          cp state/gtr_name_cache.json state/companies_house_cache.json $RUN/ 2>/dev/null || true
           for attempt in 1 2 3 4; do
-            git pull --rebase origin "${GITHUB_REF_NAME}" || true
-            git push && exit 0
+            git fetch -q origin main
+            git reset -q --hard origin/main
+            rm -rf reports/climate state/climate
+            cp -r $RUN/reports_climate reports/climate
+            cp -r $RUN/state_climate state/climate
+            python scripts/merge_json_cache.py $RUN/gtr_name_cache.json state/gtr_name_cache.json state/gtr_name_cache.json 2
+            python scripts/merge_json_cache.py $RUN/companies_house_cache.json state/companies_house_cache.json state/companies_house_cache.json 1
+            git add reports/climate state/climate state/gtr_name_cache.json state/companies_house_cache.json
+            if git diff --cached --quiet; then echo "Nothing new to commit"; exit 0; fi
+            git commit -q -m "Automated climate run: $(date -u +'%Y-%m-%d')"
+            git push origin HEAD:main && exit 0
             echo "push failed (attempt ${attempt}/4), retrying"
             sleep $((attempt * 15))
           done
