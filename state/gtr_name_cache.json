@@ -5,8 +5,16 @@
       "has_regnum": false,
       "reg_number": ""
     },
-    "FC7E22A2-C040-41AD-A3E6-00C702D74F59": "University of Warwick",
-    "42C112BF-D51F-46DC-8159-462AF572B9F4": "University of Liverpool",
+    "FC7E22A2-C040-41AD-A3E6-00C702D74F59": {
+      "name": "University of Warwick",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "42C112BF-D51F-46DC-8159-462AF572B9F4": {
+      "name": "University of Liverpool",
+      "has_regnum": false,
+      "reg_number": ""
+    },
     "F5C4E673-1E82-4014-B9DB-FC35C30961B8": {
       "name": "EARLY HEALTH LTD",
       "has_regnum": false,
@@ -72,7 +80,11 @@
       "has_regnum": false,
       "reg_number": ""
     },
-    "53C33BDB-1E84-43CE-8661-4DDEFC8F0299": "UNIVERSITY OF BATH",
+    "53C33BDB-1E84-43CE-8661-4DDEFC8F0299": {
+      "name": "UNIVERSITY OF BATH",
+      "has_regnum": false,
+      "reg_number": ""
+    },
     "79D9C93E-D229-4900-A38B-0A30F535F17E": {
       "name": "NORTHUMBRIA UNIVERSITY",
       "has_regnum": false,
@@ -114,13 +126,21 @@
       "has_regnum": false,
       "reg_number": ""
     },
-    "FC81B94C-4C5C-4710-A34B-B03EF0E79DF9": "LANCASTER UNIVERSITY",
+    "FC81B94C-4C5C-4710-A34B-B03EF0E79DF9": {
+      "name": "LANCASTER UNIVERSITY",
+      "has_regnum": false,
+      "reg_number": ""
+    },
     "8E38A887-3CD8-49FD-87E5-A1844E81B9CF": {
       "name": "UNIVERSITY OF CAMBRIDGE",
       "has_regnum": false,
       "reg_number": ""
     },
-    "08C6F432-3D77-4961-95F7-D9FCCDAEEFFB": "UNIVERSITY OF STRATHCLYDE",
+    "08C6F432-3D77-4961-95F7-D9FCCDAEEFFB": {
+      "name": "UNIVERSITY OF STRATHCLYDE",
+      "has_regnum": false,
+      "reg_number": ""
+    },
     "0C4E93CB-0227-4AFF-8823-F080425EB0F4": {
       "name": "UNIVERSITY OF GREENWICH",
       "has_regnum": false,
@@ -182,7 +202,11 @@
       "has_regnum": false,
       "reg_number": ""
     },
-    "F1441F1E-4CB8-4D16-8114-829A9122FCCF": "UNIVERSITY OF ULSTER",
+    "F1441F1E-4CB8-4D16-8114-829A9122FCCF": {
+      "name": "UNIVERSITY OF ULSTER",
+      "has_regnum": false,
+      "reg_number": ""
+    },
     "4A830112-CD1E-42C1-8454-42028551908B": {
       "name": "INVITRON LIMITED",
       "has_regnum": false,
@@ -214,7 +238,11 @@
       "has_regnum": false,
       "reg_number": ""
     },
-    "1F172E66-784B-4DFF-A194-B0FCBB1C0CA0": "UNIVERSITY OF BIRMINGHAM",
+    "1F172E66-784B-4DFF-A194-B0FCBB1C0CA0": {
+      "name": "UNIVERSITY OF BIRMINGHAM",
+      "has_regnum": false,
+      "reg_number": ""
+    },
     "E3693130-0595-48DB-AEC0-78BA8D932947": {
       "name": "ASCUS ART & SCIENCE",
       "has_regnum": false,
@@ -294,7 +322,11 @@
       "has_regnum": false,
       "reg_number": ""
     },
-    "87CA4B51-D2E2-46E7-8F08-75D7A570A290": "MEDICINES DISCOVERY CATAPULT LIMITED",
+    "87CA4B51-D2E2-46E7-8F08-75D7A570A290": {
+      "name": "MEDICINES DISCOVERY CATAPULT LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
     "79BD63FF-E6AE-4E64-A2BC-913C61452B01": "HEALTH PROTECTION AGENCY MICROBIOLOGICAL SERVICES PORTON",
     "D00B5527-A0B5-4E73-95AB-B32198CA7C44": {
       "name": "THE NEWCASTLE UPON TYNE HOSPITALS NHS FOUNDATION TRUST",
@@ -387,8 +419,16 @@
       "has_regnum": false,
       "reg_number": ""
     },
-    "A582A3F3-3912-4FCA-B599-3E1E8432BFC7": "UNIVERSITY OF GLASGOW",
-    "B3D759FF-F1BF-4184-A582-944EA26ADDB7": "IMPERIAL COLLEGE OF SCIENCE, TECHNOLOGY AND MEDICINE",
+    "A582A3F3-3912-4FCA-B599-3E1E8432BFC7": {
+      "name": "UNIVERSITY OF GLASGOW",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "B3D759FF-F1BF-4184-A582-944EA26ADDB7": {
+      "name": "IMPERIAL COLLEGE OF SCIENCE, TECHNOLOGY AND MEDICINE",
+      "has_regnum": false,
+      "reg_number": ""
+    },
     "C19E588B-DB5B-4604-863F-5EC8880E338E": {
       "name": "VETERINARY ISOTHERMAL MOLECULAR DIAGNOSTICS",
       "has_regnum": false,
@@ -1218,6 +1258,1106 @@
       "name": "POLYN TECHNOLOGY LIMITED",
       "has_regnum": false,
       "reg_number": ""
+    },
+    "6CE1FECB-E599-46CD-882E-E5CAE76B5A2F": {
+      "name": "METAMORPHIC ADDITIVE MANUFACTURING LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "0DFD5743-3CC7-427C-8B24-D65BED7C94FC": {
+      "name": "FEW-CYCLE INC.",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "4625A2A5-DDAD-4A25-9331-617D758BA2CA": {
+      "name": "BRITISH GEOLOGICAL SURVEY",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "D30BF52A-B5A8-4247-B254-FFCFB504BB3E": {
+      "name": "TAKA DIGITAL LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "E9872EC0-571B-4CBF-B223-0DF1A0A953CC": {
+      "name": "UNIVERSAL QUANTUM LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "FB80462F-FC76-4BA4-8F5A-A6CE75A41DE3": {
+      "name": "QLM TECHNOLOGY LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "A6099C1C-9770-427D-BA9E-D9E5D9CF385D": {
+      "name": "ELEMENT SIX (UK) LIMITED.",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "49BD78D8-C545-4706-B2A7-C2017AB9CCE7": {
+      "name": "ARQIT LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "C84AA537-B8AA-4DA7-AF50-B7ECA490F2DE": {
+      "name": "LOUGHBOROUGH UNIVERSITY",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "47611E8B-28EE-442F-9969-8001279D8B12": {
+      "name": "UNIVERSITY OF SALFORD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "799083FB-7A55-42F8-B177-E79AD0D7F2BC": {
+      "name": "AMORPHIQ LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "369B42F1-C9E3-48D8-A7AD-710DE4A72BC7": {
+      "name": "CPI TMD TECHNOLOGIES LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "DE940B9F-7904-4236-8DE9-43FBDD69B084": {
+      "name": "SEEQC UK LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "39DAAD15-EC3A-4998-8326-19D7E805DD2A": {
+      "name": "ANGOKA LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "03F35BCA-91F9-402A-9B64-873C92A1170F": {
+      "name": "III-V EPI LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "09A428F5-35E0-4F10-9269-E83B3FDEF119": {
+      "name": "CAPGEMINI UK PLC",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "0CFE4273-1B98-4C7E-AEF3-8D692A92C2E3": {
+      "name": "Science and Technology Facilities Council",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "6364D66D-2763-4FA0-83DC-7DF82E396C3C": {
+      "name": "BEYOND BLOOD DIAGNOSTICS LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "061C3A3F-F3AB-4C1B-A31E-E237CC46626A": {
+      "name": "CALEDONIAN PHOTONICS LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "B8F41B71-7001-4263-BA42-67B984757E4C": {
+      "name": "SURREY SATELLITE TECHNOLOGY LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "37CD2FCE-3967-4E2A-B7D3-50771C86E706": {
+      "name": "NIQS TECH (LEEDS) LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "41CC01CA-C91F-41A1-9F4B-A53729FBE1F9": {
+      "name": "National Physical Laboratory",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "3141819F-E721-42FA-B994-28E9F9CB03A3": {
+      "name": "BRITISH TELECOMMUNICATIONS PUBLIC LIMITED COMPANY",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "22BD542C-7B51-4C80-80D1-BAF5F4AFC00F": {
+      "name": "UNIVERSITY OF SUSSEX",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "F91D7733-4B0B-4E23-968E-299127D42871": {
+      "name": "CDO2 LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "B961F9A5-DE6C-4F85-BF78-A90BFD05BD9C": {
+      "name": "TELEDYNE UK LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "B7BD33DB-1EA3-4A8D-ABC1-A94297E60FE7": {
+      "name": "AMETHYST RESEARCH LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "668491F9-7A4B-47EC-A9E0-EF3D9FC822F9": {
+      "name": "INTRINSIC SEMICONDUCTOR TECHNOLOGIES LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "ECCED9F3-523A-4CC5-A70E-9B9C0A1B5C7D": {
+      "name": "LOUGHBOROUGH UNIVERSITY",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "555AFD79-FBA4-4920-B1B3-978BF94BF62E": {
+      "name": "ASTON UNIVERSITY",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "08762251-FE53-41F9-914F-5BA4A09A8B7E": {
+      "name": "IONOPTIKA LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "E8C66154-79EA-4DA0-B6CC-107B17DE6851": {
+      "name": "NPL MANAGEMENT LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "62B51842-C6A3-44F1-85BB-6E68DEF5C5C0": {
+      "name": "ROYAL HOLLOWAY UNIV OF LONDON",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "535A6C5B-20A0-430C-9E8B-D7E7F2B561FD": {
+      "name": "HCD RESEARCH LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "ADA3935B-EB07-45BC-9C83-1DA8BC011CCE": {
+      "name": "SIVERS PHOTONICS LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "ACE761D4-BBA1-45BF-A495-20A7D4273204": {
+      "name": "PARALLEL WIRELESS UK LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "7AA8A6D1-CE51-4C06-BA76-C608ABB61519": {
+      "name": "UNIVERSITY OF LEICESTER",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "6A05D17A-FE56-4505-8FFB-110290E0FB8D": {
+      "name": "PHASECRAFT LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "3D25D026-1CFC-406E-AF89-23C5190F7192": {
+      "name": "QUANTUM DICE LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "10575FE0-E9C8-4D62-9419-8CF353CFE1EB": {
+      "name": "ICEOXFORD LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "136BCDA0-8369-48C9-99A7-B4E86AE72EFF": {
+      "name": "HERIOT-WATT UNIVERSITY",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "66194E65-5CD6-4038-92B4-A19D45E3FCDD": {
+      "name": "KUANO LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "3AF98652-621F-420B-A0FE-094777D22202": {
+      "name": "UNIVERSITY OF STRATHCLYDE",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "A84CA6C3-73F4-405B-923A-1261280ACFC6": {
+      "name": "SEEQC UK",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "F4950C68-B9BA-4E27-A783-A9432970D5D6": {
+      "name": "ELEMENT SIX LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "8B03B6A9-81BB-4AB5-891F-24764592AD7C": {
+      "name": "ABERYSTWYTH UNIVERSITY",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "BCD8C85E-4689-42F3-8101-6337E99BED31": {
+      "name": "MICROENDO LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "488B2F99-80FD-47A7-B5ED-869148D8FFBE": {
+      "name": "AIRBUS GROUP LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "08F94CF1-D06D-497E-B40F-A48AB7D00460": {
+      "name": "COLDQUANTA UK LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "E7165808-A9C3-4316-BD56-600B557E91C8": {
+      "name": "ROYAL HOLLOWAY UNIVERSITY OF LONDON",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "8649C597-B3A5-4F05-81C3-F2D4C82A73B5": {
+      "name": "Hartley Ultrafast Ltd",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "C440A229-61EB-4E88-8E99-6F8F2079A353": {
+      "name": "QUANTUM BRIDGE TECHNOLOGIES INC.",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "B57CBFBF-7B7A-4B89-BF6E-BCB17701E80A": {
+      "name": "MULTIVERSE COMPUTING LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "E55BDD8F-80AD-4EA4-A23E-8EC57967B88A": {
+      "name": "QMC INSTRUMENTS LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "2DBB3D8B-B684-411E-84AE-8FE11BBBB6A0": {
+      "name": "CHRONOS TECHNOLOGY LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "5222A2D4-710B-4F5C-BA09-C878AA597F52": {
+      "name": "LUSSTECH LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "6E2C182E-CA1F-4AAA-9B83-5BAE20C73364": {
+      "name": "TOPGAN QUANTUM TECHNOLOGIES LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "D2D4C0CF-B08E-47F2-8923-78C36B038187": {
+      "name": "GEMASECURE LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "9726BBF1-9F65-4914-B264-C28F4B34DBB9": {
+      "name": "Q-CTRL UK LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "15CDECA2-AE50-484E-B11C-90F8F28E0F3B": {
+      "name": "COVESION LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "E377B51E-CE35-491C-86EA-07B6AAE7B68D": {
+      "name": "NOKIA R&D (UK) LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "AED5E326-CE9D-4887-8B2C-2C489AE226B5": {
+      "name": "ENTANGLED QUANTUM LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "90E6331B-45B4-4577-B11F-21A5F1C002F3": {
+      "name": "University of Hertfordshire",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "BA685682-44EE-42AE-BE81-C7D5959564B5": {
+      "name": "TRACKGENESIS LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "6BCB3DC6-2ACC-48D5-8F7D-C2C798B0C2CE": {
+      "name": "MASSIVE ANALYTIC LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "8AA25D7E-F8C2-475C-A7BE-EB61F8F8F136": {
+      "name": "GOOCH & HOUSEGO (TORQUAY) LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "2E7B5311-E815-4E58-9BC2-C424A3EFE26A": {
+      "name": "AQUARK TECHNOLOGIES LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "C76264AF-F588-48D4-8321-10F3EB18FD32": {
+      "name": "CRYPTO QUANTIQUE LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "A6DED3E7-3CA1-4E8A-8F75-D07E1AF53E69": {
+      "name": "AIRBUS DEFENCE AND SPACE LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "D1719F46-709D-4342-82CF-E8CE72059236": {
+      "name": "ANGLIA RUSKIN UNIVERSITY HIGHER EDUCATION CORPORATION",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "02FBB22F-7717-4B57-865A-5DA40209AA82": {
+      "name": "UNIVERSITY OF KENT",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "2774C5D7-F113-4733-8B0F-2CE0C858D7AB": {
+      "name": "YORK INSTRUMENTS LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "6E6F3C03-2F52-402B-8437-7433F5B9C3A4": {
+      "name": "University of the West of England",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "251DD10E-BF06-417E-8184-63F54D18A0E4": {
+      "name": "LUMINO TECHNOLOGIES LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "1AD65093-C803-46CE-BC8E-36AFEB7EEFB3": {
+      "name": "LEEDS WORKS LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "C9B67E11-94C7-40CF-83A1-8DCEA291BF2E": {
+      "name": "UNIVERSITY OF YORK",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "A487DE6C-7642-4BC5-8C3D-8CD942D2A013": {
+      "name": "QUANTUM TECHNOLOGIES ASSOCIATES LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "792035D9-F030-45DE-81E9-C6A79A0F0C9F": {
+      "name": "LANCASTER UNIVERSITY",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "2295EFE4-A338-4C88-973C-FE02D787CD8B": {
+      "name": "SKYLARK LASERS LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "D62D0A31-F627-4EF8-9B4B-4C87AB1C852E": {
+      "name": "BRUNEL UNIVERSITY LONDON",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "CDC2E742-D7E3-42DE-883F-E7ED05A5F6E2": {
+      "name": "INSTADEEP LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "A69FA59F-DA2E-43C7-83B1-967B0612F0E2": {
+      "name": "SPINOR LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "43DEECCB-A3EA-4D86-BCD2-1CF8F2DCDB24": {
+      "name": "CRAFT PROSPECT LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "EB48C09F-E7B4-42BB-957F-0E51C9391958": {
+      "name": "ORCA COMPUTING LTD.",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "B4D6726F-4DCF-4987-B4D3-E15A95BD6A49": {
+      "name": "IOETEC LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "E5170398-77BC-45EB-AC37-1C45D453BBF3": {
+      "name": "PLANTAGENET SYSTEMS LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "B949DDAC-714E-493C-8F82-1E5579EB5506": {
+      "name": "ALL-I@MOVEO LTD.",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "05021C73-2E1A-43BC-B34A-7CFCD3305E4A": {
+      "name": "WIDEBLUE LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "4F180968-D2BE-4DBD-BB9C-1CF2CC6328EA": {
+      "name": "CAMBRIDGE FLAIR LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "8F803676-67E2-43D1-A0E1-16189442A00D": {
+      "name": "INEX MICROTECHNOLOGY LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "D09F1F7A-5A1B-427E-A069-EA8A1BA65C14": {
+      "name": "Quantum Motion",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "0ECDF896-CC8F-4278-9D42-B53D62B0E6BB": {
+      "name": "ROBQUANT LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "22FC6E4A-0EB4-4746-A510-D6513481EC76": {
+      "name": "LUMPI LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "DDA060B0-0CB5-4B5A-88DC-09ADC6624D33": {
+      "name": "PHOTON FORCE LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "7BD7D0DA-C696-489D-8751-A4B3272A4765": {
+      "name": "ROLLS-ROYCE PLC",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "C488217E-177D-4D72-AFA2-D4CFCFE6672A": {
+      "name": "M SQUARED LASERS LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "B317574E-1360-44C6-B068-1EAD99F4E65F": {
+      "name": "ARCHANGEL LIGHTWORKS LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "B1610C70-6E23-4A8F-A10A-46F7DC80FFB7": {
+      "name": "HOMOMORPHIC LABS LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "97E772D3-59DB-48EF-9DFE-14E5264431EE": {
+      "name": "QUANTINUUM LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "D33015DD-DF26-4C92-9FC4-11C80E1B32F0": {
+      "name": "ORBRO LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "BC111E9E-8635-4A84-8E3B-27150FDD8D4F": {
+      "name": "PHOTONIC INC",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "76FEB2C2-3534-4B26-ADC7-CF2073028C83": {
+      "name": "NANOCO TECHNOLOGIES LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "45159C80-F900-4D52-AA92-A7C59F94B591": {
+      "name": "ERNST & YOUNG LLP",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "58EE5D30-F5D1-4217-9FAB-D3E946D26372": {
+      "name": "INCODE TECHNOLOGY UK LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "6E329BBC-6288-4A13-A337-3C59531AC8D7": {
+      "name": "ZAIKU GROUP LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "47AC5C0C-6553-4E0E-B591-65899B6059E4": {
+      "name": "UNIVERSITY OF BIRMINGHAM",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "1763711D-C331-4500-A329-7189F3527C40": {
+      "name": "NU QUANTUM LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "80CF63BE-0A6F-4EBB-A23B-18187D97C650": {
+      "name": "KELVIN NANOTECHNOLOGY LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "ECEB687A-2923-4D93-B7E4-4A0F9E70C9AE": {
+      "name": "COGNIZANT WORLDWIDE  LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "BB588E02-D5B1-4385-92ED-74C116EBB699": {
+      "name": "OXFORD QUANTUM CIRCUITS LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "6D86C3CC-248C-4FB3-A2B5-00FF8487C4E5": {
+      "name": "CERCA MAGNETICS LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "822CCC3C-C049-4B2C-86B2-6A34FCC72131": {
+      "name": "DUALITY QUANTUM PHOTONICS",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "EA6308AD-AE9D-4FED-8894-FC7BD7C7A36E": {
+      "name": "BASILICON GLOBAL LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "A673495A-37E1-469D-B6D7-058EE09A0FC3": {
+      "name": "ALTER TECHNOLOGY TUV NORD UK LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "8B519A80-5AD3-4525-85BB-040FAA9174D7": {
+      "name": "SENTA TECHNOLOGIES LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "BB0169AA-3FC6-4C6B-901F-AE46F274D171": {
+      "name": "DELTA G LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "CCF8E5C9-AF21-468E-9F88-6F92CE253938": {
+      "name": "SONARDYNE INTERNATIONAL LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "FFB67604-918A-45F7-A5EA-D8701BDB4F14": {
+      "name": "CGA SIMULATION LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "C250D6E3-1555-439F-A0DD-889B0D113D01": {
+      "name": "KING'S COLLEGE LONDON",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "36B42D40-281B-4674-B959-4AA5B7D85684": {
+      "name": "ACUA OCEAN LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "E156648D-601A-4F5D-8D08-8A9E65B4843E": {
+      "name": "GMV NSL LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "BF8D6A16-D22F-4AEF-8A50-22532B4F4785": {
+      "name": "ENTERGAIA TECHNOLOGIES LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "17719DD5-0D03-43B4-B5D6-DBFA97E44127": {
+      "name": "NANOLAYERS RESEARCH COMPUTING LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "AE2AD206-7830-4E2A-82BA-8819B3285F94": {
+      "name": "STANDARD CHARTERED BANK",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "DF64D8A0-7B15-4CE3-89BD-A94176D121CA": {
+      "name": "University of Salford",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "1B56B9E6-B3FE-4438-AA5F-BF36E94DD2AB": {
+      "name": "TREQ GLOBAL LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "2A8DBE60-B885-4EA3-B7C0-83F71A629057": {
+      "name": "QUANTROLOX LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "B6A72C78-DBF1-4AA9-AC36-8685636DFB7A": {
+      "name": "CARDIFF UNIVERSITY",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "F1756EB3-0C66-4727-AE69-C3C88E066E77": {
+      "name": "RIGETTI UK LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "764E9649-FCA6-418B-AFA3-5F8137EB7B3C": {
+      "name": "PHOTARIX LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "E766AA8C-4382-4763-9877-D0F61285A06A": {
+      "name": "REDWAVE LABS LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "C1543463-8B54-4CD4-B01B-806E4DB2F825": {
+      "name": "Oxford NanoScience Limited",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "31DB9262-A250-45DC-B951-7CDA9A75B358": {
+      "name": "QUANTONOVA LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "A3776632-317E-48F5-96F1-83866E7BDFD8": {
+      "name": "UNIVERSITY OF EDINBURGH",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "F11F3900-BF3E-4DA1-B5C0-FD7E33CA87AC": {
+      "name": "QUERA COMPUTING UK LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "4E32811C-CBFE-4C1E-B896-DD7D1006B48F": {
+      "name": "RAHKO LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "0C30E849-2073-4670-8010-2ACDD92CACE7": {
+      "name": "KETS Quantum Security Ltd",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "CCEC9AF1-97A1-47DA-B28F-022D3D563E54": {
+      "name": "PQSHIELD LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "AC9AB5EF-CF4E-4581-9298-BE7A498B1286": {
+      "name": "CHASE RESEARCH CRYOGENICS LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "A8D11C4B-973F-4C9A-B7D4-744A427D5269": {
+      "name": "BROADBAND N.I. LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "18C47EC6-87CC-4156-B084-A9094D4B80E8": {
+      "name": "STL TECH LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "2B2931C2-FFB7-4FEB-A05A-7055349B898F": {
+      "name": "BABCOCK INTEGRATED TECHNOLOGY LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "99A7CF27-8084-4020-851F-5D8F2DA5799D": {
+      "name": "APPLIED QUANTUM MATERIALS INC.",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "AA3CCBD6-CD02-4F34-AED2-C1D051D96737": {
+      "name": "UNITED KINGDOM ATOMIC ENERGY AUTHORITY",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "835F8A0E-8DDD-4A22-95BF-C8BA5C9CBF5F": {
+      "name": "CISCO SYSTEMS LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "6E7D0D14-80BF-414A-B843-BD946194EFC9": {
+      "name": "BP P.L.C.",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "3EA6519A-81E1-4423-A1C5-CF9A9715E7B6": {
+      "name": "UNIVERSITY OF SHEFFIELD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "5F76496C-8239-40E4-8C1B-16B024E40588": {
+      "name": "NATIONAL RESEARCH COUNCIL OF CANADA",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "74BA0458-8E14-4759-9129-7DC455A27ED2": {
+      "name": "QUEENS UNIVERSITY BELFAST",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "861CE672-34CD-418D-91C2-021BC0A94590": {
+      "name": "QUEEN'S UNIVERSITY OF BELFAST",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "AF35BB19-A5EA-4E5D-994A-FA6E45CCB3AA": {
+      "name": "UNIVERSITY OF ESSEX",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "FDDF86E6-EF40-4A87-A42C-A628FBC161E6": {
+      "name": "SEMIWISE LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "3A5DD9C9-E87F-4F56-A7CD-48948496CC2C": {
+      "name": "NCC GROUP SECURITY SERVICES LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "7A1819A9-4680-421D-BD65-2C1A91D7772E": {
+      "name": "UNIVERSITY OF SURREY",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "F2382BA0-B01B-4E3E-A6C9-7E820973067F": {
+      "name": "FUTURE CODERS LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "CC9CA38B-36D0-43D4-83E7-49B03171ADFC": {
+      "name": "ARM LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "4DDDC1C6-7AE2-42D0-BEC2-26963CC49A83": {
+      "name": "VODAFONE GROUP PUBLIC LIMITED COMPANY",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "4B584FEC-EEF5-47DB-9FDD-4C2A3D3CE8D7": {
+      "name": "UNIVERSITY OF YORK",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "D698407F-56EC-4DB5-B41F-F5611421053B": {
+      "name": "JOHNSON MATTHEY PLC",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "BD4ADB11-0ADD-41D8-9D6B-79CC0F76C195": {
+      "name": "ALLOY LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "78B9F7C6-3789-4602-85AE-7BFA4CC5D9C9": {
+      "name": "HSBC GLOBAL SERVICES (UK) LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "6EFC4CE2-C674-4204-8C14-9D1A04C6DCEA": {
+      "name": "ASTEX THERAPEUTICS LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "9A099AC8-F014-4C86-A876-776DD2C05F16": {
+      "name": "GAS SENSING SOLUTIONS LTD.",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "FE5C8F46-F03B-4194-B654-19825727CAEB": {
+      "name": "MAGNETIC SHIELDS LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "F2868377-6F3A-4000-BCA7-325262EB63F4": {
+      "name": "DIGITAL CATAPULT",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "D811BE11-06DA-4249-A725-3459D81EF5B8": {
+      "name": "IQD FREQUENCY PRODUCTS LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "D8A95A92-8F61-4FBF-B2C2-C53FDED135F5": {
+      "name": "TELEPLAN FORSBERG LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "6FEE9A8C-5466-4A97-8F9E-3D61133A3B8D": {
+      "name": "QUENTANGLE QUANTUM SYSTEMS LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "6907157C-1956-4741-9A6B-0DE2538DC14E": {
+      "name": "UNIVERSITY OF BATH",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "19289A4C-692E-4200-89BC-D55180BE18B3": {
+      "name": "LAND INSTRUMENTS INTERNATIONAL LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "F0768E1A-2276-42DC-8064-ECA56031E1C3": {
+      "name": "TYNDALL NATIONAL INSTITUTE",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "7F9FC930-F564-4A7B-B365-8BDFEFB52929": {
+      "name": "HERIOT-WATT UNIVERSITY(THE)",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "E25B8A9A-0988-42C5-BEBA-3ADC101C980A": {
+      "name": "MICRON SEMICONDUCTOR LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "48398009-A583-4423-A437-ABE7EB0831A6": {
+      "name": "BARRIER NETWORKS LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "C1FF0EAE-A2FD-4E96-A7CF-58458F07B7F1": {
+      "name": "KING'S COLLEGE LONDON",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "7A1A6BA8-2355-438B-AC2B-3CBAFC4D4683": {
+      "name": "NCC OPERATIONS LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "EA2F841A-D6B7-4BC7-B8AD-72AB174309BE": {
+      "name": "LIVERPOOL JOHN MOORES UNIVERSITY",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "0EDA079A-FB98-4827-A735-218DD98FEC0D": {
+      "name": "MERCK",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "597B82CD-AD78-4D5E-94D3-CDA81CD68875": {
+      "name": "DIAMOND MICROWAVE LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "83CF629F-5E09-484C-87AA-29BC0CCCA21B": {
+      "name": "UNIVERSITY OF SUSSEX (THE)",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "578EFC39-C526-4246-8C7E-64C29FCD33E5": {
+      "name": "XANADU",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "48A2C0FA-85FE-4C40-95CE-A10975073034": {
+      "name": "QURECA LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "62F0779B-F61B-4303-A234-BFB7731FF74F": {
+      "name": "LEONARDO UK LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "AD5BC948-18F2-412C-9DFB-99890DD9E60F": {
+      "name": "OXFORD PHOTOVOLTAICS LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "19B2458C-ADAE-4142-857E-9F390D7E2340": {
+      "name": "LOCATORX",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "9D2EB31E-E965-49ED-A49A-E95FFD22D861": {
+      "name": "STFC - LABORATORIES",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "3D4B99F1-29FB-4CE3-8D6A-444518FD03EA": {
+      "name": "NATIONAL GAS TRANSMISSION PLC",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "0B2E2790-249E-4DFE-B19B-AC18F61AB1F1": {
+      "name": "NKT PHOTONICS A/S",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "2EBCC169-13F8-4E3A-B92F-95BE8AC88DF6": {
+      "name": "UNIVERSITY OF NOTTINGHAM",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "17CBE6B5-DE11-4442-9BD8-4B6BE644E303": {
+      "name": "NODEQ LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "90F0B3B4-FD79-4A9F-A16D-6131162130DC": {
+      "name": "POWERLASE LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "525DEE25-260B-4CD2-B137-925C94773796": {
+      "name": "QINETIQ LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "0AF71DE9-0A22-4A35-8629-52A658F3A748": {
+      "name": "LANCASTER UNIVERSITY",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "337CE3AE-E6FB-4B5A-AE69-FDB35FFE7E57": {
+      "name": "DOTQUANTUM LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "5BBE400C-4A57-4080-8023-23B6BAA656E7": {
+      "name": "NUVU CAMERAS INC.",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "7A773E6C-1E88-4E76-ADEC-21642F477023": {
+      "name": "HELIA PHOTONICS LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "40A39360-5637-4FE3-BBBB-E952924B467D": {
+      "name": "QRUISE LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "F772CB20-BBCD-4702-A0E5-9C5A78C31119": {
+      "name": "NATIONAL QUANTUM COMPUTING CENTRE",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "9C1E602D-5C1E-4653-912E-F398382426E8": {
+      "name": "DIVIDITI LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "E4795A8D-CC48-41EB-B58B-B303519C520C": {
+      "name": "CAMBRIDGE CONSULTANTS LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "3D415F3A-90AC-4E08-A88E-511D329BFBED": {
+      "name": "SYNOPSYS (NORTHERN EUROPE) LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "A400D23E-D19F-4342-B643-7B379518589C": {
+      "name": "UNIVERSITY OF SUSSEX",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "48955066-60BB-4175-B8E8-CECED157199C": {
+      "name": "CISCO INTERNATIONAL LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "0FF42F74-4650-41D4-ABF5-E69BB90DC754": {
+      "name": "MIND FOUNDRY LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "F283A9D0-653D-44DE-B4E0-81F63C3EC90C": {
+      "name": "MBDA UK LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "1875ACF9-9A99-40BC-849F-2E7467DACD7E": {
+      "name": "HSBC GROUP MANAGEMENT SERVICES LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "0059C4B2-FFD5-4019-898A-039BAB718F24": {
+      "name": "HITACHI EUROPE LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "BA06C5DE-A0B0-4FFA-AAAE-832228FE3B01": {
+      "name": "SAMSUNG ELECTRONICS (UK) LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "4E353168-173A-4617-AF55-8824B74E6563": {
+      "name": "SOFTWAREQ INC",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "F01F3045-90DE-43AA-8191-8FCEEC59D0F9": {
+      "name": "STFC - LABORATORIES",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "B8058F16-D246-48E0-A03A-B3EC47A8AAFD": {
+      "name": "SIA PARTNERS UK PLC",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "BCEF4DDE-7EBB-4D97-9C5B-9F277C1FEE13": {
+      "name": "UNIVERSITY OF EXETER",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "74D8E9A1-7DDA-4767-9F2A-EDF986E13D4A": {
+      "name": "ATREIDES CASERI UK LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "9F585C5A-BFA0-4D03-9657-160993833143": {
+      "name": "ALTRAN UK LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "5F757471-288A-4A3C-8E66-E5C76C12C99C": {
+      "name": "UNIVERSITY OF WARWICK",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "B7124BC2-C35F-4E16-910A-2E861FB77452": {
+      "name": "INTEGRATED COMPOUND SEMICONDUCTORS LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "35A26D4C-4EC6-44FC-9318-10DFA04567F3": {
+      "name": "UNIVERSITY OF LEEDS",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "AC341BE3-374C-416B-9C81-842444AF3A41": {
+      "name": "UNIVERSITY OF CALGARY",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "8131DD8D-1FE3-4654-9AAF-6DBAE492766C": {
+      "name": "CYSTEL LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "1FF55152-A419-4E60-AD87-7F1C05581E37": {
+      "name": "TOKAMAK ENERGY LTD",
+      "has_regnum": false,
+      "reg_number": ""
     }
   },
   "persons": {
@@ -1655,6 +2795,259 @@
     "723240E0-9700-4ED3-8C93-ABACE608195D": "Peter Smowton",
     "A76F91F7-FCD9-4B71-9CAD-9DC067A3B3FE": "Chee Tan",
     "16ECF9E3-8389-4A6D-98D2-CA4099C2EBEB": "Eiman Kanjo",
-    "93F08E92-FE2D-4268-985B-DFA2ED6C0482": "Cheng Zhang"
+    "93F08E92-FE2D-4268-985B-DFA2ED6C0482": "Cheng Zhang",
+    "7D9135BA-42A8-41EA-AD01-5D41F5F1E2F6": "Steve Brierley",
+    "C005D2DA-4A71-49B8-987C-84D28491FD59": "Samuel Jones",
+    "0AE056ED-F038-400F-A1B0-4C0BDE33210A": "Alexander Clark",
+    "51AC0B8F-05E2-4EA6-8A59-622052D0A7BE": "Gizem Acar Tekin",
+    "D17CCF8C-6B17-4B7C-93B5-9065CB8D894C": "Matthew Mounsey",
+    "46A8A871-FE71-458B-9B3B-EEFA9F7E0BC9": "Monique Sjoberg",
+    "3179C9F4-D962-40FD-8205-1FDF40025126": "Jessica Cheung",
+    "9ACB4C29-0808-414C-BD11-9EA41B27A033": "Robert Mathieson",
+    "29D48E81-D66A-44A2-9B38-BB15C68CD494": "Sureshkumar Sooraj",
+    "3E98391F-D740-4DD9-8598-5AF333E862C1": "Timothy Ballance",
+    "2BAD2666-B1D8-415A-8226-773CEA4431F8": "Michal Krompiec",
+    "A9D5A8ED-104B-44FE-871E-83B150173890": "Freya Rock",
+    "2366B566-939D-4A8A-B06B-226768F3F989": "Vladimir Antonov",
+    "9E7CA98F-08B1-4156-B1F6-AB1F1ADB9B3C": "Satnam Bhogal",
+    "3E1EDDDB-6C94-4C78-8196-7994505CD2C4": "Murray Reed",
+    "361E7E98-AADC-45B2-8D25-C06D1C5B5880": "Balaji Vedal",
+    "09078230-53D0-4F33-89AA-F613C4744406": "Michael Kendall",
+    "244B51E9-154C-429A-9A95-650574FFB270": "Marzena Szymanska",
+    "BE198C3E-3A87-4D00-ACED-1080B8E26A18": "Edward Laird",
+    "6BFBA79E-1601-4278-A1FA-99EB39D1FEA9": "Glenn Davies",
+    "F770E07C-1F32-4F69-BF10-99518F184CDA": "Mark Hughes",
+    "9AE4168B-535D-4F3C-A76B-52ED38C861FB": "Richard Johanson",
+    "A3CE509A-43CE-4F5B-AE01-169F9BFB7B04": "Laurence Coles",
+    "95177A33-0279-48A9-810F-17DF4E762456": "David Hall",
+    "34C378C8-1A51-4F4C-829E-F88CE0CF5DF4": "Corin Gawith",
+    "76851D63-109C-4E77-8908-CEBF9DD47F40": "Jonathan Jones",
+    "5AAD0593-2D0A-4282-821E-B788E7344A2E": "Paul Griffin",
+    "D15A2856-283F-47B3-A054-E5BE8CD2AE75": "Scott Dufferwiel",
+    "E9EC26A1-B069-4234-8C53-F92814AFA8E7": "Nathalie Gresty",
+    "605701D1-C8E0-4038-93E0-8BC0F56CE3B7": "Toby Cubitt",
+    "CAFB508D-DF5E-43A6-B30F-7E595C03AA85": "Gary Mitchell",
+    "B58C83A0-DE73-4F75-A801-0DB112319877": "Ruth Oulton",
+    "C21A7CBA-20F7-4FA8-8553-BE18EA1FBE4F": "Balazs Laki",
+    "911C31F4-26E7-4426-AEAB-6AF624C219D5": "Jonathan Woods",
+    "EBEDF859-951B-48E6-B69A-A885DD9D1651": "Jongseok Lim",
+    "C9D2F5B3-3BB4-4FF5-BC48-69CACD48BE5E": "William Dorward",
+    "2CCBE0D7-D82C-45AF-90F4-EC2231A11C2F": "Tom Kettlety",
+    "4BE0C465-A50E-46A2-ADEE-1D94C3C21560": "Emanuele Orgiu",
+    "67FCCA03-7674-4304-9B85-07DD3B0DC67A": "Oliver Buchmueller",
+    "023AC137-13B4-423A-889F-E4FD0D25DA30": "Frederick Faulkner",
+    "E2E6EB94-40D1-453E-8441-6B92E22787CB": "Eliot Dawson",
+    "21DBB1B8-9D75-43AB-B835-EA11F0916A3D": "Daniel Chung Yoon",
+    "5B4006F0-9D26-4E95-B5EB-35362791CB0C": "Trevor Wells",
+    "0C261526-640C-496C-A8F3-8701B22FBC8F": "Manish Jain",
+    "E8CAD70B-DA66-48B6-BACA-71B3EB4D90CB": "Martin Weides",
+    "483085F5-D25E-457E-9624-B082CB1A4285": "Nate Gemelke",
+    "9DA15E4B-4141-4F68-99D1-FD89DEA755BC": "Graham Peters",
+    "7BDF1F73-8768-46FB-BE26-16626286C70B": "Chris Wort",
+    "BE206FF4-A93B-4AF3-8590-C44722525869": "Joanne Akers",
+    "4518E374-9920-4755-A2FB-9CB440AFC191": "Kath Haughton",
+    "B1D7DB4A-BDD6-4CCD-8039-E5B7487A2353": "Norrie Clark",
+    "20CF6EBC-03FA-479D-8821-6B913032CB74": "Paula Koelemeijer",
+    "CE5EE970-8E84-43A1-8E53-BE701F83186E": "Gary Kendall",
+    "90815299-4F82-49B2-B2C5-234652D66CB7": "Steve Greenland",
+    "F0FD1BB0-8CC7-4639-BE42-EA9E4645FFAA": "Nikola Prtljaga",
+    "87943E33-3804-40F3-98B3-A0F1AF16A452": "Georg Schusteritsch",
+    "7B90F869-C6EB-444F-85AA-D11F04C17843": "Michael Wright",
+    "395DA8C5-01AF-4D95-BD21-178150036D4E": "Carla Figueira De Morisson Faria",
+    "5CE4182F-6C0E-4A4E-B382-97E7449269D8": "David Munozramo",
+    "9CABE6C1-C7F4-4880-BB42-3477DDD50AE2": "Dara McCutcheon",
+    "5267E91B-D979-4441-A8D9-6E3847D63B2C": "Mark Day",
+    "9A64E89F-0E4C-4842-8A14-443F565F8AA9": "Andrew Astill",
+    "6D7DD7A5-28AA-4BF6-9D87-D8427D35EE5E": "Liam Moroney",
+    "84D0D16D-BE60-4C7D-959F-9CFBDE6441A7": "Mike Cox",
+    "00C482CA-9026-4128-A0DB-A95ECFEEB6D1": "Kaveh Delfanazari",
+    "2CA642C3-DC08-4CE2-B384-C16E339052A1": "Alessia Pasquazi",
+    "C1CF6892-9684-4F5D-9DFF-E1CD584CB571": "Joshua Silverstone",
+    "FFEF65C4-447E-4BAC-9733-7513BF088C2D": "Nadia Permogorov",
+    "1C932995-476C-4474-98A4-883DFCC355F5": "Alessio Serafini",
+    "7597A9A0-FD03-4D61-A1E3-99E4EABEF9A1": "Anna Stockklauser",
+    "7437DE52-330F-485E-991A-02FC6C5EB1C8": "Stephen Najda",
+    "4096B194-AED1-4861-870E-9BD17AFE7CD7": "Alan Graham",
+    "A8FCC3D2-8C23-4DBF-A7C6-1A4625D0BC4E": "Hadi Heidari",
+    "93CEC703-1AF0-4ED6-B0C3-403072F54839": "Craig Picken",
+    "0CF74E08-8289-4738-9BD6-1C1C92532A50": "Robert Henderson",
+    "A27E1B85-968B-4462-B94E-A8BE285DCFE4": "Edward Laird",
+    "24201221-6D02-4031-8AA8-8EE0746E9A02": "Andy Philp",
+    "51D363E4-EF71-426D-9894-D83ACED93F42": "Andrew Daley",
+    "8B97688E-5C92-451A-8952-06EFA7174B46": "Andrew Young",
+    "B8B8745A-A64A-4F1C-8CFD-536ADA22B81E": "Corin Gawith",
+    "87625022-971D-4C64-B18D-E645BEC90BF6": "Debbie Leung",
+    "303A2C85-1CEF-4717-AA6F-387857D8EE89": "Saverio Russo",
+    "AC58CD06-EABE-4744-BB02-9C115F384822": "Erika Andersson",
+    "13E0807F-078F-461A-94C9-D065F2B9D626": "Marco Peccianti",
+    "78FD938F-852F-4A3F-8161-3CE68E5F0131": "Kevin Gallacher",
+    "FDE460B6-8C3D-4453-8DCE-18A0537A07C2": "Hannah Stern",
+    "1A30C6BD-C4B1-4BFB-8043-7D6D129F5A39": "Colin Aitken",
+    "D7E4CEDD-3BA7-4383-80DF-E974FE7ECE7C": "Cristina Cirstoiu",
+    "D886B4AC-A1E3-4F10-9CE9-14962568FAD2": "Jules Tilly",
+    "D814991F-9D17-4DAE-9EBC-4DACF929AF7B": "Geoff Barnes",
+    "24C92F75-ED79-49AD-A230-FDD4D88EB562": "Cara Campbell",
+    "ED1F5DB8-D37D-4F73-9B13-DA6F197DA101": "Andrew Casey",
+    "A6F51C5E-4203-48E5-843C-0F971874084A": "Nathaniel Frangou",
+    "D425C769-BF74-44F8-8423-21E9B3EDB8F1": "Rui Wang",
+    "9572B95C-5E71-414D-BF7E-EDBC96BAB228": "Stewart McDougall",
+    "975CD05C-8E31-46D3-B6F7-F7B63D5623EE": "Madeleine Easom",
+    "A3B9FF67-7238-402F-8595-11B751997992": "Francesco Raffaelli",
+    "82437760-7B9D-425D-9766-D755AF5AED78": "Md Mahmudul Hasan",
+    "0AFD30F6-DEA2-44A6-849A-27CD40796C86": "Manfredi San Germano",
+    "FE386EEB-845B-48F9-A6D5-842A786D8108": "Adrian Kent",
+    "51E9B479-004D-4B0C-8B7C-09C519D8945B": "Nigel McLean",
+    "BB5C3587-2975-4E40-8226-8C02D8819712": "Matthew Markham",
+    "877C131F-9A85-4DDD-B531-CD58C10763BD": "Dr Md Hasan",
+    "651F2DE1-CF1C-4C68-A360-EEF5CD5AD921": "George Frangou",
+    "4C9FE161-604D-4A4F-BAE7-847B47275B34": "Thomas Slight",
+    "D7FBAFAC-FD07-4087-BB7C-755946AD00D7": "James Palles-Dimmock",
+    "CB7F0358-590C-473B-A25A-779483E89FE7": "Lee Caroline Kenny",
+    "07E67A52-2D6D-4496-84DF-910CFF62D6B0": "Thomas Jennewein",
+    "21B48D79-0043-44BB-8C5A-CED585B1ED0D": "Douglas Paul",
+    "0F43811C-2C95-48C4-9BEE-19276D3C4F6F": "Elliot Parker",
+    "E8C028BA-CCB4-46AE-A231-87ED4A65BBD8": "Ben Steele",
+    "F3CE0BFA-1368-4FE4-A4F0-7B696BF23DF4": "Liam Shore",
+    "2577A0BD-5F53-4054-9081-7F5D53C89621": "Alexander Tzalenchuk",
+    "57A2A584-3315-4A05-AD42-FD5DEF858629": "Miguel Fernando Gonzalez Zalba",
+    "1F49DF05-DF3B-424F-BA86-9C0D0DCA14DF": "Marc Sorel",
+    "1EA07996-8984-443F-9D8A-A57B309F1228": "Eran Ginossar",
+    "870649DA-656D-4D42-9005-6B5539E064C9": "Agnethe Seim Olsen",
+    "85F45C63-12A2-45CE-BC94-1F4DA9C81F48": "Esther Ray",
+    "8B993BC2-34CB-4B80-AFE5-A1E3562B6632": "Enrico Da Como",
+    "CD2CA804-F3A2-41A1-8C5C-32D3D501EF6C": "James Bain",
+    "7B177F0C-AE1E-4AA1-8C0D-584C81DC2464": "Zlatko Papic",
+    "8315D5BF-8B84-47DD-A0E2-4E8846674EF0": "Angela Demetriadou",
+    "76E29DA0-A973-4A05-922C-FDA7631ED690": "Nadia Permogorov",
+    "F572D877-CB43-4254-AB7D-59EE98FEFC6D": "Michael Holynski",
+    "0234FD64-2691-45A2-8BAF-655696F76615": "Mark Dickinson",
+    "675F280F-6CDA-4114-8862-3ABD52BDC347": "Euan McBrearty",
+    "BCA33BC9-8BAE-4407-B27D-D374C22C14AA": "Michael Faulks",
+    "7D85F464-A9B6-4C8E-83AD-1B701558EA2D": "John Saunders",
+    "6F0B1D03-98DD-4BFA-BD10-06D4BE668F25": "Kieran Bjergstrom",
+    "179BA1ED-6CAF-4D59-B673-29FD5FCE69DF": "Ryan Hanley",
+    "1219B533-F51A-418C-AC64-1AF25E43985C": "Natalia Berloff",
+    "BE5DF33F-C82B-4D62-8105-864321A3575F": "Rajaram Venkataramani",
+    "04D4B8F0-FB6F-4055-9C60-7776EE676DE5": "Josephine Charnley",
+    "C7B9D452-0B76-42C8-9A51-3B5842153746": "Lev Levitin",
+    "0B275749-6740-4BF7-B389-01AC0EA1CE15": "Ioannis Metsios",
+    "7CB0BBB5-999B-41FC-A533-89AEC8FB7E3E": "David Burt",
+    "7BF88D48-4D39-491E-A41D-881328B35B08": "Alozie Dave Okere",
+    "35455899-73BA-4C3F-9BF0-1E5CDB9C6CFA": "Alexander Jantzen",
+    "A424E868-E239-4356-803B-F1C9B0296674": "David Gao",
+    "F4DFDC4C-CFF5-485B-B065-10B2D64E3F1B": "Tony Adams",
+    "0C07758E-9999-44B1-89FC-60CE363CC575": "Dimitra Simeonidou",
+    "D43EEE1C-5A24-43F4-AC90-F38ECF618F8A": "Martina Sardelli",
+    "E4C120F2-EBF0-42F9-8727-599CBDB3B280": "Patrick Camilleri",
+    "5A45AF96-6D37-4F5B-8CF8-FC0423E16B0C": "Richard Durham",
+    "8E7ABF06-B8A3-44A8-B7B7-05D69A3380EA": "Jeremiah Mitchell",
+    "60DF2EF4-3637-4728-B662-84C00C886CD9": "Loyd McKnight",
+    "BF0C60F6-3C83-403C-A572-A8FACFA3F71C": "James McCarthy",
+    "B63B45B2-CC2D-4669-8C60-442DF4C8C2B0": "Lee Brown",
+    "8EAB4E43-F88F-4165-8FBD-85C94B32954C": "Phasecraft PM",
+    "C3240684-1117-419C-B05A-01848DB5D734": "Rebecca Simmons",
+    "D0372A82-0A99-4E87-BBFC-0B5B4403395E": "Peter Kean",
+    "3F43407F-F9AC-496D-8802-14A224866943": "Grayson Noah",
+    "34FB5A13-EFC4-46A0-ADEB-C1E02433B07A": "John Waymont",
+    "62B88E94-891A-4BCE-94E1-E8BBB5C11041": "Garry Hensey",
+    "7F47604F-BB12-4A10-A02D-0231F8DEE8EB": "Jonathan Wetherall",
+    "81E390AC-94BA-4C87-B916-F1B055EB4A99": "Carmen Palacios-Berraquero",
+    "7CA529F3-367F-4872-B531-02CB4A662B2C": "Tahsina Ledger",
+    "60C5351C-5F5C-4CE5-A067-47E183E78BD5": "GRAHAM CHICK",
+    "E0FC5D9D-1F0E-42EF-914B-DDBAC1680595": "Fabio Boschini",
+    "73FE6D39-2C96-4A63-8FC5-C3283A9893A7": "Nils Hempler",
+    "2DFE5D44-8FCE-4545-81AD-0286A2C2225F": "Jiannis Pachos",
+    "4ED7B5FA-218A-43AD-90CE-4DFD263A2B41": "Morteza Erfani",
+    "B0F14ED5-5035-4F0E-8845-9355B373FD7D": "Mirella Koleva",
+    "11FE2006-8E46-4AD9-8DB0-280D29E2C117": "Paul Brown",
+    "72B2CE4F-686E-4B0B-8904-3669259635A6": "Malik Ashar Farooq",
+    "4439EF03-FB62-4944-BF7C-9E89E2DC4627": "Sara Malkawi",
+    "729C86A3-9CBB-4C01-B767-8407DD68C22E": "Maksym Sich",
+    "B1CFAF79-FB6E-499C-8D47-00568A2C0253": "Andrew Weld",
+    "C5C20C6F-78C0-4A77-B86B-BB420B92E6E2": "Stefan Olsson Robbie",
+    "6ED91A18-1784-42E3-9F14-03433DEC9467": "Aseem Kinra",
+    "EF7D6F04-8476-4D9E-B06A-54653B17E6A0": "S Soman",
+    "936698B5-DAD7-4B17-98C7-95124200A3F3": "Amelia Copas",
+    "FA11D8BC-1F0E-4EA7-AED4-C8968CF6684C": "Mark Smith",
+    "6CEA69B9-06C9-4F33-93AD-2E41474885D1": "Tim Reynolds",
+    "B1255B41-0CAC-4CF9-A403-50EAFFF05BD8": "Catherine White",
+    "2B859D91-F807-498A-86B0-9A4A43745E31": "Anthony Phipps",
+    "C544315B-4AFD-4C12-AFD2-3FC5C2A5A787": "Victor Chang",
+    "C850B188-DC93-4C45-A904-DE6BB13C2920": "Tony Hotung",
+    "705E0D31-3A7A-4A70-B2CB-0058CCED9ABC": "James Gates",
+    "07011ECA-92EE-43D1-8A55-89AFD99D92CE": "Jonathan Keeling",
+    "AFFB81D9-D027-4CC2-BFC1-79513E041391": "Mari Cooper",
+    "9C2BA1C3-7909-4DB4-86AE-860CE88AEA20": "Cat Mora",
+    "5FCCF281-E430-4FC4-B4F5-5D01BF1EFA20": "Jonathan Matthews",
+    "42557E42-66D3-48EA-8A84-3EBD1489B125": "Lee Boland",
+    "BC481A15-328C-4528-B857-F8012DE6AB52": "Manimuthu Arunmozhi",
+    "A6D38D94-FBE2-4801-8E40-19E97482DF11": "Simon Horsley",
+    "A0843D89-8621-45F5-8006-DBD82816A78D": "Ali El Kaafarani",
+    "D4F29751-A678-4E0C-9744-C68E0F55C722": "Matthew Hutchings",
+    "9CC617BF-F69B-42CE-8CA1-B22F1F23E5CA": "Ben Sauer",
+    "0C9C23F7-C95D-43F6-A945-5890CF53477F": "Alexandre Zagoskin",
+    "D2F7422D-7E6D-4F90-9C36-E0203FF66493": "Cuneyt Ozturk",
+    "4104FBC5-DE79-49F4-BD0B-923D452FC034": "Stephen Hogan",
+    "6B596E23-BD62-4A87-BD6C-775A19DC7E99": "Michael Tarbutt",
+    "D075392B-7254-4182-A97A-6D7B1496E9DD": "Ulrich Schneider",
+    "EDBFC087-A43D-461B-996E-459EE8B75553": "Roberto Desimone",
+    "794909FD-7011-4095-9C07-3A7882D5259C": "Anthony Laing",
+    "F3B4EEE7-B48F-4CF4-8DF0-8AB2EA9DFCC7": "Isabel Dowbiggin",
+    "2F2D8887-BBA6-4FA0-8B5C-D07866E45784": "Richard Atkinson",
+    "0928CED9-CE58-49E1-909E-3C7CA52DE38D": "Stephen Lee",
+    "EDCEF8F4-0CF9-4EB6-915B-7F4335EA65CC": "Una Marvet",
+    "D0F9D11B-C84A-40F3-9F85-01EA0B75D9EB": "Xavier Rojas",
+    "0F6620A7-2998-4C59-9722-40A82BD4B0F3": "Richard Hogg",
+    "0E4220B7-1DDF-4217-B644-DF04F4273401": "Andrew Shields",
+    "A88966CB-EFD4-42B8-9322-C9D122F18009": "Douglas McNeil",
+    "A18C20E0-56F3-430F-8052-CCD2417CF699": "Thomas Legg",
+    "920CD8E0-4818-4339-A187-8531D1699FB0": "Aisling Gardiner",
+    "A55A9309-7141-4499-858C-266236528E98": "Siddarth Joshi",
+    "0A453864-8174-42B3-A62F-A8C54789D9E7": "Paul Laidler",
+    "D1076412-E505-43E9-BCF6-10C92F41D5F9": "Ruth Focinos",
+    "05DFAF6D-5E41-41FB-8810-0F81EB7AA35F": "Lisa Matthews",
+    "DF62C94F-E3C3-4BF7-B2BD-363F6C12F97F": "Frederick Faulkner",
+    "29C1879A-0BA2-4F6B-8EA4-122C06D2D932": "Jake Zipfel",
+    "794130E7-3BC3-4530-B2F5-F4BB513B46A0": "Alberto Politi",
+    "BB6076C2-CA9C-40FE-8822-04CD9AA15D4F": "Ross Donaldson",
+    "07F10C93-4831-4DE1-B203-14890BDFA797": "Alex May",
+    "D69AFE0F-4E74-424F-BBE9-6E00E7378F7F": "Maeva Vallet",
+    "5F409C15-0E4E-48CB-9473-7B25FD576B6F": "Kerry May",
+    "1962F39D-70B1-41FF-810E-2FAFB81C0CA6": "Andre Carvalho",
+    "1526233B-7B40-45C3-B229-D4230AFA2547": "Leo Feasby",
+    "4665C3DA-8636-49C7-9CE1-0DE8DDC7E7E2": "Simon Bending",
+    "B1D1B026-143C-4798-BDA6-D73A5769291B": "Graham Peters",
+    "CCC484F6-440D-4B99-93C1-FE1349BA7704": "HAI Wang",
+    "4591B3DA-77A4-42B0-9699-3FA8CAB8FCD3": "Daniel Li-Yan-Hui",
+    "94169472-162D-4527-A1E9-83213B4365E0": "Douglas Bremner",
+    "09B3448D-9A56-4E03-AC8F-BC91D3452464": "Louise Aherne",
+    "F695CC82-C4E1-4A7B-99E7-27A74C5B1D26": "Michael Louis Coetzer",
+    "473D1371-81FE-4088-932D-D932FA6A3636": "Richard Page",
+    "174486CC-6166-4C0F-A181-84C43DF6CE27": "John Reading",
+    "EC09DC7E-314C-4BD4-A1D5-FCAB88049F28": "Chris Busby",
+    "3F85B87D-5297-41E2-8952-E08F4F4F7295": "Wael Aziz",
+    "62149F00-6975-4925-8AF7-AC1B0A478DAF": "Wenmiao Yu",
+    "BFECE37C-EAC8-4E04-ACBE-F4A943BAB19E": "David Bitauld",
+    "1238C9E5-31E2-48B0-89FE-3751CBC260B8": "Jonathan Pritchard",
+    "EBD921F1-DCA5-4794-9CBB-66CCFEEC7784": "John Burrows",
+    "82813E98-7EC2-4BF5-B708-794607A66579": "Michael Tinmouth",
+    "33BF9973-F0FD-48FE-B5CE-78F918C802E0": "Andrew Lamb",
+    "AA48223C-C1D9-4932-AAA5-EA456A933794": "Christopher Checkley",
+    "120CEE9E-D724-4884-B04D-53F43B7CFDDD": "Majid Safari",
+    "197B3725-73CA-4FDC-A507-0D0060699922": "Richard Murray",
+    "FEADA596-5C2A-4F45-B438-9C4983F99580": "Shaun Geaney",
+    "2C6AF8A3-EDDB-4DBC-814F-8A4ABACC7F30": "Alice Voaden",
+    "3644AA28-C3E6-4308-8DE9-0E0A422CC5B2": "Kavya Reddy",
+    "11060D99-CC66-4CE7-9019-8A828498FD4D": "Ryan Kraliz",
+    "71A661EC-3701-4A91-AA96-08903F1DBA62": "Joao Ferreira",
+    "6F5C6594-05CA-4424-A6F2-39552E8DAA51": "Ziad Melhem",
+    "01012D22-0F10-4C68-A155-E6035C776968": "Luke Roberts",
+    "A00FCE90-C40C-45CA-81EA-F8D98FD3094C": "Peter Kirton",
+    "4B42E04D-E55B-4F05-A148-A22DAA05347F": "Anjali Waghmare",
+    "63BD5541-067B-4171-846F-659F2D6FBCE8": "Marco Paini",
+    "473FBD7C-5856-4532-A73B-09062B33168B": "Rais Shaikhaidarov",
+    "961B8534-3324-4F78-8EB2-2DB57CE780CC": "Rajesh Kumar",
+    "134C5500-87BF-49C7-9ACE-1E458C70FE1D": "Luca Dellantonio",
+    "5E6D1C87-D33C-4A62-BDD5-ED84FD51DAF8": "Martin Weides"
   }
 }
