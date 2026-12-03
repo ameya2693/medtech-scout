@@ -17,8 +17,6 @@ concurrency:
 jobs:
   run-semis:
     runs-on: ubuntu-latest
-    env:
-      SCOUT_DOMAIN: semis
     steps:
       - name: Check out repo
         uses: actions/checkout@v7
@@ -32,10 +30,12 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Unit tests (offline)
+        # The persons tests assume the default (medtech) profile; test_semis sets its own.
         run: python -m unittest discover -s tests
 
       - name: Run the scout (semis profile)
         env:
+          SCOUT_DOMAIN: semis
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           COMPANIES_HOUSE_API_KEY: ${{ secrets.COMPANIES_HOUSE_API_KEY }}
         run: python run.py -v
