@@ -25,10 +25,10 @@ NOT_VENTURES = [  # research bodies, catapults and centres, agri-tech centres, f
     "High Value Manufacturing Catapult", "The Manufacturing Technology Centre Limited", "MTC Ltd",
     "UK AGRI-TECH CENTRE LIMITED", "CROP HEALTH AND PROTECTION LIMITED", "THE OPEN GROUP LIMITED",
     "SWITZERLAND INNOVATION PARK BIEL/BIENNE AG", "BRADLEY FARMS", "NP HOLLOWAY & SON",
-    "CAMBRIDGE ASPARAGUS LTD",
+    "CAMBRIDGE ASPARAGUS LTD", "ACMIT GMBH (AT)",
 ]
 LARGE = ["ABB Limited", "FANUC UK LIMITED", "KUKA Robotics UK Ltd", "BAE Systems plc",
-         "Rolls-Royce plc", "Boston Dynamics Inc", "T.J.SMITH AND NEPHEW,LIMITED"]
+         "Rolls-Royce plc", "Boston Dynamics Inc", "T.J.SMITH AND NEPHEW,LIMITED", "THALES ALENIA SPACE FRANCE SAS"]
 VENTURES = ["Shadow Robot Company Ltd", "Extend Robotics Limited", "FARMB LABS LTD",
             "DOGTOOTH TECHNOLOGIES LIMITED", "FIELDWORK ROBOTICS LIMITED"]
 

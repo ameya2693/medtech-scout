@@ -488,7 +488,7 @@ PROFILES: dict[str, dict] = {
             "Advanced Forming Research Centre", "UK Agri-Tech Centre", "Agri-EPI Centre",
             "Crop Health and Protection", "Agrimetrics",
             "Centre for Innovation Excellence in Livestock", "The Open Group",
-            "Innovation Park",
+            "Innovation Park", "ACMIT", "Austrian Center for Medical Innovation",
         ],
         # Trial hosts and end users on agri-robotics grants (farms, growers, family
         # businesses): they lead or partner but are not the robotics venture.
@@ -502,6 +502,7 @@ PROFILES: dict[str, dict] = {
             "BOSTON DYNAMICS",
             # added after the first-run review
             "SMITH AND NEPHEW", "SMITH & NEPHEW", "ASSOCIATED BRITISH FOODS",
+            "THALES",
         ],
         "cpc_classes": ["B25J", "B62D57", "A61B34", "A61H3", "G05D1", "A01D46"],
     },
