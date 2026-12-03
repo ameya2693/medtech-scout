@@ -45,6 +45,10 @@ class ClimateMatching(unittest.TestCase):
             "Direct air capture sorbent for carbon dioxide removal",
             "Precision agriculture sensors that reduce nitrogen fertiliser and farm emissions",
             "Demand side response and smart grid control for heat pumps",
+            "Battery recycling process recovering critical metals from end-of-life packs",
+            "Ammonia as a zero-carbon marine fuel for ship engines",
+            "Hydrogen storage in salt caverns for the energy system",
+            "Fertiliser application sensors for variable-rate nitrogen management to reduce emissions from farming",
         ):
             self.assertTrue(self.match(text), text)
 
@@ -55,6 +59,7 @@ class ClimateMatching(unittest.TestCase):
             "Hydrogen bonding in protein folding and climate-resilient enzymes",
             "Perovskite LED displays with sustainable manufacturing",
             "Ammonia toxicity in aquatic organisms and climate change",
+            "Hydrogen peroxide sterilisation of surfaces to support sustainable healthcare",
         ):
             self.assertFalse(self.match(text), text)
 

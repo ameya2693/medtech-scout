@@ -1,1 +1,1 @@
-climate run 2 - 2026-12-03T15:31:46Z
+climate run 3 - tuned guards, narrower veneer filters, stoplists, subsector weights (2026-12-03T15:44:32Z)

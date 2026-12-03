@@ -45,13 +45,18 @@ def classify(title: str, summary: str, matched_terms: list[str]) -> tuple[str, l
     """(primary sub-sector key, all sub-sector keys that hit, best first)."""
     if not SUBSECTORS:
         return OTHER, []
-    body = f"{title} {summary} {' '.join(matched_terms)}"
+    body = f"{summary or ''}"
+    terms = " ".join(matched_terms)
     scores: dict[str, int] = {}
     for key, patterns in _COMPILED.items():
-        in_body = sum(1 for p in patterns if p.search(body))
+        # Distinct patterns hit, weighted: the terms the scorer matched are the strongest evidence,
+        # then the title, then the body text.
+        in_terms = sum(1 for p in patterns if p.search(terms))
         in_title = sum(1 for p in patterns if p.search(title or ""))
-        if in_body or in_title:
-            scores[key] = in_body + 2 * in_title
+        in_body = sum(1 for p in patterns if p.search(body))
+        score = 3 * in_terms + 2 * in_title + min(in_body, 3)
+        if score:
+            scores[key] = score
     if not scores:
         return OTHER, []
     ranked = sorted(scores, key=lambda k: (-scores[k], list(SUBSECTORS).index(k)))

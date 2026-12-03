@@ -67,29 +67,37 @@ CLIMATE_PROFILE: dict = {
     "guarded_platform_terms": {
         "battery": r"cathode|anode|electrode|electrolyte|lithium|sodium|energy density|energy storage|"
                    r"electric vehicle|\bevs?\b|charging|cell chemistry|state of (charge|health)|gigafactor|"
-                   r"battery (pack|cell|management|manufactur|material|technolog|storage|life|degradation|swap|chemistr)",
+                   r"electrification|zero.emission|e.mobility|"
+                   r"battery[- ](electric|powered|assisted|pack|cell|system|management|manufactur\w*|material|"
+                   r"technolog\w*|storage|life|degradation|swap\w*|chemistr\w*|waste|recycl\w*|supply|"
+                   r"second.life|strategy|energy)",
         "batteries": r"cathode|anode|electrode|electrolyte|lithium|sodium|energy density|energy storage|"
-                     r"electric vehicle|\bevs?\b|charging|cell chemistry|state of (charge|health)|gigafactor",
+                     r"electric vehicle|\bevs?\b|charging|cell chemistry|state of (charge|health)|gigafactor|"
+                     r"electrification|zero.emission|"
+                     r"batter(y|ies) (waste|recycl\w*|supply|second.life|manufactur\w*)",
         "membrane": r"fuel cell|electrolys|carbon capture|co2|carbon dioxide|hydrogen|gas separation|"
                     r"proton exchange|ion exchange|desalination|flow battery|redox flow",
         "ammonia": r"green ammonia|ammonia (fuel|cracking|synthesis|production|combustion|engine)|haber|"
-                   r"hydrogen carrier|(hydrogen|fertili[sz]er|decarboni[sz]\w*).{0,60}ammonia|"
-                   r"ammonia.{0,60}(hydrogen|decarboni[sz]\w*|fertili[sz]er|net.?zero)",
+                   r"hydrogen carrier|carbon.free|zero.carbon|\bnh3\b|(hydrogen|fertili[sz]er|decarboni[sz]\w*).{0,60}ammonia|"
+                   r"ammonia.{0,60}(hydrogen|decarboni[sz]\w*|fertili[sz]er|net.?zero|fuel|engine|marine|ship\w*|energy)|"
+                   r"(fuel|engine|marine|ship\w*|energy).{0,40}ammonia",
         "electrolysis": r"hydrogen|water (electrolysis|splitting)|green|co2|carbon dioxide|alkaline|"
                         r"\bpem\b|proton exchange|renewable",
         "power electronics": r"grid|inverter|converter|renewable|electric vehicle|wide.?bandgap|silicon carbide|"
                              r"\bsic\b|\bgan\b|charging|energy storage|motor drive",
         "perovskite": r"solar|photovoltaic|\bpv\b|tandem|energy harvesting",
-        "hydrogen": r"hydrogen (production|storage|economy|fuel|electroly\w*|energy|vehicle|refuel\w*|turbine|"
-                    r"combustion|blend\w*|infrastructure|network|aircraft|aviation|boiler|heating)|"
-                    r"(green|blue|low.carbon|clean|renewable) hydrogen|"
-                    r"hydrogen.{0,40}(decarboni[sz]\w*|net.?zero|renewable)",
+        "hydrogen": r"fuel|decarboni[sz]\w*|zero.carbon|net.?zero|propulsion|combustion|vehicles?|aircraft|aviation|"
+                    r"emissions?|electroly\w*|renewable|hydrogen (storage|production|economy|supply|systems?|network|"
+                    r"infrastructure|refuel\w*|turbine|boiler|heating|blend\w*|pumps?)|(storage|production|supply) of hydrogen|"
+                    r"liquid hydrogen|(green|blue|low.carbon|clean) hydrogen",
         "fertiliser": r"low.carbon|green|emissions|nitrogen use|slow.release|decarboni[sz]\w*|net.?zero|ammonia|"
-                      r"nitrous oxide|biofertili[sz]er",
+                      r"nitrous oxide|biofertili[sz]er|"
+                      r"precision|sensing|sensors?|variable.rate|nitrogen losses|nutrient (sensing|management)",
         "fertilizer": r"low.carbon|green|emissions|nitrogen use|slow.release|decarboni[sz]\w*|net.?zero|ammonia|"
-                      r"nitrous oxide|biofertili[sz]er",
-        "methane": r"livestock|cattle|ruminant|enteric|dairy|rumen|landfill|leak|flaring|abatement|"
-                   r"emissions reduction",
+                      r"nitrous oxide|biofertili[sz]er|"
+                      r"precision|sensing|sensors?|variable.rate|nitrogen losses|nutrient (sensing|management)",
+        "methane": r"livestock|cattle|ruminant|enteric|dairy|rumen|landfill|leak|flaring|abatement|venting|"
+                   r"emissions reduction|detection|monitoring|satellite|oil and gas|sheep",
     },
     # Firm application terms: substantive reasons a technology matters for emissions or energy.
     "application_terms": [
@@ -98,6 +106,8 @@ CLIMATE_PROFILE: dict = {
         "energy efficiency", "energy transition", "renewable energy", "clean energy",
         "electrification", "zero emission", "fossil fuel", "carbon intensity", "low carbon",
         "food security", "resource efficiency", "water use efficiency",
+        "zero carbon", "carbon free", "critical raw material", "critical metal",
+        "energy security", "energy system", "clean fuel",
         # loose application terms (see loose_terms)
         "net zero", "sustainable", "sustainability", "climate", "circular economy", "recycling",
         "carbon neutral", "renewable", "grid",
@@ -153,11 +163,16 @@ CLIMATE_PROFILE: dict = {
             r"sustainability (reporting|report|strategy|consult\w*|standards?|rating|metrics|assessment|audit)"
         ),
         "corporate / marketing wording": (
-            r"net.?zero (strategy|roadmap|transition plan|toolkit|pledge|commitment)|"
-            r"corporate social responsib\w*|\bcsr\b|supply chain (sustainability|transparency|due diligence)|"
-            r"circular (business model|economy (strateg|polic|business))\w*|"
+            r"(corporate|business|company|organi[sz]ation|sme)s?'? net.?zero (strategy|roadmap|plan|transition)|"
+            r"net.?zero (toolkit|pledge|commitment)|corporate social responsib\w*|\bcsr\b|"
+            r"supply chain (sustainability|transparency|due diligence)|circular business models?|"
             r"sustainable (tourism|fashion|procurement|consumption|lifestyle|business)|"
-            r"green (marketing|consumer|brand\w*|skills|jobs)|eco.?label\w*|carbon footprint\w*"
+            r"green (marketing|consumer|brand\w*|skills|jobs)|eco.?label\w*|"
+            r"carbon footprint(ing)? (calculator|tool|reporting|assessment|labell?ing)"
+        ),
+        "plans and strategies (policy, not technology)": (
+            r"(local|regional|industrial|cluster)[\w\s]{0,30}decarboni[sz]ation (plan|strategy|roadmap|pathway)|"
+            r"decarboni[sz]ation (plan|strategy|roadmap)s? for"
         ),
     },
     # ------------------------------------------------------------ organisation stoplists
@@ -173,6 +188,8 @@ CLIMATE_PROFILE: dict = {
         "wageningen research", "ifp energies nouvelles", "joint research centre", "european commission",
         "combined authority", "local authority", "greater london authority", "department for",
         "science and technology facilities", "diamond light source", "facilities council",
+        "tuv sud", "tuv nord", "european marine energy centre", "manufacturing technology centre",
+        "agri-tech centre",
     ],
     "research_bodies": [
         "NIAB", "SRUC", "ADAS", "AHDB", "CABI", "UKAEA", "TNO", "SINTEF", "DLR", "ENEA", "CEA",
@@ -193,7 +210,8 @@ CLIMATE_PROFILE: dict = {
         "ROLLS ROYCE", "JOHNSON MATTHEY", "TOYOTA", "NISSAN", "HONDA", "JAGUAR LAND ROVER", "TATA",
         "AIRBUS", "BOEING", "SAFRAN", "BAE SYSTEMS", "ABB", "SCHNEIDER ELECTRIC", "HITACHI",
         "MITSUBISHI", "LG ENERGY", "SAMSUNG", "PANASONIC", "CATL", "BASF", "SYNGENTA", "CORTEVA",
-        "JOHN DEERE", "CNH", "KUBOTA", "NESTLE", "UNILEVER", "TESCO", "SAINSBURY", "COCA-COLA",
+        "JOHN DEERE", "CNH", "SNAM", "HORIBA", "INDUSTRIE DE NORA", "WALES & WEST UTILITIES", "EXOLUM",
+        "SOUTHERN ELECTRIC", "SEVERN TRENT", "UNITED UTILITIES", "THAMES WATER", "ANGLIAN WATER", "KUBOTA", "NESTLE", "UNILEVER", "TESCO", "SAINSBURY", "COCA-COLA",
         "PEPSICO", "CARGILL", "YARA", "NUTRIEN", "DANONE", "BUNGE", "LINDE", "AIR LIQUIDE", "AIR PRODUCTS",
     ],
     # --------------------------------------------------------------- report sub-sectors
