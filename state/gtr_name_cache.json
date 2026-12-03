@@ -2848,6 +2848,636 @@
       "name": "BACTOBIO LTD",
       "has_regnum": false,
       "reg_number": ""
+    },
+    "146B46A3-8E3C-454D-ACFC-D8D293491258": {
+      "name": "SRUC",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "8D38F0E8-6930-49E2-B987-E1848E977B56": {
+      "name": "SKYSHIPS AUTOMOTIVE LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "6A5ED012-B608-4DDF-914E-35508B2F42FB": {
+      "name": "August Farms",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "4E9E9315-AF47-4375-AD79-257F49ECAD31": {
+      "name": "ABERYSTWYTH UNIVERSITY",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "0DA8858A-F969-46A6-B70B-BB3849CD3CE6": {
+      "name": "RAYNOR FOODS LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "CD7DCC7E-1167-403F-8AEE-CA426C1F29C9": {
+      "name": "SENSONICS LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "2C20F167-557D-45F7-A908-17F86AF47F54": {
+      "name": "SONODOT LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "50FD1657-57DA-4AF6-907D-154BD25182A6": {
+      "name": "RE-GENUS LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "EDE33958-EE9D-4777-A076-E3A18D8C5B76": {
+      "name": "BRADLEY FARMS",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "CB5909CB-7AF0-4C0C-A152-9DC26EF12980": {
+      "name": "INSPECTAHIRE INSTRUMENT CO. LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "2401533C-764F-4197-9EA7-D60181B9AF02": {
+      "name": "ROBOTRIKS LTD.",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "BC49C61D-4B94-40BC-9025-5D603A939217": {
+      "name": "ASSOCIATED BRITISH PORTS",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "F101C1E6-80DD-431C-BA85-2B45BD7BDB13": {
+      "name": "TUNNEL ENGINEERING SERVICES (U.K.) LTD.",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "ABE35501-5402-415D-9802-B6F9C3710905": {
+      "name": "PLACE UK LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "ADA08B83-DFBB-4696-B39B-6922CFA28FF6": {
+      "name": "AGARICUS ROBOTICS LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "2E45C018-6590-4186-9623-7BF3E3A86A7B": {
+      "name": "PERFORMANCE PROJECTS LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "DB7A4E90-CEB4-4D14-8C5A-908E87ACFDCB": {
+      "name": "ARWAC LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "54CC5A75-AAFB-43AF-8303-6F685CC98B0C": {
+      "name": "UNIVERSITY OF HERTFORDSHIRE HIGHER EDUCATION CORPORATION",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "FF5A8F39-326F-40EB-9242-4B6DA8946695": {
+      "name": "THE OPEN GROUP LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "BFF3CB11-2412-408A-AEA6-1ED345C3C5E8": {
+      "name": "CAMGRAIN STORES LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "7AE1A664-FD9F-4291-86EB-507180A9C692": {
+      "name": "ABB LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "E8E64DBD-BD30-4C7C-B3E0-87306D83BC31": {
+      "name": "TRUE POSITION ROBOTICS LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "CF0550FE-2F01-45E7-990A-DD7CBD633B00": {
+      "name": "ROYAL COLLEGE OF ART",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "7C2B02F0-1736-4BF7-8F48-1D9537527D6B": {
+      "name": "BROMPTON BICYCLE LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "E03CB767-C805-43CB-941C-CC0AFC11C201": {
+      "name": "SULMARA SUBSEA LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "0D0A7FA7-4382-4760-8BE5-7570AC89F759": {
+      "name": "UNHINDR LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "5BD03338-6BEA-4090-B71C-A368C9FA531C": {
+      "name": "CASTALIA INNOVATION LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "36ED1E06-263F-4913-BBB2-990EDA6E2542": {
+      "name": "HONUWORX LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "A91D1961-31C0-4D76-AF71-AD83DD16A64D": {
+      "name": "INTELIPORTS LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "99610631-EB80-4F4E-B53B-89BAF17DD54B": {
+      "name": "HUDSON & SANDERS LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "C4353E4E-A8BB-4BF2-8B3E-A20477DE7537": {
+      "name": "EXTEND ROBOTICS LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "2DF7FFB5-31B7-4F75-8C6E-2A7DEF9F0654": {
+      "name": "MISSION AUTONOMY LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "5AC092A1-2B81-41D7-A599-A237A462B6B4": {
+      "name": "LITTYWOOD FARM LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "3C8CB72E-60B2-4A1B-99AF-EA706E47D6EF": {
+      "name": "ATLAS ENDOSCOPY LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "4400BDFF-331A-467F-8F1C-191ED0A53424": {
+      "name": "LITTLEPORT MUSHROOM FARMS LLP",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "89A95169-F771-48D0-9F7D-8DE76E788A32": {
+      "name": "CRAIGIES FARMING LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "FFA4905D-ACD7-4CF3-A473-12BB9D62EA41": {
+      "name": "NP HOLLOWAY & SON",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "CF140DD1-7A7F-4473-BAD1-7E374D6F2DFB": {
+      "name": "ST ROBOTICS LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "0156871C-50E6-49F4-A7CE-63783A954E65": {
+      "name": "BIOCARE UV LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "ED20F3D6-8F1B-4E12-8F5D-7B18DF0622E7": {
+      "name": "SAFFRON GRANGE VINEYARD LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "B92158B1-62F9-4C26-8AED-E41FA3D6DF98": {
+      "name": "BAE SYSTEMS PLC",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "DAD77344-77EC-4693-A168-64EC55C88657": {
+      "name": "I3D ROBOTICS LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "7EE85A73-AE55-4345-9311-E70D3614C6C8": {
+      "name": "EKC GROUP",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "8541DF46-D0FA-4184-BEDC-C5B3429B16A3": {
+      "name": "MOTION ROBOTICS LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "96342594-A807-4755-86AD-472DCD59CA8F": {
+      "name": "WOOTZANO LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "59301A2B-F7BC-4B9B-8679-C214F744620B": {
+      "name": "THE UNIVERSITY OF WEST LONDON",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "6164D2ED-4599-42E7-9129-A0370278C543": {
+      "name": "XIHELM LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "C3270F76-0C45-49AD-BA1F-186056609D83": {
+      "name": "THE UNIVERSITY OF ESSEX",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "A358B1C9-434A-4038-A168-5174F49F0C94": {
+      "name": "DOGTOOTH TECHNOLOGIES LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "F7A89DF2-1A21-4B7C-9EFB-D2BC26A26BA8": {
+      "name": "UPCYCLED PLANT POWER (UPP) LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "17F82BC9-B7EB-496F-9F33-98160D23CC05": {
+      "name": "COOPERS CROFT",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "70023172-702B-4CDD-9D6D-7A9A47EF0C41": {
+      "name": "FOX ROBOTICS LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "8D1D2DB1-0BDE-4DFB-95F2-D761E2C54812": {
+      "name": "INDUSTRIAL ROBOTIC SOLUTIONS LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "BFC410A3-B6BF-4656-B342-07447890F109": {
+      "name": "OMNISCIENT INNOVATIONS LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "2771CBF1-BCBF-4D06-BC2B-DAF67129E8B9": {
+      "name": "CAMBRIDGE ASPARAGUS LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "2FFA9E3B-1A5E-4FB7-8A73-595B4C2F80FA": {
+      "name": "WILKIN & SONS LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "5E628E32-A4FF-402B-978E-0BBC2E0CE22E": {
+      "name": "B J W KEEN FORESTRY & CONSERVATION",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "BAA31894-057D-4EF3-B793-703A931F3668": {
+      "name": "BLADEBUG LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "6B07A55B-D711-4E03-9724-B22A5113DF2C": {
+      "name": "MA & MP STOCKWELL",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "43EA6271-1F22-4FF6-9C59-F327D1B994A2": {
+      "name": "HOUSEHAM SPRAYERS LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "267DD1A1-8AE9-44A9-A2C1-EC2DF0EF20FF": {
+      "name": "MORLEY FARMS LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "57DC2AF0-77BC-47C0-A3AD-55F179503E64": {
+      "name": "FARMB LABS LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "AB6D5D42-43CC-499D-B668-6802809DDC97": {
+      "name": "OLO ROBOTICS LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "BE626315-DC4B-43D1-A278-5B2A13621456": {
+      "name": "AGRI-EPI CENTRE LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "9440019F-5B5C-4916-8CA9-01CCFE926121": {
+      "name": "OXDRIVE LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "CCF064B5-5C1F-43E8-A7A5-298404AE8CE1": {
+      "name": "HALL HUNTER PARTNERSHIP (FARMING)",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "D9FCDA5E-76F4-40B3-BAFB-2092A25D4851": {
+      "name": "AROUND NOON LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "6843F368-31AC-41F4-8402-F7E7FF554713": {
+      "name": "RIDESCAN LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "B9A0AFB2-9587-4FC3-BAD5-6E9460A8DDAD": {
+      "name": "THE NATURAL POWER CONSULTANTS LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "F22CA12B-0F5A-4ECD-8415-F738745189CB": {
+      "name": "FIELDWORK ROBOTICS LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "B9703CB3-B75A-433E-854F-0E61710A1910": {
+      "name": "WINES OF GREAT BRITAIN LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "5AED9370-FA0B-4823-B629-B75D052BB0A1": {
+      "name": "F.A.SECRETT,LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "4626E8FD-E006-4C8C-A35A-2C08134ECF0D": {
+      "name": "RIVERSIDE FARM JK LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "9E908391-DBF7-4A5F-838B-7592C1BD823C": {
+      "name": "ABERDEEN HARBOUR BOARD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "5F52A5D1-AB17-4989-82DA-1CC22DEE854B": {
+      "name": "ANTHROTEK LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "441A0C78-8EA3-4B4A-A604-5ABC8DB177D5": {
+      "name": "UNIVERSITY OF LINCOLN",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "3E1CBAA5-ADA7-40C1-B45A-BC06DECA843D": {
+      "name": "FRUITCAST LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "CDDA0DAA-DF49-4DDA-A6CE-83E00C7014DE": {
+      "name": "HYPERVISION SURGICAL LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "EF5C91C9-1B3B-4D72-9757-EFFFC1A62AFF": {
+      "name": "HOLKHAM FARMING COMPANY LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "5DBD4B87-F551-4CF7-8F59-8397F9492C9B": {
+      "name": "INNVOTEK LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "2C02D655-2D9C-4634-9597-4E026CCE6588": {
+      "name": "CELLULA ROBOTICS LTD.",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "BA7B713F-04C3-471A-B23E-8372D75635BD": {
+      "name": "CROVER LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "D5B82609-16F0-4E10-ACDF-E519FE9ACD69": {
+      "name": "MUDDY MACHINES LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "79B37CB8-9AD1-426B-8E6A-60A017723831": {
+      "name": "LOWLAND MEADOWS LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "D29F49F4-2828-4DAB-A582-F9808B5C80F5": {
+      "name": "MARTURION ELECTRONICS LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "45AC9F30-9AA5-442C-AABE-135C2703F1F8": {
+      "name": "HAYGROVE LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "D9AE38A2-AFD3-4F24-9812-22B4BFD57D18": {
+      "name": "ROSS INNOVATION LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "F55A0739-04F8-4A35-97CC-83EAB4C85B95": {
+      "name": "ILOSTA LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "8F2DEB14-2E1C-44E4-AF2F-A3D630664BB4": {
+      "name": "JEPCO (GLEBE) LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "F17B356C-B3D0-4183-999B-299626BC9C72": {
+      "name": "AXONCTRL LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "9B9B4DAE-713D-4667-9C3B-09A5F78D7390": {
+      "name": "BROADWELL MANOR FARM",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "DC4E5CE1-8BC3-4BBF-BD3E-9A30C97E249D": {
+      "name": "NEURABOTICS LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "6316E836-BD31-4075-90BB-8365B552C1C6": {
+      "name": "ARREVOLUTION LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "6E02F7EB-EE7C-4711-AF18-37AA4EAB92D4": {
+      "name": "SHS ONE TECHNOLOGIES LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "0EBD6464-BA18-4F7B-A26C-6AE20AC4B1A0": {
+      "name": "ANTOBOT LTD.",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "57905E1A-018E-47A3-85F1-857FA3DD7DB3": {
+      "name": "RBH HOSPITALITY MANAGEMENT LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "F821064E-B4C4-4A94-9708-77EB9CDDCE19": {
+      "name": "Edinburgh Napier University",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "3633048E-16EA-4920-B619-C039ED73CE02": {
+      "name": "UNIVERSITY OF LINCOLN",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "91BF7530-1A6D-4074-9C15-F0A7F450A4ED": {
+      "name": "CROP HEALTH AND PROTECTION LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "3D04136E-4F9C-4AB1-8FB1-3239A70C8945": {
+      "name": "AUTODISCOVERY LTD.",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "145A4B36-3447-49D0-AAA9-347F5866FE31": {
+      "name": "SAGA ROBOTICS LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "4ED830E1-FECA-42CB-B344-27CFEDF508EF": {
+      "name": "CAMBRIDGE PROSTHETICS INNOVATIONS LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "AB605A86-E293-4006-A825-E80635F868BE": {
+      "name": "AGRISYNTH LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "48FF2794-34D3-47C1-8087-125CCC700CC3": {
+      "name": "SMART SURGICAL SOLUTIONS LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "5C6C0879-4D73-40A8-B3DB-DE61AC236640": {
+      "name": "MILNE RESEARCH LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "0CC75E6A-CCE4-40CA-BCB3-DDEBF8F5548C": {
+      "name": "MACHINES FOR HUMANS LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "68F60B1C-E5AB-4F91-B715-AB886444F4D5": {
+      "name": "AUTOPICKR LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "7052B1AF-6688-4D9A-9514-47DC7FB235D0": {
+      "name": "W B CHAMBERS FARMS LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "96CBE251-9F3E-4229-9177-2F23C76AD547": {
+      "name": "SMART SURGICAL APPLIANCES LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "84A163F1-1C60-46BA-A928-245B6965E3D2": {
+      "name": "INTELLIDIGEST LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "816C4632-826F-4E77-B1DC-F25149FFE48E": {
+      "name": "CAMBRIAN ROBOTICS LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "737A8BF7-DDDB-49BF-9BB8-5231A86BC37C": {
+      "name": "APS PRODUCE LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "DD0EF16E-021C-457C-BEB1-A5387089A347": {
+      "name": "LUTTON FARMS LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "2A6DCBED-4B43-4C9B-8758-E165A6915548": {
+      "name": "BIOLIBERTY LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "1ACE88A1-2CCB-41ED-90A7-B8F294BC9953": {
+      "name": "VERSATILE ROBOTX",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "9CE43D6D-2884-4237-9835-FD077322FF7B": {
+      "name": "HARPER ADAMS UNIVERSITY",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "75AF96FC-79E1-4E6A-B3A4-CB18D145C51C": {
+      "name": "T.J.SMITH AND NEPHEW,LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "FBB4162B-9720-4AF7-AE29-30C9DFC4D624": {
+      "name": "MONTESNOWDON LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "8BCBC260-B847-4925-9B14-E411E7E5A92B": {
+      "name": "NK TECHNOLOGY LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "2B065439-0FC2-4803-9BF1-557A0BEBBCA7": {
+      "name": "CHITEXO LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "6C504C42-AD5E-4EE9-990F-00E8584B339C": {
+      "name": "INTELLIGENTUM LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "AB9F8996-E088-44F8-8E9F-637D03F9A4F8": {
+      "name": "PONDUS LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "8C4832D2-BB4B-42F0-97AD-273B908EFAB4": {
+      "name": "3B ADVISORY LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "85ACAFEA-7782-43DD-8B59-140B7A1EA4F8": {
+      "name": "EXACTA ROBOTS LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "37A922F8-80E0-40E4-9586-AD849A1A042D": {
+      "name": "GERWYN VAUGHAN",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "599B8399-7A2A-4F74-A131-0D34BC3067EB": {
+      "name": "NAMI SURGICAL",
+      "has_regnum": false,
+      "reg_number": ""
     }
   },
   "persons": {
@@ -3761,6 +4391,126 @@
     "9DF402D9-41B8-422F-964A-0B4EE687A07B": "Javier Porte Parera",
     "0401200A-3E65-4F07-81A2-6361B9337189": "Po-Ling Loh",
     "D754E8E7-AFD8-4074-A912-F33176E4A6CD": "James Murray",
-    "40A1F360-C60B-41D5-A5B5-A9188AAE3811": "Seyed Mohsen Moosavi Dezfooli"
+    "40A1F360-C60B-41D5-A5B5-A9188AAE3811": "Seyed Mohsen Moosavi Dezfooli",
+    "B8C97CE0-133B-4101-875E-24C34057B9A6": "Ashutosh Tiwari",
+    "C295BCB4-4097-44BA-B9F3-DF1F9B593AB3": "Sharib Ali",
+    "DA782601-1EAA-4848-8D5A-DFD9F455BCBA": "Neil Tinmouth",
+    "14CCD8FB-A456-4265-A457-0077EFEBCC92": "Trisha Toop",
+    "C420AB88-8FDC-4203-A0F6-552570423DFE": "Sina Sareh",
+    "F6E34436-8251-4CE3-8355-5B78B17A1BB5": "Julian Hough",
+    "FBD0FE5A-CEE3-475A-A617-C6A29B13E961": "Darren Wilson",
+    "485B31F5-FC19-417A-86D4-E679922BA7D2": "Kristof Hayes",
+    "B1981919-C478-4BDE-89E1-D3001C0B77D9": "Simon Pearson",
+    "C82A4FB9-5389-4AEE-8429-4514549F2707": "Robyn Sands",
+    "E922FB10-6A29-42BD-AF57-AD64D4D51CB1": "Mark Post",
+    "06638F7C-B859-423E-9CB7-33C30243729C": "Shuqiao Xie",
+    "ACEFB758-4B0E-4053-AB8F-3C8077D4474A": "Allan Turpie",
+    "C434F92A-9A20-46A6-B58B-A446407CFD0A": "Stephen Blakeley",
+    "77A59C48-8615-4B8C-9426-F8C63C28F864": "Nick Hawes",
+    "E2ACCE7B-0FA0-4825-9950-0F832C8D2977": "Keith Geary",
+    "1C7CFB7F-DAB5-4892-99ED-6CCE82B2E71C": "Philip Norman",
+    "BA65E992-68CE-41B3-ABCB-477D618C4F6C": "Frank Foerster",
+    "BB5AB5C4-2FC3-40BE-8F6F-15760D8AF181": "Christopher Horton",
+    "6CA12377-2950-49F9-A171-3CA0A918F5A0": "Carlos Mastalli",
+    "50A3095E-8EAB-498B-85FC-C9441DC0D661": "James Law",
+    "FC7BF185-5A8A-41D4-A388-A22B1C24D521": "Paul Thomas",
+    "3C35B68C-475C-49E8-B674-28652D7B55B1": "UK ATC Projects Team",
+    "4FAFEF89-E94C-4945-9722-C7CF4B9A2787": "Riddhi Karambelkar",
+    "49E6D27C-E2D0-436D-8E37-9CE304CDFA05": "Aron Kisdi",
+    "BD120903-5A7F-4038-9C03-21F420066D95": "AlexisFu Roberts-McIntosh",
+    "865B7FE2-D66E-4740-BB17-14B66BCF5A25": "Raymond Martin",
+    "866FA68E-104B-4C93-A568-9236B3D64C15": "Leonidas Rempelos",
+    "E4805917-CEA4-4504-A97D-1ACBEFB798BD": "Russell King",
+    "938CB926-80C9-4B18-B93B-FC48017FA5C0": "Emma Strong",
+    "1B66555D-ECB2-4EB2-9362-A70C760C4A88": "Panagiotis Chatzakos",
+    "A13A542E-840C-4C1D-8040-79DDFAE037F5": "Agata Suwala",
+    "9E3CE0FD-3486-43BE-812C-1D425E44B282": "Carlos Cifuentes",
+    "754E778A-B2B6-4B31-B38C-278AB2B019DF": "Richard Waterstone",
+    "5C41E839-8651-4338-8E75-DE7FA5CBC163": "Saber Khayatzadeh",
+    "4924E8D2-4ACA-417A-8296-5D54855E5B52": "Marcela Munera",
+    "2804108A-A1D7-42F8-839E-CE20E1326897": "Benjamin Ward-Cherrier",
+    "2107ABE2-A4EE-4E37-8D71-567B0C7A3085": "Thomas Shrive",
+    "25977CDB-39D4-4C3D-AE08-89E7838D662F": "Natalie Kerres",
+    "0BB525E2-A7C0-44C0-8A50-158C8AA18B86": "Klaus McDonald-Maier",
+    "E9AB9F7A-0D29-4000-A03F-B16047F1EAA7": "Oya Celiktutan Dikici",
+    "216E4CBE-BDE0-4AF7-876E-308F2F8DEF0C": "Ugur Tanriverdi",
+    "F3930B3B-8353-4084-B14B-85A569B6DC37": "Shahin Rahimifard",
+    "669DBA22-A227-4095-8C3E-EE1F3656F159": "Colin Herbert",
+    "8FFBA4CC-5D2C-4120-A963-32A059680026": "Raoul Peltier",
+    "B414484B-E870-429C-A8E4-022658F26F68": "Riccardo Polvara",
+    "1627AAD9-637E-4C43-8EE6-AE69D5807274": "Marc Jones",
+    "D8EF025A-43C0-4C9C-90D8-F53526F6C01C": "Simos Gerasimou",
+    "D2E3A109-39C1-499B-8FD9-0CDFA9F671B1": "Scott Hansen",
+    "645EAAE4-52B9-45C1-BA22-2A1A7C4EA175": "David Main",
+    "34D70770-7815-46D2-8BD1-E7DC85DC367C": "Zhenxi Cui",
+    "3334CD99-15B5-469E-A907-5E20B92523B8": "Shahid Mughal",
+    "5307A866-B0C7-47DE-9FDE-70FD202CD436": "Yongjing Wang",
+    "0E4EF54D-0994-4431-B890-C7166584E343": "Richard French",
+    "0C7A2C6E-CA47-4BDA-93C9-AE1BF231C145": "Nancy Zook",
+    "A2947485-ECEB-41F1-A347-231C679C1501": "Sina Sareh",
+    "EECC6F3D-2FFD-4405-A0B9-8916FFAA77F9": "Duc Pham",
+    "BA15BAB6-1057-49EC-BE42-779019C7716C": "Rachael Dudley",
+    "409EAC4E-D016-4D16-BAE4-27F63625C1DD": "Dale Holloway",
+    "29296744-CE2D-4E23-A0B2-E83A52269E68": "Lorenzo Conti",
+    "AB214204-37E8-4C35-ADA5-A86F6BFF02EE": "Bashir Al-Diri",
+    "8F43B58A-B9DA-4D48-A1F7-45AC1EC956AB": "Christos Kapatos",
+    "78689F65-11B6-48C5-96A4-0721E9270F15": "PETER SCHWABACH",
+    "1646123E-A8FF-4C8F-90DE-91FE452FA7A4": "Ifeyinwa Kanu",
+    "2C001D0D-13B6-4F96-AE7B-66C976687F9C": "Bruno Scaglioni",
+    "9D55DF9F-58C2-4EA4-B4E1-B48B102D10CC": "Jake Shaw-Sutton",
+    "ED04D03D-C4B3-4574-9C66-A8970A74CD3C": "Philip Treleaven",
+    "8F487741-139F-4196-B7D6-FB2E1C99A9BA": "Nick Leslie",
+    "8F27A4BA-D81E-4403-8F15-B7DD5D09D612": "Robert O'Keefe",
+    "F3E51DED-7CEC-4E27-B191-565973614792": "Yvan Petillot",
+    "66A1C864-9039-4DC5-A376-99A5FBBF1392": "Niels Lohse",
+    "0E654A05-89C4-4F44-9B12-E7D4CE794E5D": "Kyle-James Keen",
+    "7258EE41-461F-43F4-98FF-6D31B3E4A49A": "Rebecca Cleary",
+    "FE8A852F-512C-43FD-A4FC-53EFA47F70D8": "Idayat Alaka",
+    "1EE98D5B-708F-49D5-9852-F9261C21D055": "Ingmar Posner",
+    "979460BC-8C1E-40B9-A594-8205BED9B896": "Elaine Wallace",
+    "23D90B6B-3334-457B-84BD-39058A03AE27": "Dale Holloway",
+    "6699BD57-EF9F-408D-B610-1620E32815F5": "Mostafizur Rahman",
+    "EBF1A577-B449-4E86-9D6B-91AEAF0F1095": "Niccolo Corsini",
+    "92D47F22-3485-4F3F-9FF8-2CA0F8D82034": "Robert Merrall",
+    "564102AF-60B2-43AE-A3AC-EB5D8CF1B971": "Ross O'Hanlon",
+    "4C481A17-8688-4A78-96B7-DD880CC7E541": "Lynda Webb",
+    "AE9B503F-6D60-4753-B0C8-04BDC90882E5": "Maurice Fallon",
+    "FA954196-2FA0-478F-8CD1-8AD83E4F25C1": "Pavels Sevcenko",
+    "52F24F11-A3B2-4532-9F69-57B8306BADCD": "Gregory Gibbons",
+    "EB8B5740-1B08-47BA-8279-2F37CB43C7CA": "Lee Wilson",
+    "5B182BA3-777B-431F-AE70-6F32C23953CB": "Faatihah NIYI-ODUMOSU",
+    "33F8C046-142C-4B9C-856E-9B2EC905C9BA": "Grzegorz Cielniak",
+    "2A79FE31-2DB2-4042-814A-479ACABFEE77": "Andrey Ivanov",
+    "3FAF171F-D3F6-4F1F-8C18-F4D5B35FDF49": "Robert Schatten",
+    "D67701F9-D09A-4399-8348-EC0392D5FA61": "Yanchao Yu",
+    "D06E9F93-A0D5-4A19-93C8-5F3043308256": "Marco Castellani",
+    "9DC965CC-DE11-4391-B1FB-BB7BFA02C3F2": "Harry Moseley",
+    "7C68DF9E-D3C6-4FF9-A3C7-723956B37B52": "Philip Bradley",
+    "037EB7D5-6393-426D-82C9-5D2162063C96": "Mustafa Suphi Erden",
+    "BC5058A1-5DE1-413E-9B6D-DF1A9D20AEE3": "Shivoh Chirayil Nandakumar",
+    "06489353-182C-443E-A769-176414E83F3F": "David Tunks",
+    "885E6DEB-EA53-4221-8B73-F0335A34935D": "Simon Goddard",
+    "B5F4AE35-2A13-47E0-8DBB-0D8F74B72A8C": "Amy Robinson",
+    "F2A8ABCC-254D-4810-953B-4643830E7D9C": "Bo Wei",
+    "50215394-E965-49B8-A310-69BAA3941228": "Nehme El Jorr",
+    "B64FD888-5E49-42A3-A943-9DBB6BEFAF6A": "Tom Bryars",
+    "84F623CF-9E5A-4CCE-9D48-DC9314DBF2AD": "Cat De Haes",
+    "D0EAE21B-96C9-47EB-872A-6F1AB1AA0F2E": "Marcus Burnham",
+    "C78ACC1C-DC7C-4F61-8600-BFB6B0F68925": "Olga Oikonomidou",
+    "1738C2A0-EDCA-4C88-B943-55D6BF900F72": "Josh Gibson",
+    "28AE85BB-3526-4ECE-84B7-DD9AEB691732": "Perla Maiolino",
+    "5F148558-FA95-4CF1-AA41-C87D1DF3323B": "Adam James",
+    "46B4F609-75CB-4104-B8A8-C54607AD59B3": "Christopher Cieslak",
+    "6C1E7D86-63E9-4CEA-8A1A-4208E92B7EE4": "James Dunham",
+    "8610CA81-14DE-405E-A33E-B8302AD123F4": "Ioannis Havoutis",
+    "EAE6FB94-AA5B-474A-BB8F-580AC6BA3249": "Maiwenn Kersaudy-Kerhoas",
+    "A487FB54-F22B-4741-B74A-AED3CA8E1C6E": "Eleanor Tang-Smith",
+    "CC280FCE-8D80-41F0-ACA4-AD60643F220E": "Laura Beaumont",
+    "D54D2698-1660-48BD-8E38-3ADF3BF87E02": "Jim Gardiner",
+    "1ECF21D0-4D03-43CE-BFC7-02DA50E5F2C7": "Sen Wang",
+    "0BF09AEF-2451-4545-B612-878361C817D7": "Iman Mohagheghian",
+    "2304A85B-0B7C-4737-A3B3-3D9803E43363": "Roger Holden",
+    "A2AA39EC-0309-438D-B26A-C15E598AD501": "David Park",
+    "5E129369-9750-4439-81DC-1F46E355ABDC": "Yuanchang Liu"
   }
 }

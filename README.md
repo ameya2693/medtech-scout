@@ -43,6 +43,17 @@ medtech_scout/
 └── reports/                  # created on first run; dated .md reports land here
 ```
 
+## Robotics scout
+
+`SCOUT_DOMAIN=robotics` scouts robotics hardware ventures (manipulation, mobile and
+legged, surgical, agri, inspection, exoskeletons) from 13 GtR search terms plus CORDIS.
+It uses word-bounded matching, guarded terms (insect "exoskeleton", primate "grasping"
+are rejected), and stoplists for research bodies (Bristol Robotics Lab, National
+Robotarium, HVM and Connected Places Catapults, MTC/AMRC, agri-tech centres), farm
+end-users, and incumbents (ABB, Fanuc, KUKA, BAE Systems, Rolls-Royce, Boston Dynamics,
+Smith & Nephew). State in `state/robotics/`, reports in `reports/robotics/`; runs from
+`.github/workflows/robotics-scout.yml` on Mondays at 11:30 UTC.
+
 ## Setup
 
 ```bash

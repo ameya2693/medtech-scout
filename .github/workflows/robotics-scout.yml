@@ -1,0 +1,71 @@
+name: Robotics Venture Scout
+
+on:
+  schedule:
+    # Mondays 11:30 UTC, clear of the other bots (medtech 07:00, persons 08:00, semis 09:00,
+    # quantum 10:30, climate 12:00 and AI 13:30 when enabled). The first two runs (3 Dec 2026)
+    # were reviewed by eye and false positives fixed before this schedule was switched on.
+    - cron: '30 11 * * 1'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write   # commit the report + state back
+
+concurrency:
+  group: robotics-scout
+  cancel-in-progress: false
+
+jobs:
+  run-robotics:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repo
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Robotics profile tests (offline)
+        # Only the robotics tests gate this run, so an unrelated failing test elsewhere
+        # in the suite cannot stop the weekly robotics report.
+        run: python -m unittest tests.test_robotics -v
+
+      - name: Run the scout (robotics profile)
+        env:
+          SCOUT_DOMAIN: robotics
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          COMPANIES_HOUSE_API_KEY: ${{ secrets.COMPANIES_HOUSE_API_KEY }}
+        run: python run.py -v
+
+      - name: Commit and push report + state
+        # Shared caches (GtR names, Companies House) are union-merged rather than rebased,
+        # same approach as the quantum and climate workflows (last argument = JSON indent).
+        run: |
+          git config user.name "medtech-scout-bot"
+          git config user.email "actions@users.noreply.github.com"
+          RUN=$RUNNER_TEMP/robotics-run
+          mkdir -p $RUN
+          cp -r reports/robotics $RUN/reports_robotics
+          cp -r state/robotics $RUN/state_robotics
+          cp state/gtr_name_cache.json state/companies_house_cache.json $RUN/ 2>/dev/null || true
+          for attempt in 1 2 3 4; do
+            git fetch -q origin main
+            git reset -q --hard origin/main
+            rm -rf reports/robotics state/robotics
+            cp -r $RUN/reports_robotics reports/robotics
+            cp -r $RUN/state_robotics state/robotics
+            python scripts/merge_json_cache.py $RUN/gtr_name_cache.json state/gtr_name_cache.json state/gtr_name_cache.json 2
+            python scripts/merge_json_cache.py $RUN/companies_house_cache.json state/companies_house_cache.json state/companies_house_cache.json 1
+            git add reports/robotics state/robotics state/gtr_name_cache.json state/companies_house_cache.json
+            if git diff --cached --quiet; then echo "Nothing new to commit"; exit 0; fi
+            git commit -q -m "Automated robotics run: $(date -u +'%Y-%m-%d')"
+            git push origin HEAD:main && exit 0
+            echo "push failed (attempt ${attempt}/4), retrying"
+            sleep $((attempt * 15))
+          done
+          exit 1

@@ -11,6 +11,8 @@ Select a profile with the SCOUT_DOMAIN environment variable:
     SCOUT_DOMAIN=quantum              quantum computing, sensing, timing, communications, enabling hardware
     SCOUT_DOMAIN=ai                   applied AI in deep tech (UK, EU, India); adds OpenAlex papers, GitHub orgs
                                       and Hugging Face corroboration (see sources/openalex.py etc.)
+    SCOUT_DOMAIN=robotics             robotics: manipulation, mobile/legged, surgical, agri, inspection,
+                                      exoskeletons (word-bounded, guarded terms, farm end-users excluded)
 
 A profile may also carry optional keys:
     title                    report heading
@@ -418,6 +420,90 @@ PROFILES: dict[str, dict] = {
             "sintef", "vito ", "imec", "cea-list", "centre tecnol", "research gmbh",
         ],
         "cpc_classes": ["G06N", "G06N3", "G06N20", "G16B40", "G16C20", "G16H50", "G06V", "G05B13"],
+    },
+    # Robotics hardware: manipulation, mobile/legged, surgical, agri, inspection,
+    # exoskeletons. Word-bounded matching (so "robot" does not fire inside other
+    # words; plural forms match automatically). Stoplists were tuned on the first
+    # two Actions runs (3 Dec 2026) after reading the top 30 by eye.
+    "robotics": {
+        "label": "robotics (manipulation, mobile & legged, surgical, agri, inspection, exoskeletons)",
+        "title": "Robotics Venture Scout",
+        "word_boundaries": True,
+        "platform_terms": [
+            "robot", "robotic", "robotics", "robotic arm", "robot arm",
+            "manipulator", "end effector", "gripper", "dexterous manipulation",
+            "soft actuator", "actuator", "exosuit", "teleoperation", "teleoperated",
+            "telerobotic", "telerobotics", "cobot", "quadruped", "biped", "bipedal",
+            "mobile robot", "autonomous navigation", "motion planning", "path planning",
+            "slam", "haptic", "haptics", "unmanned ground vehicle",
+            "microrobot", "microrobotic", "microrobotics",
+        ],
+        # Ambiguous words that only count with a robotics context: insect/crustacean
+        # "exoskeleton", primate "grasping", "legged" animals, "humanoid" in biology.
+        "guarded_platform_terms": {
+            "exoskeleton": r"robot|wearable|rehabilitat|assistive|powered|actuat|motori[sz]ed|"
+                           r"gait|stroke|spinal|lifting|industrial|worker|soldier|orthos",
+            "grasping": r"robot|gripper|manipulat|end.effector",
+            "legged": r"robot|locomotion control|actuat",
+            "humanoid": r"robot",
+        },
+        "application_terms": [
+            "manufacturing", "factory", "factories", "assembly", "automation", "automated",
+            "warehouse", "logistics", "order picking", "picking", "agriculture",
+            "agricultural", "agri-tech", "agritech", "harvesting", "harvest",
+            "horticulture", "horticultural", "farm", "farming", "crop", "inspection",
+            "maintenance", "asset integrity", "nuclear", "decommissioning", "offshore",
+            "subsea", "hazardous environment", "surgery", "surgical", "minimally invasive",
+            "rehabilitation", "assistive", "mobility", "social care", "care home",
+            "construction", "food processing", "recycling", "waste sorting",
+            "laboratory automation", "commercialisation", "commercialization",
+        ],
+        "strong_terms": [
+            "robotic manipulation", "soft robot", "soft robotic", "soft robotics",
+            "autonomous mobile robot", "robotic grasping", "robotic exoskeleton",
+            "powered exoskeleton", "wearable exoskeleton", "wearable robot",
+            "wearable robotics", "surgical robot", "surgical robotics",
+            "robot-assisted surgery", "robotic surgery", "robotic assisted surgery",
+            "agricultural robot", "agricultural robotics", "agri-robotics",
+            "harvesting robot", "robotic harvesting", "inspection robot",
+            "robotic inspection", "collaborative robot", "legged robot",
+            "quadruped robot", "swarm robot", "swarm robotics", "robotic teleoperation",
+            "humanoid robot", "robotic arm", "robotic gripper",
+        ],
+        "gtr_search_terms": [
+            "robotic manipulation", "soft robotics", "autonomous mobile robot",
+            "robotic grasping", "exoskeleton", "surgical robot",
+            "agricultural robot", "inspection robot", "collaborative robot",
+            "legged robot", "swarm robotics", "teleoperation", "humanoid robot",
+        ],
+        "priority_funders": {"EPSRC", "Innovate UK", "STFC", "BBSRC", "NIHR"},
+        # Research bodies, catapults and their centres, agri-tech centres and standards
+        # consortia: word-bounded, never companies (also blocks the Innovate UK lead
+        # inference in sources/gtr.py). "catapult" is already a base marker.
+        "research_bodies": [
+            "Bristol Robotics Laboratory", "Bristol Robotics Lab", "National Robotarium",
+            "Robotarium", "High Value Manufacturing Catapult", "HVM Catapult",
+            "Connected Places Catapult", "Manufacturing Technology Centre", "MTC",
+            "Advanced Manufacturing Research Centre", "AMRC", "National Composites Centre",
+            "Advanced Forming Research Centre", "UK Agri-Tech Centre", "Agri-EPI Centre",
+            "Crop Health and Protection", "Agrimetrics",
+            "Centre for Innovation Excellence in Livestock", "The Open Group",
+            "Innovation Park",
+        ],
+        # Trial hosts and end users on agri-robotics grants (farms, growers, family
+        # businesses): they lead or partner but are not the robotics venture.
+        "non_venture_name_patterns": [
+            r"\bfarms?\b", r"\bfarming\b", r"\bvineyards?\b", r"\bgrowers\b",
+            r"\bnurseries\b", r"&\s*sons?\b", r"\bcambridge asparagus\b",
+            r"\bhaygrove\b", r"\baps produce\b",
+        ],
+        "extra_large_corporates": [
+            "ABB", "FANUC", "KUKA", "BAE SYSTEMS", "ROLLS-ROYCE", "ROLLS ROYCE",
+            "BOSTON DYNAMICS",
+            # added after the first-run review
+            "SMITH AND NEPHEW", "SMITH & NEPHEW", "ASSOCIATED BRITISH FOODS",
+        ],
+        "cpc_classes": ["B25J", "B62D57", "A61B34", "A61H3", "G05D1", "A01D46"],
     },
 }
 
