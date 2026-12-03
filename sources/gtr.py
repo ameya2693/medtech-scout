@@ -33,7 +33,7 @@ import requests
 
 from core.domain import (
     _ACADEMIC_MARKER_RE, GTR_MAX_PAGES, PRIORITY_FUNDERS, gtr_search_terms,
-    is_stoplisted_title, matches_domain,
+    is_non_venture_name, is_stoplisted_title, matches_domain,
 )
 from core.models import Signal, SignalType
 from state.store import load_name_cache, save_name_cache
@@ -395,6 +395,7 @@ def resolve_names(signals: list[Signal]) -> None:
             and isinstance(lead_entry, dict)
             and lead_entry.get("name")
             and not _ACADEMIC_MARKER_RE.search(lead_entry["name"])
+            and not is_non_venture_name(lead_entry["name"])
         ):
             has_regnum = True
             s.raw["org_company_inferred"] = lead_entry["name"]

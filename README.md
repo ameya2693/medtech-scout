@@ -78,7 +78,25 @@ The same pipeline runs for other sectors by setting `SCOUT_DOMAIN` (profiles liv
 "new since last run" state never mix: `reports/<domain>/` and `state/<domain>/history.json`.
 The GtR name cache and Companies House cache are shared.
 
-- `climate`: storage, hydrogen, carbon removal, heat, grid, solar
+- `climate`: climate tech, split in the report into energy storage, hydrogen, carbon capture
+  and removal, agritech and grid (plus solar, heat, wind and marine, sustainable fuels and
+  circular economy). 24 GtR terms; the profile is in `core/profile_climate.py`. Climate
+  language is used loosely ("sustainable", "net zero", "climate" appear on every kind of
+  grant), so this profile is stricter than the others:
+  - matching is word-bounded, and ambiguous words ("battery", "membrane", "hydrogen",
+    "ammonia", "perovskite") only count when a physical-energy context phrase is also present;
+  - the boilerplate words earn no topic points, and a match that rests on them alone is
+    demoted (-1.0), or dropped if it also carries ESG, carbon-offset or marketing wording;
+    a firm technical match with that wording is kept but takes -1.0;
+  - what the guards drop is logged to `reports/climate/climate-scout-filtered-<date>.md`
+    so the filters can be tuned by eye;
+  - research bodies (Rothamsted, NIAB, Carbon Trust, councils...), advisory and offsetting
+    firms are never companies; utilities, oil and gas, OEMs and agri majors get no company
+    bonus and never anchor a cluster.
+
+  Run it with `SCOUT_DOMAIN=climate python run.py -v`. The weekly schedule in
+  `.github/workflows/climate-scout.yml` is off until the first runs have been reviewed;
+  bump `.github/climate-run-trigger.txt` (or use "Run workflow") to start a run.
 - `semis`: semiconductors and photonics. 12 GtR terms (compound semiconductor, silicon
   carbide, gallium nitride, silicon photonics, photonic integrated circuit, RISC-V, chip
   design, MEMS, power electronics, semiconductor packaging, neuromorphic, 2D materials).

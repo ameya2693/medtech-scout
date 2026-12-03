@@ -30,7 +30,10 @@ from __future__ import annotations
 
 from datetime import date
 
-from core.domain import PRIORITY_FUNDERS, STRONG_TERMS, WEAK_TERMS, any_company_org, grant_category_track
+from core.domain import (
+    PRIORITY_FUNDERS, STRONG_TERMS, WEAK_TERMS, any_company_org, evidence_tier, grant_category_track,
+    veneer_hits,
+)
 from core.models import Signal, SignalType
 
 # How recent is "recent"? Translational grants stay relevant signal for a
@@ -70,6 +73,10 @@ ACADEMIC_GRANT_PENALTY = -1.5   # Studentship / Fellowship / Training Grant: mon
 PRIORITY_FUNDER_BOOST = 0.3
 TARGET_COUNTRY_BOOST = 0.3
 MULTI_INVESTIGATOR_BONUS = 0.3
+
+# --- Loose-language penalties (climate profile; both are no-ops for other profiles) ------
+LOOSE_LANGUAGE_PENALTY = -1.0   # match rests on boilerplate ("sustainable", "net zero", "climate"...) alone
+VENEER_PENALTY = -1.0           # firm technical match, but the text also uses ESG/offset/marketing wording
 
 _STRONG_TERMS_LOWER = {t.lower() for t in STRONG_TERMS}
 
@@ -168,6 +175,17 @@ def score_signal(signal: Signal, *, today: date | None = None) -> Signal:
     elif track == "academic":
         score += ACADEMIC_GRANT_PENALTY
         reasons.append(f"academic-track grant ({category!r}) ({ACADEMIC_GRANT_PENALTY:+.2f})")
+
+    # Greenwashing-style language (climate profile only): demote matches that lean on loose
+    # climate wording, or that carry ESG / offset / marketing wording around a real technology.
+    tier = evidence_tier(signal.raw.get("matched_terms", []))
+    if tier == "loose":
+        score += LOOSE_LANGUAGE_PENALTY
+        reasons.append(f"match rests on loose climate wording only ({LOOSE_LANGUAGE_PENALTY:+.2f})")
+    veneer = veneer_hits(f"{signal.title} {signal.summary}")
+    if veneer:
+        score += VENEER_PENALTY
+        reasons.append(f"greenwashing-style wording: {'; '.join(veneer)} ({VENEER_PENALTY:+.2f})")
 
     # Funder name and target-country presence: now minor tie-breakers only
     # (previously the dominant factors -- see module docstring for why that

@@ -2,7 +2,8 @@
 
 Select a profile with the SCOUT_DOMAIN environment variable:
     SCOUT_DOMAIN=medtech   (default)  diagnostics / IVD / microfluidics (+ organ-on-chip, therapeutics-adjacent)
-    SCOUT_DOMAIN=climate              climate tech: storage, hydrogen, carbon removal, heat, grid, solar
+    SCOUT_DOMAIN=climate              climate tech: storage, hydrogen, carbon capture, agritech, grid,
+                                      heat, solar, wind, fuels (profile in core/profile_climate.py)
     SCOUT_DOMAIN=semis                semiconductors / photonics: compound semis (SiC, GaN), silicon
                                       photonics / PICs, chip design (RISC-V), MEMS, power electronics,
                                       packaging, neuromorphic, 2D materials
@@ -22,7 +23,18 @@ A profile may also carry optional keys:
     gtr_max_pages            GtR pages (x25 records) per search term, default 8
     company_led_list         True -> also write the full list of company-led projects
 
-Note: matching is substring-based (no word boundaries), so short acronyms such as
+A profile with "word_boundaries": True (climate) matches word-bounded instead, and may also carry:
+    guarded_platform_terms   {ambiguous term: context regex}; counts only if the context also appears
+    loose_terms              boilerplate application words ("sustainable", "net zero"): earn no topic
+                             points, a loose-only match is demoted, and is dropped if it also carries
+                             veneer_patterns wording (ESG, offsets, marketing)
+    veneer_patterns          {label: regex} greenwashing-style wording
+    research_bodies          word-bounded names/acronyms that are never companies
+    non_venture_name_patterns  regexes for advisory/offsetting businesses that are never companies
+    subsectors               ordered report grouping (see core/subsector.py)
+
+Note: matching is substring-based (no word boundaries) unless a profile opts in as above, so short
+acronyms such as
 "GaN", "SiC", "InP" or "ASIC" must only appear inside longer phrases, otherwise
 they fire on "organ", "basic", "input" and so on.
 
@@ -34,6 +46,8 @@ from __future__ import annotations
 
 import os
 import re
+
+from core.profile_climate import CLIMATE_PROFILE
 
 PROFILES: dict[str, dict] = {
     "medtech": {
@@ -84,41 +98,7 @@ PROFILES: dict[str, dict] = {
         ],
         "priority_funders": {"MRC", "EPSRC", "Innovate UK", "BBSRC", "NIHR"},
     },
-    "climate": {
-        "label": "climate tech (storage, hydrogen, carbon removal, heat, grid, solar)",
-        "platform_terms": [
-            "electrolyser", "electrolyzer", "electrolysis", "fuel cell",
-            "solid-state battery", "sodium-ion", "lithium-ion", "flow battery",
-            "battery", "supercapacitor", "perovskite", "photovoltaic",
-            "solar cell", "heat pump", "thermal storage", "geothermal",
-            "direct air capture", "carbon capture", "biochar", "enhanced weathering",
-            "wind turbine", "offshore wind", "tidal", "smart grid",
-            "power electronics", "sustainable aviation fuel", "e-fuel",
-            "green hydrogen", "ammonia", "waste heat", "membrane",
-        ],
-        "application_terms": [
-            "decarbonisation", "decarbonization", "net zero", "net-zero",
-            "emissions reduction", "greenhouse gas", "carbon removal",
-            "energy storage", "renewable", "clean energy", "low carbon",
-            "low-carbon", "grid", "electrification", "circular economy",
-            "recycling", "sustainable", "climate",
-        ],
-        "strong_terms": [
-            "direct air capture", "green hydrogen", "solid-state battery",
-            "long duration energy storage", "long-duration energy storage",
-            "carbon dioxide removal", "sustainable aviation fuel",
-            "grid-scale storage", "heat pump", "enhanced weathering",
-        ],
-        "gtr_search_terms": [
-            "direct air capture", "green hydrogen electrolyser",
-            "solid-state battery", "sodium-ion battery",
-            "long duration energy storage", "carbon dioxide removal",
-            "heat pump decarbonisation", "perovskite solar",
-            "sustainable aviation fuel", "grid-scale storage",
-            "battery recycling", "geothermal",
-        ],
-        "priority_funders": {"EPSRC", "Innovate UK", "NERC", "BBSRC", "STFC"},
-    },
+    "climate": CLIMATE_PROFILE,
     "semis": {
         "label": "semiconductors / photonics (compound semis, silicon photonics, chip design, MEMS, power electronics, packaging)",
         "title": "Semiconductor & Photonics Venture Scout",
@@ -351,7 +331,9 @@ IP_CATEGORIES: dict[str, dict] = _PROFILE.get("ip_categories", {})
 WEAK_TERMS: set[str] = (
     {t.lower() for t in _PROFILE.get("weak_terms", [])}
     | ({t.lower() for t in _PROFILE["application_terms"]} if _PROFILE.get("weak_terms") else set())
+    | {t.lower() for t in _PROFILE.get("loose_terms", [])}
 )
+LOOSE_TERMS: set[str] = {t.lower() for t in _PROFILE.get("loose_terms", [])}
 PLATFORM_TERMS = _PROFILE["platform_terms"]
 APPLICATION_TERMS = _PROFILE["application_terms"]
 STRONG_TERMS = _PROFILE["strong_terms"]
@@ -378,14 +360,115 @@ def is_stoplisted_title(title: str) -> bool:
     UK Quantum Technology Hubs). Such projects are dropped at the source."""
     return bool(_TITLE_STOPLIST_RE and title and _TITLE_STOPLIST_RE.search(title))
 
+# --- Optional profile extras --------------------------------------------------
+# Every key below is absent from the medtech profile, so for medtech each of these is empty/off
+# and the matching, scoring and company-detection behaviour is exactly what it was before.
+
+SUBSECTORS: dict[str, dict] = _PROFILE.get("subsectors", {})
+OTHER_SUBSECTOR_LABEL = _PROFILE.get("other_subsector_label", "Other")
+_WORD_BOUNDARIES = bool(_PROFILE.get("word_boundaries"))
+_APP_SET = {t.lower() for t in APPLICATION_TERMS}
+_STRONG_SET = {t.lower() for t in STRONG_TERMS}
+
+
+def _term_regex(term: str) -> re.Pattern:
+    """Word-bounded regex for one term. Hyphens and spaces are interchangeable and a plural 's' is
+    allowed on the last word, so 'heat pump' matches 'heat-pumps' but 'grid' does not match 'gridded'."""
+    parts = re.split(r"[\s\-]+", term.strip())
+    body = r"[\s\-]+".join(re.escape(p) for p in parts)
+    return re.compile(rf"(?<![A-Za-z0-9]){body}(?:s|es)?(?![A-Za-z0-9])", re.I)
+
+
+class _Terms:
+    def __init__(self, terms: list[str]):
+        # Hyphen/space spellings are one term ("grid-scale storage" == "grid scale storage").
+        unique = {re.sub(r"[\s\-]+", " ", t.lower()): t for t in reversed(terms)}
+        # Each term also gets a cheap substring "needle" (its longest word) so the regex only runs on
+        # texts that could possibly match; CORDIS is tens of thousands of long abstracts.
+        self._res = [
+            (max(re.split(r"[\s\-]+", t.lower()), key=len), t.lower(), _term_regex(t))
+            for t in unique.values()
+        ]
+
+    def hits(self, text: str) -> list[str]:
+        lower = text.lower()
+        return sorted({t for needle, t, rx in self._res if needle in lower and rx.search(text)})
+
+
 _STRONG_RE = re.compile("|".join(re.escape(t) for t in STRONG_TERMS), re.I)
 _PLATFORM_RE = re.compile("|".join(re.escape(t) for t in PLATFORM_TERMS), re.I)
 _APP_RE = re.compile("|".join(re.escape(t) for t in APPLICATION_TERMS), re.I)
+
+if _WORD_BOUNDARIES:
+    _STRONG_T = _Terms(STRONG_TERMS)
+    _PLATFORM_T = _Terms(PLATFORM_TERMS)
+    _APP_T = _Terms(APPLICATION_TERMS)
+    _GUARDED = {
+        t.lower(): (_term_regex(t), re.compile(ctx, re.I))
+        for t, ctx in _PROFILE.get("guarded_platform_terms", {}).items()
+    }
+_VENEER = {
+    label: re.compile(pattern, re.I) for label, pattern in _PROFILE.get("veneer_patterns", {}).items()
+}
+
+# Texts rejected by the climate guards, kept (capped) so the filters can be tuned by eye.
+REJECTED: dict[str, tuple[str, str]] = {}
+_REJECTED_CAP = 600
+
+
+def _record_reject(reason: str, text: str) -> None:
+    if len(REJECTED) < _REJECTED_CAP:
+        REJECTED.setdefault(text[:240], (reason, text[:240]))
+
+
+def veneer_hits(text: str) -> list[str]:
+    """Labels of greenwashing-style wording found in the text (empty for profiles without any)."""
+    return [label for label, rx in _VENEER.items() if rx.search(text or "")]
+
+
+def evidence_tier(terms: list[str]) -> str:
+    """'strong' (a STRONG_TERMS phrase fired), 'loose' (the only application words matched are the
+    loose boilerplate ones), else 'firm'. Empty string for profiles with no loose terms."""
+    if not LOOSE_TERMS:
+        return ""
+    lower = [t.lower() for t in terms]
+    if any(t in _STRONG_SET for t in lower):
+        return "strong"
+    app = [t for t in lower if t in _APP_SET]
+    if app and all(t in LOOSE_TERMS for t in app):
+        return "loose"
+    return "firm"
+
+
+def _matches_bounded(text: str) -> tuple[bool, list[str]]:
+    strong = _STRONG_T.hits(text)
+    plat = set(_PLATFORM_T.hits(text))
+    lower = text.lower()
+    guarded_hit, guarded_unmet = set(), set()
+    for term, (term_rx, ctx_rx) in _GUARDED.items():
+        if term in lower and term_rx.search(text):
+            (guarded_hit if ctx_rx.search(text) else guarded_unmet).add(term)
+    hard = plat | guarded_hit
+    if not (strong or hard):
+        if guarded_unmet and _APP_T.hits(text):
+            _record_reject(f"guard: {', '.join(sorted(guarded_unmet))} without physical-energy context", text)
+        return False, []
+    app = _APP_T.hits(text)
+    if not (strong or app):
+        return False, []
+    if not strong and not any(a not in LOOSE_TERMS for a in app):
+        veneer = veneer_hits(text)
+        if veneer:
+            _record_reject(f"veneer wording ({'; '.join(veneer)}) with loose climate language only", text)
+            return False, []
+    return True, sorted(set(strong) | hard) + app
 
 
 def matches_domain(text: str) -> tuple[bool, list[str]]:
     if not text:
         return False, []
+    if _WORD_BOUNDARIES:
+        return _matches_bounded(text)
     matched: list[str] = []
     strong = _STRONG_RE.findall(text)
     if strong:
@@ -426,9 +509,23 @@ ACADEMIC_MARKERS = [
 _COMPANY_SUFFIX_RE = re.compile(
     r"\b(" + "|".join(re.escape(s) for s in COMPANY_SUFFIXES) + r")\b\.?", re.I
 )
+_RESEARCH_BODIES = _PROFILE.get("research_bodies", [])
 _ACADEMIC_MARKER_RE = re.compile(
-    "|".join(re.escape(m) for m in ACADEMIC_MARKERS), re.I
+    "|".join(
+        [re.escape(m) for m in ACADEMIC_MARKERS]
+        + ([r"\b(?:" + "|".join(re.escape(b) for b in _RESEARCH_BODIES) + r")\b"] if _RESEARCH_BODIES else [])
+    ),
+    re.I,
 )
+# Advisory / certification / offsetting businesses: not technology ventures (climate profile only).
+_NON_VENTURE_RE = (
+    re.compile("|".join(_PROFILE["non_venture_name_patterns"]), re.I)
+    if _PROFILE.get("non_venture_name_patterns") else None
+)
+
+
+def is_non_venture_name(name: str) -> bool:
+    return bool(name) and _NON_VENTURE_RE is not None and bool(_NON_VENTURE_RE.search(name))
 
 
 def is_company_org(name: str) -> bool:
@@ -438,6 +535,8 @@ def is_company_org(name: str) -> bool:
     if not name:
         return False
     if _ACADEMIC_MARKER_RE.search(name):
+        return False
+    if is_non_venture_name(name):
         return False
     return bool(_COMPANY_SUFFIX_RE.search(name))
 

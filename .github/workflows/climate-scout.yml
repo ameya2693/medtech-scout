@@ -1,0 +1,63 @@
+name: Climate Venture Scout
+
+on:
+  # The weekly schedule is deliberately OFF until the first runs have been reviewed by eye
+  # (steps 4-6 of the scout playbook checklist). To enable, uncomment. 12:00 UTC on Mondays
+  # keeps it clear of the other bots (medtech 07:00, persons 08:00, semis 09:00, quantum 10:30).
+  # schedule:
+  #   - cron: '0 12 * * 1'
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths:
+      # Bump this file to start a run from a git push (no Actions UI or gh login needed).
+      - '.github/climate-run-trigger.txt'
+
+permissions:
+  contents: write   # commit the report + state back
+
+concurrency:
+  group: climate-scout
+  cancel-in-progress: false
+
+jobs:
+  run-climate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repo
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Unit tests (offline)
+        # The persons tests assume the default (medtech) profile, so SCOUT_DOMAIN is set on the
+        # run step only; test_climate selects the climate profile itself.
+        run: python -m unittest discover -s tests
+
+      - name: Run the scout (climate profile)
+        env:
+          SCOUT_DOMAIN: climate
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          COMPANIES_HOUSE_API_KEY: ${{ secrets.COMPANIES_HOUSE_API_KEY }}
+        run: python run.py -v
+
+      - name: Commit and push report + state
+        run: |
+          git config user.name "medtech-scout-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add reports/ state/
+          git diff --cached --quiet && echo "Nothing new to commit" && exit 0
+          git commit -m "Automated climate run: $(date -u +'%Y-%m-%d')"
+          for attempt in 1 2 3 4; do
+            git pull --rebase origin "${GITHUB_REF_NAME}" || true
+            git push && exit 0
+            echo "push failed (attempt ${attempt}/4), retrying"
+            sleep $((attempt * 15))
+          done
+          exit 1

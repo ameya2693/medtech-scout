@@ -14,6 +14,8 @@ from __future__ import annotations
 from datetime import date, datetime
 from typing import Optional
 
+from core import subsector as sub
+from core.domain import DOMAIN_TITLE
 from core.models import Signal, Venture
 from core.cluster import company_key
 from sources.companies_house import format_company_info
@@ -58,7 +60,80 @@ def _signal_table_row(rank: int, signal: Signal, is_new: bool) -> str:
     orgs = ", ".join(signal.organisations) or "—"
     date_str = signal.signal_date.isoformat() if signal.signal_date else "—"
     title = signal.title.replace("|", "/")[:90]
+    if sub.enabled():
+        area = sub.label(sub.signal_subsector(signal))
+        return f"| {rank} | {new_marker}{title} | {area} | {signal.signal_type.value} | {orgs[:50]} | {date_str} | {signal.score} |"
     return f"| {rank} | {new_marker}{title} | {signal.signal_type.value} | {orgs[:50]} | {date_str} | {signal.score} |"
+
+
+def _table_header() -> list[str]:
+    if sub.enabled():
+        return ["| # | Title | Sub-sector | Type | Organisation | Date | Score |", "|---|---|---|---|---|---|---|"]
+    return ["| # | Title | Type | Organisation | Date | Score |", "|---|---|---|---|---|---|"]
+
+
+SUBSECTOR_TOP_SIGNALS = 8
+
+
+def _subsector_section(signals: list[Signal], ventures: list[Venture], new_keys: set[str]) -> list[str]:
+    """Per sub-sector: its repeat-funded companies and its top signals (climate profile only)."""
+    if not sub.enabled():
+        return []
+    lines = [
+        "## By sub-sector",
+        "",
+        "> Each signal is assigned to the sub-sector with the most term hits in its title and abstract "
+        "(title hits count double). Secondary tags show other sub-sectors it touches.",
+        "",
+    ]
+    for key in sub.order():
+        sigs = [s for s in signals if sub.signal_subsector(s) == key]
+        vents = [v for v in ventures if len(v.signals) >= 2 and sub.venture_subsector(v) == key]
+        if not sigs and not vents:
+            continue
+        lines.append(f"### {sub.label(key)} — {len(sigs)} signal(s), {len(vents)} clustered venture(s)")
+        lines.append("")
+        if vents:
+            lines.append("**Clustered ventures**")
+            lines.append("")
+            for v in vents[:5]:
+                lines.append(f"- {v.name} — {len(v.signals)} signals, aggregate score {v.score}")
+            lines.append("")
+        if sigs:
+            lines.append("| # | Title | Organisation | Date | Score | Also touches |")
+            lines.append("|---|---|---|---|---|---|")
+            for rank, s in enumerate(sigs[:SUBSECTOR_TOP_SIGNALS], start=1):
+                new = "🆕 " if s.dedup_key() in new_keys else ""
+                orgs = ", ".join(s.organisations) or "—"
+                date_str = s.signal_date.isoformat() if s.signal_date else "—"
+                also = ", ".join(sub.label(t) for t in s.raw.get("subsector_tags", [])[1:3]) or "—"
+                lines.append(
+                    f"| {rank} | {new}{s.title.replace('|', '/')[:80]} | {orgs[:45]} | {date_str} | {s.score} | {also} |"
+                )
+            lines.append("")
+    return lines
+
+
+def build_filtered_report(rejected: dict[str, tuple[str, str]], report_date: Optional[date] = None) -> str:
+    """Texts the domain guards threw out, grouped by reason, for tuning the filters by eye."""
+    report_date = report_date or date.today()
+    by_reason: dict[str, list[str]] = {}
+    for reason, text in rejected.values():
+        by_reason.setdefault(reason, []).append(text)
+    lines = [
+        f"# {DOMAIN_TITLE} — filtered-out sample, {report_date.isoformat()}",
+        "",
+        f"{len(rejected)} distinct text(s) were rejected by the context guards or greenwashing filters "
+        "(sample is capped; each line is the first 240 characters of the title and abstract).",
+        "",
+    ]
+    for reason in sorted(by_reason, key=lambda r: -len(by_reason[r])):
+        lines.append(f"## {reason} — {len(by_reason[reason])}")
+        lines.append("")
+        for text in by_reason[reason][:40]:
+            lines.append(f"- {text.replace(chr(10), ' ')}")
+        lines.append("")
+    return "\n".join(lines)
 
 
 def _venture_section(ventures: list[Venture]) -> list[str]:
@@ -76,7 +151,8 @@ def _venture_section(ventures: list[Venture]) -> list[str]:
     ]
     for v in multi:
         sources = sorted({s.source for s in v.signals})
-        lines.append(f"### {v.name} — {len(v.signals)} signals, aggregate score {v.score}")
+        area = f" · {sub.label(sub.venture_subsector(v))}" if sub.enabled() else ""
+        lines.append(f"### {v.name} — {len(v.signals)} signals, aggregate score {v.score}{area}")
         lines.append("")
         lines.append(f"- **Sources:** {', '.join(sources)}")
         lines.append(f"- **Why clustered:** {'; '.join(v.score_reasons)}")
@@ -170,8 +246,7 @@ def build_report(
     if new_count:
         lines.append("## 🆕 New since last run")
         lines.append("")
-        lines.append("| # | Title | Type | Organisation | Date | Score |")
-        lines.append("|---|---|---|---|---|---|")
+        lines.extend(_table_header())
         rank = 1
         for s in signals:
             if s.dedup_key() in new_keys:
@@ -182,6 +257,9 @@ def build_report(
     if ventures:
         lines.extend(_venture_section(ventures))
 
+    if sub.enabled():
+        lines.extend(_subsector_section(signals, ventures or [], new_keys))
+
     if ip_findings:
         lines.extend(_ip_section(*ip_findings))
 
@@ -190,8 +268,7 @@ def build_report(
 
     lines.append("## Full ranked list")
     lines.append("")
-    lines.append("| # | Title | Type | Organisation | Date | Score |")
-    lines.append("|---|---|---|---|---|---|")
+    lines.extend(_table_header())
     for i, s in enumerate(signals, start=1):
         lines.append(_signal_table_row(i, s, is_new=s.dedup_key() in new_keys))
     lines.append("")
@@ -206,6 +283,10 @@ def build_report(
         people = ", ".join(s.people) or "unnamed"
         date_str = s.signal_date.isoformat() if s.signal_date else "unknown"
         lines.append(f"- **Type:** {s.signal_type.value}")
+        if sub.enabled():
+            tags = [sub.label(t) for t in s.raw.get("subsector_tags", [])]
+            lines.append(f"- **Sub-sector:** {sub.label(sub.signal_subsector(s))}"
+                         + (f" (also: {', '.join(tags[1:3])})" if len(tags) > 1 else ""))
         lines.append(f"- **Organisation(s):** {orgs}")
         lines.append(f"- **People:** {people}")
         lines.append(f"- **Date:** {date_str}")

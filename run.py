@@ -36,12 +36,14 @@ try:
 except ImportError:
     pass
 
+from core import domain
 from core.cluster import build_ventures
 from core.domain import COMPANY_LED_LIST, DOMAIN_LABEL, DOMAIN_NAME, DOMAIN_TITLE, lead_org_is_company
 from core.ip_priority import patent_priorities
 from core.score import score_signals
+from core.subsector import assign_subsectors
 from report import company_led
-from report.markdown import build_report
+from report.markdown import build_filtered_report, build_report
 from sources import companies_house
 from sources import cordis, gtr
 from state.store import DEFAULT_STATE_PATH, load_seen_keys, save_seen_keys
@@ -143,6 +145,7 @@ def main(argv: list[str] | None = None) -> int:
     logger.info("Scoring %d candidates (final pass, with resolved names)...", len(candidates))
     candidates = score_signals(candidates)
     scored = candidates[: args.limit]
+    assign_subsectors(candidates)   # no-op for profiles without sub-sectors
 
     logger.info("Clustering candidates into ventures (Phase 4)...")
     # Cluster over the full candidate pool, not just the final top --limit --
@@ -213,6 +216,11 @@ def main(argv: list[str] | None = None) -> int:
     )
     out_path.write_text(report_text, encoding="utf-8")
     logger.info("Report written to %s", out_path)
+
+    if domain.REJECTED:
+        filtered_path = out_path.with_name(f"{REPORT_PREFIX}-filtered-{date.today().isoformat()}.md")
+        filtered_path.write_text(build_filtered_report(domain.REJECTED), encoding="utf-8")
+        logger.info("%d filtered-out texts logged to %s", len(domain.REJECTED), filtered_path)
 
     if not args.dry_run:
         save_seen_keys(current_keys, args.state_path)
