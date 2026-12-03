@@ -1113,6 +1113,111 @@
       "name": "RIVERLANE LTD",
       "has_regnum": false,
       "reg_number": ""
+    },
+    "1614BACC-91E8-466F-90D5-330FCDA10C84": {
+      "name": "MMIC-LAB UK LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "A8CB569B-C609-4D89-855B-090B3D258456": {
+      "name": "EFFECT PHOTONICS LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "EBDF9E83-BAA8-47E8-976E-15DE130AE8D4": {
+      "name": "WJEC CBAC LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "2B22D48C-8602-473F-B449-8905D9B42BCA": {
+      "name": "ASTON UNIVERSITY",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "46924044-8FDC-4C97-809D-F7572599B810": {
+      "name": "SILICON CONTACT LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "20087836-876D-48A1-9E2D-76A9E94B00C8": {
+      "name": "DAVIES & BELL LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "C1BC8EA7-A561-4AE7-862A-C2D1E7C22CCE": {
+      "name": "Keele University",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "4E4B9EA3-A624-4574-B5E3-978276BF15F3": {
+      "name": "University of Sheffield",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "F4D9CE12-C699-48EE-8F89-B9538C944243": {
+      "name": "SEMEFAB LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "1A3A81E0-45B4-4041-BC80-F5835D22D439": {
+      "name": "DZP TECHNOLOGIES LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "E2017927-E990-4B20-8522-5E1E92300967": {
+      "name": "VIRITECH LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "7023466D-3F36-4AC0-AD70-97A5B6CEFB61": {
+      "name": "CS CONNECTED LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "A4D866EB-00D5-4D68-B0C9-DEF50D3075DD": {
+      "name": "IUNGO SOLUTIONS LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "42895F79-D77D-46A3-8E26-814A5FE3179A": {
+      "name": "SIEMENS PUBLIC LIMITED COMPANY",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "31718412-6EBD-44A7-93E3-1FB72AC59C1A": {
+      "name": "AESIN LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "B3D6AE11-CBC1-4D46-86A3-C9AD1269B564": {
+      "name": "SPACE FORGE LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "BC6E9DBF-8580-4E84-B969-E896E8D34FFB": {
+      "name": "DYCOTEC MATERIALS LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "7E5252E7-D0F3-423A-9D36-41E09FABE736": {
+      "name": "SOUTH DEVON COLLEGE",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "EB2AE0FB-B230-403A-AC27-858462869DDB": {
+      "name": "ADVANCED FURNACE TECHNOLOGY LTD.",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "AA679060-6E07-4218-986A-9F920276B3F0": {
+      "name": "IMERSIFI LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "25306DB0-F6B1-48F6-958D-EA243D91382C": {
+      "name": "POLYN TECHNOLOGY LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
     }
   },
   "persons": {
@@ -1483,6 +1588,73 @@
     "CE2D25E4-401F-4D09-801C-564F1A96AAB1": "Paul Wiper",
     "7EEFC5B9-AB5A-404C-9F97-A190BBC07993": "Karl-Anton Harms",
     "492DC22C-BC81-4CAA-B918-24DF87236BAB": "Richard Taylor",
-    "03858162-4586-4E2B-B742-EA4739180A05": "Robert Weatherup"
+    "03858162-4586-4E2B-B742-EA4739180A05": "Robert Weatherup",
+    "6450C93C-55D5-42EC-8425-22B3D47FD56E": "Dong Liu",
+    "F3CB47CF-A555-4820-B331-CBC6867E1622": "Alexey Dolbunov",
+    "B074F3BD-EF4D-4978-930B-87FC09D1C0FC": "Edward Ball",
+    "503DCBE7-D4DE-4698-A367-7BF06BAB9A5A": "Matthew Hobbs",
+    "E825D85C-5774-4461-9DC8-4BBED9ACFFA1": "Jo Ng",
+    "C5DC75A5-9F86-410A-8A7A-AE83E21FBBD5": "Anthony Bennett",
+    "AA59E492-BBA8-4F20-BC56-618BFBF18904": "Pantelis Georgiou",
+    "7DA92701-5D9A-4E01-AE3F-5EAD77AB8F45": "Norman Goodenough",
+    "BCA6150B-A370-4057-B50B-4F33A663F54B": "Michael Uren",
+    "75B1AB44-FDDA-4515-9AE0-128F0FF71DB3": "Anna Peacock",
+    "91B8938D-6970-40CD-B3E4-47B3C046562E": "Glenn George",
+    "5E1F4722-0A2F-437D-9533-F20E9D96D0C1": "Mohammad Eissa",
+    "E9A6563E-F9E9-4942-852E-E0687FE48C71": "Alex Yakovlev",
+    "F0289034-2692-43BD-A259-F6CB53F2F861": "Aston University KTP Office",
+    "707874CB-88F3-4A4D-BFB2-A0D7971888B9": "Davide Bertozzi",
+    "15918412-E221-47AB-85AC-46108F045E4C": "Richard Dixon",
+    "58DCE808-B109-40C2-B3FC-ACEBDDFD1C43": "Raja Toqeer",
+    "638E6589-2929-4F88-ADA5-6409534D7840": "Davide Bertozzi",
+    "E7C9B767-97E6-49FF-A297-D2E7E90FC89A": "Martin Booth",
+    "CFE77DB2-CAB4-46E2-9CA4-934CD05727B4": "Zlatka Stoeva",
+    "F743FFDD-964A-478B-92ED-8CE20EF5B728": "Qiang Li",
+    "63C7B546-0CCC-4382-8106-6B66CE95A501": "David Thomson",
+    "5C701375-CFD8-4392-8291-85028E558979": "Jesus Martinez Del Rincon",
+    "84415F6E-B38B-4EA4-835C-B304692695F7": "Charlie Kellagher",
+    "EC146A4D-7138-4B21-BA6B-01BBAF96E557": "Robert Mullins",
+    "C9C35243-CC17-4E5D-A39F-785D8AB42EA7": "CHONGYAN GU",
+    "711EF388-50AA-46B6-A1E9-A8A1A5171D41": "Rishad Shafik",
+    "9CA72A60-E4C9-4605-9E28-026298A367AB": "Zoe Tolkien",
+    "1F9952EB-13AF-498B-8E8F-B55E615A450A": "Imad Faruque",
+    "57F530CE-F2A1-4159-891B-C1CECB5D7193": "Ihsen Alouani",
+    "637DC7EF-9F95-485B-B920-B204A6858D7A": "Stephen Tymon",
+    "DFC54BCD-5B86-4402-B372-86145564E280": "Professor Lenny Koh",
+    "37DFF3F5-7F97-4B7C-A274-5234B71F4AB0": "Kai Xu",
+    "DE22AFE3-916B-479E-A255-54E8A49AB23F": "Noa Zilberman",
+    "5E3A2BA9-D443-4FFF-9AEA-26E6A10FE37F": "M\u00e1ire O\u2019Neill",
+    "9F152C43-C629-4D09-B996-3C94213FFB36": "Ian Farrer",
+    "1BBCB6DE-2F9B-4E80-8D0F-A9FF982856EB": "Jon Heffernan",
+    "7E3EAC77-0180-450F-A21E-6BFFDE92AB7B": "Jessica Leigh Jones",
+    "CF1EEF30-2C04-46EA-9E2A-A2A371C63C3D": "Luke Wilson",
+    "B8F1791C-4780-4E72-AE43-B4632662F7B0": "James Wild",
+    "82732764-72D8-42D1-B470-96B9F089A47C": "Caroline O'Brien",
+    "312B2386-7285-49DC-B41D-05B1D9B956F4": "John Goodacre",
+    "227D1105-3015-46E2-A232-9CBBD2E69F69": "Michael Strain",
+    "A88810E3-316F-4CBD-B50E-430DCD86F71E": "Ibrahim Sari",
+    "43773879-47A0-4E7F-ABD1-5D88AAE452C8": "Mark Willoughby",
+    "2E389BB0-DCB3-4EF6-84BB-B996F8BB4823": "Geoff Merrett",
+    "26DAD109-EF4F-4263-B654-17EA7CB06634": "Peter Smowton",
+    "6B70473C-D8F8-40E0-8C72-69648F7ECCFA": "MArk Zwolinski",
+    "093FE7F0-8168-43E6-A6CE-CA7E76F4B37D": "Mark Foster",
+    "BF156C6E-4311-4ECF-B69C-17C67EEA5E71": "David Thomson",
+    "69FE21DA-3CF1-436B-AFAB-4ECB82C8D1B9": "Peter Matthews",
+    "5FB80534-CFDB-4842-A379-F252E813B77E": "Michael O'Boyle",
+    "C45C1159-0823-48E8-90B8-0FF0FCCF4D1B": "Themis Prodromakis",
+    "9277A875-8D92-4139-A2B8-DAC2C4530072": "Ian Brunell",
+    "E176060C-9657-4517-A528-B059BA4A46FC": "Sergei Novikov",
+    "2A2F5B29-AE47-42A4-946B-A05BECFB92A2": "Harold Chong",
+    "40A595DD-5764-4D1F-B820-D905DBD3204B": "Andrew Forsyth",
+    "3A0307A5-F80F-4FD8-A963-FE21991D11AF": "Jenny Picariello",
+    "4C4FB6C2-0098-48DC-B178-5E27CA2A0BE8": "Graham Reed",
+    "EF892119-7BC7-44D0-8028-51CF3507F0E2": "JONATHAN LECKEY",
+    "70BD6A77-91FB-4B93-9FB9-220B7FE7E974": "Joe Smith",
+    "38CD2EDB-0286-41DD-A9C9-E18497DFA6BC": "John Hadden",
+    "A974E098-B227-4DAF-8ED4-A4AFFC6B8FA3": "Owen Guy",
+    "723240E0-9700-4ED3-8C93-ABACE608195D": "Peter Smowton",
+    "A76F91F7-FCD9-4B71-9CAD-9DC067A3B3FE": "Chee Tan",
+    "16ECF9E3-8389-4A6D-98D2-CA4099C2EBEB": "Eiman Kanjo",
+    "93F08E92-FE2D-4268-985B-DFA2ED6C0482": "Cheng Zhang"
   }
 }
