@@ -1,0 +1,181 @@
+{
+  "hf_models_recent": {
+    "url": "https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=5&full=true",
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "bytes": 2963,
+    "ratelimit_headers": {
+      "RateLimit": "\"api\";r=499;t=135",
+      "RateLimit-Policy": "\"fixed window\";\"api\";q=500;w=300"
+    }
+  },
+  "hf_models_author": {
+    "url": "https://huggingface.co/api/models?author=instadeepai&limit=3&full=true",
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "bytes": 2,
+    "ratelimit_headers": {
+      "RateLimit": "\"api\";r=498;t=135",
+      "RateLimit-Policy": "\"fixed window\";\"api\";q=500;w=300"
+    }
+  },
+  "hf_org_overview": {
+    "url": "https://huggingface.co/api/organizations/instadeepai/overview",
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "bytes": 493,
+    "ratelimit_headers": {
+      "RateLimit": "\"api\";r=497;t=135",
+      "RateLimit-Policy": "\"fixed window\";\"api\";q=500;w=300"
+    }
+  },
+  "hf_org_overview_2": {
+    "url": "https://huggingface.co/api/organizations/sarvamai/overview",
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "bytes": 359,
+    "ratelimit_headers": {
+      "RateLimit": "\"api\";r=496;t=135",
+      "RateLimit-Policy": "\"fixed window\";\"api\";q=500;w=300"
+    }
+  },
+  "hf_quicksearch_org": {
+    "url": "https://huggingface.co/api/quicksearch?q=instadeep&type=org",
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "bytes": 937,
+    "ratelimit_headers": {
+      "RateLimit": "\"api\";r=495;t=135",
+      "RateLimit-Policy": "\"fixed window\";\"api\";q=500;w=300"
+    }
+  },
+  "hf_models_search": {
+    "url": "https://huggingface.co/api/models?search=protein&sort=createdAt&direction=-1&limit=5",
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "bytes": 1770,
+    "ratelimit_headers": {
+      "RateLimit": "\"api\";r=494;t=135",
+      "RateLimit-Policy": "\"fixed window\";\"api\";q=500;w=300"
+    }
+  },
+  "hf_datasets_author": {
+    "url": "https://huggingface.co/api/datasets?author=instadeepai&limit=3",
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "bytes": 2,
+    "ratelimit_headers": {
+      "RateLimit": "\"api\";r=493;t=134",
+      "RateLimit-Policy": "\"fixed window\";\"api\";q=500;w=300"
+    }
+  },
+  "oa_works_company_gb": {
+    "url": "https://api.openalex.org/works?per-page=3&filter=authorships.institutions.type:company,authorships.institutions.country_code:GB,from_publication_date:2026-10-04,primary_topic.field.id:17",
+    "status": 200,
+    "content_type": "application/json",
+    "bytes": 106415,
+    "ratelimit_headers": {
+      "X-RateLimit-Cost-USD": "0.0001",
+      "X-RateLimit-Credits-Used": "1",
+      "X-RateLimit-Limit": "1000",
+      "X-RateLimit-Limit-USD": "0.1",
+      "X-RateLimit-Onetime-Remaining": "0",
+      "X-RateLimit-Prepaid-Remaining-USD": "0",
+      "X-RateLimit-Remaining": "999",
+      "X-RateLimit-Remaining-USD": "0.0999",
+      "X-RateLimit-Reset": "34942"
+    }
+  },
+  "oa_works_company_in_ai": {
+    "url": "https://api.openalex.org/works?per-page=3&filter=authorships.institutions.type:company,authorships.institutions.country_code:IN,from_publication_date:2026-10-04,primary_topic.subfield.id:1702",
+    "status": 200,
+    "content_type": "application/json",
+    "bytes": 100079,
+    "ratelimit_headers": {
+      "X-RateLimit-Cost-USD": "0.0001",
+      "X-RateLimit-Credits-Used": "1",
+      "X-RateLimit-Limit": "1000",
+      "X-RateLimit-Limit-USD": "0.1",
+      "X-RateLimit-Onetime-Remaining": "0",
+      "X-RateLimit-Prepaid-Remaining-USD": "0",
+      "X-RateLimit-Remaining": "998",
+      "X-RateLimit-Remaining-USD": "0.0998",
+      "X-RateLimit-Reset": "34942"
+    }
+  },
+  "oa_works_concept_ml": {
+    "url": "https://api.openalex.org/works?per-page=2&filter=authorships.institutions.type:company,authorships.institutions.country_code:DE,from_publication_date:2026-10-04,concepts.id:C119857082",
+    "status": 200,
+    "content_type": "application/json",
+    "bytes": 76259,
+    "ratelimit_headers": {
+      "X-RateLimit-Cost-USD": "0.0001",
+      "X-RateLimit-Credits-Used": "1",
+      "X-RateLimit-Limit": "1000",
+      "X-RateLimit-Limit-USD": "0.1",
+      "X-RateLimit-Onetime-Remaining": "0",
+      "X-RateLimit-Prepaid-Remaining-USD": "0",
+      "X-RateLimit-Remaining": "997",
+      "X-RateLimit-Remaining-USD": "0.0997",
+      "X-RateLimit-Reset": "34941"
+    }
+  },
+  "oa_institutions_company_gb": {
+    "url": "https://api.openalex.org/institutions?per-page=3&filter=type:company,country_code:GB",
+    "status": 200,
+    "content_type": "application/json",
+    "bytes": 78891,
+    "ratelimit_headers": {
+      "X-RateLimit-Cost-USD": "0.0001",
+      "X-RateLimit-Credits-Used": "1",
+      "X-RateLimit-Limit": "1000",
+      "X-RateLimit-Limit-USD": "0.1",
+      "X-RateLimit-Onetime-Remaining": "0",
+      "X-RateLimit-Prepaid-Remaining-USD": "0",
+      "X-RateLimit-Remaining": "996",
+      "X-RateLimit-Remaining-USD": "0.0996",
+      "X-RateLimit-Reset": "34941"
+    }
+  },
+  "oa_group_by_inst": {
+    "url": "https://api.openalex.org/works?group_by=authorships.institutions.id&filter=authorships.institutions.type:company,authorships.institutions.country_code:GB,from_publication_date:2026-10-04,primary_topic.subfield.id:1702",
+    "status": 200,
+    "content_type": "application/json",
+    "bytes": 23172,
+    "ratelimit_headers": {
+      "X-RateLimit-Cost-USD": "0.0001",
+      "X-RateLimit-Credits-Used": "1",
+      "X-RateLimit-Limit": "1000",
+      "X-RateLimit-Limit-USD": "0.1",
+      "X-RateLimit-Onetime-Remaining": "0",
+      "X-RateLimit-Prepaid-Remaining-USD": "0",
+      "X-RateLimit-Remaining": "995",
+      "X-RateLimit-Remaining-USD": "0.0995",
+      "X-RateLimit-Reset": "34941"
+    }
+  },
+  "oa_arxiv_source": {
+    "url": "https://api.openalex.org/sources?search=arxiv&per-page=3",
+    "status": 200,
+    "content_type": "application/json",
+    "bytes": 52395,
+    "ratelimit_headers": {
+      "X-RateLimit-Cost-USD": "0.001",
+      "X-RateLimit-Credits-Used": "10",
+      "X-RateLimit-Limit": "1000",
+      "X-RateLimit-Limit-USD": "0.1",
+      "X-RateLimit-Onetime-Remaining": "0",
+      "X-RateLimit-Prepaid-Remaining-USD": "0",
+      "X-RateLimit-Remaining": "985",
+      "X-RateLimit-Remaining-USD": "0.0985",
+      "X-RateLimit-Reset": "34940"
+    }
+  },
+  "arxiv_query": {
+    "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LG+AND+all:drug&sortBy=submittedDate&sortOrder=descending&max_results=3",
+    "status": 200,
+    "content_type": "application/atom+xml; charset=utf-8",
+    "bytes": 8567,
+    "ratelimit_headers": {}
+  }
+}

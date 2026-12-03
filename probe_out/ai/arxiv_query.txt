@@ -1,0 +1,99 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/AyLE2qNLf327I90LPOmL7i5AO8Q</id>
+  <title>arXiv Query: search_query=cat:cs.LG AND all:drug&amp;id_list=&amp;start=0&amp;max_results=3</title>
+  <updated>2026-12-03T14:17:40Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=cat:cs.LG+AND+all:drug&amp;start=0&amp;max_results=3&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>3</opensearch:itemsPerPage>
+  <opensearch:totalResults>3092</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2612.04304v1</id>
+    <title>Permuted Evolutionary Tuning Improves Protein Language Modeling for Variant Effect Prediction</title>
+    <updated>2026-12-02T18:38:22Z</updated>
+    <link href="https://arxiv.org/abs/2612.04304v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.04304v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Understanding and predicting protein fitness is central to basic biology and protein design. In nature, protein fitness landscapes are probed by random mutations, genetic drift, and selection. Experimentally, deep mutational scanning maps local fitness landscapes under controlled conditions. Protein language models provide a computational route for estimating hidden regions of these landscapes. Masked-token objectives are well suited for modeling amino acid substitutions, whereas insertions and deletions are challenging to represent as they alter sequence length. We show that continued training of a protein language model with a new permuted homologous sequence-to-sequence denoising objective substantially improves zero-shot variant effect prediction on the ProteinGym benchmarks relative to baseline ProtT5. For substitutions, the Spearman correlation increased from 0.397 to 0.432, surpassing the strongest single-sequence model, ESM2 at 0.414. Gains were even more pronounced for indels, increasing from 0.215 to 0.491, falling short of the best predictor, PoET at 0.517, while outperforming it in 7 out of 11 subcategories.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.BM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.PE" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-02T18:38:22Z</published>
+    <arxiv:comment>40th Conference on Neural Information Processing Systems (NeurIPS 2026). Workshops: AI for Drug Discovery - Bridging the Translation Gap (AI4DD), and Generative and Experimental Perspectives for Biomolecular Design (GEM)</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Saar Shoer</name>
+    </author>
+    <author>
+      <name>Etowah Adams</name>
+    </author>
+    <author>
+      <name>Robert Steele</name>
+    </author>
+    <author>
+      <name>Mohammed AlQuraishi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.04288v1</id>
+    <title>PENNe: Enabling Quantum-Mechanical Accuracy at Biomolecular Scale</title>
+    <updated>2026-12-02T18:26:12Z</updated>
+    <link href="https://arxiv.org/abs/2612.04288v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.04288v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Accurate prediction of the energies and forces governing biomolecular interactions, which could enable accurate simulations of complex processes such as protein folding and drug-target binding, has long been a goal of computational chemistry and biophysics. In principle, these energies and forces could be calculated with high-accuracy quantum-mechanical (QM) methods, such as those based on coupled-cluster theory, but in practice the computational demands of these calculations make them intractable for simulating such processes. Here, we introduce PENNe (Physics-Enhanced Neural Network), a machine-learned interatomic potential (MLIP) that accurately approximates energies and forces using orders of magnitude less computation than QM calculations, allowing it to scale to approximately 100,000 atoms on a single GPU. PENNe, which was trained exclusively on QM and QM-derived data, combines a short-range neural network architecture with explicit physically motivated functions that capture long-range interactions. Its ability to reproduce highly accurate interaction energies generalizes to systems larger than those in its coupled-cluster training data; for these larger systems, its errors relative to local coupled-cluster calculations are several times smaller than those of other MLIPs we tested. Notably, PENNe's accuracy on our interaction energy benchmarks exceeds that of density functional theory (specifically, $ω$B97M-V), the reference method most MLIPs have been trained against. In addition, PENNe closely aligns with experimentally determined densities of liquids and hydration free energies of neutral and charged molecules, despite not having been trained on experimental data. PENNe also demonstrated its ability to model biomolecular systems by folding the miniprotein CLN025 to its experimentally determined structure in an unbiased molecular dynamics simulation.</summary>
+    <category term="physics.chem-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-02T18:26:12Z</published>
+    <arxiv:primary_category term="physics.chem-ph"/>
+    <author>
+      <name>Sebastian Dick</name>
+    </author>
+    <author>
+      <name>Peter Skopp</name>
+    </author>
+    <author>
+      <name>Alexander G. Donchev</name>
+    </author>
+    <author>
+      <name>Michael Bergdorf</name>
+    </author>
+    <author>
+      <name>Abhijit Raman</name>
+    </author>
+    <author>
+      <name>Simon Axelrod</name>
+    </author>
+    <author>
+      <name>Milena Mathew</name>
+    </author>
+    <author>
+      <name>Mihail Bogojeski</name>
+    </author>
+    <author>
+      <name>Mark A. Moraes</name>
+    </author>
+    <author>
+      <name>David E. Shaw</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.04139v1</id>
+    <title>Retrieval, not pretraining: Zo-1 sets the state of the art in single-cell perturbation prediction</title>
+    <updated>2026-12-02T16:42:28Z</updated>
+    <link href="https://arxiv.org/abs/2612.04139v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.04139v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present a single-cell perturbation-response model that is state of the art on every task we can test: unseen perturbations, cross-context transfer and zero-shot cell lines, genetic and chemical, against every method with released code or weights. It uses no pretraining corpus: its accuracy comes from a 0.52M-parameter operator fitted in closed form in six seconds on a CPU. On unseen single-gene perturbations it leads 14 of 16 benchmark columns, by two- to fivefold on the metric that removes the predict-the-mean degeneracy. On cross-context genetic transfer it wins 86 of 92 paired comparisons against a released foundation model; on held-out Tahoe-100M drug-dose conditions, 32 of 42 against that model's few-shot arm; and on zero-shot cell lines, it beats its zero-shot arm on all five held-out lines (0.756 vs. 0.597 Pearson $Δ$).
+  The method is retrieval and rescaling: a kernel weights measured responses to related perturbations, and a reduced-rank operator carries them into the query context. A recentred flow adds cell-level shape without moving the mean, and a decoder produces counts, changing only the kernel switches tasks. A reliability head lets the model decline queries: answering only the half it ranks most reliable raises mean Pearson $Δ$ from 0.503 to 0.732. We release the model publicly for anyone to use, with code at https://github.com/Zo-Labs/zo-1.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-02T16:42:28Z</published>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Danai Brilli</name>
+    </author>
+    <author>
+      <name>Maria Georgila</name>
+    </author>
+  </entry>
+</feed>
