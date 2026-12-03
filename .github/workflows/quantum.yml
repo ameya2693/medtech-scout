@@ -18,8 +18,6 @@ jobs:
   run-scout:
     runs-on: ubuntu-latest
     timeout-minutes: 120
-    env:
-      SCOUT_DOMAIN: quantum
     steps:
       - name: Check out repo
         uses: actions/checkout@v7
@@ -33,10 +31,12 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Offline tests
+        # Default (medtech) profile here; test_quantum sets SCOUT_DOMAIN itself.
         run: python -m unittest discover -s tests -v
 
       - name: Run the quantum scout
         env:
+          SCOUT_DOMAIN: quantum
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           COMPANIES_HOUSE_API_KEY: ${{ secrets.COMPANIES_HOUSE_API_KEY }}
         run: python run.py -v
