@@ -44,11 +44,14 @@ NAMES = [
     "The Manufacturing Technology Centre Limited", "ABB Limited", "KUKA Robotics UK Ltd",
     "Rolls-Royce plc", "Boston Dynamics Inc", "BAE Systems plc", "Fanuc UK Limited",
     "Shadow Robot Company Ltd", "Extend Robotics Limited",
+    "UK AGRI-TECH CENTRE LIMITED", "BRADLEY FARMS", "NP HOLLOWAY & SON",
+    "T.J.SMITH AND NEPHEW,LIMITED", "FARMB LABS LIMITED",
 ]
 TEXTS = [
     "Insect exoskeleton chitin and crop pests",
     "Exoskeleton for stroke rehabilitation",
     "Swarm robotics for warehouse logistics",
+    "Mealworm biorefinery: larvae exoskeletons for crop and farm manufacturing",
 ]
 
 
@@ -70,9 +73,15 @@ class RoboticsProfileTest(unittest.TestCase):
             self.assertTrue(self.r["large"][n], n)
 
     def test_startups_are_companies(self):
-        for n in NAMES[10:]:
+        for n in NAMES[10:12] + ["FARMB LABS LIMITED"]:
             self.assertTrue(self.r["company"][n], n)
             self.assertFalse(self.r["large"][n], n)
+
+    def test_review_fixes(self):
+        for n in ["UK AGRI-TECH CENTRE LIMITED", "BRADLEY FARMS", "NP HOLLOWAY & SON"]:
+            self.assertFalse(self.r["company"][n], n)
+        self.assertTrue(self.r["large"]["T.J.SMITH AND NEPHEW,LIMITED"])
+        self.assertFalse(self.r["match"][TEXTS[3]])
 
     def test_biology_exclusion(self):
         self.assertFalse(self.r["match"][TEXTS[0]])

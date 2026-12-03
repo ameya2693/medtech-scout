@@ -148,6 +148,7 @@ PROFILES: dict[str, dict] = {
         "exclude_terms": [
             "insect", "arthropod", "crustacean", "chitin", "cuticle", "beetle",
             "moult", "coral", "invertebrate", "primate", "monkey",
+            "mealworm", "larva", "chitosan", "frass", "black soldier fly",
         ],
         "priority_funders": {"EPSRC", "Innovate UK", "STFC", "BBSRC", "NIHR"},
         "cpc_classes": ["B25J", "B62D57", "A61B34", "A61H3", "G05D1", "A01D46", "B25J9"],
@@ -162,10 +163,21 @@ PROFILES: dict[str, dict] = {
             "MANUFACTURING TECHNOLOGY CENTRE", "MTC LTD", "THE MTC",
             "ADVANCED MANUFACTURING RESEARCH CENTRE", "AMRC",
             "NATIONAL COMPOSITES CENTRE", "ADVANCED FORMING RESEARCH CENTRE",
+            # Added after first-run review (3 Dec 2026)
+            "UK AGRI-TECH CENTRE", "AGRI-EPI CENTRE", "THE OPEN GROUP", "INNOVATION PARK",
+        ],
+        # Trial hosts / end users on agri-robotics grants: they appear as lead or partner
+        # but are not the robotics venture. Treated like the stoplist.
+        "end_user_markers": [
+            "FARM", "FARMS", "FARMING", "VINEYARD", "VINEYARDS", "GROWERS",
+            "NURSERIES", "ESTATES", "& SON", "& SONS",
+            "CAMBRIDGE ASPARAGUS", "HAYGROVE", "APS PRODUCE",
         ],
         "extra_large_corporates": [
             "ABB", "FANUC", "KUKA", "BAE SYSTEMS", "ROLLS-ROYCE", "ROLLS ROYCE",
             "BOSTON DYNAMICS",
+            # Added after first-run review (3 Dec 2026)
+            "SMITH AND NEPHEW", "SMITH & NEPHEW", "ASSOCIATED BRITISH FOODS",
         ],
     },
 }
@@ -240,7 +252,7 @@ ACADEMIC_MARKERS = [
 
 # Sector research bodies that carry a legal suffix (e.g. "... Centre Limited") but are
 # not ventures. Matched as whole words, case-insensitive, anywhere in the name.
-ORG_STOPLIST_MARKERS = list(_PROFILE.get("org_stoplist", []))
+ORG_STOPLIST_MARKERS = list(_PROFILE.get("org_stoplist", [])) + list(_PROFILE.get("end_user_markers", []))
 
 _COMPANY_SUFFIX_RE = re.compile(
     r"\b(" + "|".join(re.escape(s) for s in COMPANY_SUFFIXES) + r")\b\.?", re.I
@@ -249,8 +261,9 @@ _ACADEMIC_MARKER_RE = re.compile(
     "|".join(re.escape(m) for m in ACADEMIC_MARKERS), re.I
 )
 # Never compile an empty alternation: it would match every name.
+# Alphanumeric lookarounds rather than \b, so markers like "& SONS" work.
 _STOPLIST_RE = re.compile(
-    r"\b(" + "|".join(re.escape(m) for m in ORG_STOPLIST_MARKERS) + r")\b", re.I
+    r"(?<![A-Za-z0-9])(" + "|".join(re.escape(m) for m in ORG_STOPLIST_MARKERS) + r")(?![A-Za-z0-9])", re.I
 ) if ORG_STOPLIST_MARKERS else None
 
 
@@ -285,6 +298,23 @@ _LARGE_CORPORATE_RE = re.compile(
 
 def is_large_corporate(name: str) -> bool:
     return bool(name) and bool(_LARGE_CORPORATE_RE.search(name))
+
+
+_PROFILE_CORPORATES = list(_PROFILE.get("extra_large_corporates", []))
+_PROFILE_CORPORATE_RE = re.compile(
+    r"\b(" + "|".join(re.escape(m) for m in _PROFILE_CORPORATES) + r")\b", re.I
+) if _PROFILE_CORPORATES else None
+
+
+def is_excluded_lead(name: str) -> bool:
+    """For the Innovate UK lead-org company inference (sources/gtr.py): profile
+    stoplist and profile-specific incumbents. Empty for medtech, so the inference
+    there behaves exactly as before."""
+    if not name:
+        return False
+    return is_stoplisted_org(name) or (
+        _PROFILE_CORPORATE_RE is not None and bool(_PROFILE_CORPORATE_RE.search(name))
+    )
 
 
 def any_company_org(organisations: list[str]) -> bool:
