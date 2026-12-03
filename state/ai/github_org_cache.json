@@ -1,0 +1,6602 @@
+{
+ "4paradigm": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "www.4paradigm.com",
+   "created_at": "2016-12-07T12:19:38Z",
+   "description": "4Paradigm Open Source Community",
+   "location": null,
+   "login": "4paradigm",
+   "name": "4Paradigm Inc."
+  }
+ },
+ "aai-research-lab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://aai-research-lab.github.io",
+   "created_at": "2025-04-12T16:23:19Z",
+   "description": "Computational science for applications in biotechnology",
+   "location": "United States of America",
+   "login": "aai-research-lab",
+   "name": "AAi Research Lab"
+  }
+ },
+ "accelerationconsortium": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://acceleration.utoronto.ca/",
+   "created_at": "2022-06-10T21:24:34Z",
+   "description": "A global community accelerating the design and discovery of wide range of new materials, from renewable energy to drugs. ",
+   "location": "Canada",
+   "login": "AccelerationConsortium",
+   "name": "Acceleration Consortium"
+  }
+ },
+ "acesuit": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2020-07-19T15:22:44Z",
+   "description": null,
+   "location": null,
+   "login": "ACEsuit",
+   "name": null
+  }
+ },
+ "adaptyvbio": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "adaptyvbio.com",
+   "created_at": "2021-12-14T11:07:39Z",
+   "description": "",
+   "location": "Switzerland",
+   "login": "adaptyvbio",
+   "name": "Adaptyv Bio"
+  }
+ },
+ "addepto": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://addepto.com/",
+   "created_at": "2018-06-12T08:11:08Z",
+   "description": "Addepto is a consulting company focused on delivering cutting-edge AI and Data-driven solutions.",
+   "location": "Warsaw",
+   "login": "Addepto",
+   "name": "Addepto"
+  }
+ },
+ "advancedphotonsource": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.aps.anl.gov/",
+   "created_at": "2016-08-29T19:03:25Z",
+   "description": "The Advanced Photon Source (APS) at Argonne National Laboratory (ANL)",
+   "location": "United States of America",
+   "login": "AdvancedPhotonSource",
+   "name": "AdvancedPhotonSource"
+  }
+ },
+ "aeroscience-computations-analysis-lab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://home.iitk.ac.in/~rajeshr/",
+   "created_at": "2026-01-19T13:46:14Z",
+   "description": "Indian Institute of Technology Kanpur",
+   "location": "India",
+   "login": "Aeroscience-Computations-Analysis-Lab",
+   "name": "Aeroscience Computations & Analysis Lab"
+  }
+ },
+ "aertslab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://aertslab.org",
+   "created_at": "2013-03-22T12:03:29Z",
+   "description": "",
+   "location": "Leuven, Belgium",
+   "login": "aertslab",
+   "name": "aertslab"
+  }
+ },
+ "aetherlabsai": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://aetherlabs.ai/",
+   "created_at": "2026-09-09T20:43:18Z",
+   "description": "Let's talk about causal intelligence.",
+   "location": "United States of America",
+   "login": "AetherLabsAI",
+   "name": "AetherLabs-AI"
+  }
+ },
+ "affordcraft": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2026-09-29T10:15:09Z",
+   "description": null,
+   "location": null,
+   "login": "AffordCraft",
+   "name": null
+  }
+ },
+ "afrl-ares": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2021-02-25T17:30:50Z",
+   "description": "The ARES research group at Air Force Research Labs.",
+   "location": "United States of America",
+   "login": "AFRL-ARES",
+   "name": "AFRL-ARES"
+  }
+ },
+ "agent-field": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "www.agentfield.ai",
+   "created_at": "2025-03-25T15:18:45Z",
+   "description": "",
+   "location": "Canada",
+   "login": "Agent-Field",
+   "name": "AgentField"
+  }
+ },
+ "agentcures": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.agentcures.com/",
+   "created_at": "2026-01-20T17:11:26Z",
+   "description": "Passionately pursuing a cure to every human disease with agentic AI.",
+   "location": null,
+   "login": "agentcures",
+   "name": "AgentCures"
+  }
+ },
+ "agentic-intelligence-lab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://agentic-intelligence-lab.org/",
+   "created_at": "2025-01-02T16:41:24Z",
+   "description": "We are a research lab at the Department of Data and Systems Engineering, The University of Hong Kong.",
+   "location": "Hong Kong",
+   "login": "Agentic-Intelligence-Lab",
+   "name": "Agentic Intelligence Lab"
+  }
+ },
+ "ai-in-transportation-lab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://ait-lab.vercel.app/",
+   "created_at": "2025-06-11T17:01:51Z",
+   "description": "",
+   "location": "United States of America",
+   "login": "AI-in-Transportation-Lab",
+   "name": "AI in Transportation Lab"
+  }
+ },
+ "ai4ce": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "ai4ce.github.io",
+   "created_at": "2018-08-04T03:48:30Z",
+   "description": "",
+   "location": "Brooklyn, NY, U.S.",
+   "login": "ai4ce",
+   "name": "AI4CE Lab @ NYU"
+  }
+ },
+ "ai4protein": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://ins.sjtu.edu.cn/people/lhong/index.html",
+   "created_at": "2022-08-28T04:15:31Z",
+   "description": null,
+   "location": "Shanghai",
+   "login": "ai4protein",
+   "name": "Venus (\u542f\u660e\u661f)"
+  }
+ },
+ "ai4qc": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://ai4qc.github.io/",
+   "created_at": "2025-05-27T16:47:20Z",
+   "description": "Hello world, welcome to the official Github home of AI4PhysicalScience lab @ HKUST. More tools will come soon",
+   "location": "Hong Kong",
+   "login": "AI4QC",
+   "name": "AI4PhysSci Lab @ HKUST"
+  }
+ },
+ "ai4s-research": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2026-06-27T08:24:01Z",
+   "description": "",
+   "location": null,
+   "login": "ai4s-research",
+   "name": null
+  }
+ },
+ "ai4science-westlakeu": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2023-06-07T19:01:33Z",
+   "description": "Our lab's research solves the core and universal problems at the intersection of AI and science",
+   "location": null,
+   "login": "AI4Science-WestlakeU",
+   "name": "AI for Scientific Simulation and Discovery Lab"
+  }
+ },
+ "ai4scientist": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2026-04-12T07:46:08Z",
+   "description": "AI4Scientist is an organization advancing autonomous, end-to-end AI-driven scientific discovery.",
+   "location": "Canada",
+   "login": "AI4Scientist",
+   "name": "AI4Scientist"
+  }
+ },
+ "ai4scr": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.chuv.ch/en/bdsc/research-group/web_run_26/rapsomaniki-group",
+   "created_at": "2022-02-22T16:54:53Z",
+   "description": "AI for Biomedicine group at the Biomedical Data Science Center (BDSC), Lausanne University hospital (CHUV) and University of Lausanne (UNIL)",
+   "location": "Switzerland",
+   "login": "AI4SCR",
+   "name": "AI/ML for Biomedicine lab, CHUV/UNIL"
+  }
+ },
+ "aidaslab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://aidas.snu.ac.kr/",
+   "created_at": "2024-11-29T03:02:09Z",
+   "description": "AI, Big Data, and System Laboratory @ SNU",
+   "location": "Korea, South",
+   "login": "AIDASLab",
+   "name": "AIDAS Lab"
+  }
+ },
+ "aidd-msca": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "aidd.ochem.eu",
+   "created_at": "2021-11-29T14:49:11Z",
+   "description": "a Marie Sklodowska Curie Action",
+   "location": null,
+   "login": "aidd-msca",
+   "name": "Advanced machine learning for Innovative Drug Discovery (AIDD)"
+  }
+ },
+ "aignostics": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://aignostics.com",
+   "created_at": "2022-07-20T08:03:15Z",
+   "description": "AI-powered precision diagnostics for pathology",
+   "location": "Germany",
+   "login": "aignostics",
+   "name": "Aignostics"
+  }
+ },
+ "aipoch": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "http://aipoch.com/open-science",
+   "created_at": "2025-11-12T07:21:13Z",
+   "description": "We build insight moment for scientific research",
+   "location": "Singapore",
+   "login": "aipoch",
+   "name": "AIPOCH"
+  }
+ },
+ "air-embodied-brain": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://air.tsinghua.edu.cn/",
+   "created_at": "2025-12-15T10:29:17Z",
+   "description": "Embodied Brain Team at Institute for AI Industry Research (AIR), Tsinghua University",
+   "location": "China",
+   "login": "air-embodied-brain",
+   "name": "Embodied Brain @AIR"
+  }
+ },
+ "airexlab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://airexlab.cds.iisc.ac.in",
+   "created_at": "2015-06-16T21:18:51Z",
+   "description": "AI for Research and Engineering eXcellence (AiREX)",
+   "location": "Indian Institute of Science, Bangalore, India",
+   "login": "airexlab",
+   "name": "AI for Research and Engineering eXcellence (AiREX)"
+  }
+ },
+ "akiyamalab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "http://www.bi.cs.titech.ac.jp",
+   "created_at": "2015-12-14T05:53:16Z",
+   "description": "",
+   "location": "Ookayama, Meguro-ku, Tokyo, JAPAN",
+   "login": "akiyamalab",
+   "name": "Akiyama Lab."
+  }
+ },
+ "albumentations-team": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://albumentations.ai/",
+   "created_at": "2019-11-18T09:15:12Z",
+   "description": "Open-source image augmentation ecosystem for computer vision. Home of AlbumentationsX, Explore, benchmarks, and the MIT-licensed Albumentations archive.",
+   "location": "United States of America",
+   "login": "albumentations-team",
+   "name": "Albumentations.AI"
+  }
+ },
+ "alexslemonade": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.alexslemonade.org",
+   "created_at": "2017-06-23T15:26:30Z",
+   "description": "Childhood Cancer Data Lab of ALSF",
+   "location": null,
+   "login": "AlexsLemonade",
+   "name": "Alex's Lemonade Stand Foundation"
+  }
+ },
+ "algbio": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "www.helsinki.fi/algorithmic-bioinformatics",
+   "created_at": "2020-03-12T10:13:30Z",
+   "description": "",
+   "location": "Helsinki, Finland",
+   "login": "algbio",
+   "name": "Algorithmic Bioinformatics Lab @ University of Helsinki"
+  }
+ },
+ "allenai": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "http://www.allenai.org",
+   "created_at": "2013-10-11T21:51:21Z",
+   "description": "",
+   "location": "Seattle, WA",
+   "login": "allenai",
+   "name": "Ai2"
+  }
+ },
+ "altschulerwu-lab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "http://www.altschulerwulab.org/",
+   "created_at": "2013-09-09T15:52:09Z",
+   "description": "",
+   "location": "UCSF Medical Center",
+   "login": "AltschulerWu-Lab",
+   "name": "Altschuler-Wu Laboratory"
+  }
+ },
+ "always-on-intelligence": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2026-09-15T08:27:58Z",
+   "description": null,
+   "location": null,
+   "login": "Always-On-Intelligence",
+   "name": null
+  }
+ },
+ "amadeusbio-ai": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.amadeusbio.ai/",
+   "created_at": "2026-05-25T19:59:32Z",
+   "description": "where Agentic ML intersects Biology",
+   "location": "United States of America",
+   "login": "AmadeusBio-ai",
+   "name": "AmadeusBio.ai"
+  }
+ },
+ "amair-lab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://amair-lab.github.io",
+   "created_at": "2023-09-01T07:33:14Z",
+   "description": "Official organization of AMAIR. ",
+   "location": "China",
+   "login": "amair-lab",
+   "name": "Advanced Mechanisms Artificial Intelligence Research"
+  }
+ },
+ "amazon-far": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2025-09-25T18:50:20Z",
+   "description": "Amazon's Frontier AI & Robotics Org",
+   "location": "United States of America",
+   "login": "amazon-far",
+   "name": "Amazon FAR"
+  }
+ },
+ "amber-md": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "http://ambermd.org/",
+   "created_at": "2015-07-27T17:33:35Z",
+   "description": "For experienced Amber users: development versions of some parts of AmberTools",
+   "location": null,
+   "login": "Amber-MD",
+   "name": "Amber Molecular Dynamics"
+  }
+ },
+ "amberbiology": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://amberbiology.com",
+   "created_at": "2015-08-31T21:04:44Z",
+   "description": "working at the intersection of science & computation \u2022 partner @ESIPFed",
+   "location": "Cambridge MA",
+   "login": "amberbiology",
+   "name": "Amber Biology"
+  }
+ },
+ "amepproject": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://amepproject.de",
+   "created_at": "2024-01-05T09:30:25Z",
+   "description": "Python data analysis package for active and soft matter simulations",
+   "location": "Germany",
+   "login": "amepproject",
+   "name": "The AMEP project"
+  }
+ },
+ "ananikov-lab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://ananikovlab.ru",
+   "created_at": "2020-02-22T16:36:36Z",
+   "description": "Laboratory of Prof. Valentine Ananikov at Russian Academy of Sciences. Interests: molecular complexity and transformations.",
+   "location": "Moscow, Russia",
+   "login": "Ananikov-Lab",
+   "name": "Laboratory of Metal-Complex and Nanoscale Catalysts"
+  }
+ },
+ "appautomaton": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://appautomaton.com/",
+   "created_at": "2025-08-30T02:28:22Z",
+   "description": "App Automaton, Agentic AI in the new Era",
+   "location": null,
+   "login": "appautomaton",
+   "name": "App Automaton"
+  }
+ },
+ "appliedscientific": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2026-03-02T01:34:27Z",
+   "description": "",
+   "location": null,
+   "login": "AppliedScientific",
+   "name": "Applied Scientific Intelligence"
+  }
+ },
+ "archeone-ai": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "http://www.archeoneai.com/",
+   "created_at": "2026-11-04T12:27:47Z",
+   "description": "",
+   "location": "China",
+   "login": "ArcheOne-AI",
+   "name": "ArcheOne AI"
+  }
+ },
+ "archimono": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2026-05-24T06:52:07Z",
+   "description": null,
+   "location": null,
+   "login": "archimono",
+   "name": null
+  }
+ },
+ "arcinstitute": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://arcinstitute.org/",
+   "created_at": "2022-03-25T17:00:07Z",
+   "description": "",
+   "location": "United States of America",
+   "login": "ArcInstitute",
+   "name": "Arc Research Institute"
+  }
+ },
+ "argonne-lcf": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.alcf.anl.gov",
+   "created_at": "2019-07-01T15:53:35Z",
+   "description": "ALCF is a DOE Office of Science User Facility that provides leadership supercomputing resources to advance scientific research.",
+   "location": "Chicago, IL",
+   "login": "argonne-lcf",
+   "name": "Argonne Leadership Computing Facility - ALCF"
+  }
+ },
+ "argonrobotics-ai": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.argonrobotics.ai",
+   "created_at": "2026-10-12T21:04:05Z",
+   "description": "Argon Robotics builds Alloy, an open-source physics engine for robot learning: robots, cloth, liquids and soft bodies in one scene.",
+   "location": null,
+   "login": "argonrobotics-ai",
+   "name": "Argon Robotics"
+  }
+ },
+ "arnaroo": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "Biocodecs.org",
+   "created_at": "2023-11-14T00:03:13Z",
+   "description": "Arnaroo ribologicals",
+   "location": null,
+   "login": "Arnaroo",
+   "name": "Arnaroo"
+  }
+ },
+ "arpiarsaunderslab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2023-05-24T21:28:01Z",
+   "description": "Saunders Lab @ OHSU",
+   "location": null,
+   "login": "ArpiarSaundersLab",
+   "name": "Saunders Lab"
+  }
+ },
+ "artificial-scientist-lab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2021-09-13T12:37:51Z",
+   "description": "Repos of the Artificial Scientist Lab at the University of T\u00fcbingen, Germany.",
+   "location": "Germany",
+   "login": "artificial-scientist-lab",
+   "name": "Artificial Scientist Lab"
+  }
+ },
+ "artiquare": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.artiquare.com",
+   "created_at": "2023-06-16T10:43:15Z",
+   "description": "",
+   "location": null,
+   "login": "artiquare",
+   "name": "artiquare.com"
+  }
+ },
+ "asig-x": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://kailaili.github.io/",
+   "created_at": "2024-03-21T19:01:49Z",
+   "description": "Research group on mobile robotic systems and embodied AI",
+   "location": "Sweden",
+   "login": "ASIG-X",
+   "name": "Agile Sensing and Intelligence Group (ASIG)"
+  }
+ },
+ "astrazeneca": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.astrazeneca.com/",
+   "created_at": "2015-12-17T15:54:22Z",
+   "description": "Data and AI: Unlocking new science insights",
+   "location": "Global",
+   "login": "AstraZeneca",
+   "name": "AstraZeneca"
+  }
+ },
+ "athalea-software": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://athalea.co/",
+   "created_at": "2026-10-04T20:18:38Z",
+   "description": "Technology for science: research software, computing infrastructure, and data tools.",
+   "location": "Colombia",
+   "login": "athalea-software",
+   "name": "Athalea"
+  }
+ },
+ "atlasanalyticslab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://atlasanalyticslab.github.io/",
+   "created_at": "2026-02-05T18:24:15Z",
+   "description": "This is official GitHub account of Atlas Analytics Lab in Computer Science and Software Engineering (CSSE) Department at Concordia University",
+   "location": "Canada",
+   "login": "AtlasAnalyticsLab",
+   "name": "Atlas Analytics Lab"
+  }
+ },
+ "atomgptlab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2025-06-02T21:42:47Z",
+   "description": "Data-driven materials design",
+   "location": null,
+   "login": "atomgptlab",
+   "name": "atomgptlab"
+  }
+ },
+ "atomic-samplers": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2024-10-06T18:38:19Z",
+   "description": null,
+   "location": null,
+   "login": "Atomic-Samplers",
+   "name": null
+  }
+ },
+ "atomicarchitects": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://atomicarchitects.github.io/",
+   "created_at": "2019-02-04T04:10:36Z",
+   "description": "Research Group of Prof. Tess Smidt",
+   "location": "United States of America",
+   "login": "atomicarchitects",
+   "name": "The Atomic Architects"
+  }
+ },
+ "atomind-ai": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://huggingface.co/spaces/atomind/mlip-arena",
+   "created_at": "2024-03-12T20:32:38Z",
+   "description": "Fair, reproducible, scalable AI system for atomistic modeling with atom in mind",
+   "location": null,
+   "login": "atomind-ai",
+   "name": "Atomind"
+  }
+ },
+ "atomistic-lab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2025-05-09T11:33:53Z",
+   "description": "",
+   "location": null,
+   "login": "atomistic-lab",
+   "name": "Atomistic lab development Team"
+  }
+ },
+ "atomly-materials-research-lab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2019-03-05T09:07:03Z",
+   "description": "",
+   "location": "Beijing, China",
+   "login": "atomly-materials-research-lab",
+   "name": "Atomly Materials Research Lab"
+  }
+ },
+ "augmented-nature": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://augmentednature.ai",
+   "created_at": "2025-05-26T15:10:48Z",
+   "description": "",
+   "location": null,
+   "login": "Augmented-Nature",
+   "name": "Augmented Nature"
+  }
+ },
+ "australian-protein-design-initiative": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2024-06-17T22:57:03Z",
+   "description": null,
+   "location": null,
+   "login": "Australian-Protein-Design-Initiative",
+   "name": "Australian Protein Design Initiative"
+  }
+ },
+ "autodrive-ecosystem": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://autodrive-ecosystem.github.io",
+   "created_at": "2022-11-27T01:18:32Z",
+   "description": "AutoDRIVE is a comprehensive, flexible and integrated digital twin ecosystem for enhancing autonomous driving research and education.",
+   "location": null,
+   "login": "AutoDRIVE-Ecosystem",
+   "name": "AutoDRIVE"
+  }
+ },
+ "awesome-aeco": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://awesome-aeco.org/",
+   "created_at": "2026-11-25T00:18:16Z",
+   "description": "Curated open-source tools for Architecture, Engineering, Construction & Operations.",
+   "location": null,
+   "login": "awesome-aeco",
+   "name": "Awesome AECO"
+  }
+ },
+ "awesome-spectral-indices": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2022-05-11T13:36:05Z",
+   "description": "Awesome Spectral Indices Ecosystem Organization",
+   "location": null,
+   "login": "awesome-spectral-indices",
+   "name": "Awesome Spectral Indices"
+  }
+ },
+ "awslabs": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "http://amazon.com/aws/",
+   "created_at": "2013-01-17T19:11:21Z",
+   "description": "AWS Labs",
+   "location": "Seattle, WA",
+   "login": "awslabs",
+   "name": "Amazon Web Services - Labs"
+  }
+ },
+ "axisvela": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2026-03-29T03:40:29Z",
+   "description": "AxisVela is an open-core software ecosystem for enterprise autonomy, exploring how AI agents, workflows, robots, digital twins, and human decision-makers can op",
+   "location": null,
+   "login": "axisvela",
+   "name": "AxisVela"
+  }
+ },
+ "baratilab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "www.baratilab.com",
+   "created_at": "2018-09-10T20:31:05Z",
+   "description": "",
+   "location": "Carnegie Mellon University",
+   "login": "BaratiLab",
+   "name": "BaratiLab"
+  }
+ },
+ "basf": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.basf.com",
+   "created_at": "2017-03-08T15:47:28Z",
+   "description": "We create chemistry for a sustainable future",
+   "location": null,
+   "login": "basf",
+   "name": "BASF"
+  }
+ },
+ "baudotlab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2021-07-08T09:51:31Z",
+   "description": "",
+   "location": null,
+   "login": "BAUDOTlab",
+   "name": "Systems Biomedicine Team @AMU"
+  }
+ },
+ "becksteinlab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://becksteinlab.physics.asu.edu",
+   "created_at": "2015-03-05T04:14:57Z",
+   "description": "Computational Biophysics at Arizona State University",
+   "location": "Tempe, AZ",
+   "login": "Becksteinlab",
+   "name": "Becksteinlab"
+  }
+ },
+ "bic-mac-challenge": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "bic-mac-challenge.github.io",
+   "created_at": "2026-01-06T07:45:54Z",
+   "description": "Organization for the Big Cross-Modal Attenuation Correction (BIC-MAC) Challenge held at MICCAI 2026.",
+   "location": "Denmark",
+   "login": "bic-mac-challenge",
+   "name": "BIC-MAC Challenge 2026"
+  }
+ },
+ "bifold-pathomics": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://web.ml.tu-berlin.de",
+   "created_at": "2023-09-22T12:29:04Z",
+   "description": "Machine learning for histopathology and omics data at the Berlin Institute for the Foundations of Learning and Data (BIFOLD)",
+   "location": "Germany",
+   "login": "bifold-pathomics",
+   "name": "BIFOLD Pathomics"
+  }
+ },
+ "bimsbbioinfo": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "bioinformatics.mdc-berlin.de",
+   "created_at": "2014-01-23T15:25:57Z",
+   "description": "git repositories for the Akalin lab",
+   "location": "Berlin, Germany",
+   "login": "BIMSBbioinfo",
+   "name": "BIMSB bioinformatics platform / Akalin Lab"
+  }
+ },
+ "binary-core-llc": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://binarycore.us",
+   "created_at": "2026-03-16T18:23:00Z",
+   "description": "",
+   "location": null,
+   "login": "binary-core-llc",
+   "name": "Binary Core LLC"
+  }
+ },
+ "bindralab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2022-01-14T21:31:22Z",
+   "description": "",
+   "location": null,
+   "login": "bindralab",
+   "name": "Bindra Lab"
+  }
+ },
+ "bioaf": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://bioaf.co",
+   "created_at": "2026-03-07T16:10:07Z",
+   "description": " self-hosted platform for orchestrating bioinformatics pipelines, managing experimental metadata, and running reproducible compute workloads.",
+   "location": "United States of America",
+   "login": "bioAF",
+   "name": "bioAF"
+  }
+ },
+ "biodiversitycellatlas": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://biodiversitycellatlas.org",
+   "created_at": "2025-03-12T13:59:46Z",
+   "description": "Coordinated international effort aimed at molecularly characterizing cell types across the eukaryotic tree of life",
+   "location": "Spain",
+   "login": "biodiversitycellatlas",
+   "name": "Biodiversity Cell Atlas"
+  }
+ },
+ "biofam": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2017-05-19T12:28:53Z",
+   "description": "Our groups develop and apply computational approaches to study molecular variations and their phenotypic consequence.",
+   "location": null,
+   "login": "bioFAM",
+   "name": null
+  }
+ },
+ "bioinfomachinelearning": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2021-10-04T21:33:12Z",
+   "description": null,
+   "location": null,
+   "login": "BioinfoMachineLearning",
+   "name": null
+  }
+ },
+ "biomedia-mbzuai": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2021-04-11T08:53:36Z",
+   "description": null,
+   "location": null,
+   "login": "BioMedIA-MBZUAI",
+   "name": null
+  }
+ },
+ "biomedia-mira": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2019-07-16T08:34:42Z",
+   "description": "",
+   "location": null,
+   "login": "biomedia-mira",
+   "name": "Team MIRA - BioMedIA"
+  }
+ },
+ "bionlplab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://penglab.weill.cornell.edu/",
+   "created_at": "2020-04-24T03:20:14Z",
+   "description": "",
+   "location": "New York City",
+   "login": "bionlplab",
+   "name": "BioNLP Lab"
+  }
+ },
+ "biosymphony": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://biosymphony.github.io/",
+   "created_at": "2026-05-06T15:22:32Z",
+   "description": "AI agent tools for biological research",
+   "location": "United States of America",
+   "login": "BioSymphony",
+   "name": "BioSymphony"
+  }
+ },
+ "black-forest-labs": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://bfl.ai/",
+   "created_at": "2024-03-19T17:43:15Z",
+   "description": "",
+   "location": null,
+   "login": "black-forest-labs",
+   "name": "Black Forest Labs"
+  }
+ },
+ "blurlabsai": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "blurlabs.ai",
+   "created_at": "2025-07-28T08:32:53Z",
+   "description": "Building AI reconstruction models",
+   "location": "France",
+   "login": "BlurLabsAI",
+   "name": "Blur Labs"
+  }
+ },
+ "boehringer-ingelheim": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://boehringer-ingelheim.com",
+   "created_at": "2020-03-30T15:16:29Z",
+   "description": "Boehringer Ingelheim is one of the world's largest pharmaceutical companies, and the largest private one. Headquartered in Ingelheim, it operates globally",
+   "location": null,
+   "login": "Boehringer-Ingelheim",
+   "name": "Boehringer Ingelheim"
+  }
+ },
+ "boevalab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "boevalab.com",
+   "created_at": "2016-08-02T10:23:10Z",
+   "description": "Computational (Epi-)genetics of Cancer",
+   "location": "Zurich",
+   "login": "BoevaLab",
+   "name": "Boeva Lab, ETH Zurich"
+  }
+ },
+ "bojarlab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://dbojar.com/bojar-lab/",
+   "created_at": "2021-01-07T08:25:52Z",
+   "description": "Machine Learning in Glycobiology and Systems Biology",
+   "location": "Gothenburg, Sweden",
+   "login": "BojarLab",
+   "name": "BojarLab"
+  }
+ },
+ "bowang-lab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2019-05-24T17:10:00Z",
+   "description": "BoWang's Lab at University of Toronto",
+   "location": "190 Elizabeth St, Toronto, ON M5G 2C4 Canada",
+   "login": "bowang-lab",
+   "name": "WangLab @ U of T"
+  }
+ },
+ "brain-science": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2025-08-02T08:01:58Z",
+   "description": "A place where to store joint-first authorship works.",
+   "location": null,
+   "login": "brAIn-science",
+   "name": "brAIn-science"
+  }
+ },
+ "brainchip-inc": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.brainchipinc.com/",
+   "created_at": "2019-10-08T08:19:49Z",
+   "description": "",
+   "location": "United States of America",
+   "login": "Brainchip-Inc",
+   "name": "Brainchip"
+  }
+ },
+ "briscverse": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2026-07-20T12:40:53Z",
+   "description": "Fast tools for single-cell analysis and bioinformatics",
+   "location": null,
+   "login": "briscverse",
+   "name": null
+  }
+ },
+ "buaa-ci-lab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "http://www.ci-lab.net/",
+   "created_at": "2024-07-19T08:00:54Z",
+   "description": "Computational Intelligence Research Group at ACT Lab in Beihang University",
+   "location": null,
+   "login": "BUAA-CI-LAB",
+   "name": "CI Lab"
+  }
+ },
+ "bytedance": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://opensource.bytedance.com",
+   "created_at": "2013-04-15T08:03:53Z",
+   "description": "",
+   "location": "Singapore",
+   "login": "bytedance",
+   "name": "Bytedance Inc."
+  }
+ },
+ "bytedance-seed": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://seed.bytedance.com/",
+   "created_at": "2025-03-12T04:55:10Z",
+   "description": "",
+   "location": null,
+   "login": "ByteDance-Seed",
+   "name": null
+  }
+ },
+ "calibra-robotics": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.calibrarobotics.com/",
+   "created_at": "2026-09-08T05:45:22Z",
+   "description": "",
+   "location": null,
+   "login": "Calibra-Robotics",
+   "name": "Calibra Robotics"
+  }
+ },
+ "caltechmsc": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.wag.caltech.edu",
+   "created_at": "2025-02-11T05:19:14Z",
+   "description": "The Material and Process Simulation Center (MSC) at Caltech focuses on developing advanced computational methods to predict materials properties, catalysis.....",
+   "location": "United States of America",
+   "login": "caltechmsc",
+   "name": "The Material and Process Simulation Center (MSC) | Caltech"
+  }
+ },
+ "camail-official": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://camail.org/",
+   "created_at": "2025-05-03T07:21:06Z",
+   "description": "",
+   "location": "T\u00fcbingen",
+   "login": "camail-official",
+   "name": "Computational Applied Mathematics & AI Lab"
+  }
+ },
+ "camlab-ethz": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://camlab.ethz.ch",
+   "created_at": "2024-04-02T14:36:25Z",
+   "description": "We are part of the Seminar for Applied Mathematics at the Department of Mathematics.",
+   "location": "Switzerland",
+   "login": "camlab-ethz",
+   "name": "Computational and Applied Mathematics Laboratory @ ETH Zurich"
+  }
+ },
+ "camsai": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://camsai.org",
+   "created_at": "2024-10-17T00:53:16Z",
+   "description": "Consortium for the Advancement of Materials Science with AI",
+   "location": null,
+   "login": "camsai",
+   "name": "CAMSAI"
+  }
+ },
+ "cantinilab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2022-10-21T13:10:38Z",
+   "description": "",
+   "location": "France",
+   "login": "cantinilab",
+   "name": "Machine Learning for Integrative Genomics lab"
+  }
+ },
+ "caravagnalab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "www.caravagnalab.org",
+   "created_at": "2020-10-17T15:11:20Z",
+   "description": "The Cancer Data Science Laboratory at the University of Trieste, Italy. PI Giulio Caravagna. ",
+   "location": "Trieste",
+   "login": "caravagnalab",
+   "name": "Caravagna Lab"
+  }
+ },
+ "carmonalab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.unige.ch/medecine/pati/en/groupes/1071carmona",
+   "created_at": "2019-03-12T06:59:11Z",
+   "description": "Single-cell omics data science at the Department of Pathology of Immunology of the University of Geneva",
+   "location": "Switzerland",
+   "login": "carmonalab",
+   "name": "Cancer Systems Immunology Lab"
+  }
+ },
+ "catg-github": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2023-12-18T06:25:31Z",
+   "description": "",
+   "location": null,
+   "login": "CATG-Github",
+   "name": "Center for Applied and Translational Genomics (CATG)"
+  }
+ },
+ "ccpbiosim": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.ccpbiosim.org",
+   "created_at": "2017-08-15T13:30:03Z",
+   "description": "This is the development repository of the Collaborative Computational Project for Biomolecular Simulation",
+   "location": "UK",
+   "login": "CCPBioSim",
+   "name": "CCPBioSim"
+  }
+ },
+ "cddlab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://cddlab.io/",
+   "created_at": "2024-02-27T13:05:36Z",
+   "description": "",
+   "location": null,
+   "login": "cddlab",
+   "name": null
+  }
+ },
+ "cddleiden": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "http://www.cddl.nl/",
+   "created_at": "2021-11-05T17:22:54Z",
+   "description": "",
+   "location": "Netherlands",
+   "login": "CDDLeiden",
+   "name": "Computational Drug Discovery Leiden"
+  }
+ },
+ "cdk": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://cdk.github.io/",
+   "created_at": "2010-05-11T07:42:41Z",
+   "description": "Chem- and bioinformatics library",
+   "location": null,
+   "login": "cdk",
+   "name": "The Chemistry Development Kit"
+  }
+ },
+ "cellgeni": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.sanger.ac.uk/group/cellular-genomics-informatics/",
+   "created_at": "2017-12-16T22:36:53Z",
+   "description": "Wellcome Sanger Institute",
+   "location": "United Kingdom",
+   "login": "cellgeni",
+   "name": "Cellular Genomics Informatics"
+  }
+ },
+ "celvoxes": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "celvox.co",
+   "created_at": "2024-03-31T19:42:55Z",
+   "description": "The Voice of Cells",
+   "location": "Netherlands",
+   "login": "CelVoxes",
+   "name": "Celvox"
+  }
+ },
+ "chaobrain": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://chaobrain.com",
+   "created_at": "2024-10-26T09:48:00Z",
+   "description": "Modeling XBrain with BrainX. ",
+   "location": null,
+   "login": "chaobrain",
+   "name": "\u5927\u5c3a\u5ea6\u8111\u4eff\u771f\u5b9e\u9a8c\u5ba4 Digital Brain Laboratory"
+  }
+ },
+ "charlotte-charmlab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2024-06-12T20:50:32Z",
+   "description": null,
+   "location": null,
+   "login": "Charlotte-CharMLab",
+   "name": null
+  }
+ },
+ "chatmaterials": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2026-03-10T01:16:36Z",
+   "description": null,
+   "location": null,
+   "login": "chatmaterials",
+   "name": null
+  }
+ },
+ "chempane": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2026-11-22T17:02:34Z",
+   "description": null,
+   "location": null,
+   "login": "chempane",
+   "name": null
+  }
+ },
+ "chitin-dev": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "chitin-ide.dev",
+   "created_at": "2026-07-10T07:07:44Z",
+   "description": "chitin is an agent-native computational chemistry and bioinformatics integrated development suite",
+   "location": null,
+   "login": "chitin-dev",
+   "name": null
+  }
+ },
+ "chung-research-group": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "chung-research-group.github.io",
+   "created_at": "2025-06-16T20:54:22Z",
+   "description": "Dataset and software repository from Chung Research Group @ Pusan National University, Busan, Korea (South)",
+   "location": "Korea, South",
+   "login": "Chung-Research-Group",
+   "name": "Chung Research Group"
+  }
+ },
+ "cmpmech": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://cmpmech.github.io",
+   "created_at": "2024-05-02T18:26:06Z",
+   "description": "",
+   "location": null,
+   "login": "cmpmech",
+   "name": "computational mechanics group at the chair of data science in civil engineering"
+  }
+ },
+ "cocacola-lab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "cocacola-lab.com",
+   "created_at": "2023-02-15T07:18:53Z",
+   "description": "Cognition and Language Lab @BJTU. And we like \u80a5\u5b85\u5feb\u4e50\u6c34.",
+   "location": null,
+   "login": "cocacola-lab",
+   "name": "CoLa Lab"
+  }
+ },
+ "cognano": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.cognano.co.jp",
+   "created_at": "2022-05-24T12:49:47Z",
+   "description": "VHH antibody designing and manufacturing.",
+   "location": null,
+   "login": "cognano",
+   "name": "COGNANO, Inc."
+  }
+ },
+ "cola-laboratory": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://colalab.ai/",
+   "created_at": "2018-08-20T14:05:56Z",
+   "description": "Computational Optimization for Learning and Adaptive Systems",
+   "location": "United Kingdom",
+   "login": "COLA-Laboratory",
+   "name": "COLA Laboratory"
+  }
+ },
+ "coleygroup": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "coley.mit.edu",
+   "created_at": "2019-09-15T20:45:55Z",
+   "description": "",
+   "location": null,
+   "login": "coleygroup",
+   "name": "Coley Research Group @ MIT"
+  }
+ },
+ "collab4exanbody": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2023-07-04T14:07:37Z",
+   "description": "",
+   "location": null,
+   "login": "Collab4exaNBody",
+   "name": "Collaboration workspace for exaNBody"
+  }
+ },
+ "complat": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "http://www.complat.kit.edu/",
+   "created_at": "2015-11-11T12:08:10Z",
+   "description": "",
+   "location": "Karlsruhe",
+   "login": "ComPlat",
+   "name": "ComPlat - Compound Platform @ Karlsruhe Institute of Technology (KIT)"
+  }
+ },
+ "complextissue": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://complextissue.com",
+   "created_at": "2023-02-02T15:55:45Z",
+   "description": "Research group led by Prof. Victor Puelles, PhD, at Aarhus University.",
+   "location": "Denmark",
+   "login": "complextissue",
+   "name": "Complex Tissue lab"
+  }
+ },
+ "compositional-robot": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2026-10-08T21:39:56Z",
+   "description": null,
+   "location": null,
+   "login": "compositional-robot",
+   "name": null
+  }
+ },
+ "computational-cell-analytics": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://user.informatik.uni-goettingen.de/~pape41/",
+   "created_at": "2022-06-01T08:16:32Z",
+   "description": "",
+   "location": null,
+   "login": "computational-cell-analytics",
+   "name": null
+  }
+ },
+ "computationalpathologygroup": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.computationalpathologygroup.eu/",
+   "created_at": "2016-12-14T11:00:48Z",
+   "description": "Radboud University Medical Center",
+   "location": "The Netherlands",
+   "login": "computationalpathologygroup",
+   "name": "Computational Pathology Group"
+  }
+ },
+ "core-bioinformatics": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.corebioinf.stemcells.cam.ac.uk/",
+   "created_at": "2020-09-14T16:34:15Z",
+   "description": "",
+   "location": null,
+   "login": "Core-Bioinformatics",
+   "name": "Core Bioinformatics group"
+  }
+ },
+ "cosbidev": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.unicampus.it/ricerca/unita-di-ricerca/sistemi-di-elaborazione-e-bioinformatica",
+   "created_at": "2020-10-27T13:41:17Z",
+   "description": "",
+   "location": "Universit\u00e0 Campus Bio-Medico di Roma",
+   "login": "cosbidev",
+   "name": "CoSBi.dev"
+  }
+ },
+ "cosmol-studio": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2025-04-10T10:36:55Z",
+   "description": "Comprehensive Structured Representation Learning Platform for Biomolecules",
+   "location": null,
+   "login": "cosmol-studio",
+   "name": "cosmol-studio"
+  }
+ },
+ "costalab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "http://costalab.org/",
+   "created_at": "2016-03-11T07:44:45Z",
+   "description": "",
+   "location": "Aachen, Germany",
+   "login": "CostaLab",
+   "name": "CostaLab"
+  }
+ },
+ "cpclab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2022-11-17T14:06:30Z",
+   "description": null,
+   "location": null,
+   "login": "CPCLab",
+   "name": null
+  }
+ },
+ "cryoem-cnio": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2021-04-22T12:39:45Z",
+   "description": "",
+   "location": null,
+   "login": "cryoEM-CNIO",
+   "name": "cryoEM CNIO"
+  }
+ },
+ "cuhk-aim-group": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.ee.cuhk.edu.hk/~yxyuan/",
+   "created_at": "2023-02-05T11:36:15Z",
+   "description": "The Artificial Intelligence in Medicine (AIM) Group from The Chinese University of Hong Kong (CUHK)",
+   "location": "Hong Kong",
+   "login": "CUHK-AIM-Group",
+   "name": null
+  }
+ },
+ "cvlab-stonybrook": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www3.cs.stonybrook.edu/~cvl/index.html",
+   "created_at": "2019-06-04T15:37:03Z",
+   "description": "Computer Vision Lab at Stony Brook University",
+   "location": "Stony Brook, New York",
+   "login": "cvlab-stonybrook",
+   "name": "CVLab@StonyBrook"
+  }
+ },
+ "cwru-sdle": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https:\\\\mds3-coe.com",
+   "created_at": "2013-07-23T17:45:47Z",
+   "description": "",
+   "location": "Cleveland OH",
+   "login": "cwru-sdle",
+   "name": "CWRU SDLE"
+  }
+ },
+ "cxh-research": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://cxh.netlify.app/",
+   "created_at": "2023-02-20T16:06:46Z",
+   "description": "Code for my research projects",
+   "location": "China",
+   "login": "CXH-Research",
+   "name": null
+  }
+ },
+ "cyanea-bio": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://cyanea.bio",
+   "created_at": "2026-01-27T15:04:58Z",
+   "description": "The system of record for computational biology: versioned, re-runnable notebooks, datasets and protocols. Open source.",
+   "location": "Switzerland",
+   "login": "cyanea-bio",
+   "name": "Cyanea"
+  }
+ },
+ "cyberorigin2077": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://cyberorigin.ai/",
+   "created_at": "2024-07-24T03:25:27Z",
+   "description": "",
+   "location": "Singapore",
+   "login": "CyberOrigin2077",
+   "name": "CyberOrigin"
+  }
+ },
+ "cytomine": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://doc.uliege.cytomine.org/",
+   "created_at": "2013-06-17T20:33:36Z",
+   "description": "Collaborative analysis of multi-gigapixel images. Project managed by the University of Li\u00e8ge",
+   "location": "Li\u00e8ge, Belgium",
+   "login": "cytomine",
+   "name": "Cytomine"
+  }
+ },
+ "cytomining": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://cytomining.github.io",
+   "created_at": "2016-05-12T13:07:14Z",
+   "description": "Open-source tools for every stage of the single-cell image-based profiling workflow.",
+   "location": null,
+   "login": "cytomining",
+   "name": "Cytomining"
+  }
+ },
+ "dagroup-pku": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2025-12-27T16:41:45Z",
+   "description": "DAGroup (pronounced \u201cDAG\u201d) is a research lab at Peking University (PKU).",
+   "location": "China",
+   "login": "DAGroup-PKU",
+   "name": "DAGroup"
+  }
+ },
+ "dataanalyticsengineering": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.mib.uni-stuttgart.de/dae",
+   "created_at": "2020-01-29T14:58:10Z",
+   "description": "The Data Analytics in Engineering research group is located at the University of Stuttgart, Institute of Applied Mechanics (CE) and the SC SimTech.",
+   "location": "Germany",
+   "login": "DataAnalyticsEngineering",
+   "name": "Data Analytics in Engineering"
+  }
+ },
+ "datavil": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2024-09-17T02:58:01Z",
+   "description": "DataVil set you free...",
+   "location": null,
+   "login": "datavil",
+   "name": "DataVil"
+  }
+ },
+ "datawhalechina": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://datawhale.cn",
+   "created_at": "2018-12-21T11:17:27Z",
+   "description": "for the learner\uff0c\u548c\u5b66\u4e60\u8005\u4e00\u8d77\u6210\u957f",
+   "location": null,
+   "login": "datawhalechina",
+   "name": "Datawhale"
+  }
+ },
+ "daxiaorobotics": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.acerobotics.com",
+   "created_at": "2026-07-06T11:42:21Z",
+   "description": "Empowering every robot with a brilliant mind and an interesting soul.",
+   "location": "China",
+   "login": "DAXIAORobotics",
+   "name": "ACE Robotics"
+  }
+ },
+ "declare-lab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://declare-lab.github.io",
+   "created_at": "2019-12-23T09:24:42Z",
+   "description": "",
+   "location": "Singapore",
+   "login": "declare-lab",
+   "name": "Deep Cognition and Language Research (DeCLaRe) Lab"
+  }
+ },
+ "deep-symbolic-mathematics": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2023-10-09T15:44:55Z",
+   "description": null,
+   "location": null,
+   "login": "deep-symbolic-mathematics",
+   "name": null
+  }
+ },
+ "deepfoldprotein": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://deepfold.org",
+   "created_at": "2023-08-22T07:05:58Z",
+   "description": "DeepFold Research Team",
+   "location": "Korea, South",
+   "login": "DeepFoldProtein",
+   "name": "DeepFold Research Team"
+  }
+ },
+ "deepnoid-ai": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.deepnoid.com/",
+   "created_at": "2024-01-29T02:41:03Z",
+   "description": "",
+   "location": null,
+   "login": "deepnoid-ai",
+   "name": "DEEPNOID AI"
+  }
+ },
+ "deepwave-kaust": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "deepwave.kaust.edu.sa",
+   "created_at": "2022-09-26T10:23:59Z",
+   "description": "",
+   "location": "Saudi Arabia",
+   "login": "DeepWave-KAUST",
+   "name": "DeepWave - KAUST"
+  }
+ },
+ "degrootlab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2018-03-23T15:20:48Z",
+   "description": null,
+   "location": null,
+   "login": "deGrootLab",
+   "name": null
+  }
+ },
+ "deliverome-project": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://deliverome.org",
+   "created_at": "2026-03-31T23:09:42Z",
+   "description": "",
+   "location": "United States of America",
+   "login": "Deliverome-Project",
+   "name": "Deliverome Project"
+  }
+ },
+ "dexforce": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://en.dexforce.com/",
+   "created_at": "2021-06-24T04:10:19Z",
+   "description": "",
+   "location": null,
+   "login": "DexForce",
+   "name": null
+  }
+ },
+ "dexmal": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://dexmal.com",
+   "created_at": "2026-01-09T01:32:06Z",
+   "description": "Build Intelligent, Useful and Trustworthy Robots to Make Our Life Better.",
+   "location": null,
+   "login": "dexmal",
+   "name": "Dexmal"
+  }
+ },
+ "digbiolab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.digital-biotechnology.com/",
+   "created_at": "2024-02-09T12:40:13Z",
+   "description": "",
+   "location": "Denmark",
+   "login": "DigBioLab",
+   "name": "Digital Biotechnology Lab"
+  }
+ },
+ "disco-design": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2026-03-31T22:29:51Z",
+   "description": "",
+   "location": null,
+   "login": "DISCO-design",
+   "name": "DISCO"
+  }
+ },
+ "dls5-omics": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2023-03-02T11:08:37Z",
+   "description": null,
+   "location": null,
+   "login": "DLS5-Omics",
+   "name": null
+  }
+ },
+ "docking-org": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://docking.org",
+   "created_at": "2013-08-20T00:57:59Z",
+   "description": "The UCSF DOCK / ZINC / systems pharmacology development team develops software and databases for ligand discovery.",
+   "location": "San Francisco, California",
+   "login": "docking-org",
+   "name": "Docking.org Team"
+  }
+ },
+ "drug-discovery-ai": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2025-07-29T16:20:26Z",
+   "description": null,
+   "location": null,
+   "login": "drug-discovery-ai",
+   "name": null
+  }
+ },
+ "drugbud-suite": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2024-03-11T16:22:49Z",
+   "description": "A suite of computer-aided drug design tools",
+   "location": "Germany",
+   "login": "DrugBud-Suite",
+   "name": "DrugM8"
+  }
+ },
+ "drugclaw": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://drugclaw.com",
+   "created_at": "2026-03-10T08:55:53Z",
+   "description": "",
+   "location": "Hong Kong",
+   "login": "DrugClaw",
+   "name": null
+  }
+ },
+ "duartegroup": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.duartegroupchem.org/",
+   "created_at": "2019-07-09T14:43:08Z",
+   "description": "",
+   "location": "University of Oxford",
+   "login": "duartegroup",
+   "name": "duartegroup"
+  }
+ },
+ "eceo-epfl": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.epfl.ch/labs/eceo/",
+   "created_at": "2023-04-18T09:46:12Z",
+   "description": "",
+   "location": "Switzerland",
+   "login": "eceo-epfl",
+   "name": "Environmental Computational Science and Earth Observation Laboratory"
+  }
+ },
+ "echelonts": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "echelonts.net",
+   "created_at": "2026-06-24T18:27:13Z",
+   "description": "Software, Hardware, and More Solutions LLC based out of Brandenburg, KY, ran by Austin L. and Jamie J.",
+   "location": "United States of America",
+   "login": "echelonts",
+   "name": "Echelon Technology Solutions"
+  }
+ },
+ "edinburgh-chemistry-teaching": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2022-11-27T10:53:13Z",
+   "description": "",
+   "location": null,
+   "login": "Edinburgh-Chemistry-Teaching",
+   "name": "UoE Chemistry Teaching"
+  }
+ },
+ "ekumen-os": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "ekumenlabs.com",
+   "created_at": "2021-06-07T18:19:39Z",
+   "description": "",
+   "location": null,
+   "login": "Ekumen-OS",
+   "name": "Ekumen (OpenSource)"
+  }
+ },
+ "embodied-agent-arena": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://embodied-agent-arena.github.io/embodied-agent-arena/",
+   "created_at": "2026-09-28T15:46:31Z",
+   "description": "Evaluating ten frontier VLM agents across five robotic capabilities, with 1,000 cases and GeoProbe.",
+   "location": null,
+   "login": "embodied-agent-arena",
+   "name": "Embodied Agent Arena"
+  }
+ },
+ "embodied-ai-nexus": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2026-03-19T21:21:17Z",
+   "description": "",
+   "location": null,
+   "login": "embodied-ai-nexus",
+   "name": "Embodied AI Nexus"
+  }
+ },
+ "emnavi": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://emnavi.tech/",
+   "created_at": "2024-04-29T03:05:48Z",
+   "description": "\u8d85\u5fae\u667a\u5bfc\u6280\u672f\u56e2\u961f FROM \u6e05\u534e\u5927\u5b66",
+   "location": "China",
+   "login": "emNavi",
+   "name": "emNavi"
+  }
+ },
+ "emory-melody": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.cs.emory.edu/~wjin30/",
+   "created_at": "2024-04-11T00:02:52Z",
+   "description": "The Melody Lab is led by Dr. Wei Jin at Emory University. Melody stands for Machine Learning for Data Analytics.",
+   "location": "United States of America",
+   "login": "Emory-Melody",
+   "name": "Emory Melody Lab"
+  }
+ },
+ "eosin-platform": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://eosin.ai",
+   "created_at": "2026-02-10T04:27:05Z",
+   "description": "Computational biology deserves better infrastructure.",
+   "location": null,
+   "login": "eosin-platform",
+   "name": "Eosin Platform"
+  }
+ },
+ "epiblastai": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2025-08-09T22:33:54Z",
+   "description": "Development for biology",
+   "location": null,
+   "login": "epiblastai",
+   "name": "Epiblast"
+  }
+ },
+ "equinor": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://equinor.com/",
+   "created_at": "2010-12-16T14:09:24Z",
+   "description": "",
+   "location": "Norway",
+   "login": "equinor",
+   "name": "Equinor"
+  }
+ },
+ "esa-philab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2018-07-19T12:11:35Z",
+   "description": "",
+   "location": null,
+   "login": "ESA-PhiLab",
+   "name": "ESA \u03a6-lab"
+  }
+ },
+ "eth-siplab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://siplab.org",
+   "created_at": "2019-08-19T13:17:52Z",
+   "description": "",
+   "location": "Z\u00fcrich, Switzerland",
+   "login": "eth-siplab",
+   "name": "ETH Sensing, Interaction & Perception Lab"
+  }
+ },
+ "eumetsat": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.eumetsat.int/",
+   "created_at": "2022-01-26T08:31:33Z",
+   "description": "Welcome to the EUMETSAT github! Open source developments as part of \"EUMET\" - EUMETSAT engagement and technologies",
+   "location": "Darmstadt, Germany",
+   "login": "eumetsat",
+   "name": "EUMETSAT"
+  }
+ },
+ "evermind-ai": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "EverMind.ai",
+   "created_at": "2025-08-29T06:23:47Z",
+   "description": "",
+   "location": null,
+   "login": "EverMind-AI",
+   "name": "EverMind"
+  }
+ },
+ "evo-design": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://evodesign.org/",
+   "created_at": "2024-02-17T19:09:06Z",
+   "description": "Developing biological AI for human good",
+   "location": null,
+   "login": "evo-design",
+   "name": "Laboratory of Evolutionary Design"
+  }
+ },
+ "evoscientist": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://EvoScientist.ai/",
+   "created_at": "2026-01-26T11:15:39Z",
+   "description": "",
+   "location": null,
+   "login": "EvoScientist",
+   "name": "EvoScientist"
+  }
+ },
+ "exapsi": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2025-12-13T16:53:32Z",
+   "description": null,
+   "location": null,
+   "login": "ExaPsi",
+   "name": null
+  }
+ },
+ "exequantcode": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2024-12-05T10:59:17Z",
+   "description": "This organisation is to house codes developed by individuals within the University of Exeter Quantum Systems and Nanomaterials (QSN), and other aligned, groups.",
+   "location": "United Kingdom",
+   "login": "ExeQuantCode",
+   "name": "Exeter Quantum Codes"
+  }
+ },
+ "exscientia": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.exscientia.ai",
+   "created_at": "2018-10-01T16:30:05Z",
+   "description": "",
+   "location": "Oxford UK, Dundee UK",
+   "login": "Exscientia",
+   "name": "Exscientia"
+  }
+ },
+ "extwin-synthesis": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "www.extwin.com",
+   "created_at": "2025-09-28T04:35:48Z",
+   "description": "",
+   "location": null,
+   "login": "Extwin-Synthesis",
+   "name": "Extwin"
+  }
+ },
+ "factory360org": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2023-10-04T12:38:03Z",
+   "description": null,
+   "location": null,
+   "login": "factory360org",
+   "name": null
+  }
+ },
+ "fastcrest": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://fastcrest.com",
+   "created_at": "2026-04-30T17:30:45Z",
+   "description": "Open-source deployment infrastructure for VLA models. One CLI, multi-embodiment, multi-edge-target.",
+   "location": "San Francisco, CA",
+   "login": "FastCrest",
+   "name": "FastCrest"
+  }
+ },
+ "fideus-labs": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://fideus.io",
+   "created_at": "2024-09-30T14:23:31Z",
+   "description": "\u2a0dideus labs empowers innovators to extract insights from scientific and biomedical images to keep their competitive edge.",
+   "location": null,
+   "login": "fideus-labs",
+   "name": "\u2a0dideus labs"
+  }
+ },
+ "find-nuclei": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "www.find-nuclei.com",
+   "created_at": "2025-06-13T08:41:32Z",
+   "description": "",
+   "location": null,
+   "login": "Find-Nuclei",
+   "name": "Find Nuclei"
+  }
+ },
+ "flagopen": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2022-09-27T06:13:34Z",
+   "description": "FlagOpen, an open-source initiative by the Beijing Academy of Artificial Intelligence (BAAI), aims to foster an open-source ecosystem for AI technologies.",
+   "location": null,
+   "login": "FlagOpen",
+   "name": null
+  }
+ },
+ "flatironinstitute": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://flatironinstitute.org/",
+   "created_at": "2017-10-16T21:45:48Z",
+   "description": "@SimonsFoundation",
+   "location": "New York City",
+   "login": "flatironinstitute",
+   "name": "Flatiron Institute"
+  }
+ },
+ "fragever": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2026-02-26T16:37:00Z",
+   "description": "",
+   "location": null,
+   "login": "fragever",
+   "name": "Fragever"
+  }
+ },
+ "frames-sg": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://frames-sg.com",
+   "created_at": "2026-05-12T16:39:21Z",
+   "description": "Open-source Rust codecs and imaging tools for JPEG, JPEG XR, JPEG 2000, HTJ2K, DICOM, and digital pathology.",
+   "location": null,
+   "login": "frames-sg",
+   "name": "Frames"
+  }
+ },
+ "fusedio": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.fused.io/",
+   "created_at": "2024-02-22T16:45:33Z",
+   "description": "",
+   "location": null,
+   "login": "fusedio",
+   "name": "Fused"
+  }
+ },
+ "future-house": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "futurehouse.org",
+   "created_at": "2023-04-25T01:03:22Z",
+   "description": "",
+   "location": "United States of America",
+   "login": "Future-House",
+   "name": "FutureHouse"
+  }
+ },
+ "gen-verse": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2025-02-02T13:42:58Z",
+   "description": "Research led by Ling Yang, across Princeton, Stanford, Oxford, AItonomy Foundation",
+   "location": null,
+   "login": "Gen-Verse",
+   "name": "Gen-Verse"
+  }
+ },
+ "genentech": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://gene.com",
+   "created_at": "2013-03-19T20:17:59Z",
+   "description": "Dedicated to pursuing groundbreaking science to discover and develop medicines",
+   "location": "South San Francisco, CA",
+   "login": "Genentech",
+   "name": "Genentech"
+  }
+ },
+ "general-molecular-simulations": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2024-10-05T08:15:44Z",
+   "description": "",
+   "location": null,
+   "login": "general-molecular-simulations",
+   "name": null
+  }
+ },
+ "general-sequences": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2026-09-25T16:06:27Z",
+   "description": null,
+   "location": null,
+   "login": "General-Sequences",
+   "name": null
+  }
+ },
+ "genesis-molecular-ai": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://genesis.ml",
+   "created_at": "2026-11-20T18:35:35Z",
+   "description": "World leading experts in small molecule drug discovery with AI. Creators of Pearl, Ruby and the GEMS drug discovery platform.",
+   "location": "United States of America",
+   "login": "Genesis-Molecular-AI",
+   "name": "Genesis Molecular AI"
+  }
+ },
+ "genmilab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2026-05-16T05:17:37Z",
+   "description": "",
+   "location": null,
+   "login": "genmilab",
+   "name": "GenMI-Lab"
+  }
+ },
+ "genomiqueens": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://genomique.bio.ens.psl.eu/",
+   "created_at": "2014-06-02T10:00:37Z",
+   "description": "Genomics core facility of the Institut de Biologie de l'\u00c9cole normale sup\u00e9rieure",
+   "location": "France",
+   "login": "GenomiqueENS",
+   "name": "GenomiqueENS"
+  }
+ },
+ "gensi-thuair": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.gensi-thuair.com/",
+   "created_at": "2024-10-15T02:49:14Z",
+   "description": "Generative Symbolic Intelligence@THUAIR X Shanghai Al Lab",
+   "location": "China",
+   "login": "GenSI-THUAIR",
+   "name": "GenSI"
+  }
+ },
+ "geo-twin": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2024-12-05T12:05:39Z",
+   "description": null,
+   "location": null,
+   "login": "Geo-Twin",
+   "name": null
+  }
+ },
+ "geospaitial-lab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2023-05-25T22:46:40Z",
+   "description": "Forschungsteam f\u00fcr K\u00fcnstliche Intelligenz und kommunale Geoinformationen an der Westf\u00e4lischen Hochschule",
+   "location": "Germany",
+   "login": "geospaitial-lab",
+   "name": "geospaitial lab"
+  }
+ },
+ "gero-science": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://gero.ai/",
+   "created_at": "2020-11-19T14:58:07Z",
+   "description": "",
+   "location": null,
+   "login": "gero-science",
+   "name": "Gero"
+  }
+ },
+ "gersteinlab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "http://www.gersteinlab.org",
+   "created_at": "2012-04-20T12:45:48Z",
+   "description": "",
+   "location": "New Haven, CT",
+   "login": "gersteinlab",
+   "name": "Gerstein Lab"
+  }
+ },
+ "ginkgobioworks": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "http://ginkgobioworks.com/",
+   "created_at": "2011-07-16T13:58:51Z",
+   "description": "",
+   "location": "Boston, MA",
+   "login": "ginkgobioworks",
+   "name": "Ginkgo Bioworks"
+  }
+ },
+ "glasagent": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2024-11-06T10:36:45Z",
+   "description": "",
+   "location": "Germany",
+   "login": "glasagent",
+   "name": "GlasAgent"
+  }
+ },
+ "goekelab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "www.jglab.org",
+   "created_at": "2019-01-04T05:35:02Z",
+   "description": "Computational Transcriptomics - Third Generation Sequencing",
+   "location": "Genome Insitute of Singapore",
+   "login": "GoekeLab",
+   "name": "G\u00f6ke Lab"
+  }
+ },
+ "google-deepmind": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.deepmind.com/",
+   "created_at": "2014-08-30T05:33:51Z",
+   "description": "",
+   "location": null,
+   "login": "google-deepmind",
+   "name": "Google DeepMind"
+  }
+ },
+ "googlecloudplatform": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://cloud.google.com",
+   "created_at": "2012-11-16T04:52:17Z",
+   "description": "",
+   "location": null,
+   "login": "GoogleCloudPlatform",
+   "name": "Google Cloud Platform"
+  }
+ },
+ "gottgens-lab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.stemcells.cam.ac.uk/people/pi/gottgens",
+   "created_at": "2025-11-27T14:14:54Z",
+   "description": "Cellular decision making in normal and leukaemic blood stem cells",
+   "location": null,
+   "login": "Gottgens-lab",
+   "name": "Gottgens Lab"
+  }
+ },
+ "graph-com": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2021-06-09T19:51:14Z",
+   "description": "",
+   "location": null,
+   "login": "Graph-COM",
+   "name": null
+  }
+ },
+ "graph-robots": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2026-05-28T18:25:24Z",
+   "description": null,
+   "location": null,
+   "login": "graph-robots",
+   "name": null
+  }
+ },
+ "graylab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2013-01-24T23:11:12Z",
+   "description": "",
+   "location": null,
+   "login": "Graylab",
+   "name": "Gray Lab"
+  }
+ },
+ "haddocking": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://bonvinlab.org",
+   "created_at": "2013-10-08T11:51:46Z",
+   "description": "Computational Structural Biology Group @ Utrecht University",
+   "location": "Utrecht, The Netherlands",
+   "login": "haddocking",
+   "name": "HADDOCK"
+  }
+ },
+ "handicraft-computing-team": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://hpc.sustech.edu.cn/",
+   "created_at": "2023-04-08T15:09:33Z",
+   "description": "\u673a\u5173\u7b97\u5c3d\u592a\u806a\u660e\uff0c\u53cd\u8bef\u4e86\u537f\u537f\u6027\u547d; \u6562\u5c06\u5341\u6307\u5938\u9488\u5de7\uff0c\u4e0d\u628a\u53cc\u7709\u6597\u753b\u957f\u3002",
+   "location": "China",
+   "login": "Handicraft-Computing-Team",
+   "name": "\u5357\u65b9\u79d1\u6280\u5927\u5b66\u624b\u7b97\u961f\uff08SUSTech HPC Team\uff09"
+  }
+ },
+ "harbor-framework": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://harborframework.com/",
+   "created_at": "2026-01-22T02:07:15Z",
+   "description": "",
+   "location": "United States of America",
+   "login": "harbor-framework",
+   "name": "Harbor"
+  }
+ },
+ "hardylaboratory": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2026-11-10T03:44:27Z",
+   "description": "",
+   "location": null,
+   "login": "HardyLaboratory",
+   "name": null
+  }
+ },
+ "harvard-ai-and-robotics-lab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2024-08-23T15:00:31Z",
+   "description": "Engaging in research on AI and robotics. Lab website: http://wang.hms.harvard.edu",
+   "location": "United States of America",
+   "login": "Harvard-AI-and-Robotics-Lab",
+   "name": "Harvard AI and Robotics Lab"
+  }
+ },
+ "hautaniemilab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.helsinki.fi/en/researchgroups/systems-biology-of-drug-resistance-in-cancer",
+   "created_at": "2023-04-20T06:47:15Z",
+   "description": "The Systems Biology of Drug Resistance in Cancer group, University of Helsinki",
+   "location": "Finland",
+   "login": "HautaniemiLab",
+   "name": "Hautaniemi Lab"
+  }
+ },
+ "hebbian-robotics": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://hebbianrobotics.com/",
+   "created_at": "2026-04-11T06:31:36Z",
+   "description": "Developing robots that extend what humanity can do, for the benefit of the communities they serve.",
+   "location": null,
+   "login": "Hebbian-Robotics",
+   "name": "Hebbian Robotics (YC S26)"
+  }
+ },
+ "hermitech-l3c": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://linkup.top/hermitech_holdings",
+   "created_at": "2023-11-27T02:20:16Z",
+   "description": "Education, entertainment and Scientific Development.",
+   "location": "United States of America",
+   "login": "HermiTech-L3C",
+   "name": "HermiTech Holdings "
+  }
+ },
+ "hewlettpackard": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "http://www.hpe.com",
+   "created_at": "2013-11-21T20:53:00Z",
+   "description": "Hewlett Packard Enterprise on github; please contact github@hpe.com for access",
+   "location": null,
+   "login": "HewlettPackard",
+   "name": "Hewlett Packard Enterprise"
+  }
+ },
+ "hexafuture": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2026-09-27T14:07:06Z",
+   "description": "Bridging the digital and physical world by coding",
+   "location": null,
+   "login": "HexaFuture",
+   "name": "HexaFuture"
+  }
+ },
+ "hexakinetica": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "www.hexakinetica.com",
+   "created_at": "2025-02-24T18:19:50Z",
+   "description": null,
+   "location": null,
+   "login": "hexakinetica",
+   "name": null
+  }
+ },
+ "hiobuy": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://hiobuy.com/",
+   "created_at": "2026-08-26T07:34:28Z",
+   "description": "China Sourcing & Fulfillment Infrastructure. APIs, MCP, and open-source tools for developers, AI builders, and e-commerce businesses.",
+   "location": "China",
+   "login": "hiobuy",
+   "name": "HIOBuy"
+  }
+ },
+ "hipersimlab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2017-05-25T19:37:41Z",
+   "description": "",
+   "location": "United States of America",
+   "login": "HiPerSimLab",
+   "name": null
+  }
+ },
+ "hku-mars": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://mars.hku.hk",
+   "created_at": "2019-06-07T07:24:25Z",
+   "description": "Mechatronics and Robotic Systems (MaRS) Laboratory",
+   "location": "The University of Hong Kong",
+   "login": "hku-mars",
+   "name": "HKU-Mars-Lab"
+  }
+ },
+ "hku-medai": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://hku-medai.github.io/",
+   "created_at": "2021-09-29T05:46:58Z",
+   "description": "Advance biomedical data analysis to improve medical decision-making",
+   "location": "Hong Kong",
+   "login": "HKU-MedAI",
+   "name": "MedAI@HKU"
+  }
+ },
+ "hkustgz-ml4health-lab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2025-12-18T03:51:35Z",
+   "description": null,
+   "location": null,
+   "login": "HKUSTGZ-ML4Health-Lab",
+   "name": "HKUSTGZ-ML4Health Lab"
+  }
+ },
+ "holobiomicslab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "www.holobiomicslab.cnrs.fr",
+   "created_at": "2023-06-19T11:47:06Z",
+   "description": "",
+   "location": "France",
+   "login": "HolobiomicsLab",
+   "name": "HolobiomicsLab"
+  }
+ },
+ "holtwood-genomics": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2026-08-06T12:50:35Z",
+   "description": "Legacy genomics archive (prior mainline, maintenance only): C++/Rust compression, alignment, SIMD, bounded-memory pipelines. Maintained by @holtwood.",
+   "location": "China",
+   "login": "holtwood-genomics",
+   "name": "Holtwood Genomics"
+  }
+ },
+ "hopkinslaboratory": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2018-10-18T21:49:40Z",
+   "description": null,
+   "location": null,
+   "login": "HopkinsLaboratory",
+   "name": null
+  }
+ },
+ "hsg-aiml": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "www.hsg.ai",
+   "created_at": "2020-01-13T13:09:38Z",
+   "description": "Deep Learning Research by AIML Lab @ HSG",
+   "location": "St.Gallen",
+   "login": "HSG-AIML",
+   "name": "Artificial Intelligence & Machine Learning (AIML Lab) @ HSG"
+  }
+ },
+ "hysonlab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://hytruongson.github.io/HySonLab/",
+   "created_at": "2022-07-02T06:03:28Z",
+   "description": "This is Prof. Truong-Son Hy's research group. We work on AI for Science, Bioinformatics, Drug Discovery, Drug Repurposing, and Medical AI.",
+   "location": "United States of America",
+   "login": "HySonLab",
+   "name": "HySonLab"
+  }
+ },
+ "i-3l": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "i-3l.github.io",
+   "created_at": "2026-09-09T04:08:15Z",
+   "description": "I3L: Iterative Interactive Imitation Learning for Whole-Body Mobile Manipulation",
+   "location": null,
+   "login": "i-3l",
+   "name": "I3L"
+  }
+ },
+ "ibm": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.ibm.com/opensource/",
+   "created_at": "2012-02-21T22:13:01Z",
+   "description": "Open Source @ IBM",
+   "location": "United States of America",
+   "login": "IBM",
+   "name": "International Business Machines"
+  }
+ },
+ "icon-lab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.icon.bilkent.edu.tr",
+   "created_at": "2017-05-23T20:25:41Z",
+   "description": "",
+   "location": null,
+   "login": "icon-lab",
+   "name": "ICON Lab"
+  }
+ },
+ "idso-fa1-pathology": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2023-10-19T13:18:16Z",
+   "description": "",
+   "location": "United States of America",
+   "login": "idso-fa1-pathology",
+   "name": " UT MD Anderson IDSO-FA1-Pathology"
+  }
+ },
+ "ieee-ies-industrial-ai-lab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://ieee-ies-industrial-ai-lab.github.io/industrial-ai-hub/",
+   "created_at": "2026-03-06T14:55:12Z",
+   "description": "Open benchmarking initiative for industrial AI, aligned with IEEE IES publication tracks (TIE, TII, JESTPE, IECON).",
+   "location": "Egypt",
+   "login": "IEEE-IES-Industrial-AI-Lab",
+   "name": "IEEE IES Industrial AI Lab"
+  }
+ },
+ "imop-lab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2024-02-01T10:11:41Z",
+   "description": "",
+   "location": null,
+   "login": "IMOP-lab",
+   "name": "IMOP-Lab (\u539f\u6279)"
+  }
+ },
+ "impact-l": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "users.encs.concordia.ca/~impact/",
+   "created_at": "2025-05-21T15:08:01Z",
+   "description": "IMPACT: Image Processing And Characterization of Tissue",
+   "location": "Canada",
+   "login": "IMPACT-L",
+   "name": "IMPACT Lab"
+  }
+ },
+ "imprintlab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2023-12-22T21:41:18Z",
+   "description": "",
+   "location": null,
+   "login": "ImprintLab",
+   "name": "Imprint Lab"
+  }
+ },
+ "industrial-edge": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://siemens.com/industrial-edge",
+   "created_at": "2020-10-08T20:51:28Z",
+   "description": "",
+   "location": null,
+   "login": "industrial-edge",
+   "name": "Industrial Edge"
+  }
+ },
+ "inflexa-ai": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://inflexa.ai",
+   "created_at": "2026-02-07T15:54:50Z",
+   "description": "The open-source orchestrator for computational biology.",
+   "location": "United States of America",
+   "login": "inflexa-ai",
+   "name": "Inflexa"
+  }
+ },
+ "infocusp": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.infocusp.com/",
+   "created_at": "2017-03-22T08:08:02Z",
+   "description": "",
+   "location": "India",
+   "login": "infocusp",
+   "name": "Infocusp"
+  }
+ },
+ "inm-leibniz": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.leibniz-inm.de",
+   "created_at": "2026-10-02T11:38:56Z",
+   "description": "",
+   "location": "Germany",
+   "login": "inm-leibniz",
+   "name": "Leibniz Institute for New Materials"
+  }
+ },
+ "insardev": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://insar.dev",
+   "created_at": "2026-03-08T18:05:21Z",
+   "description": "InSAR.dev\u2014Python Ecosystem for Synthetic Aperture Radar",
+   "location": null,
+   "login": "InSARdev",
+   "name": "InSARdev"
+  }
+ },
+ "intelligen-ai": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2024-08-07T13:46:57Z",
+   "description": null,
+   "location": null,
+   "login": "IntelliGen-AI",
+   "name": null
+  }
+ },
+ "intelligent-control-lab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.ri.cmu.edu/robotics-groups/intelligent-control-lab/",
+   "created_at": "2019-01-25T01:18:27Z",
+   "description": "We are part of the Robotics Institute at Carnegie Mellon University",
+   "location": null,
+   "login": "intelligent-control-lab",
+   "name": "Intelligent Control Lab"
+  }
+ },
+ "intelligentmechanicslab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://qzhe.umn.edu/",
+   "created_at": "2022-08-26T17:37:27Z",
+   "description": "Computing, Intelligence & Mechanics",
+   "location": "Minneapolis",
+   "login": "IntelligentMechanicsLab",
+   "name": "Intelligent Mechanics Lab "
+  }
+ },
+ "internlm": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://chat.intern-ai.org.cn/",
+   "created_at": "2023-06-02T16:14:55Z",
+   "description": "",
+   "location": "China",
+   "login": "InternLM",
+   "name": null
+  }
+ },
+ "internscience": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2023-12-20T15:26:39Z",
+   "description": "Shanghai Artificial Intelligence Laboratory",
+   "location": "China",
+   "login": "InternScience",
+   "name": "Intern Science"
+  }
+ },
+ "into-cps-association": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "http://www.into-cps.org",
+   "created_at": "2017-11-02T12:21:31Z",
+   "description": "INtegrated TOol chain for model-based design of CPSs repositories",
+   "location": null,
+   "login": "INTO-CPS-Association",
+   "name": "The INTO-CPS Association"
+  }
+ },
+ "ioai-tech": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://io-ai.tech",
+   "created_at": "2023-09-14T07:45:26Z",
+   "description": "Real-world robotics & embodied AI data infrastructure. Soft-hardware platforms for scalable training data.",
+   "location": "Shenzhen, China",
+   "login": "ioai-tech",
+   "name": "IO-AI.tech"
+  }
+ },
+ "iowarp": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "iowarp.ai",
+   "created_at": "2024-09-16T17:56:11Z",
+   "description": "Solving data bottlenecks using AI to accelerate scientific workflows.",
+   "location": "United States of America",
+   "login": "iowarp",
+   "name": "IOWarp"
+  }
+ },
+ "isayevlab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://isayevlab.org/",
+   "created_at": "2020-04-18T04:17:46Z",
+   "description": "",
+   "location": "Pittsburgh, PA",
+   "login": "isayevlab",
+   "name": "Isayev Lab  @ Carnegie Mellon"
+  }
+ },
+ "isri-aist": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2017-02-16T13:47:15Z",
+   "description": "",
+   "location": null,
+   "login": "isri-aist",
+   "name": "Intelligent Systems Research Institute, AIST"
+  }
+ },
+ "issmteam": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://issm.jpl.nasa.gov",
+   "created_at": "2023-10-16T14:02:55Z",
+   "description": "Official GitHub organization for the Ice-sheet and Sea-level System Model (ISSM)",
+   "location": "United States of America",
+   "login": "ISSMteam",
+   "name": "Ice-sheet and Sea-level System Model (ISSM)"
+  }
+ },
+ "itu-biai": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://github.com/itu-biai",
+   "created_at": "2023-03-04T08:29:22Z",
+   "description": "Istanbul Technical University Biomedical Imaging & AI Lab",
+   "location": "T\u00fcrkiye",
+   "login": "itu-biai",
+   "name": "Biomedical Imaging & AI Lab (BIAI Lab)"
+  }
+ },
+ "iunera": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.iunera.com",
+   "created_at": "2014-11-14T13:10:47Z",
+   "description": null,
+   "location": "Deutschland",
+   "login": "iunera",
+   "name": "iunera"
+  }
+ },
+ "jerboaburrow": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "jerboa.app",
+   "created_at": "2022-07-21T07:19:30Z",
+   "description": "Creating apps and games",
+   "location": null,
+   "login": "JerboaBurrow",
+   "name": "Jerboa"
+  }
+ },
+ "jhuldr": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://jhuldr.github.io",
+   "created_at": "2025-04-21T14:43:27Z",
+   "description": "Learning, Discovery, Reasoning (LDR) Group @ JHU",
+   "location": "United States of America",
+   "login": "jhuldr",
+   "name": "LDR Group @ JHU"
+  }
+ },
+ "jinhongdu-lab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2026-07-23T01:22:44Z",
+   "description": "",
+   "location": "Hong Kong",
+   "login": "JinHongDu-Lab",
+   "name": "JinHongDu-Lab"
+  }
+ },
+ "jinzhezenggroup": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://jinzhezeng.group",
+   "created_at": "2024-04-14T21:50:52Z",
+   "description": "Jinzhe Zeng's research group at University of Science and Technology of China",
+   "location": "China",
+   "login": "jinzhezenggroup",
+   "name": "Jinzhe Zeng Group"
+  }
+ },
+ "johnsonandjohnson": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2015-06-24T18:33:30Z",
+   "description": "",
+   "location": null,
+   "login": "johnsonandjohnson",
+   "name": "Johnson & Johnson"
+  }
+ },
+ "jubiotech": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.fz-juelich.de/ibg/ibg-1/EN/Home/home_node.html",
+   "created_at": "2021-03-31T15:36:37Z",
+   "description": "",
+   "location": "Forschungszentrum J\u00fclich",
+   "login": "JuBiotech",
+   "name": "IBG-1: Biotechnology"
+  }
+ },
+ "justins-engineering": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://justinsengineering.com",
+   "created_at": "2023-08-29T16:04:39Z",
+   "description": "",
+   "location": "United States of America",
+   "login": "justins-engineering",
+   "name": "JES"
+  }
+ },
+ "k-dense-ai": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "www.k-dense.ai",
+   "created_at": "2025-10-16T21:22:41Z",
+   "description": "A world leader in empowering scientists with AI agentic tools.",
+   "location": "United States of America",
+   "login": "K-Dense-AI",
+   "name": "K-Dense"
+  }
+ },
+ "kalarislabs": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "kalarislabs.com",
+   "created_at": "2026-07-07T11:52:23Z",
+   "description": "Applied AI lab building the infrastructure for the agentic era",
+   "location": "India",
+   "login": "KalarisLabs",
+   "name": "Kalarislabs"
+  }
+ },
+ "kellislab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "compbio.mit.edu",
+   "created_at": "2021-10-25T14:35:27Z",
+   "description": "Manolis Kellis Lab at MIT and Broad Institute",
+   "location": "United States of America",
+   "login": "KellisLab",
+   "name": "MIT CompBio Group"
+  }
+ },
+ "kitaolab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "http://www.kitao.bio.titech.ac.jp",
+   "created_at": "2019-12-04T00:14:02Z",
+   "description": "",
+   "location": "\u3012152-8550 \u6771\u4eac\u90fd\u76ee\u9ed2\u533a \u5927\u5ca1\u5c712-12-1 M6-13",
+   "login": "Kitaolab",
+   "name": "Kitao Laboratory at School of Life Science and Technology, Tokyo Institute of Technology"
+  }
+ },
+ "kitwaremedical": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.kitware.com/medical-computing/",
+   "created_at": "2012-11-03T23:17:11Z",
+   "description": "Kitware is the lead developer of CMake, ParaView, ITK, and VTK.   We also develop special-purpose algorithms and applications, featured here.",
+   "location": "Kitware, Inc.",
+   "login": "KitwareMedical",
+   "name": "KitwareMedical"
+  }
+ },
+ "klamt-lab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.mpi-magdeburg.mpg.de/14969/arb",
+   "created_at": "2019-11-27T15:08:14Z",
+   "description": "Software developed by members of the ARB group headed by Steffen Klamt at the Max Planck Institute Magdeburg",
+   "location": "Magdeburg",
+   "login": "klamt-lab",
+   "name": "Steffen Klamt's Lab at the Max Planck Institute Magdeburg"
+  }
+ },
+ "krishnaswamylab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://krishnaswamylab.org",
+   "created_at": "2017-04-05T21:27:00Z",
+   "description": "",
+   "location": "New Haven, CT",
+   "login": "KrishnaswamyLab",
+   "name": "Krishnaswamy Lab"
+  }
+ },
+ "lab-cosmo": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "http://cosmo.epfl.ch",
+   "created_at": "2014-03-30T23:20:49Z",
+   "description": "",
+   "location": "EPFL - STI - Institute of Materials",
+   "login": "lab-cosmo",
+   "name": "Laboratory of Computational Science and Modeling"
+  }
+ },
+ "labclaw": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://labclaw.org",
+   "created_at": "2026-02-24T19:33:31Z",
+   "description": "Open-source infrastructure for AI-native scientific labs",
+   "location": "Cambridge, MA",
+   "login": "labclaw",
+   "name": "LabClaw"
+  }
+ },
+ "labgpt-science": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://labgpt.com",
+   "created_at": "2026-04-16T18:44:18Z",
+   "description": "LabGPT is the next evolution of autonomous science\u2014a \"Self-Driving Laboratory\" that bridges the gap between digital intelligence and physical reality.",
+   "location": "United States of America",
+   "login": "LabGPT-science",
+   "name": "LabGPT"
+  }
+ },
+ "laboratoire-de-chemoinformatique": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "http://infochim.u-strasbg.fr/",
+   "created_at": "2020-09-11T13:20:22Z",
+   "description": "Chemoinformatics Laboratory",
+   "location": "Strasbourg, France",
+   "login": "Laboratoire-de-Chemoinformatique",
+   "name": "Laboratoire-de-Chemoinformatique"
+  }
+ },
+ "lamda-nesy": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "www.lamda.nju.edu.cn/guolz",
+   "created_at": "2024-10-21T11:59:21Z",
+   "description": "Neuro-Symbolic, LLM Reasoning & Planning, Multi-Modal Reasoning, Agent",
+   "location": null,
+   "login": "LAMDA-NeSy",
+   "name": "LAMDA-NeSy @ Nanjing University"
+  }
+ },
+ "lammpstutorials": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://lammpstutorials.github.io/",
+   "created_at": "2021-01-20T13:58:36Z",
+   "description": "A set of tutorials for the LAMMPS code",
+   "location": null,
+   "login": "lammpstutorials",
+   "name": "LAMMPS tutorials"
+  }
+ },
+ "lanl": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.lanl.gov/",
+   "created_at": "2011-01-26T20:40:10Z",
+   "description": "",
+   "location": "Los Alamos, New Mexico, USA",
+   "login": "lanl",
+   "name": "Los Alamos National Laboratory"
+  }
+ },
+ "lbc-lnbio": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://lnbio.cnpem.br/thematic-programs/bioinformatics/",
+   "created_at": "2014-10-31T16:53:10Z",
+   "description": "Repository of Computational Biology Laboratory - LBC ",
+   "location": "Rua Giuseppe M\u00e1ximo Scolfaro, 10.000 Polo II de Alta Tecnologia de Campinas - Campinas/SP, Brasil",
+   "login": "LBC-LNBio",
+   "name": "Computational Biology Laboratory @ LNBio/CNPEM"
+  }
+ },
+ "lcmd-epfl": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://lcmd.epfl.ch/",
+   "created_at": "2020-01-29T14:34:22Z",
+   "description": "",
+   "location": "Lausanne",
+   "login": "lcmd-epfl",
+   "name": "Laboratory for Computational Molecular Design"
+  }
+ },
+ "lcrawlab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2018-06-05T17:07:20Z",
+   "description": "",
+   "location": "United States of America",
+   "login": "lcrawlab",
+   "name": "Crawford Lab"
+  }
+ },
+ "lean-dojo": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://leandojo.org/",
+   "created_at": "2023-06-13T20:33:57Z",
+   "description": "Machine Learning for Theorem Proving in Lean",
+   "location": "United States of America",
+   "login": "lean-dojo",
+   "name": "LeanDojo"
+  }
+ },
+ "lematerial": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2024-11-19T19:19:40Z",
+   "description": null,
+   "location": null,
+   "login": "LeMaterial",
+   "name": null
+  }
+ },
+ "lens-lab-ai": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2024-03-02T13:49:10Z",
+   "description": "",
+   "location": "United States of America",
+   "login": "LENS-Lab-AI",
+   "name": null
+  }
+ },
+ "libdense": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2026-07-17T17:18:59Z",
+   "description": "High-density multiplayer state engine ",
+   "location": null,
+   "login": "libdense",
+   "name": "libdense"
+  }
+ },
+ "ligandpro": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://ligandpro.ru/",
+   "created_at": "2025-06-24T20:35:43Z",
+   "description": "AI-powered Drug Design Startup",
+   "location": "Russian Federation",
+   "login": "LigandPro",
+   "name": "LigandPro"
+  }
+ },
+ "lightwheelai": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://lightwheel.ai/",
+   "created_at": "2024-02-06T12:46:03Z",
+   "description": "",
+   "location": null,
+   "login": "LightwheelAI",
+   "name": null
+  }
+ },
+ "linketic": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2025-03-20T08:42:37Z",
+   "description": "Link the virtual and the real.",
+   "location": null,
+   "login": "Linketic",
+   "name": null
+  }
+ },
+ "liulab-bioelectronics-harvard": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://liulab.seas.harvard.edu/",
+   "created_at": "2021-04-14T05:34:50Z",
+   "description": "",
+   "location": "United States of America",
+   "login": "LiuLab-Bioelectronics-Harvard",
+   "name": null
+  }
+ },
+ "llnl": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://software.llnl.gov",
+   "created_at": "2013-11-12T16:52:49Z",
+   "description": "For over 70 years, the Lawrence Livermore National Laboratory has applied science and technology to make the world a safer place.",
+   "location": "Livermore, CA, USA",
+   "login": "llnl",
+   "name": "Lawrence Livermore National Laboratory"
+  }
+ },
+ "lokahq": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.loka.com/",
+   "created_at": "2015-09-04T17:59:17Z",
+   "description": "What you develop matters",
+   "location": null,
+   "login": "LokaHQ",
+   "name": "Loka Inc."
+  }
+ },
+ "londonaicentre": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2024-02-10T11:35:20Z",
+   "description": "Multi-modal data and AI, for biomedical research, population health, and clinical diagnostics",
+   "location": "United Kingdom",
+   "login": "londonaicentre",
+   "name": "London AI Centre"
+  }
+ },
+ "lpdi-epfl": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2018-05-09T12:09:25Z",
+   "description": "",
+   "location": null,
+   "login": "LPDI-EPFL",
+   "name": "Laboratory of Protein Design and Immunoengineering"
+  }
+ },
+ "lykeion-tech": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://app.lykeion.tech",
+   "created_at": "2026-11-14T05:58:37Z",
+   "description": "A research lab where agents work and people steer",
+   "location": "Denmark",
+   "login": "lykeion-tech",
+   "name": "Lykeion"
+  }
+ },
+ "ma-compbio-lab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.cs.cmu.edu/~jianma/",
+   "created_at": "2025-11-24T21:29:06Z",
+   "description": "Developing biologically grounded AI to understand genomes, cells, and tissues across scales.",
+   "location": "United States of America",
+   "login": "ma-compbio-lab",
+   "name": "Ma Lab at CMU"
+  }
+ },
+ "machinelearninglifescience": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://mlls.dk/",
+   "created_at": "2021-01-04T08:59:26Z",
+   "description": "",
+   "location": null,
+   "login": "MachineLearningLifeScience",
+   "name": "Machine Learning in Life Science"
+  }
+ },
+ "macrocosm-os": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "www.macrocosmos.ai",
+   "created_at": "2024-03-16T19:37:47Z",
+   "description": "The Home of Liquid. Compute, Training, Intelligence.",
+   "location": "United Kingdom",
+   "login": "macrocosm-os",
+   "name": "Macrocosmos"
+  }
+ },
+ "mahmoodlab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "www.mahmoodlab.org",
+   "created_at": "2019-12-08T22:33:59Z",
+   "description": "AI for Pathology Image Analysis Lab @ HMS / BWH",
+   "location": "Boston, MA",
+   "login": "mahmoodlab",
+   "name": "Mahmood Lab @ Harvard/MGB"
+  }
+ },
+ "marmotlab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://marmotlab.org",
+   "created_at": "2019-04-30T04:40:44Z",
+   "description": "MultiAgent Robotic MOTion laboratory at the National University of Singapore",
+   "location": "National University of Singapore (NUS)",
+   "login": "marmotlab",
+   "name": "MARMot Lab @ NUS-ME"
+  }
+ },
+ "martini-force-field-initiative": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "http://cgmartini.nl/",
+   "created_at": "2022-12-13T20:44:02Z",
+   "description": "Advancing Coarse-Grained (Bio)molecular Simulations",
+   "location": null,
+   "login": "Martini-Force-Field-Initiative",
+   "name": "Martini Force Field Initiative"
+  }
+ },
+ "matagenthub": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2025-07-29T15:56:32Z",
+   "description": "",
+   "location": null,
+   "login": "MatAgentHub",
+   "name": null
+  }
+ },
+ "matchms": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2020-03-19T14:09:55Z",
+   "description": "",
+   "location": null,
+   "login": "matchms",
+   "name": "matchms"
+  }
+ },
+ "materialyzeai": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "materialyze.ai",
+   "created_at": "2013-08-15T14:41:39Z",
+   "description": "Our mission is to accelerate the design and discovery of breakthrough materials through the integration of theory, experiments, and AI.",
+   "location": "Singapore",
+   "login": "materialyzeai",
+   "name": "Materialyze.AI"
+  }
+ },
+ "mazurowski-lab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2022-03-17T21:52:08Z",
+   "description": "",
+   "location": null,
+   "login": "mazurowski-lab",
+   "name": "Mazurowski Lab"
+  }
+ },
+ "mbzuai-nlp": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://mbzuai.ac.ae/",
+   "created_at": "2022-10-31T10:30:13Z",
+   "description": "Mohamed bin Zayed University of Artificial Intelligence NLP department",
+   "location": "United Arab Emirates",
+   "login": "mbzuai-nlp",
+   "name": "MBZUAI NLP department"
+  }
+ },
+ "mbzuai-oryx": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.ival-mbzuai.net/",
+   "created_at": "2023-05-18T10:36:52Z",
+   "description": "A Library for Large Vision-Language Models",
+   "location": null,
+   "login": "mbzuai-oryx",
+   "name": "ORYX"
+  }
+ },
+ "mcg-nju": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "mcg.nju.edu.cn",
+   "created_at": "2020-04-01T02:18:35Z",
+   "description": "",
+   "location": "Nanjing",
+   "login": "MCG-NJU",
+   "name": "Multimedia Computing Group, Nanjing University"
+  }
+ },
+ "mcity": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://mcity.umich.edu",
+   "created_at": "2017-05-10T17:30:02Z",
+   "description": "Repository for software used to support the Mcity autonomous/connected vehicle test facility and member system access.",
+   "location": "Ann Arbor, Michigan",
+   "login": "mcity",
+   "name": "Mcity"
+  }
+ },
+ "mdcourse": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://mdcourse.github.io/",
+   "created_at": "2022-01-01T09:51:38Z",
+   "description": "Learn MD using Python",
+   "location": null,
+   "login": "mdcourse",
+   "name": "PythonMD"
+  }
+ },
+ "mdil-snu": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2019-05-13T13:51:24Z",
+   "description": null,
+   "location": null,
+   "login": "MDIL-SNU",
+   "name": null
+  }
+ },
+ "mechamind-labs": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.youtube.com/@MechaMindLabs",
+   "created_at": "2025-08-01T17:44:50Z",
+   "description": "Build The Unbuilt",
+   "location": "Mumbai, India",
+   "login": "MechaMind-Labs",
+   "name": "MechaMind Labs"
+  }
+ },
+ "medmcp": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://medmcp.ai",
+   "created_at": "2026-03-04T12:56:14Z",
+   "description": "An Open Agentic Ecosystem for Medical Imaging Workflows",
+   "location": null,
+   "login": "medmcp",
+   "name": "MedMCP"
+  }
+ },
+ "medmlx": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://medmlx.org",
+   "created_at": "2026-10-08T02:16:02Z",
+   "description": "Native medical imaging models on Apple Silicon",
+   "location": null,
+   "login": "MedMLX",
+   "name": null
+  }
+ },
+ "meituan": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://tech.meituan.com/",
+   "created_at": "2011-08-13T05:08:30Z",
+   "description": "\u7f8e\u56e2\u6280\u672f\u56e2\u961f\u5b98\u65b9\u8d26\u53f7\uff0c\u90e8\u5206\u9879\u76ee\u4e5f\u53ef\u4ee5\u8bbf\u95ee\uff1ahttps://github.com/meituan-dianping \u3002",
+   "location": "Beijing, China",
+   "login": "meituan",
+   "name": "\u7f8e\u56e2 Meituan"
+  }
+ },
+ "mendelsresearchgroup": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2024-01-31T12:30:27Z",
+   "description": "The offical repository for the computational engineering group ",
+   "location": "Israel",
+   "login": "MendelsResearchGroup",
+   "name": "Mendels Research Group "
+  }
+ },
+ "merlinquantum": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2025-06-05T15:00:23Z",
+   "description": null,
+   "location": null,
+   "login": "merlinquantum",
+   "name": null
+  }
+ },
+ "meteoswiss": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.meteoswiss.ch",
+   "created_at": "2014-12-23T07:39:39Z",
+   "description": "Federal Office of Meteorology and Climatology MeteoSwiss",
+   "location": "Zurich, Geneva, Locarno, Payerne",
+   "login": "MeteoSwiss",
+   "name": "MeteoSwiss"
+  }
+ },
+ "mic-dkfz": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.dkfz.de/en/mic/",
+   "created_at": "2017-09-07T12:01:20Z",
+   "description": "Division of Medical Image Computing, German Cancer Research Center (DKFZ)",
+   "location": "Heidelberg, Germany",
+   "login": "MIC-DKFZ",
+   "name": "MIC-DKFZ"
+  }
+ },
+ "microchiptech": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "http://www.microchip.com",
+   "created_at": "2014-09-25T06:13:11Z",
+   "description": "This is the github source code location for Microchip Technology",
+   "location": "Chandler, AZ",
+   "login": "MicrochipTech",
+   "name": "Microchip Technology"
+  }
+ },
+ "microsoft": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://opensource.microsoft.com",
+   "created_at": "2013-12-10T19:06:48Z",
+   "description": "Open source projects and samples from Microsoft",
+   "location": "Redmond, WA",
+   "login": "microsoft",
+   "name": "Microsoft"
+  }
+ },
+ "mics-lab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "http://www.mics.centralesupelec.fr/",
+   "created_at": "2022-07-20T15:38:53Z",
+   "description": "Research laboratory in Mathematics and Computer Science at CentraleSup\u00e9lec.",
+   "location": "France",
+   "login": "MICS-Lab",
+   "name": null
+  }
+ },
+ "mims-harvard": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://zitniklab.hms.harvard.edu",
+   "created_at": "2020-02-06T00:27:36Z",
+   "description": "",
+   "location": "Harvard",
+   "login": "mims-harvard",
+   "name": "Artificial Intelligence for Medicine and Science @ Harvard Zitnik Lab"
+  }
+ },
+ "mindola-ai": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2026-07-31T15:41:44Z",
+   "description": "",
+   "location": "Netherlands",
+   "login": "Mindola-ai",
+   "name": "Mindola"
+  }
+ },
+ "mingti-org": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2026-03-25T05:27:50Z",
+   "description": "",
+   "location": null,
+   "login": "mingti-org",
+   "name": null
+  }
+ },
+ "mir-group": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://mir.g.harvard.edu/",
+   "created_at": "2018-08-27T19:46:04Z",
+   "description": "Materials Intelligence Group @ Harvard University ",
+   "location": "United States of America",
+   "login": "mir-group",
+   "name": "MIR@Harvard"
+  }
+ },
+ "ml-jku": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2018-06-15T14:02:11Z",
+   "description": "Software of the Institute for Machine Learning, JKU Linz",
+   "location": "Linz, Austria",
+   "login": "ml-jku",
+   "name": "Institute for Machine Learning, Johannes Kepler University Linz"
+  }
+ },
+ "ml-struct-bio": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "ezlab.princeton.edu",
+   "created_at": "2022-12-31T17:37:51Z",
+   "description": "Computational methods for advancing cryo-EM and structural biology research",
+   "location": null,
+   "login": "ml-struct-bio",
+   "name": "E.Z. Lab @ Princeton"
+  }
+ },
+ "mlacs-developers": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2024-06-17T13:28:36Z",
+   "description": null,
+   "location": null,
+   "login": "mlacs-developers",
+   "name": null
+  }
+ },
+ "mlbio-epfl": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://brbiclab.epfl.ch/",
+   "created_at": "2022-10-06T21:13:21Z",
+   "description": "Machine Learning for Biomedicine Lab @ EPFL",
+   "location": "Switzerland",
+   "login": "mlbio-epfl",
+   "name": "MLBio Lab "
+  }
+ },
+ "mll-lab-nu": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2025-03-25T01:20:31Z",
+   "description": "",
+   "location": null,
+   "login": "mll-lab-nu",
+   "name": "MLL Lab"
+  }
+ },
+ "mmb-irb": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://mmb.irbbarcelona.org/",
+   "created_at": "2024-09-18T09:52:20Z",
+   "description": "Group focused on the study of molecular recognition processes of biological significance from methodological and application points of view.",
+   "location": "Spain",
+   "login": "mmb-irb",
+   "name": "MMB"
+  }
+ },
+ "model3dbio": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://model3dbio.csic.es/",
+   "created_at": "2025-11-20T13:03:41Z",
+   "description": "The group has a clear multidisciplinary character, development and application of computational methods for the structural modeling of biomolecules of interest.",
+   "location": "Spain",
+   "login": "Model3DBio",
+   "name": "Structural bioinformatics for wine sciences (Model3DBio) "
+  }
+ },
+ "mogura-rs": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://mogura-rs.github.io/mogura/",
+   "created_at": "2024-08-10T06:43:32Z",
+   "description": "<-- mogumi-chan ",
+   "location": "\u211d^{6N}",
+   "login": "mogura-rs",
+   "name": null
+  }
+ },
+ "molecularai": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2020-03-15T16:08:55Z",
+   "description": "Software from the Molecular AI department at AstraZeneca R&D",
+   "location": null,
+   "login": "MolecularAI",
+   "name": "AstraZeneca - Molecular AI"
+  }
+ },
+ "moleculehub": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2023-12-20T07:25:27Z",
+   "description": "A collection of cheminformatics tools written in Julia",
+   "location": "Canada",
+   "login": "MoleculeHub",
+   "name": "MoleculeHub"
+  }
+ },
+ "molinx-ai": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2026-11-26T04:14:25Z",
+   "description": null,
+   "location": null,
+   "login": "molinx-ai",
+   "name": null
+  }
+ },
+ "molml": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://molecularmachinelearning.com/",
+   "created_at": "2020-09-04T17:00:23Z",
+   "description": null,
+   "location": "Eindhoven, The Netherlands",
+   "login": "molML",
+   "name": "Molecular Machine Learning"
+  }
+ },
+ "molmod": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "http://molmod.ugent.be",
+   "created_at": "2012-06-05T03:53:17Z",
+   "description": "Technologiepark 46, 9052 Zwijnaarde, Belgium",
+   "location": "Belgium",
+   "login": "molmod",
+   "name": "Center for Molecular Modeling (CMM), Ghent University"
+  }
+ },
+ "molsuit": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2026-07-08T15:41:16Z",
+   "description": null,
+   "location": null,
+   "login": "molsuit",
+   "name": null
+  }
+ },
+ "mongodb-industry-solutions": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://mongodb.com",
+   "created_at": "2021-12-17T12:12:46Z",
+   "description": "",
+   "location": null,
+   "login": "mongodb-industry-solutions",
+   "name": "MongoDB Industry Solutions"
+  }
+ },
+ "mosaic-group": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://sbalzarini-lab.org",
+   "created_at": "2021-02-05T07:15:30Z",
+   "description": "Research Group of Prof. Ivo Sbalzarini",
+   "location": "Switzerland",
+   "login": "mosaic-group",
+   "name": "Sbalzarini Lab"
+  }
+ },
+ "mqcomplab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2023-09-03T22:54:01Z",
+   "description": "MQ Lab software and projects",
+   "location": "United States of America",
+   "login": "mqcomplab",
+   "name": "mqcomplab"
+  }
+ },
+ "msdllcpapers": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://msd.com",
+   "created_at": "2023-06-22T16:54:31Z",
+   "description": "This GitHub's main purpose is to house open source code repositories published by MSD for public use ,research, and for publications outside the United States",
+   "location": "United States of America",
+   "login": "MSDLLCpapers",
+   "name": "MSD  Inventing for Life"
+  }
+ },
+ "msr3d": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2024-06-06T12:19:40Z",
+   "description": null,
+   "location": null,
+   "login": "MSR3D",
+   "name": null
+  }
+ },
+ "multimolecule": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2024-04-02T08:25:06Z",
+   "description": null,
+   "location": null,
+   "login": "MultiMolecule",
+   "name": null
+  }
+ },
+ "murobotics-ai": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://murobotics.ai/",
+   "created_at": "2026-07-13T17:41:55Z",
+   "description": "",
+   "location": "United States of America",
+   "login": "murobotics-ai",
+   "name": "Mu Robotics"
+  }
+ },
+ "nasa": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.nasa.gov/software",
+   "created_at": "2011-06-13T22:19:22Z",
+   "description": "Read Instructions here: https://github.com/nasa/instructions/blob/master/docs/INSTRUCTIONS.md",
+   "location": "United States of America",
+   "login": "nasa",
+   "name": "NASA"
+  }
+ },
+ "nec-research": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.neclab.eu/",
+   "created_at": "2021-01-27T09:19:01Z",
+   "description": "Research software developed at NEC Laboratories Europe",
+   "location": "Heidelberg, Germany",
+   "login": "nec-research",
+   "name": "NEC Laboratories Europe"
+  }
+ },
+ "neural-mechanics-lab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2025-12-08T06:36:25Z",
+   "description": "Integrating scientific machine learning with computational mechanics",
+   "location": "Germany",
+   "login": "Neural-Mechanics-Lab",
+   "name": "NeuMechLab"
+  }
+ },
+ "newmatik": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.newmatik.com",
+   "created_at": "2020-09-08T14:28:07Z",
+   "description": "",
+   "location": "Germany",
+   "login": "newmatik",
+   "name": "newmatik"
+  }
+ },
+ "nf-core": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "http://nf-co.re",
+   "created_at": "2018-01-17T07:10:10Z",
+   "description": "A community effort to collect a curated set of analysis pipelines built using Nextflow.",
+   "location": "Sweden",
+   "login": "nf-core",
+   "name": "nf-core"
+  }
+ },
+ "nih-nei": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://nei.nih.gov/",
+   "created_at": "2020-12-03T20:13:22Z",
+   "description": "For more than 50 years, the National Eye Institute (NEI) has been on the front lines of vision research.",
+   "location": "Bethesda, Maryland",
+   "login": "NIH-NEI",
+   "name": "National Eye Institute"
+  }
+ },
+ "nju-rlc": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2025-03-08T11:14:51Z",
+   "description": null,
+   "location": null,
+   "login": "NJU-RLC",
+   "name": null
+  }
+ },
+ "njupt-cs-studev": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://studev.hicancan.top",
+   "created_at": "2026-09-22T14:11:11Z",
+   "description": "\u5357\u4eac\u90ae\u7535\u5927\u5b66\u8ba1\u7b97\u673a\u5b66\u9662\u3001\u8f6f\u4ef6\u5b66\u9662\u3001\u7f51\u7edc\u7a7a\u95f4\u5b89\u5168\u5b66\u9662\u5b66\u751f\u53d1\u5c55\u4e2d\u5fc3",
+   "location": "China",
+   "login": "NJUPT-CS-StuDev",
+   "name": "\u5357\u90ae\u8ba1\u8f6f\u7f51\u5b89\u5b66\u751f\u53d1\u5c55\u4e2d\u5fc3"
+  }
+ },
+ "noble-lab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://noble.gs.washington.edu",
+   "created_at": "2020-08-31T02:19:34Z",
+   "description": "",
+   "location": null,
+   "login": "Noble-Lab",
+   "name": "Noble Lab Department of Genome Sciences UW"
+  }
+ },
+ "noegroup": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2014-07-15T16:07:56Z",
+   "description": "",
+   "location": null,
+   "login": "noegroup",
+   "name": "AI4Science group, FU Berlin (Frank No\u00e9 and co-workers)"
+  }
+ },
+ "nokv-lab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://nokv.io/",
+   "created_at": "2026-06-18T06:07:06Z",
+   "description": "",
+   "location": null,
+   "login": "NoKV-Lab",
+   "name": null
+  }
+ },
+ "novomcp": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://novomcp.com/",
+   "created_at": "2026-07-21T22:13:53Z",
+   "description": "The open computational chemistry engine",
+   "location": "United States of America",
+   "login": "NovoMCP",
+   "name": "NovoMCP"
+  }
+ },
+ "nowledge-co": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.nowledge-labs.ai/",
+   "created_at": "2025-05-04T09:23:35Z",
+   "description": "Nowledge Labs connects human knowledge in the age of AI.",
+   "location": "United States of America",
+   "login": "nowledge-co",
+   "name": "Nowledge Labs"
+  }
+ },
+ "nvidia-bionemo": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://research.nvidia.com/labs/dbr/",
+   "created_at": "2026-05-22T17:22:20Z",
+   "description": "",
+   "location": null,
+   "login": "NVIDIA-BioNeMo",
+   "name": "NVIDIA BioNeMo"
+  }
+ },
+ "nvidia-bionemo-blueprints": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://build.nvidia.com/nim/agent-blueprints?filters=usecase%3Ausecase_dna_sequencing%2Cusecase%3Ausecase_drug_discovery",
+   "created_at": "2024-10-31T19:23:23Z",
+   "description": "BioNeMo blueprints are reference workflows for leveraging AI for biomolecular applications",
+   "location": "United States of America",
+   "login": "NVIDIA-BioNeMo-blueprints",
+   "name": "NVIDIA BioNeMo Blueprints"
+  }
+ },
+ "nvidia-omniverse": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://developer.nvidia.com/omniverse",
+   "created_at": "2019-11-16T06:12:06Z",
+   "description": "NVIDIA Omniverse is a powerful, multi-GPU, real-time simulation and collaboration platform for 3D production pipelines based on Pixar's USD",
+   "location": "Santa Clara, California",
+   "login": "NVIDIA-Omniverse",
+   "name": "NVIDIA Omniverse"
+  }
+ },
+ "nvlabs": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "http://research.nvidia.com",
+   "created_at": "2012-11-01T00:32:54Z",
+   "description": "",
+   "location": null,
+   "login": "NVlabs",
+   "name": "NVIDIA Research Projects"
+  }
+ },
+ "nygenanalytics": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://docs.nygen.io/",
+   "created_at": "2022-02-24T17:06:59Z",
+   "description": "",
+   "location": "Sweden",
+   "login": "NygenAnalytics",
+   "name": "Nygen"
+  }
+ },
+ "oceangpt": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "http://OceanGPT.blue",
+   "created_at": "2025-08-12T02:16:20Z",
+   "description": "",
+   "location": "China",
+   "login": "OceanGPT",
+   "name": "OceanGPT:\u6ca7\u6e0a\u6d77\u6d0b\u5927\u6a21\u578b"
+  }
+ },
+ "octoday-hub": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2026-05-10T08:44:31Z",
+   "description": null,
+   "location": null,
+   "login": "Octoday-Hub",
+   "name": "Octoday Hub"
+  }
+ },
+ "ocx-lab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://opencomplexserver.com/",
+   "created_at": "2022-09-15T08:56:52Z",
+   "description": "",
+   "location": null,
+   "login": "ocx-lab",
+   "name": "OCX Labs"
+  }
+ },
+ "om-ai-lab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://om-ai.com/",
+   "created_at": "2021-12-23T08:45:03Z",
+   "description": "Open Multimodal AGI Research ",
+   "location": null,
+   "login": "om-ai-lab",
+   "name": "OmAI Lab"
+  }
+ },
+ "omni-scientist": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://omni-scientist.github.io/",
+   "created_at": "2026-07-04T10:50:49Z",
+   "description": "AI Scientist research team at NUS and Oxford.",
+   "location": "Singapore",
+   "login": "Omni-Scientist",
+   "name": "OmniScientist"
+  }
+ },
+ "omron-sinicx": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.omron.com/sinicx/",
+   "created_at": "2020-01-16T09:58:38Z",
+   "description": "",
+   "location": "Japan",
+   "login": "omron-sinicx",
+   "name": "OMRON SINIC X"
+  }
+ },
+ "oncologylab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://gufaculty360.georgetown.edu/s/contact/00336000014RVpGAAW/chunling-yi",
+   "created_at": "2025-10-30T21:16:58Z",
+   "description": "",
+   "location": null,
+   "login": "oncologylab",
+   "name": null
+  }
+ },
+ "oncologymodelinggroup": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2018-08-28T19:40:08Z",
+   "description": "",
+   "location": "University of Texas at Austin, Austin TX",
+   "login": "OncologyModelingGroup",
+   "name": "Oncology Modeling Group"
+  }
+ },
+ "open-factory-initiative": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.ofinitiative.org",
+   "created_at": "2026-05-08T23:58:05Z",
+   "description": "Open-source infrastructure for the AI-native factory. Building the Factory Intelligence Platform for connected, intelligent manufacturing operations.",
+   "location": null,
+   "login": "Open-Factory-Initiative",
+   "name": "Open Factory Initiative"
+  }
+ },
+ "open-gigaai": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://gigaai.cc/",
+   "created_at": "2025-09-26T06:36:30Z",
+   "description": "",
+   "location": "China",
+   "login": "open-gigaai",
+   "name": "GigaAI"
+  }
+ },
+ "open-industry-project": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2023-02-13T05:55:36Z",
+   "description": "",
+   "location": null,
+   "login": "Open-Industry-Project",
+   "name": "Open Industry Project"
+  }
+ },
+ "open-self": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://github.com/Open-Self/Open-Self",
+   "created_at": "2026-02-19T18:50:41Z",
+   "description": "Open-source AI personality clone. Your messages. Your machine.",
+   "location": "Worldwide",
+   "login": "Open-Self",
+   "name": null
+  }
+ },
+ "open-x-humanoid": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://opensource.x-humanoid-cloud.com/",
+   "created_at": "2025-06-25T06:26:29Z",
+   "description": "the first innovation center in China that focuses on the core technology, product development, and application ecosystem construction of humanoid robots.",
+   "location": "\u4e2d\u56fd",
+   "login": "Open-X-Humanoid",
+   "name": "Open X-Humanoid"
+  }
+ },
+ "openadmet": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2024-10-03T22:55:09Z",
+   "description": "",
+   "location": null,
+   "login": "OpenADMET",
+   "name": "OpenADMET"
+  }
+ },
+ "openamrobot": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "botshare.ai",
+   "created_at": "2024-07-17T15:58:06Z",
+   "description": "Open-source, general-purpose dual-arm mobile manipulator for embodied AI: teach it by demonstration. OpenAMRobot 2.0 rc.1 on 20 Nov 2026.",
+   "location": "Cyprus",
+   "login": "openAMRobot",
+   "name": "OpenAMRobot"
+  }
+ },
+ "openbmb": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.openbmb.cn",
+   "created_at": "2021-09-01T13:12:04Z",
+   "description": "OpenBMB (Open Lab for Big Model Base) aims to build foundation models and systems towards AGI.",
+   "location": null,
+   "login": "OpenBMB",
+   "name": "OpenBMB"
+  }
+ },
+ "opencommissioning": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2024-07-30T12:24:49Z",
+   "description": "",
+   "location": "Germany",
+   "login": "OpenCommissioning",
+   "name": "Open Commissioning"
+  }
+ },
+ "opendatalab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://opendatalab.org.cn",
+   "created_at": "2022-01-11T06:43:49Z",
+   "description": "OpenDataLab provides access to numerous significant open-source datasets.",
+   "location": "China",
+   "login": "opendatalab",
+   "name": "OpenDataLab"
+  }
+ },
+ "opendrivelab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://opendrivelab.com",
+   "created_at": "2022-12-19T16:41:42Z",
+   "description": "AI for Robotics and Autonomous Driving at The University of Hong Kong (HKU)",
+   "location": "Hong Kong",
+   "login": "OpenDriveLab",
+   "name": "OpenDriveLab"
+  }
+ },
+ "opengeos": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://opengeos.org",
+   "created_at": "2023-04-04T19:02:44Z",
+   "description": "A collection of open-source software packages for the geospatial community",
+   "location": "United States of America",
+   "login": "opengeos",
+   "name": "Open Geospatial Solutions"
+  }
+ },
+ "openhelix-team": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2025-06-16T12:08:48Z",
+   "description": "",
+   "location": null,
+   "login": "OpenHelix-Team",
+   "name": "OpenHelix Robotic Lab"
+  }
+ },
+ "openlifescience-ai": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "openlifescience.ai",
+   "created_at": "2022-11-13T09:36:13Z",
+   "description": "An Open Life Science Project to benchmark & track AI progress in Life science field",
+   "location": null,
+   "login": "openlifescience-ai",
+   "name": "Open Life Science AI (OLSA)"
+  }
+ },
+ "openmed-labs": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://openmed.life/",
+   "created_at": "2026-02-22T17:17:45Z",
+   "description": "State-of-the-Art, Open-Source Agentic AI for Healthcare & Life Sciences",
+   "location": null,
+   "login": "openmed-labs",
+   "name": "OpenMed"
+  }
+ },
+ "openmoss": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://openmoss.ai/",
+   "created_at": "2024-01-11T08:55:09Z",
+   "description": "OpenMOSS Team is a research group under the Shanghai Innovation Institute (SII), working in close collaboration with Fudan University and MOSS-AI. ",
+   "location": "China",
+   "login": "OpenMOSS",
+   "name": "OpenMOSS (SII)"
+  }
+ },
+ "opennswm-lab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2026-05-13T10:39:34Z",
+   "description": null,
+   "location": null,
+   "login": "OpenNSWM-Lab",
+   "name": null
+  }
+ },
+ "openrobokit": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2025-10-28T23:47:09Z",
+   "description": "",
+   "location": "United States of America",
+   "login": "openrobokit",
+   "name": "OpenRoboKit"
+  }
+ },
+ "openscilab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.openscilab.com",
+   "created_at": "2022-12-05T09:55:50Z",
+   "description": "Open Science Laboratory",
+   "location": "United States of America",
+   "login": "openscilab",
+   "name": "OpenSciLab"
+  }
+ },
+ "opentargets": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://opentargets.org/",
+   "created_at": "2014-09-10T20:12:28Z",
+   "description": "An innovative, multi-year, industry-academia partnership that generates research insights to support systematic drug target identification and prioritisation",
+   "location": null,
+   "login": "opentargets",
+   "name": "Open Targets"
+  }
+ },
+ "openwaterhealth": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "www.openwater.health",
+   "created_at": "2018-02-05T21:53:54Z",
+   "description": "",
+   "location": null,
+   "login": "OpenwaterHealth",
+   "name": null
+  }
+ },
+ "orpheus-ai": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2024-07-28T12:47:34Z",
+   "description": null,
+   "location": null,
+   "login": "Orpheus-AI",
+   "name": "\u00d8rpheus AI"
+  }
+ },
+ "osu-mlb": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2024-08-26T19:21:50Z",
+   "description": "Ohio State University Machine Learning as a Basis Lab",
+   "location": "United States of America",
+   "login": "OSU-MLB",
+   "name": null
+  }
+ },
+ "osu-nlp-group": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2021-10-07T01:27:59Z",
+   "description": "",
+   "location": "United States of America",
+   "login": "OSU-NLP-Group",
+   "name": "OSU Natural Language Processing"
+  }
+ },
+ "paddlepaddle": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "http://paddlepaddle.org",
+   "created_at": "2016-11-17T22:32:15Z",
+   "description": "",
+   "location": "China",
+   "login": "PaddlePaddle",
+   "name": null
+  }
+ },
+ "pasteurlabs": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "simulation.science",
+   "created_at": "2021-11-18T02:15:50Z",
+   "description": "",
+   "location": null,
+   "login": "pasteurlabs",
+   "name": "Pasteur Labs & ISI"
+  }
+ },
+ "pathology-data-mining": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2023-11-17T21:09:42Z",
+   "description": null,
+   "location": null,
+   "login": "pathology-data-mining",
+   "name": null
+  }
+ },
+ "pathsim": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "pathsim.org",
+   "created_at": "2025-10-28T19:54:52Z",
+   "description": "",
+   "location": "Germany",
+   "login": "pathsim",
+   "name": "PathSim"
+  }
+ },
+ "patsnap": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "www.patsnap.com",
+   "created_at": "2015-10-11T01:34:46Z",
+   "description": "AI-native Intelligence for Innovation.",
+   "location": null,
+   "login": "patsnap",
+   "name": "PatSnap"
+  }
+ },
+ "pdbeurope": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.ebi.ac.uk/pdbe/",
+   "created_at": "2014-09-17T14:56:45Z",
+   "description": "Engineering at @PDBeurope : building open-source tools, APIs and data infrastructure for structural biology. Part of @EMBL-EBI.",
+   "location": "United Kingdom",
+   "login": "PDBeurope",
+   "name": "PDBe EMBL-EBI"
+  }
+ },
+ "pdl-openair": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2026-05-12T04:29:24Z",
+   "description": "",
+   "location": null,
+   "login": "pdl-openair",
+   "name": "OpenAIR"
+  }
+ },
+ "peng-gao-lab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://people.cs.vt.edu/penggao/publication.html",
+   "created_at": "2021-05-11T05:19:09Z",
+   "description": "",
+   "location": "United States of America",
+   "login": "peng-gao-lab",
+   "name": "VT Security & Intelligence Lab"
+  }
+ },
+ "permea-lab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://permea.us",
+   "created_at": "2026-05-29T09:57:54Z",
+   "description": "Open-source benchmarks and tooling for sequence-first delivery and mRNA expression engineering.",
+   "location": null,
+   "login": "Permea-lab",
+   "name": "Permea Labs"
+  }
+ },
+ "personalrobotics": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://personalrobotics.cs.washington.edu/",
+   "created_at": "2013-06-15T16:24:49Z",
+   "description": "",
+   "location": "University of Washington",
+   "login": "personalrobotics",
+   "name": "Personal Robotics Laboratory"
+  }
+ },
+ "phaemos": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://phaemos.com",
+   "created_at": "2026-09-24T22:54:08Z",
+   "description": "Reveal before failure. Open industrial IoT platform for predictive maintenance.",
+   "location": "United Kingdom",
+   "login": "phaemos",
+   "name": "PHAEMOS"
+  }
+ },
+ "phi-monster": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://\u03c6.monster",
+   "created_at": "2026-05-09T14:56:12Z",
+   "description": "Independent research collective for physical-world AI fighting. Pronounced \"fight.\"",
+   "location": "Hong Kong",
+   "login": "phi-monster",
+   "name": "\u03a6(fight) Research"
+  }
+ },
+ "philolabs": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2026-02-10T23:03:32Z",
+   "description": null,
+   "location": null,
+   "login": "PhiloLabs",
+   "name": null
+  }
+ },
+ "phyagentos": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2026-08-14T06:52:08Z",
+   "description": "",
+   "location": null,
+   "login": "PhyAgentOS",
+   "name": "PhyAgentOS"
+  }
+ },
+ "phynite-lab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://phynitelab.com",
+   "created_at": "2025-11-22T10:43:52Z",
+   "description": "Next-generation computational materials science platform.",
+   "location": "Indonesia",
+   "login": "phynite-lab",
+   "name": "Phynite Lab"
+  }
+ },
+ "physical2rsi": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://physical2rsi.github.io/",
+   "created_at": "2026-10-14T14:26:06Z",
+   "description": "From Physical Experience to Recursive Self-Improvement: a survey and public reference library.",
+   "location": null,
+   "login": "Physical2RSI",
+   "name": "Physical2RSI"
+  }
+ },
+ "physicalrsi": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2026-10-04T15:12:42Z",
+   "description": "push frontier of recursive robotic learning together",
+   "location": null,
+   "login": "PhysicalRSI",
+   "name": "PhysicalRSI open project"
+  }
+ },
+ "pinneapple-labs": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2026-09-11T14:56:25Z",
+   "description": "Open-source Physics AI research platform \u2014 PINNs, neural operators, digital twins, and the tools to build them.",
+   "location": null,
+   "login": "PINNeAPPle-Labs",
+   "name": "PINNeAPPle Labs"
+  }
+ },
+ "pku-yuangroup": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://yuanli2333.github.io/",
+   "created_at": "2023-06-07T09:52:24Z",
+   "description": "Open codes from YUAN Lab at PKU",
+   "location": "China",
+   "login": "PKU-YuanGroup",
+   "name": "PKU-YUAN-Lab (\u8881\u7c92\u8bfe\u9898\u7ec4-\u5317\u5927\u6df1\u7814\u9662)"
+  }
+ },
+ "plaid-lib": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://plaid-lib.readthedocs.io",
+   "created_at": "2025-05-20T15:18:19Z",
+   "description": "",
+   "location": "France",
+   "login": "PLAID-lib",
+   "name": "PLAID org"
+  }
+ },
+ "plainr25": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2025-03-30T17:33:27Z",
+   "description": null,
+   "location": null,
+   "login": "Plainr25",
+   "name": null
+  }
+ },
+ "plasmonx": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2025-06-09T14:27:34Z",
+   "description": "an open-source code for nanoplasmonics",
+   "location": "Italy",
+   "login": "plasmonX",
+   "name": null
+  }
+ },
+ "playground-systems": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2026-10-21T16:19:08Z",
+   "description": "",
+   "location": null,
+   "login": "playground-systems",
+   "name": "playground"
+  }
+ },
+ "plugboard-dev": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://plugboard.dev",
+   "created_at": "2024-08-20T15:33:32Z",
+   "description": "",
+   "location": "United Kingdom",
+   "login": "plugboard-dev",
+   "name": "Plugboard"
+  }
+ },
+ "pmbio": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2011-01-22T14:16:38Z",
+   "description": "",
+   "location": null,
+   "login": "PMBio",
+   "name": "Probabilistic Models in Biology"
+  }
+ },
+ "pnnl": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "http://www.pnnl.gov/",
+   "created_at": "2015-02-05T22:07:11Z",
+   "description": "This Org is intended for the hosting of approved released PNNL software repositories for public use and collaboration.",
+   "location": "United States of America",
+   "login": "pnnl",
+   "name": "Pacific Northwest National Laboratory (Public)"
+  }
+ },
+ "pnnl-compbio": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.pnnl.gov/computational-biology",
+   "created_at": "2018-04-13T22:31:33Z",
+   "description": "This site is for repositories for computational biology work performed at the Pacific Northwest National Laboratory, a Department of Energy National Laboratory.",
+   "location": "Richland, WA",
+   "login": "PNNL-CompBio",
+   "name": "Computational Biology @Pacific Northwest National Laboratory"
+  }
+ },
+ "pohcee": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2023-02-12T01:02:27Z",
+   "description": "Where proofs of concept live and evolve. Built for rapid iteration, open-sourced to help others.",
+   "location": "United States of America",
+   "login": "pohcee",
+   "name": "pohcee"
+  }
+ },
+ "polyumi-vista": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2026-09-21T16:43:32Z",
+   "description": null,
+   "location": null,
+   "login": "PolyUMI-VisTA",
+   "name": null
+  }
+ },
+ "poolechem": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2025-06-18T21:18:19Z",
+   "description": null,
+   "location": null,
+   "login": "PooleChem",
+   "name": null
+  }
+ },
+ "popov-lab-unc": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2023-08-22T17:30:32Z",
+   "description": null,
+   "location": null,
+   "login": "Popov-Lab-UNC",
+   "name": null
+  }
+ },
+ "prescient-design": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "www.gene.com/prescient",
+   "created_at": "2022-10-11T14:37:07Z",
+   "description": "A Genentech Accelerator",
+   "location": null,
+   "login": "prescient-design",
+   "name": "Prescient Design"
+  }
+ },
+ "prism-oncology": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.gustaveroussy.fr/en/research-and-innovation/supporting-innovation/prism-institute-understanding-biology-each-type",
+   "created_at": "2026-04-02T09:55:46Z",
+   "description": "National Precision Medicine Center in Oncology",
+   "location": "France",
+   "login": "prism-oncology",
+   "name": "PRISM Institute"
+  }
+ },
+ "projectcontinuum-org": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://projectcontinuum.org",
+   "created_at": "2026-07-30T05:45:36Z",
+   "description": "Open-source, cloud-native, no-code workflow platform with durable execution",
+   "location": null,
+   "login": "projectcontinuum-org",
+   "name": "Project Continuum"
+  }
+ },
+ "proteingym": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2025-04-11T07:14:09Z",
+   "description": "",
+   "location": null,
+   "login": "ProteinGym",
+   "name": "ProteinGym"
+  }
+ },
+ "proteinqure": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://proteinqure.com/",
+   "created_at": "2017-11-16T01:44:54Z",
+   "description": "Computational peptide drug design. We're hiring Python developers!",
+   "location": "Toronto, Ontario",
+   "login": "ProteinQure",
+   "name": "ProteinQure"
+  }
+ },
+ "prototwin": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "prototwin.com",
+   "created_at": "2024-08-15T21:22:26Z",
+   "description": "ProtoTwin is an online digital twin software for robotics and industrial automation.",
+   "location": "United Kingdom",
+   "login": "prototwin",
+   "name": "ProtoTwin"
+  }
+ },
+ "pxa-labs": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://pxa-labs.pxalabs.workers.dev/",
+   "created_at": "2026-05-13T18:19:49Z",
+   "description": "Advanced Research & Engineering at the Frontiers of Intelligent Systems (ASR, Reinforcement Learning, Bioinformatics, and Multimodal AI)",
+   "location": "India",
+   "login": "PxA-Labs",
+   "name": "PxA Labs"
+  }
+ },
+ "pydamavand": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2025-09-26T16:30:54Z",
+   "description": "Python package to simplify rotary machines vibration-based analysis",
+   "location": null,
+   "login": "pydamavand",
+   "name": "Damavand"
+  }
+ },
+ "python-accelerator-middle-layer": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://python-accelerator-middle-layer.github.io/",
+   "created_at": "2024-06-25T05:16:46Z",
+   "description": "Joint technology platform for design, commissioning and operation of particle accelerators.",
+   "location": null,
+   "login": "python-accelerator-middle-layer",
+   "name": "Python Accelerator Middle Layer"
+  }
+ },
+ "qfoldit": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://Fold.IT/",
+   "created_at": "2026-03-12T13:37:02Z",
+   "description": "Universal Builder & Gamifier of Scientific with Quantum Computing, available through streaming services.",
+   "location": "South Africa",
+   "login": "qfoldit",
+   "name": "qFoldit / Foldnite"
+  }
+ },
+ "qiskit": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.ibm.com/quantum/qiskit",
+   "created_at": "2017-08-03T14:41:01Z",
+   "description": "Qiskit is a collection of software for executing programs on quantum computers.",
+   "location": null,
+   "login": "Qiskit",
+   "name": "Qiskit"
+  }
+ },
+ "qmlcode": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2017-04-22T04:47:21Z",
+   "description": null,
+   "location": null,
+   "login": "qmlcode",
+   "name": null
+  }
+ },
+ "quadbio": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://bsse.ethz.ch/qdb",
+   "created_at": "2019-05-08T09:22:54Z",
+   "description": "Quantitative Developmental Biology Lab",
+   "location": "Switzerland",
+   "login": "quadbio",
+   "name": "QuaDBio Lab"
+  }
+ },
+ "qyusu": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2024-09-16T15:59:12Z",
+   "description": "",
+   "location": "Japan",
+   "login": "Qyusu",
+   "name": "Qyusu"
+  }
+ },
+ "radiomicslab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://radiomicslab.cc",
+   "created_at": "2026-10-12T18:55:22Z",
+   "description": "",
+   "location": "Mexico",
+   "login": "radiomicslab",
+   "name": "Radiomics Lab"
+  }
+ },
+ "radiuma-com": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2025-11-01T19:45:36Z",
+   "description": "",
+   "location": null,
+   "login": "radiuma-com",
+   "name": "radiuma.com"
+  }
+ },
+ "ratschlab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "http://bmi.inf.ethz.ch",
+   "created_at": "2012-06-05T20:59:26Z",
+   "description": "",
+   "location": "ETH Zurich",
+   "login": "ratschlab",
+   "name": "Biomedical Informatics at ETH Zurich"
+  }
+ },
+ "rcac-bioinformatics": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.rcac.purdue.edu",
+   "created_at": "2024-10-12T00:37:32Z",
+   "description": "",
+   "location": "United States of America",
+   "login": "rcac-bioinformatics",
+   "name": "RCAC Bioinformatics"
+  }
+ },
+ "real2edit2real": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2025-12-21T01:53:58Z",
+   "description": null,
+   "location": null,
+   "login": "Real2Edit2Real",
+   "name": null
+  }
+ },
+ "real2simhub": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://real2simhub.github.io",
+   "created_at": "2026-11-23T08:57:03Z",
+   "description": "A community to build the infrastructure of real-to-simulation together.",
+   "location": null,
+   "login": "Real2SimHub",
+   "name": "Real2SimHub"
+  }
+ },
+ "real2worlds2real": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2026-11-22T23:34:13Z",
+   "description": null,
+   "location": null,
+   "login": "real2worlds2real",
+   "name": null
+  }
+ },
+ "realactivity": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "www.realactivity.ai",
+   "created_at": "2019-05-12T03:29:13Z",
+   "description": "We don't ship vibes, we ship verifiable. ",
+   "location": null,
+   "login": "realactivity",
+   "name": "RealActivity"
+  }
+ },
+ "realsee-developer": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.realsee.ai/?utm_source=github&utm_medium=referral&utm_campaign=realsee_developer_org&utm_content=organization_profile",
+   "created_at": "2021-09-23T03:49:37Z",
+   "description": "Realsee / \u5982\u89c6 \u2014 The Ultimate Digital Twin Platform for Every Space.",
+   "location": "China",
+   "login": "realsee-developer",
+   "name": "\u5982\u89c6 Realsee"
+  }
+ },
+ "relationrx": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://relationrx.com/",
+   "created_at": "2019-10-21T14:50:50Z",
+   "description": "Decode and modulate biology.",
+   "location": null,
+   "login": "RelationRx",
+   "name": "Relation Therapeutics"
+  }
+ },
+ "rendeirolab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://rendeiro.group",
+   "created_at": "2022-01-05T22:48:02Z",
+   "description": "Research group working on computational and molecular methods to study human aging and pathology",
+   "location": "Austria",
+   "login": "rendeirolab",
+   "name": "Rendeiro Lab"
+  }
+ },
+ "rislab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "rislab.org",
+   "created_at": "2013-11-17T20:12:54Z",
+   "description": "",
+   "location": "Carnegie Mellon University, Pittsburgh, PA",
+   "login": "rislab",
+   "name": "Resilient Intelligent Systems Laboratory"
+  }
+ },
+ "rlinf": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2025-08-14T03:42:40Z",
+   "description": "",
+   "location": "China",
+   "login": "RLinf",
+   "name": null
+  }
+ },
+ "robbyant": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://technology.robbyant.com/",
+   "created_at": "2025-05-21T02:40:08Z",
+   "description": "Intelligence in Action, Benefits for Everyone",
+   "location": null,
+   "login": "Robbyant",
+   "name": "Robbyant"
+  }
+ },
+ "robium-ai": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "robium.ai",
+   "created_at": "2026-07-18T08:07:30Z",
+   "description": "",
+   "location": "United States of America",
+   "login": "robium-ai",
+   "name": "Robium"
+  }
+ },
+ "roboagentlab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://huggingface.co/RoboAgentLab",
+   "created_at": "2026-10-20T09:28:49Z",
+   "description": "Agents that Act, Build, and Evolve. An open research platform for agentic robotics.",
+   "location": null,
+   "login": "RoboAgentLab",
+   "name": "RoboAgentLab"
+  }
+ },
+ "robocasa": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://robocasa.ai/",
+   "created_at": "2024-05-01T22:33:24Z",
+   "description": "",
+   "location": null,
+   "login": "robocasa",
+   "name": "RoboCasa"
+  }
+ },
+ "robocurve": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://robocurve.org",
+   "created_at": "2026-06-25T22:39:14Z",
+   "description": "We measure and report frontier robotics capabilities to the public.",
+   "location": null,
+   "login": "robocurve",
+   "name": "robocurve"
+  }
+ },
+ "robodeltas": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.robodeltas.xyz/",
+   "created_at": "2026-11-25T09:04:35Z",
+   "description": "We measure and report frontier robotics capabilities to the public.",
+   "location": null,
+   "login": "robodeltas",
+   "name": "Robodeltas"
+  }
+ },
+ "roboninecom": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://robonine.com",
+   "created_at": "2025-06-26T16:22:06Z",
+   "description": "Robonine creates innovative educational robots for research laboratories, schools and universities.",
+   "location": "United States of America",
+   "login": "roboninecom",
+   "name": "Robonine"
+  }
+ },
+ "robotcontrolstack": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2025-04-27T12:06:12Z",
+   "description": null,
+   "location": null,
+   "login": "RobotControlStack",
+   "name": null
+  }
+ },
+ "robotecai": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "www.robotec.ai",
+   "created_at": "2020-06-02T08:43:05Z",
+   "description": "",
+   "location": "Poland",
+   "login": "RobotecAI",
+   "name": "Robotec.ai"
+  }
+ },
+ "robotflow-labs": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://robotflowlabs.com",
+   "created_at": "2026-03-12T12:45:26Z",
+   "description": "The Robotics Intelligence Compiler // 39 modules // MLX infrastructure + ANIMA suite + frontier research // Apple Silicon native",
+   "location": "Hong Kong // USA // Global",
+   "login": "RobotFlow-Labs",
+   "name": "Robot Flow Labs"
+  }
+ },
+ "roboticsiiith": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://robotics.iiit.ac.in",
+   "created_at": "2018-06-01T14:31:01Z",
+   "description": "",
+   "location": "IIIT Hyderabad",
+   "login": "RoboticsIIITH",
+   "name": "Robotics Research Center"
+  }
+ },
+ "roboticsresearchhubvn": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2026-11-12T10:38:07Z",
+   "description": "Open research on humanoid and legged robot learning, from Vietnam.",
+   "location": "Vietnam",
+   "login": "RoboticsResearchHubVN",
+   "name": "Robotics Research Hub Vietnam"
+  }
+ },
+ "robotwin-platform": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2025-06-14T11:07:04Z",
+   "description": null,
+   "location": null,
+   "login": "RoboTwin-Platform",
+   "name": null
+  }
+ },
+ "ros-claw": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "rosclaw.io",
+   "created_at": "2026-03-16T02:30:29Z",
+   "description": "Giving AI claws to touch the real world.",
+   "location": null,
+   "login": "ros-claw",
+   "name": "rosclaw"
+  }
+ },
+ "rose-stl-lab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "roseyu.com",
+   "created_at": "2018-11-15T20:16:32Z",
+   "description": "Machine Learning Research Group at University of California, San Diego",
+   "location": "United States of America",
+   "login": "Rose-STL-Lab",
+   "name": "Spatiotemporal Machine Learning"
+  }
+ },
+ "rsna": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "http://www.rsna.org",
+   "created_at": "2011-04-28T14:50:51Z",
+   "description": "",
+   "location": "Oak Brook, IL",
+   "login": "RSNA",
+   "name": "RSNA"
+  }
+ },
+ "sablecrestlabs": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://sablecrestlabs.com",
+   "created_at": "2026-02-10T14:24:41Z",
+   "description": "Computational Pathology",
+   "location": "United States of America",
+   "login": "sablecrestlabs",
+   "name": "Sable Crest Labs"
+  }
+ },
+ "saezlab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "saezlab.org",
+   "created_at": "2014-11-27T16:46:34Z",
+   "description": "Julio Saez-Rodriguez's group @ EMBL-EBI and Heidelberg University",
+   "location": "Germany",
+   "login": "saezlab",
+   "name": "Saez Lab"
+  }
+ },
+ "sage-physicalai": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://internrobotics.shlab.org.cn",
+   "created_at": "2023-03-08T05:41:04Z",
+   "description": "Building inclusive infrastructure for Physical AI, from Shanghai AI Lab.",
+   "location": null,
+   "login": "Sage-PhysicalAI",
+   "name": "Sage Phycial AI"
+  }
+ },
+ "sail-research-lab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://agentic-ai-frontier-seminar.github.io/",
+   "created_at": "2022-09-09T16:26:46Z",
+   "description": "Open Resource for Safe AI and Robot Learning Research.",
+   "location": null,
+   "login": "SAIL-Research-Lab",
+   "name": "SAIL-Lab"
+  }
+ },
+ "sandialabs": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://software.sandia.gov",
+   "created_at": "2013-07-12T01:06:29Z",
+   "description": "Exceptional service in the national interest.",
+   "location": "United States",
+   "login": "sandialabs",
+   "name": "Sandia National Laboratories"
+  }
+ },
+ "sap": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://opensource.sap.com",
+   "created_at": "2012-10-10T19:44:06Z",
+   "description": "As\u202fa global leader in enterprise applications and business AI, SAP stands at the\u202fnexus\u202fof business and technology.",
+   "location": "Germany",
+   "login": "SAP",
+   "name": "SAP"
+  }
+ },
+ "sb-ncbr": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.sb-ncbr.cz/",
+   "created_at": "2022-06-30T14:59:21Z",
+   "description": "",
+   "location": "Czech Republic",
+   "login": "sb-ncbr",
+   "name": "Structural bioinformatics research group at National Centre for Biomolecular Research"
+  }
+ },
+ "sbu-bmi": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "http://bmi.stonybrookmedicine.edu",
+   "created_at": "2014-11-07T13:58:15Z",
+   "description": "",
+   "location": "Stony Brook University, Stony Brook, NY",
+   "login": "SBU-BMI",
+   "name": "Department of Biomedical Informatics"
+  }
+ },
+ "scapeml": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2023-12-01T13:52:26Z",
+   "description": "",
+   "location": null,
+   "login": "scapeML",
+   "name": "ScAPE"
+  }
+ },
+ "scdataset": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2025-08-13T12:32:58Z",
+   "description": "Blazing fast data loading for large-scale on-disk datasets",
+   "location": null,
+   "login": "scDataset",
+   "name": "scDataset"
+  }
+ },
+ "scdiffeq": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2023-03-16T23:50:25Z",
+   "description": "",
+   "location": null,
+   "login": "scDiffEq",
+   "name": null
+  }
+ },
+ "schwallergroup": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2021-10-24T18:26:02Z",
+   "description": null,
+   "location": null,
+   "login": "schwallergroup",
+   "name": null
+  }
+ },
+ "scienceverse": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "www.scienceverse.org",
+   "created_at": "2019-04-20T07:41:23Z",
+   "description": "",
+   "location": null,
+   "login": "scienceverse",
+   "name": "ScienceVerse"
+  }
+ },
+ "scientific-discovery": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2025-10-24T20:36:45Z",
+   "description": null,
+   "location": null,
+   "login": "scientific-discovery",
+   "name": null
+  }
+ },
+ "scigantic": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2026-07-09T13:21:51Z",
+   "description": "",
+   "location": "United States of America",
+   "login": "Scigantic",
+   "name": null
+  }
+ },
+ "scverse": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://scverse.org",
+   "created_at": "2021-11-30T17:11:32Z",
+   "description": "Foundational tools for omics data in the life sciences",
+   "location": null,
+   "login": "scverse",
+   "name": "scverse"
+  }
+ },
+ "seeed-projects": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2022-07-20T07:21:21Z",
+   "description": null,
+   "location": null,
+   "login": "Seeed-Projects",
+   "name": null
+  }
+ },
+ "seixas-research": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2015-11-25T14:52:44Z",
+   "description": "",
+   "location": "Brazil",
+   "login": "seixas-research",
+   "name": "Seixas Research"
+  }
+ },
+ "sensaas": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2021-05-05T09:48:46Z",
+   "description": "",
+   "location": "France",
+   "login": "SENSAAS",
+   "name": "SENSAAS"
+  }
+ },
+ "seqeralabs": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://seqera.io",
+   "created_at": "2018-09-14T13:44:41Z",
+   "description": "Powering the next generation of big data analysis applications",
+   "location": "Spain",
+   "login": "seqeralabs",
+   "name": "Seqera"
+  }
+ },
+ "servierhub": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://servier.com/",
+   "created_at": "2024-03-14T00:33:28Z",
+   "description": "Committed to therapeutic progress to serve patient needs",
+   "location": "France",
+   "login": "servierhub",
+   "name": "SERVIER HUB"
+  }
+ },
+ "sfu-mial": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "www.medicalimageanalysis.com",
+   "created_at": "2017-08-19T01:38:59Z",
+   "description": "",
+   "location": "Vancouver, Canada",
+   "login": "sfu-mial",
+   "name": "SFU Medical Image Analysis Lab"
+  }
+ },
+ "sharc-md": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "www.sharc-md.org",
+   "created_at": "2018-01-31T07:44:24Z",
+   "description": "Surface Hopping including Arbitrary Couplings developed by the Gonz\u00e1lez group",
+   "location": "Vienna",
+   "login": "sharc-md",
+   "name": "SHARC"
+  }
+ },
+ "silicobio": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "silico.bio",
+   "created_at": "2023-11-27T05:21:22Z",
+   "description": "AI-Guided Therapeutic Design and Testing",
+   "location": "United States of America",
+   "login": "silicobio",
+   "name": "Silico Biosciences"
+  }
+ },
+ "simpler-env": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2024-03-20T18:37:38Z",
+   "description": "",
+   "location": null,
+   "login": "simpler-env",
+   "name": "simple-env"
+  }
+ },
+ "simulean": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2026-10-22T07:05:37Z",
+   "description": "",
+   "location": null,
+   "login": "simulean",
+   "name": null
+  }
+ },
+ "simutraffx-lab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2024-04-20T14:08:18Z",
+   "description": null,
+   "location": null,
+   "login": "SimuTraffX-Lab",
+   "name": "SimuTraffX Lab"
+  }
+ },
+ "singlerust": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://singlerust.com",
+   "created_at": "2023-12-05T17:48:53Z",
+   "description": "",
+   "location": "Germany",
+   "login": "SingleRust",
+   "name": "SingleRust"
+  }
+ },
+ "sisinflab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "http://sisinflab.poliba.it",
+   "created_at": "2014-12-30T19:07:33Z",
+   "description": "",
+   "location": "Bari, Italy",
+   "login": "sisinflab",
+   "name": "Information Systems Lab @ Polytechnic University of Bari"
+  }
+ },
+ "siweilab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2026-02-19T18:06:07Z",
+   "description": null,
+   "location": null,
+   "login": "SiweiLab",
+   "name": null
+  }
+ },
+ "sixb-ai": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://sixb.ai/",
+   "created_at": "2026-05-22T21:46:00Z",
+   "description": "Open-source TypeScript framework for operational software used by humans and AI agents.",
+   "location": "United States of America",
+   "login": "sixb-ai",
+   "name": "Sixb"
+  }
+ },
+ "slimeslab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://slimeslab.github.io/",
+   "created_at": "2024-02-19T09:54:47Z",
+   "description": "",
+   "location": "United Kingdom",
+   "login": "slimeslab",
+   "name": "SLIMES"
+  }
+ },
+ "smartfactory-kl": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "www.smartfactory.de",
+   "created_at": "2024-04-15T16:26:21Z",
+   "description": "",
+   "location": "Germany",
+   "login": "SmartFactory-KL",
+   "name": "Technologie-Initiative SmartFactory KL e.V."
+  }
+ },
+ "smtg-bham": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "http://davidscanlon.com",
+   "created_at": "2015-09-27T14:18:36Z",
+   "description": "",
+   "location": "UCL, UK",
+   "login": "SMTG-Bham",
+   "name": "Scanlon Materials Theory Group"
+  }
+ },
+ "snap-stanford": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2012-05-10T18:36:00Z",
+   "description": "",
+   "location": null,
+   "login": "snap-stanford",
+   "name": null
+  }
+ },
+ "snz1dp": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://snz1.cn",
+   "created_at": "2020-06-02T09:16:08Z",
+   "description": "",
+   "location": "China",
+   "login": "snz1dp",
+   "name": "\u957f\u6c99\u6167\u7801\u81f3\u4e00"
+  }
+ },
+ "solarian-dev": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "solarian.dev",
+   "created_at": "2026-02-10T22:38:31Z",
+   "description": "Open-source Python robotics framework to build, simulate, train and deploy AI robots",
+   "location": "United States of America",
+   "login": "solarian-dev",
+   "name": "Solarian"
+  }
+ },
+ "solaris-jhu": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://solaris-jhu.github.io/solaris-website/",
+   "created_at": "2025-08-31T17:22:03Z",
+   "description": "Scalable Optimization, Learning, And Robustness for Intelligent Systems (SOLARIS) Lab",
+   "location": "United States of America",
+   "login": "SOLARIS-JHU",
+   "name": "SOLARIS Lab @JHU"
+  }
+ },
+ "soltanilara": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://soltanilab.engineering.ucdavis.edu/",
+   "created_at": "2023-02-09T13:25:11Z",
+   "description": null,
+   "location": null,
+   "login": "Soltanilara",
+   "name": "Soltani Laboratory for AI, Robotics and Automation "
+  }
+ },
+ "spglib": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2020-05-02T02:03:00Z",
+   "description": null,
+   "location": null,
+   "login": "spglib",
+   "name": null
+  }
+ },
+ "sriramlab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2018-04-02T00:55:41Z",
+   "description": null,
+   "location": null,
+   "login": "sriramlab",
+   "name": null
+  }
+ },
+ "stanfordmlgroup": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "mlgroup.stanford.edu",
+   "created_at": "2016-05-06T17:43:26Z",
+   "description": "Our mission is to significantly improve people's lives through our work in AI",
+   "location": "Stanford, CA",
+   "login": "stanfordmlgroup",
+   "name": "Stanford Machine Learning Group"
+  }
+ },
+ "statbiomed": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://statbiomed.github.io",
+   "created_at": "2019-11-08T11:00:16Z",
+   "description": "Lab of Data Science for Biomedical Science at HKU",
+   "location": "HK",
+   "login": "StatBiomed",
+   "name": "Statistical learning for Biomedicine"
+  }
+ },
+ "steinbeck-lab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://cheminf.uni-jena.de",
+   "created_at": "2022-02-14T09:03:53Z",
+   "description": "Official GitHub organization for the Steinbeck group Jena, Germany",
+   "location": "Germany",
+   "login": "Steinbeck-Lab",
+   "name": "Steinbeck-Lab"
+  }
+ },
+ "synapticore-io": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://synapticore.io",
+   "created_at": "2026-01-20T12:03:16Z",
+   "description": "Scientific Computing & Spatial Intelligence",
+   "location": "Germany",
+   "login": "synapticore-io",
+   "name": "synapticore.io"
+  }
+ },
+ "syntheticgestalt": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://syntheticgestalt.com",
+   "created_at": "2019-05-01T05:42:21Z",
+   "description": "",
+   "location": "Japan",
+   "login": "syntheticgestalt",
+   "name": "SyntheticGestalt"
+  }
+ },
+ "syswonder": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://syswonder.org",
+   "created_at": "2023-01-15T12:13:30Z",
+   "description": "Building next-gen OS infrastructure for intelligent in-situ edge computing",
+   "location": null,
+   "login": "syswonder",
+   "name": "Syswonder"
+  }
+ },
+ "taco-group": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "taco-group.github.io",
+   "created_at": "2024-07-07T01:34:20Z",
+   "description": "Trustworthy, Autonomous, Human-Centered, Embodied (TACO) Intelligence Group @ Texas A&M University",
+   "location": "United States of America",
+   "login": "taco-group",
+   "name": "TACO-Group"
+  }
+ },
+ "tandemai-inc": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2021-10-18T05:59:07Z",
+   "description": "",
+   "location": null,
+   "login": "tandemai-inc",
+   "name": null
+  }
+ },
+ "tektonian": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://tektonian.com",
+   "created_at": "2024-10-01T04:32:47Z",
+   "description": "",
+   "location": null,
+   "login": "Tektonian",
+   "name": "Tektonian"
+  }
+ },
+ "temple-compute": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2025-11-09T22:13:42Z",
+   "description": "The temple where magic happens",
+   "location": "Spain",
+   "login": "temple-compute",
+   "name": "Temple Compute"
+  }
+ },
+ "tencent-hunyuan": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://hy.tencent.com/",
+   "created_at": "2025-05-09T09:25:48Z",
+   "description": "",
+   "location": null,
+   "login": "Tencent-Hunyuan",
+   "name": "Tencent-Hunyuan"
+  }
+ },
+ "tensorcircuit": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2023-12-26T11:13:33Z",
+   "description": "Next generation high performance quantum software infrastructure",
+   "location": null,
+   "login": "tensorcircuit",
+   "name": "TensorCircuit"
+  }
+ },
+ "terra-quantum-public": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://terraquantum.swiss",
+   "created_at": "2023-05-05T18:07:50Z",
+   "description": "",
+   "location": "Switzerland",
+   "login": "terra-quantum-public",
+   "name": "Terra Quantum"
+  }
+ },
+ "the-swarm-corporation": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://swarms.ai",
+   "created_at": "2024-04-22T14:10:30Z",
+   "description": "Building Collective Super Intelligence ( CSI ) ",
+   "location": "United States of America",
+   "login": "The-Swarm-Corporation",
+   "name": "Swarms"
+  }
+ },
+ "thearcforge": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2026-04-12T17:33:56Z",
+   "description": null,
+   "location": null,
+   "login": "TheArcForge",
+   "name": null
+  }
+ },
+ "theislab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.helmholtz-munich.de/en/icb/research-groups/theis-lab",
+   "created_at": "2016-09-20T10:52:33Z",
+   "description": "Theis Lab at Institute of Computational Biology, Helmholtz Munich",
+   "location": "Munich",
+   "login": "theislab",
+   "name": "Theis Lab"
+  }
+ },
+ "theochem": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://qcdevs.org/",
+   "created_at": "2011-07-24T17:47:31Z",
+   "description": "QC-Devs: A community devoted to developing sustainable software for quantum chemistry, physics, and the computational sciences.",
+   "location": null,
+   "login": "theochem",
+   "name": "Theochem"
+  }
+ },
+ "thglab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://thglab.berkeley.edu/home/",
+   "created_at": "2019-11-19T03:00:10Z",
+   "description": "Teresa Head-Gordon's Research Group",
+   "location": "University of California, Berkeley",
+   "login": "THGLab",
+   "name": "THGLab"
+  }
+ },
+ "thingctx": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2026-06-07T18:17:56Z",
+   "description": null,
+   "location": null,
+   "login": "thingctx",
+   "name": null
+  }
+ },
+ "thu-atom": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://atomlab.yanyanlan.com/",
+   "created_at": "2024-06-29T06:26:25Z",
+   "description": "AI Transforming Optimal Medicine",
+   "location": "China",
+   "login": "THU-ATOM",
+   "name": "ATOM Lab"
+  }
+ },
+ "thunlp": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "http://nlp.csai.tsinghua.edu.cn",
+   "created_at": "2016-04-11T03:50:34Z",
+   "description": "Natural Language Processing Lab at Tsinghua University",
+   "location": "FIT Building, Tsinghua University, Beijing",
+   "login": "thunlp",
+   "name": "THUNLP"
+  }
+ },
+ "thunlp-mt": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://thumtblog.github.io/",
+   "created_at": "2018-12-03T05:00:30Z",
+   "description": "Machine Translation Group, Natural Language Processing Lab at Tsinghua University (THUNLP). Please refer to https://github.com/thunlp for more NLP resources.",
+   "location": "Tsinghua University, Beijing, China",
+   "login": "THUNLP-MT",
+   "name": "THUNLP-MT"
+  }
+ },
+ "tiangzlab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2023-11-16T00:36:18Z",
+   "description": null,
+   "location": null,
+   "login": "TianGzlab",
+   "name": null
+  }
+ },
+ "tiledb-inc": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://tiledb.com",
+   "created_at": "2017-03-31T23:41:50Z",
+   "description": "",
+   "location": "Cambridge, MA",
+   "login": "TileDB-Inc",
+   "name": "TileDB, Inc."
+  }
+ },
+ "tio-ikim": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://mml.ikim.nrw/",
+   "created_at": "2021-07-05T06:39:09Z",
+   "description": "Research Group of Translational Image-guided Oncology (TIO), Institute for Artificial Intelligence in Medicine (IKIM), Essen",
+   "location": "Germany",
+   "login": "TIO-IKIM",
+   "name": null
+  }
+ },
+ "tonner-zech-group": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2022-09-26T12:23:31Z",
+   "description": "",
+   "location": "Germany",
+   "login": "Tonner-Zech-Group",
+   "name": "Tonner-Zech Research Group"
+  }
+ },
+ "torchgeo": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://torchgeo.org/",
+   "created_at": "2025-07-15T16:58:32Z",
+   "description": "TorchGeo: deep learning with geospatial data",
+   "location": null,
+   "login": "torchgeo",
+   "name": "TorchGeo"
+  }
+ },
+ "toxmcp": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2026-02-11T15:13:58Z",
+   "description": "Open-source toxicology tools for source-linked chemical safety evidence, transparent uncertainty, and next-generation risk assessment.",
+   "location": null,
+   "login": "ToxMCP",
+   "name": "ToxMCP"
+  }
+ },
+ "traitome": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2026-03-11T16:20:37Z",
+   "description": "Mapping the Terra of Traits: Where Pan-omic Scale Meets Swift Intelligence",
+   "location": "China",
+   "login": "Traitome",
+   "name": "Traitome Intelligence | \u5f81\u57df"
+  }
+ },
+ "tsinghua-mars-lab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "http://group.iiis.tsinghua.edu.cn/~marslab/",
+   "created_at": "2020-12-26T15:29:42Z",
+   "description": "MARS Lab at IIIS, Tsinghua University",
+   "location": "Beijing, China",
+   "login": "Tsinghua-MARS-Lab",
+   "name": "Tsinghua MARS Lab"
+  }
+ },
+ "tum-pbs": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://ge.in.tum.de",
+   "created_at": "2019-11-20T12:24:45Z",
+   "description": null,
+   "location": "Munich!",
+   "login": "tum-pbs",
+   "name": "TUM Physics-based Simulation"
+  }
+ },
+ "tummfm": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.epc.ed.tum.de/en/mfm/",
+   "created_at": "2021-06-01T18:01:12Z",
+   "description": "Technical University of Munich TUM",
+   "location": "Garching near Munich, Germany",
+   "login": "tummfm",
+   "name": "Multiscale Modeling of Fluid Materials"
+  }
+ },
+ "twinaligner": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2025-05-01T11:45:28Z",
+   "description": null,
+   "location": null,
+   "login": "TwinAligner",
+   "name": null
+  }
+ },
+ "ualsg": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://ual.sg",
+   "created_at": "2019-06-28T06:31:38Z",
+   "description": "The Urban Analytics Lab is a research group at the National University of Singapore. Our focus is GIS, 3D city modelling, and urban informatics",
+   "location": "Singapore",
+   "login": "ualsg",
+   "name": "NUS Urban Analytics Lab"
+  }
+ },
+ "ucd-dare": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2024-05-09T22:49:29Z",
+   "description": "",
+   "location": null,
+   "login": "ucd-dare",
+   "name": "UCD DARE Lab"
+  }
+ },
+ "ucl-erl": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2026-05-22T00:21:17Z",
+   "description": "Embodied Autonomy and Robot Learning within UCL Robotics & AI at University College London.",
+   "location": "United Kingdom",
+   "login": "UCL-ERL",
+   "name": "ERL Lab"
+  }
+ },
+ "ucsc-vlaa": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://ucsc-vlaa.github.io/",
+   "created_at": "2021-10-15T04:42:27Z",
+   "description": "",
+   "location": null,
+   "login": "UCSC-VLAA",
+   "name": "VLAA@UCSC"
+  }
+ },
+ "ukplab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "http://www.ukp.tu-darmstadt.de",
+   "created_at": "2014-11-03T14:27:55Z",
+   "description": "",
+   "location": "Darmstadt, Germany",
+   "login": "UKPLab",
+   "name": "Ubiquitous Knowledge Processing Lab"
+  }
+ },
+ "umass-embodied-agi": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://embodied-agi.cs.umass.edu/",
+   "created_at": "2023-02-23T04:17:47Z",
+   "description": "Embodied AGI Group at University of Massachusetts Amherst",
+   "location": "United States of America",
+   "login": "UMass-Embodied-AGI",
+   "name": "UMass Embodied AGI Group"
+  }
+ },
+ "umessen": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2021-04-07T14:36:03Z",
+   "description": "",
+   "location": null,
+   "login": "UMEssen",
+   "name": "University Medicine Essen"
+  }
+ },
+ "uni-medical": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://uni-medical.github.io/gmai-web/",
+   "created_at": "2022-03-13T10:46:55Z",
+   "description": "a branch of opengvlab (https://github.com/OpenGVLab)",
+   "location": null,
+   "login": "uni-medical",
+   "name": null
+  }
+ },
+ "usnistgov": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.nist.gov",
+   "created_at": "2013-08-28T13:26:03Z",
+   "description": "Department of Commerce ",
+   "location": "Gaithersburg, Md. ",
+   "login": "usnistgov",
+   "name": "National Institute of Standards and Technology"
+  }
+ },
+ "vachalab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://vacha.ceitec.cz/",
+   "created_at": "2026-01-14T11:29:39Z",
+   "description": "Biological membranes, proteins, and their interactions at CEITEC MUNI.",
+   "location": "Czech Republic",
+   "login": "VachaLab",
+   "name": "V\u00e1cha Lab"
+  }
+ },
+ "vectorinstitute": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "vectorinstitute.ai",
+   "created_at": "2018-06-27T14:56:53Z",
+   "description": "",
+   "location": "Toronto, ON, CA",
+   "login": "VectorInstitute",
+   "name": "Vector Institute"
+  }
+ },
+ "vibyverse": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://vibyverse.com",
+   "created_at": "2026-09-08T12:29:09Z",
+   "description": "Tools for computational chemistry: draw, calculate, orchestrate, explore, and share scientific results.",
+   "location": "United States of America",
+   "login": "vibyverse",
+   "name": "vibyverse"
+  }
+ },
+ "vlar-group": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://vlar-group.github.io/",
+   "created_at": "2020-11-01T09:56:11Z",
+   "description": "Visual Learning and Reasoning Group, HK PolyU",
+   "location": "Hong Kong SAR",
+   "login": "vLAR-group",
+   "name": "vLAR"
+  }
+ },
+ "vlarlkit": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2026-02-04T11:16:54Z",
+   "description": "Towards elegant and efficient VLA-RL development",
+   "location": null,
+   "login": "VLARLKit",
+   "name": "VLARLKit"
+  }
+ },
+ "vyomi-cloud": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2026-06-15T07:53:33Z",
+   "description": null,
+   "location": null,
+   "login": "vyomi-cloud",
+   "name": null
+  }
+ },
+ "wanglabcsu": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://wanglabcsu.github.io/",
+   "created_at": "2024-08-06T03:39:41Z",
+   "description": "Dr. Shixiang Wang' lab at Central South University",
+   "location": "China",
+   "login": "WangLabCSU",
+   "name": "Laboratory of *In Silico* Oncology and Medicine (LISOM)"
+  }
+ },
+ "waymentsteelelab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2024-11-26T22:37:56Z",
+   "description": "",
+   "location": null,
+   "login": "WaymentSteeleLab",
+   "name": "Wayment-Steele lab"
+  }
+ },
+ "wearewaiv": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2025-12-05T17:12:51Z",
+   "description": "",
+   "location": null,
+   "login": "wearewaiv",
+   "name": null
+  }
+ },
+ "wengroup": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2022-05-01T22:35:20Z",
+   "description": null,
+   "location": null,
+   "login": "wengroup",
+   "name": "Wen Group"
+  }
+ },
+ "wenzhong-lab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2025-04-16T11:57:46Z",
+   "description": null,
+   "location": null,
+   "login": "WenZhong-Lab",
+   "name": null
+  }
+ },
+ "westlake-repl": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2022-10-06T05:01:59Z",
+   "description": "",
+   "location": "China",
+   "login": "westlake-repl",
+   "name": "westlake-repl"
+  }
+ },
+ "wglab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://wglab.org",
+   "created_at": "2013-11-13T06:01:20Z",
+   "description": "We develop software tools for genome analysis",
+   "location": "Philadelphia, PA",
+   "login": "WGLab",
+   "name": "Wang Genomics Lab"
+  }
+ },
+ "windmirrorai": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2026-08-19T18:06:33Z",
+   "description": "Accelerate General Cell Intelligence",
+   "location": "United States of America",
+   "login": "windmirrorai",
+   "name": "WindMirror"
+  }
+ },
+ "winkjs": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://winkjs.org/",
+   "created_at": "2017-08-17T11:35:30Z",
+   "description": "Streaming Intelligence & Natural Language Processing for JavaScript",
+   "location": "Noida, India",
+   "login": "winkjs",
+   "name": "winkjs"
+  }
+ },
+ "world-in-world": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2025-10-15T23:55:03Z",
+   "description": null,
+   "location": null,
+   "login": "World-In-World",
+   "name": null
+  }
+ },
+ "worldbench": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://worldbench.github.io/worldlens",
+   "created_at": "2024-12-28T02:16:06Z",
+   "description": "",
+   "location": null,
+   "login": "worldbench",
+   "name": null
+  }
+ },
+ "xenserobotics-ai": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2026-08-01T08:33:33Z",
+   "description": "",
+   "location": null,
+   "login": "XenseRobotics-AI",
+   "name": null
+  }
+ },
+ "xieresearchgroup": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "http://compsci.hunter.cuny.edu/~leixie/index.html",
+   "created_at": "2018-01-31T14:26:23Z",
+   "description": "Educational Institute",
+   "location": "United States of America",
+   "login": "XieResearchGroup",
+   "name": "Hunter College, The City University of New York"
+  }
+ },
+ "xlang-ai": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://xlang.ai",
+   "created_at": "2023-03-24T15:33:08Z",
+   "description": "Developing embodied AI agents that empower users to use language to interact with digital and physical environments to carry out real-world tasks.",
+   "location": null,
+   "login": "xlang-ai",
+   "name": "XLANG Lab"
+  }
+ },
+ "xmindflow": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://xmindflow.com",
+   "created_at": "2022-12-15T12:17:15Z",
+   "description": "",
+   "location": "Germany",
+   "login": "xmindflow",
+   "name": "X-MindFlow "
+  }
+ },
+ "xpolicylab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2026-06-18T05:19:44Z",
+   "description": null,
+   "location": null,
+   "login": "XPolicyLab",
+   "name": null
+  }
+ },
+ "yale-bids-chen-lab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2025-08-10T19:25:08Z",
+   "description": null,
+   "location": null,
+   "login": "Yale-BIDS-Chen-Lab",
+   "name": null
+  }
+ },
+ "ysocialtwin": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "http://y-not.social",
+   "created_at": "2024-07-14T17:00:15Z",
+   "description": "Where the Digital World Comes to Life",
+   "location": "Italy",
+   "login": "YSocialTwin",
+   "name": "YSocial"
+  }
+ },
+ "yuz9yuz": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://yuz9yuz.github.io",
+   "created_at": "2026-11-02T18:01:39Z",
+   "description": "Assistant Professor at TAMU || PhD at UIUC || BS at PKU || Data Mining, NLP, AI for Science",
+   "location": null,
+   "login": "yuz9yuz",
+   "name": "Yu Zhang"
+  }
+ },
+ "zabehlab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2026-10-28T17:03:23Z",
+   "description": "Rethinking intelligence beyond the boundaries of Brain and Artificial Networks. ",
+   "location": null,
+   "login": "ZabehLab",
+   "name": "Neo Inteligence Lab"
+  }
+ },
+ "zaedpolsl": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.polsl.pl/rau4/en/",
+   "created_at": "2017-02-28T10:26:56Z",
+   "description": "This is main profile of Department of Data Science and Engineering at Silesian University of Technology. ",
+   "location": "Poland",
+   "login": "ZAEDPolSl",
+   "name": "KIAED"
+  }
+ },
+ "zatom-ai": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://huggingface.co/Zatom-AI",
+   "created_at": "2026-02-05T19:50:19Z",
+   "description": "Zatom-AI is an open-source collaborative project led by UC Berkeley/LBNL, Cambridge, Yale, MIT, and beyond \u269b\ufe0f",
+   "location": "United States of America",
+   "login": "Zatom-AI",
+   "name": "Zatom-AI"
+  }
+ },
+ "zenteiq-research": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2026-10-28T03:56:02Z",
+   "description": null,
+   "location": null,
+   "login": "zenteiq-research",
+   "name": null
+  }
+ },
+ "zhu-xlab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.lrg.tum.de/sipeo",
+   "created_at": "2020-08-05T20:51:38Z",
+   "description": "Data Science in Earth Observation",
+   "location": "Munich, Germany",
+   "login": "zhu-xlab",
+   "name": "Zhu Lab"
+  }
+ },
+ "zib-iol": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://iol.zib.de",
+   "created_at": "2020-10-11T16:13:33Z",
+   "description": "Working on optimization and learning at the intersection of mathematics and computer science",
+   "location": "Germany",
+   "login": "ZIB-IOL",
+   "name": "IOL Lab"
+  }
+ },
+ "zju-omniai": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2025-05-05T07:10:47Z",
+   "description": "",
+   "location": null,
+   "login": "ZJU-OmniAI",
+   "name": "ZJU-OmniAI"
+  }
+ },
+ "zju3dv": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2019-03-25T12:40:28Z",
+   "description": "ZJU3DV is a research group affliated with the State Key Lab of CAD&CG, Zhejiang University. We focus on the research of 3D computer vision, SLAM and AR.",
+   "location": "Hangzhou, China",
+   "login": "zju3dv",
+   "name": "ZJU3DV"
+  }
+ },
+ "zjunlp": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "http://zjunlp.org",
+   "created_at": "2018-07-30T05:35:34Z",
+   "description": "Knowledge Engine Lab: A NLP & KG Group of  Zhejiang  University",
+   "location": "China",
+   "login": "zjunlp",
+   "name": "ZJUNLP"
+  }
+ },
+ "zjuscl": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2025-08-11T08:38:36Z",
+   "description": null,
+   "location": null,
+   "login": "ZJUSCL",
+   "name": null
+  }
+ },
+ "zkhc-lab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2026-01-23T01:17:40Z",
+   "description": "",
+   "location": null,
+   "login": "ZKHC-Lab",
+   "name": null
+  }
+ },
+ "zosmaai": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.zosma.ai",
+   "created_at": "2025-04-24T12:36:24Z",
+   "description": "AI Company",
+   "location": "India",
+   "login": "zosmaai",
+   "name": "Zosma AI"
+  }
+ }
+}
