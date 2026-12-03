@@ -25,7 +25,7 @@ import logging
 import re
 from collections import Counter, defaultdict
 
-from core.domain import PROFILE_ORG_STOPLIST, is_company_org, is_large_corporate
+from core.domain import PROFILE_ORG_STOPLIST, explicit_company_orgs, is_company_org, is_large_corporate
 from core.models import Signal, Venture
 
 logger = logging.getLogger(__name__)
@@ -83,9 +83,12 @@ def _anchor_companies(signal: Signal) -> dict[str, str]:
     if len(orgs) > MAX_ANCHOR_ORGS:
         return {}
     out: dict[str, str] = {}
+    explicit = {normalize_org_name(o) for o in explicit_company_orgs(signal)}
     for org in orgs:
         display = normalize_org_name(org)
-        if not display or not is_company_org(display) or is_large_corporate(display):
+        if not display or is_large_corporate(display):
+            continue
+        if not (is_company_org(display) or display in explicit):
             continue
         if display in ORG_STOPLIST or any(p in f" {display}" for p in LOW_SIGNAL_NAME_PARTS):
             continue

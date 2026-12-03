@@ -1,0 +1,67 @@
+name: AI Venture Scout
+
+on:
+  # Weekly schedule is OFF until the first runs have been reviewed by eye (playbook
+  # checklist steps 4-6). To enable, uncomment. Mondays 13:30 UTC keeps clear of the
+  # other bots (medtech 07:00, persons 08:00, semis 09:00, quantum 10:30, climate 12:00).
+  # schedule:
+  #   - cron: '30 13 * * 1'
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths:
+      # Bump this file to start a run from a git push (no Actions UI or gh login needed).
+      - '.github/ai-run-trigger.txt'
+
+permissions:
+  contents: write
+
+jobs:
+  run-ai-scout:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+
+      - run: pip install -r requirements.txt
+
+      - name: Run the AI scout
+        env:
+          SCOUT_DOMAIN: ai
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          COMPANIES_HOUSE_API_KEY: ${{ secrets.COMPANIES_HOUSE_API_KEY }}
+        run: python run.py -v
+
+      - name: Commit and push report + state
+        # Same pattern as the quantum workflow: keep this run's files aside, reset to the
+        # newest main, put back reports/ai and state/ai, union-merge the shared caches.
+        run: |
+          git config user.name "medtech-scout-bot"
+          git config user.email "actions@users.noreply.github.com"
+          RUN=$RUNNER_TEMP/ai-run
+          mkdir -p $RUN
+          cp -r reports/ai $RUN/reports_ai
+          cp -r state/ai $RUN/state_ai
+          cp state/gtr_name_cache.json state/companies_house_cache.json $RUN/ 2>/dev/null || true
+          for attempt in 1 2 3 4; do
+            git fetch -q origin main
+            git reset -q --hard origin/main
+            rm -rf reports/ai state/ai
+            cp -r $RUN/reports_ai reports/ai
+            cp -r $RUN/state_ai state/ai
+            python scripts/merge_json_cache.py $RUN/gtr_name_cache.json state/gtr_name_cache.json state/gtr_name_cache.json 2
+            python scripts/merge_json_cache.py $RUN/companies_house_cache.json state/companies_house_cache.json state/companies_house_cache.json 1
+            git add reports/ai state/ai state/gtr_name_cache.json state/companies_house_cache.json
+            if git diff --cached --quiet; then echo "Nothing new to commit"; exit 0; fi
+            git commit -q -m "Automated AI scout run: $(date -u +'%Y-%m-%d')"
+            git push origin HEAD:main && exit 0
+            echo "push failed (attempt ${attempt}/4), retrying"
+            sleep $((attempt * 15))
+          done
+          exit 1

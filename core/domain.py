@@ -9,6 +9,8 @@ Select a profile with the SCOUT_DOMAIN environment variable:
                                       packaging, neuromorphic, 2D materials
 
     SCOUT_DOMAIN=quantum              quantum computing, sensing, timing, communications, enabling hardware
+    SCOUT_DOMAIN=ai                   applied AI in deep tech (UK, EU, India); adds OpenAlex papers, GitHub orgs
+                                      and Hugging Face corroboration (see sources/openalex.py etc.)
 
 A profile may also carry optional keys:
     title                    report heading
@@ -315,6 +317,97 @@ PROFILES: dict[str, dict] = {
         "gtr_max_pages": 20,
         "company_led_list": True,
     },
+    # Applied AI in deep-tech sectors: AI/ML used for science, health,
+    # materials, engineering and manufacturing. Generic SaaS, marketing and
+    # consumer apps are out of scope, so a signal needs an AI method AND a
+    # deep-tech application (or one of the strong combined phrases).
+    "ai": {
+        "title": "AI Venture Scout",
+        # Word-bounded matching (shared with climate): "fusion" no longer fires inside
+        # "diffusion", plurals and hyphen/space spellings are handled.
+        "word_boundaries": True,
+        "label": "applied AI in deep tech (science, health, materials, engineering, manufacturing)",
+        "platform_terms": [
+            "machine learning", "machine-learning", "deep learning", "deep-learning",
+            "artificial intelligence", "neural network", "reinforcement learning",
+            "generative model", "generative ai", "foundation model", "large language model",
+            "language model", "llm", "transformer model", "graph neural network",
+            "computer vision", "physics-informed", "surrogate model", "active learning",
+            "bayesian optimisation", "bayesian optimization", "diffusion model",
+            "self-supervised", "federated learning", "ai-driven", "ai-enabled",
+            "ai-powered", "ai-based", "ai model", "ml model", "neuromorphic",
+            "autonomous agent",
+        ],
+        "application_terms": [
+            # life sciences & health
+            "drug discovery", "drug design", "protein", "antibody", "molecular",
+            "genomic", "genomics", "single-cell", "synthetic biology", "biology",
+            "medical imaging", "radiology", "pathology", "histopathology", "diagnostic",
+            "clinical", "biomarker",
+            # materials, chemistry, energy
+            "materials discovery", "materials science", "material design", "chemistry",
+            "catalyst", "polymer", "battery", "electrolyte", "alloy", "crystal structure",
+            "energy system", "power grid", "nuclear fusion", "fusion energy", "quantum",
+            # engineering & manufacturing
+            "manufacturing", "industrial", "robotics", "robot", "semiconductor",
+            "chip design", "engineering design", "simulation", "computational fluid dynamics",
+            "cfd", "aerospace", "automotive", "predictive maintenance", "quality inspection",
+            "process control", "structural health monitoring", "additive manufacturing",
+            "digital twin",
+            # earth & agriculture
+            "earth observation", "satellite imagery", "weather forecasting", "climate model",
+            "agriculture", "crop yield", "crops",
+        ],
+        "strong_terms": [
+            "ai for science", "ai-driven drug discovery", "ai drug discovery",
+            "machine learning for drug discovery", "generative chemistry", "protein design",
+            "protein language model", "materials informatics", "ai for materials",
+            "ai-driven materials discovery", "physics-informed neural network",
+            "physics-informed machine learning", "scientific machine learning",
+            "machine learning potential", "machine-learned interatomic potential",
+            "machine learning interatomic potential", "autonomous laboratory",
+            "self-driving lab", "self-driving laboratory", "computational pathology",
+            "foundation model for biology", "biological foundation model", "robot learning",
+            "embodied ai", "neural surrogate", "ai chip", "ai accelerator",
+            "neuromorphic computing", "neuromorphic hardware", "ai for engineering",
+            "machine learning for manufacturing", "ai weather model",
+        ],
+        "gtr_search_terms": [
+            "machine learning drug discovery", "artificial intelligence materials discovery",
+            "physics-informed machine learning", "machine learning manufacturing",
+            "artificial intelligence robotics", "deep learning medical imaging",
+            "computational pathology", "generative AI chemistry", "self-driving laboratory",
+            "machine learning semiconductor", "AI engineering simulation",
+            "machine learning protein design", "AI predictive maintenance",
+            "neuromorphic computing", "machine learning weather climate",
+            "artificial intelligence agriculture",
+        ],
+        "priority_funders": {"Innovate UK", "EPSRC", "BBSRC", "MRC", "STFC"},
+        # Big tech, IT services and industrial majors: they publish and appear in
+        # consortia but are not the early-stage ventures this scout looks for.
+        "extra_large_corporates": [
+            "GOOGLE", "DEEPMIND", "MICROSOFT", "META PLATFORMS", "FACEBOOK", "AMAZON",
+            "APPLE INC", "NVIDIA", "IBM", "INTEL", "HUAWEI", "SAMSUNG", "QUALCOMM", "ORACLE",
+            "SAP SE", "BAIDU", "ALIBABA", "TENCENT", "BYTEDANCE", "TATA", "INFOSYS", "WIPRO",
+            "HCL", "TECH MAHINDRA", "RELIANCE", "ACCENTURE", "DELOITTE", "PRICEWATERHOUSECOOPERS",
+            "KPMG", "ERICSSON", "NOKIA", "BAE SYSTEMS", "ROLLS-ROYCE", "AIRBUS", "THALES",
+            "GLAXOSMITHKLINE", "GSK", "NOVO NORDISK", "BRITISH TELECOMMUNICATIONS", "BT GROUP",
+            "VODAFONE", "SHELL", "BP", "UNILEVER", "OPENAI", "ANTHROPIC", "HUAWEI TECHNOLOGIES",
+            "SONY", "TOYOTA", "VOLKSWAGEN", "BMW", "MERCEDES", "SCHNEIDER ELECTRIC", "ABB",
+            "ADOBE", "SALESFORCE", "CISCO", "DELL", "HEWLETT", "LARSEN", "INFINEON", "STMICROELECTRONICS",
+            "ASML", "ARM LIMITED", "ARM LTD", "GRAPHCORE", "APPLE", "META", "VISA", "MASTERCARD",
+            "J.P. MORGAN", "JPMORGAN", "GOLDMAN SACHS", "LLOYDS", "HSBC", "BARCLAYS", "FUJITSU",
+            "SPOTIFY", "HONDA", "BOSTON CONSULTING", "MCKINSEY", "COHERE", "ELSEVIER", "SPRINGER",
+            "SYSTEMS, APPLICATIONS", "BLOOMBERG", "THOMSON REUTERS", "PHILIPS", "NOKIA BELL",
+        ],
+        # Research bodies specific to AI that the generic academic markers miss.
+        "extra_academic_markers": [
+            "alan turing", "hartree centre", "inria", "dfki", "ellis unit", "cineca",
+            "barcelona supercomputing", "iit ", "indian institute", "iisc", "tifr", "csir",
+            "c-dac", "centre for development of advanced computing", "allen institute",
+        ],
+        "cpc_classes": ["G06N", "G06N3", "G06N20", "G16B40", "G16C20", "G16H50", "G06V", "G05B13"],
+    },
 }
 
 DOMAIN_NAME = os.environ.get("SCOUT_DOMAIN", "medtech").strip().lower() or "medtech"
@@ -568,6 +661,25 @@ _LARGE_CORPORATE_RE = re.compile(
 
 def is_large_corporate(name: str) -> bool:
     return bool(name) and bool(_LARGE_CORPORATE_RE.search(name))
+
+
+# Per-domain state folder (same rule as run.py: medtech keeps the original paths).
+from pathlib import Path as _Path
+
+_REPO_ROOT = _Path(__file__).resolve().parent.parent
+STATE_DIR = _REPO_ROOT / "state" if DOMAIN_NAME == "medtech" else _REPO_ROOT / "state" / DOMAIN_NAME
+WATCHLIST_PATH = _REPO_ROOT / "watchlists" / f"{DOMAIN_NAME}.json"
+
+
+def explicit_company_orgs(signal) -> list[str]:
+    """Organisations a source has itself typed as companies (OpenAlex institution
+    type, GitHub/Hugging Face heuristics), minus big corporates and anything with
+    an academic marker. Stored by the source client in raw["company_orgs"]."""
+    out = []
+    for name in (getattr(signal, "raw", None) or {}).get("company_orgs", []) or []:
+        if name and not is_large_corporate(name) and not _ACADEMIC_MARKER_RE.search(name):
+            out.append(name)
+    return out
 
 
 def any_company_org(organisations: list[str]) -> bool:

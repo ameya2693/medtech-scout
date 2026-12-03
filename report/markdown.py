@@ -213,6 +213,42 @@ def _ip_section(company_rows: list, university_rows: list) -> list[str]:
     return lines
 
 
+def _watchlist_section(watchlist: Optional[dict], pipeline_keys: set[str]) -> list[str]:
+    """Manually curated companies, kept apart from the pipeline ranking. An entry
+    is flagged when the pipeline has also surfaced the same company this run."""
+    sections = (watchlist or {}).get("sections") or []
+    if not any(sec.get("entries") for sec in sections):
+        return []
+    lines = [
+        "## 📌 Manual watchlist — curated, not pipeline-ranked",
+        "",
+        "> Companies added by hand from direct research. Kept separate from the scored lists above; "
+        "✅ marks an entry the pipeline also surfaced this run.",
+        "",
+    ]
+    for sec in sections:
+        entries = sec.get("entries") or []
+        if not entries:
+            continue
+        lines.append(f"### {sec.get('name', 'Watchlist')}")
+        if sec.get("note"):
+            lines.append("")
+            lines.append(f"_{sec['note']}_")
+        lines.append("")
+        lines.append("| Company | Location | Focus | Why on the list | Fit | Source |")
+        lines.append("|---|---|---|---|---|---|")
+        for e in entries:
+            hit = " ✅" if company_key(e.get("name", "")) in pipeline_keys else ""
+            src = e.get("source", "")
+            if e.get("url"):
+                src = f"[{src or 'link'}]({e['url']})"
+            cells = [f"{e.get('name', '')}{hit}", e.get("location", ""), e.get("focus", ""),
+                     e.get("why", ""), e.get("fit", ""), src]
+            lines.append("| " + " | ".join(str(c).replace("|", "/") for c in cells) + " |")
+        lines.append("")
+    return lines
+
+
 def build_report(
     signals: list[Signal],
     *,
@@ -224,6 +260,8 @@ def build_report(
     title: str = "Medtech Venture Scout",
     ip_findings: Optional[tuple[list, list]] = None,
     extra_sections: Optional[list[str]] = None,
+    data_sources: str = "UKRI Gateway to Research + CORDIS (EU Horizon Europe)",
+    funnel_note: Optional[str] = None,
 ) -> str:
     report_date = report_date or date.today()
     commentary_by_idx = _parse_claude_commentary(commentary, len(signals))
@@ -236,11 +274,11 @@ def build_report(
     new_count = sum(1 for s in signals if s.dedup_key() in new_keys)
     lines.append(f"**New since last run:** {new_count}  ")
     lines.append("")
-    lines.append(
+    lines.append(funnel_note or (
         "> Scouting funnel: grants (earliest) → patents → incorporations → funding rounds (latest). "
         "Signals are ranked by topic proximity, company vs. university, and commercial vs. academic "
         "grant track — see \"score reasons\" per item."
-    )
+    ))
     lines.append("")
 
     if new_count:
@@ -290,6 +328,10 @@ def build_report(
         lines.append(f"- **Organisation(s):** {orgs}")
         lines.append(f"- **People:** {people}")
         lines.append(f"- **Date:** {date_str}")
+        if s.raw.get("regions"):
+            lines.append(f"- **Region:** {', '.join(s.raw['regions'])}")
+        if s.raw.get("company_evidence") and s.raw.get("company_orgs"):
+            lines.append(f"- **Company evidence:** {s.raw['company_evidence']}")
         for info in list((s.raw.get("company_info") or {}).values())[:3]:
             lines.append(f"- **Company register:** {format_company_info(info)}")
         lines.append(f"- **Score:** {s.score} ({'; '.join(s.score_reasons)})")
@@ -303,7 +345,7 @@ def build_report(
     lines.append("---")
     lines.append(
         f"_Generated {datetime.now().isoformat(timespec='seconds')}. "
-        "Data: UKRI Gateway to Research + CORDIS (EU Horizon Europe). "
+        f"Data: {data_sources}. "
         "Cross-source clustering (Phase 4) now live; patents and incorporations land in later phases._"
     )
     return "\n".join(lines)

@@ -42,7 +42,7 @@ import requests
 from urllib.parse import quote
 
 from core.cluster import company_key
-from core.domain import _ACADEMIC_MARKER_RE, is_company_org
+from core.domain import _ACADEMIC_MARKER_RE, explicit_company_orgs, is_company_org
 from core.models import Signal
 
 logger = logging.getLogger(__name__)
@@ -378,12 +378,15 @@ def resolve_number(client: Client, name: str) -> Optional[str]:
 def _candidate_orgs(s: Signal) -> list[str]:
     """UK company organisations on a signal worth looking up."""
     inferred = s.raw.get("org_company_inferred")
+    explicit = set(explicit_company_orgs(s))
     out = []
     for org in s.organisations or []:
         clean, country = _split_country(org)
         if country and country not in ("UK", "GB"):
             continue
-        if is_company_org(clean) or clean == inferred:
+        if org in explicit and not country:
+            continue   # untagged source-typed names (no country) are too loose to search
+        if is_company_org(clean) or clean == inferred or org in explicit:
             out.append(org)
     return out
 

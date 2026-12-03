@@ -1,0 +1,86 @@
+{
+  "label": "AI Venture Scout manual watchlist",
+  "updated": "2026-12-03",
+  "fit_key": "core = applied AI in deep tech; adjacent = AI but outside the deep-tech scope; to review = focus not yet confirmed",
+  "sections": [
+    {
+      "name": "India",
+      "note": "India has no public grant API comparable to GtR or CORDIS, so Indian companies come from papers, GitHub and this list. Main sources: IndiaAI Mission foundation-model cohort (12 teams; phase 2 announced Sept 2025) and the IndiaAI Startups Global acceleration cohorts at Station F.",
+      "entries": [
+        {
+          "name": "Shodh AI",
+          "location": "India",
+          "focus": "7B-parameter model for materials discovery; describes itself as an AI-for-science company",
+          "why": "IndiaAI Mission foundation-model cohort, phase 2",
+          "fit": "core",
+          "source": "Entrepreneur India",
+          "url": "https://india.entrepreneur.com/en-in/news-and-trends/india-expands-ai-mission-with-12-llm-builders/497343"
+        },
+        {
+          "name": "ZenteiQ AiTech Innovations",
+          "location": "Bengaluru (ARTPARK, IISc)",
+          "focus": "BrahmAI, a science-driven foundation model for engineering and scientific computing; released Dhir 2B and 5B open models in Nov 2026",
+          "why": "IndiaAI Mission foundation-model cohort, phase 2",
+          "fit": "core",
+          "source": "Analytics India Magazine",
+          "url": "https://analyticsindiamag.com/ai-features/here-are-the-8-new-tech-firms-scaling-under-indiaai-missions-phase-2"
+        },
+        {
+          "name": "NeuroDX (Intellihealth)",
+          "location": "India",
+          "focus": "20B-parameter foundation model for EEG analysis, aimed at neurological screening and brain-computer interfaces",
+          "why": "IndiaAI Mission foundation-model cohort, phase 2; overlaps the medtech scout",
+          "fit": "core",
+          "source": "Entrepreneur India",
+          "url": "https://india.entrepreneur.com/en-in/news-and-trends/india-expands-ai-mission-with-12-llm-builders/497343"
+        },
+        {
+          "name": "Genloop Intelligence",
+          "location": "India",
+          "focus": "Small language models for Indian languages",
+          "why": "IndiaAI Mission foundation-model cohort, phase 2",
+          "fit": "adjacent",
+          "source": "Swarajya",
+          "url": "https://swarajyamag.com/amp/story/tech%2Findia-launches-eight-foundational-ai-model-projects-across-key-sectors-including-healthcare-science-industry-governance-and-agriculture"
+        },
+        {
+          "name": "SkyServe",
+          "location": "India",
+          "focus": "to confirm (cohort spans satellite intelligence)",
+          "why": "IndiaAI Startups Global cohort II (Station F, Apr 2026)",
+          "fit": "to review",
+          "source": "Inc42",
+          "url": "https://inc42.com/buzz/meet-the-10-startups-selected-for-second-cohort-of-indiaai-startups-programme/"
+        },
+        {
+          "name": "AI Health Highway",
+          "location": "India",
+          "focus": "to confirm (healthtech)",
+          "why": "IndiaAI Startups Global cohort II (Station F, Apr 2026)",
+          "fit": "to review",
+          "source": "Inc42",
+          "url": "https://inc42.com/buzz/meet-the-10-startups-selected-for-second-cohort-of-indiaai-startups-programme/"
+        },
+        {
+          "name": "SatSure Analytics",
+          "location": "India",
+          "focus": "to confirm (satellite data analytics)",
+          "why": "IndiaAI Startups Global cohort I (2025)",
+          "fit": "to review",
+          "source": "Inc42",
+          "url": "https://inc42.com/buzz/meet-the-10-startups-selected-for-second-cohort-of-indiaai-startups-programme/"
+        }
+      ]
+    },
+    {
+      "name": "UK",
+      "note": "Add companies found by direct research here.",
+      "entries": []
+    },
+    {
+      "name": "EU",
+      "note": "Add companies found by direct research here.",
+      "entries": []
+    }
+  ]
+}

@@ -243,3 +243,33 @@ truncated. Options worth considering, in rough order of effort:
   for the fields above, rather than another guess.
 
 None of this is broken -- it's a completeness/tuning question, not a bug.
+
+---
+
+## AI Venture Scout (`SCOUT_DOMAIN=ai`)
+
+Same pipeline, adapted to **applied AI in deep-tech sectors** (AI for science, health,
+materials, engineering, manufacturing) across the **UK, EU and India**. A signal must
+pair an AI method (machine learning, foundation model, physics-informed, ...) with a
+deep-tech application (drug discovery, materials, robotics, manufacturing, ...).
+Generic SaaS, marketing and consumer AI are out of scope.
+
+| Source | Role | Regions | Notes |
+|---|---|---|---|
+| GtR | grants | UK | AI search terms from the `ai` profile |
+| CORDIS | grants | EU | same bulk export as medtech |
+| OpenAlex | company-affiliated papers (arXiv included) | UK, EU, India | institution type `company`, subsidiaries (OpenAlex lineage) and big tech dropped; raw-affiliation fallback for startups without a registry ID |
+| GitHub | young orgs publishing deep-tech AI code | UK, EU, India | discovery via repo topics, then org profile for location/website/age; cached 90 days |
+| Hugging Face | corroboration | n/a | org profiles have no location, so it only confirms companies found elsewhere |
+| Companies House | enrichment | UK | unchanged |
+| Manual watchlist | `watchlists/ai.json` | India first | India has no public grant API |
+
+arXiv's own API was probed and returns no affiliations, which is why papers come via OpenAlex.
+
+Run locally: `SCOUT_DOMAIN=ai python run.py` (flags: `--no-openalex --no-github --no-hf --no-gtr --no-cordis`).
+Reports go to `reports/ai/`, state to `state/ai/`. Workflow: `.github/workflows/ai-scout.yml`; bump `.github/ai-run-trigger.txt`
+to start a run. The weekly schedule (Mondays 13:30 UTC) stays commented out until the first runs are reviewed. Tests: `SCOUT_DOMAIN=ai python -m pytest tests/test_ai_scout.py`.
+
+Secrets: `OPENALEX_API_KEY` is strongly recommended. Without it OpenAlex shares one free
+daily budget (about 1,000 list calls) across everyone on the runner's IP. Get a free key at
+https://openalex.org/settings/api. `GITHUB_TOKEN` is provided by Actions automatically.

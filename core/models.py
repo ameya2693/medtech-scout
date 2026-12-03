@@ -21,6 +21,8 @@ class SignalType(str, Enum):
     PATENT = "patent"          # IP being protected (pre-spinout tell)
     INCORPORATION = "incorporation"  # company actually formed
     FUNDING_ROUND = "funding_round"  # equity raised
+    PUBLICATION = "publication"      # paper/preprint with a company affiliation (OpenAlex)
+    OPEN_SOURCE = "open_source"      # public code/models (GitHub org, Hugging Face org)
 
 
 @dataclass

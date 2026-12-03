@@ -31,7 +31,8 @@ from __future__ import annotations
 from datetime import date
 
 from core.domain import (
-    PRIORITY_FUNDERS, STRONG_TERMS, WEAK_TERMS, any_company_org, evidence_tier, grant_category_track,
+    PRIORITY_FUNDERS, STRONG_TERMS, WEAK_TERMS, any_company_org, evidence_tier, explicit_company_orgs,
+    grant_category_track,
     veneer_hits,
 )
 from core.models import Signal, SignalType
@@ -43,6 +44,8 @@ RECENCY_WINDOWS_DAYS = {
     SignalType.PATENT: 5 * 365,
     SignalType.INCORPORATION: 2 * 365,
     SignalType.FUNDING_ROUND: 2 * 365,
+    SignalType.PUBLICATION: 365,
+    SignalType.OPEN_SOURCE: 365,
 }
 
 # Base score by type is now a small baseline, not a major differentiator --
@@ -53,6 +56,8 @@ BASE_SCORE_BY_TYPE = {
     SignalType.PATENT: 2.5,
     SignalType.INCORPORATION: 1.5,
     SignalType.FUNDING_ROUND: 1.0,
+    SignalType.PUBLICATION: 1.5,
+    SignalType.OPEN_SOURCE: 1.5,
 }
 
 # --- Primary drivers ---------------------------------------------------------
@@ -153,9 +158,17 @@ def score_signal(signal: Signal, *, today: date | None = None) -> Signal:
     # "VETERINARY ISOTHERMAL MOLECULAR DIAGNOSTICS", which the name
     # heuristic alone missed) OR the name-suffix heuristic (works for CORDIS
     # too, which has no regNumber equivalent).
-    if signal.raw.get("org_has_regnum") or any_company_org(signal.organisations):
+    explicit = explicit_company_orgs(signal)
+    if signal.raw.get("org_has_regnum") or any_company_org(signal.organisations) or explicit:
         bonus = COMPANY_ORG_BONUS
         label = "company organisation present"
+        # Sources without legal suffixes (OpenAlex, GitHub, Hugging Face) state how
+        # sure they are; a "probable" company (e.g. a GitHub org with a company
+        # website) earns a smaller bonus than a registry-typed one.
+        if explicit and not any_company_org(signal.organisations) and not signal.raw.get("org_has_regnum"):
+            conf = signal.raw.get("company_confidence", 1.0)
+            bonus = round(COMPANY_ORG_BONUS * conf, 2)
+            label = f"company organisation present ({signal.raw.get('company_evidence', 'source-typed')})"
         # A company somewhere in a 20-partner CORDIS consortium is weak evidence
         # that the project is company-led, so damp the bonus.
         if signal.source == "cordis" and len(signal.organisations) > LARGE_CONSORTIUM_ORGS:
@@ -209,6 +222,13 @@ def score_signal(signal: Signal, *, today: date | None = None) -> Signal:
     if person_count >= 2:
         score += MULTI_INVESTIGATOR_BONUS
         reasons.append(f"multiple named investigators (+{MULTI_INVESTIGATOR_BONUS:.2f})")
+
+    # Source-specific traction (e.g. GitHub stars, Hugging Face followers), computed
+    # by the source client and kept small so it can't outrank topic/company drivers.
+    traction = float(signal.raw.get("traction_bonus", 0.0) or 0.0)
+    if traction:
+        score += traction
+        reasons.append(f"{signal.raw.get('traction_reason', 'traction')} (+{traction:.2f})")
 
     signal.score = round(score, 2)
     signal.score_reasons = reasons

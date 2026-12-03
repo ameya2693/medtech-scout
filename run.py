@@ -37,13 +37,15 @@ except ImportError:
     pass
 
 from core import domain
-from core.cluster import build_ventures
-from core.domain import COMPANY_LED_LIST, DOMAIN_LABEL, DOMAIN_NAME, DOMAIN_TITLE, lead_org_is_company
+import json
+
+from core.cluster import build_ventures, company_key
+from core.domain import COMPANY_LED_LIST, DOMAIN_LABEL, DOMAIN_NAME, DOMAIN_TITLE, WATCHLIST_PATH, lead_org_is_company
 from core.ip_priority import patent_priorities
 from core.score import score_signals
 from core.subsector import assign_subsectors
 from report import company_led
-from report.markdown import build_filtered_report, build_report
+from report.markdown import _watchlist_section, build_filtered_report, build_report
 from sources import companies_house
 from sources import cordis, gtr
 from state.store import DEFAULT_STATE_PATH, load_seen_keys, save_seen_keys
@@ -62,6 +64,22 @@ else:
     REPORT_PREFIX = f"{DOMAIN_NAME}-scout"
     DOMAIN_STATE_PATH = DEFAULT_STATE_PATH.parent / DOMAIN_NAME / "history.json"
 
+# SCOUT_DOMAIN=ai adds three AI-native sources and covers UK, EU and India:
+# OpenAlex company-affiliated papers (arXiv included), GitHub orgs publishing
+# deep-tech AI code, and Hugging Face orgs as corroboration. India has no public
+# grant API, so it relies on those plus the manual watchlist (watchlists/ai.json).
+AI_NATIVE = DOMAIN_NAME == "ai"
+
+
+def load_watchlist(path: Path = WATCHLIST_PATH) -> dict | None:
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        return None
+    except (OSError, json.JSONDecodeError) as exc:
+        logging.getLogger("run").warning("Could not read watchlist %s: %s", path, exc)
+        return None
+
 
 def configure_logging(verbose: bool) -> None:
     logging.basicConfig(
@@ -79,6 +97,10 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser.add_argument("--no-cordis", action="store_true", help="Skip CORDIS (EU Horizon) fetch, GtR only")
     parser.add_argument("--dry-run", action="store_true", help="Don't update the seen-signals state file")
     parser.add_argument("--state-path", type=Path, default=DOMAIN_STATE_PATH, help="Path to state JSON file")
+    parser.add_argument("--no-gtr", action="store_true", help="Skip GtR (UK grants)")
+    parser.add_argument("--no-openalex", action="store_true", help="(ai) skip OpenAlex papers")
+    parser.add_argument("--no-github", action="store_true", help="(ai) skip GitHub orgs")
+    parser.add_argument("--no-hf", action="store_true", help="(ai) skip Hugging Face corroboration")
     parser.add_argument("-v", "--verbose", action="store_true", help="Debug logging")
     return parser.parse_args(argv)
 
@@ -89,12 +111,16 @@ def main(argv: list[str] | None = None) -> int:
     logger = logging.getLogger("run")
 
     logger.info("Profile: %s (%s)", DOMAIN_NAME, DOMAIN_LABEL)
-    logger.info("Fetching signals from Gateway to Research...")
-    try:
-        signals = gtr.fetch_signals()
-    except Exception:
-        logger.exception("Fatal error fetching GtR signals -- aborting run")
-        return 1
+    signals = []
+    if not args.no_gtr:
+        logger.info("Fetching signals from Gateway to Research...")
+        try:
+            signals = gtr.fetch_signals()
+        except Exception:
+            if not AI_NATIVE:
+                logger.exception("Fatal error fetching GtR signals -- aborting run")
+                return 1
+            logger.exception("GtR fetch failed; continuing with the other sources")
 
     if not args.no_cordis:
         logger.info("Fetching signals from CORDIS (EU Horizon Europe)...")
@@ -105,6 +131,21 @@ def main(argv: list[str] | None = None) -> int:
             logger.exception("CORDIS fetch failed; continuing with GtR signals only")
     else:
         logger.info("Skipping CORDIS (--no-cordis)")
+
+    if AI_NATIVE:
+        from sources import github_orgs, openalex
+        if not args.no_openalex:
+            logger.info("Fetching company-affiliated AI papers from OpenAlex...")
+            try:
+                signals.extend(openalex.fetch_signals())
+            except Exception:
+                logger.exception("OpenAlex fetch failed; continuing without it")
+        if not args.no_github:
+            logger.info("Fetching deep-tech AI GitHub organisations...")
+            try:
+                signals.extend(github_orgs.fetch_signals())
+            except Exception:
+                logger.exception("GitHub fetch failed; continuing without it")
 
     if not signals:
         logger.warning("No domain-matching signals found this run. Writing an empty report.")
@@ -144,6 +185,16 @@ def main(argv: list[str] | None = None) -> int:
 
     logger.info("Scoring %d candidates (final pass, with resolved names)...", len(candidates))
     candidates = score_signals(candidates)
+
+    if AI_NATIVE and not args.no_hf:
+        from sources import huggingface
+        logger.info("Checking Hugging Face for candidate companies...")
+        try:
+            hf_signals = huggingface.corroborate(candidates)
+            if hf_signals:
+                candidates = score_signals(candidates + hf_signals)
+        except Exception:
+            logger.exception("Hugging Face corroboration failed; continuing without it")
     scored = candidates[: args.limit]
     assign_subsectors(candidates)   # no-op for profiles without sub-sectors
 
@@ -209,10 +260,24 @@ def main(argv: list[str] | None = None) -> int:
         logger.info("Company-led list: %d projects written to %s", n_led, csv_path)
         extra_sections = company_led.markdown_section(candidates, csv_name=csv_path.name)
 
+    report_kwargs = {}
+    if AI_NATIVE:
+        pipeline_keys = {company_key(o) for s in candidates for o in s.organisations}
+        extra_sections = (extra_sections or []) + _watchlist_section(load_watchlist(), pipeline_keys)
+        report_kwargs = {
+            "data_sources": "UKRI Gateway to Research + CORDIS (EU Horizon Europe) + OpenAlex "
+                            "(papers incl. arXiv) + GitHub + Hugging Face",
+            "funnel_note": (
+                "> Coverage: UK (GtR grants, papers, GitHub), EU (CORDIS grants, papers, GitHub), India "
+                "(papers, GitHub, manual watchlist; no public grant API). Signals are ranked by topic "
+                "proximity (an AI method plus a deep-tech application), company vs. university, and grant "
+                "track where there is one. Hugging Face only corroborates companies found elsewhere."
+            ),
+        }
     report_text = build_report(
         scored, new_keys=new_keys, commentary=commentary, ventures=ventures,
         domain_label=DOMAIN_LABEL, title=DOMAIN_TITLE, ip_findings=ip_findings,
-        extra_sections=extra_sections,
+        extra_sections=extra_sections, **report_kwargs,
     )
     out_path.write_text(report_text, encoding="utf-8")
     logger.info("Report written to %s", out_path)
