@@ -2,7 +2,7 @@
 
 **Domain:** robotics (manipulation, mobile & legged, surgical, agri, inspection, exoskeletons)  
 **Signals this run:** 100  
-**New since last run:** 100  
+**New since last run:** 6  
 
 > Scouting funnel: grants (earliest) → patents → incorporations → funding rounds (latest). Signals are ranked by topic proximity, company vs. university, and commercial vs. academic grant track — see "score reasons" per item.
 
@@ -10,119 +10,16 @@
 
 | # | Title | Type | Organisation | Date | Score |
 |---|---|---|---|---|---|
-| 1 | PRESTO- Parallel low-cost multi seedling Transplanting robot | grant | VERSATILE ROBOTX | 2024-09-30 | 10.8 |
-| 2 | A general-purpose configuration management system for highly configurable systems validate | grant | OMNISCIENT INNOVATIONS LTD, UNIVERSITY OF OXFORD | 2025-01-01 | 10.3 |
-| 3 | Automation of broccoli picking to reduce cost, reduce labour dependency and create additio | grant | UPCYCLED PLANT POWER (UPP) LTD | 2024-06-30 | 10.3 |
-| 4 | Progressive Agri-Robotics Regulatory Network | grant | UK AGRI-TECH CENTRE LIMITED, UNIVERSITY OF LINCOLN | 2024-03-01 | 10.3 |
-| 5 | Scalable AI integration module for RideScan AI | grant | RIDESCAN LTD | 2025-11-01 | 10.3 |
-| 6 | Autonomous Bio-nutrient Recovery from Organic Waste (ABROW) | grant | INTELLIDIGEST LTD, SRUC, CRAIGIES FARMING LTD, RBH | 2025-09-30 | 10.3 |
-| 7 | HiRes-Soils: Robotic platforms for high resolution maps of soil carbon and GHG emissions | grant | ARWAC LIMITED, UNIVERSITY OF LINCOLN, FARMB LABS L | 2024-07-31 | 10.3 |
-| 8 | ORTUS | grant | DOGTOOTH TECHNOLOGIES LIMITED | 2024-03-31 | 9.8 |
-| 9 | O.S.I.R.I.S. - Offshore Swarm for Inspection and Renewable Infrastructure Servicing | grant | OLO ROBOTICS LTD, OFFSHORE RENEWABLE ENERGY CATAPU | 2024-12-01 | 9.8 |
-| 10 | High-Speed Semi-Autonomous Fruit Picking Device - Collaborative Development | grant | NEURABOTICS LTD, HAYGROVE LIMITED, GERWYN VAUGHAN, | 2025-12-01 | 9.8 |
-| 11 | High Efficiency Automated Fruit Harvesting Feasibility Analysis | grant | NEURABOTICS LTD | 2025-04-30 | 9.8 |
-| 12 | AI-Powered Motor Interface for Neural Decoding | grant | AXONCTRL LTD | 2025-11-01 | 9.8 |
-| 13 | Mealworm Biorefinery | grant | CHITEXO LIMITED | 2025-04-30 | 9.8 |
-| 14 | Improving the resilience of cereal grains and oilseeds in storage and transportation via n | grant | CROVER LTD, MORLEY FARMS LIMITED, ASSOCIATED BRITI | 2023-12-01 | 9.79 |
-| 15 | FLEXBOT - Building a [Fl]exible, [Ex]tensible Co[bo]t Pla[t]form for Farmers | grant | UK AGRI-TECH CENTRE LIMITED, UNIVERSITY OF SURREY, | 2023-09-30 | 9.7 |
-| 16 | An imitation learning robotics platform to create low-cost adaptable automation solutions  | grant | LEAP AUTOMATION LIMITED, M.& W.MACK LIMITED, UNIVE | 2024-05-31 | 9.5 |
-| 17 | Robotic fieldsman | grant | BRADLEY FARMS, HARPER ADAMS UNIVERSITY | 2023-09-30 | 9.5 |
-| 18 | Project Viticulture- Vineyard applications for a multi-functional agri-robotics platform | grant | AUTOPICKR LTD, COOPERS CROFT, CAMBRIDGE ASPARAGUS  | 2024-06-30 | 9.5 |
-| 19 | RoFab-4iDM: Robotic Fabrication of Tunnel Services using Industry 4.0 for Intelligent Dist | grant | I3D ROBOTICS LTD, UNIVERSITY OF SHEFFIELD, TUNNEL  | 2023-12-01 | 9.49 |
-| 20 | Active assessment method for hand rehabilitation analysis | grant | BIOLIBERTY LTD | 2023-08-31 | 9.37 |
-| 21 | Project Insight - Embedding AI into Horticulture | grant | ANTOBOT LTD. | 2024-03-31 | 9.3 |
-| 22 | Hyperspectral Tissue Differentiation with High-Resolution 3D Stereoscopic Vision for Minim | grant | HYPERVISION SURGICAL LTD | 2024-09-30 | 9.3 |
-| 23 | Human-robot collaboration and dynamic material handling optimisation in factory and wareho | grant | SONODOT LTD, UNIVERSITY OF BATH | 2023-06-30 | 9.08 |
-| 24 | AIDA: - AI based Drone-port Automation for higher productivity, scalability and removing h | grant | INTELIPORTS LIMITED, MOTION ROBOTICS LIMITED | 2023-08-31 | 8.91 |
-| 25 | SMART 2 ( Sandwich Making Autonomous Robotic Technology 2 ) | grant | INDUSTRIAL ROBOTIC SOLUTIONS LTD, AROUND NOON LIMI | 2023-11-01 | 8.86 |
-| 26 | Ultrasonic Scalpel Driving System for Robotic Assisted Surgery | grant | NAMI SURGICAL | 2024-05-31 | 8.8 |
-| 27 | BerryAdopt: Driving On-Farm Adoption of Robotic Raspberry Pickers | grant | PLACE UK LIMITED, LITTYWOOD FARM LIMITED, FIELDWOR | 2026-04-30 | 8.8 |
-| 28 | Next-gen Robotics for Weed Detection and Management | grant | BROADWELL MANOR FARM, August Farms | 2026-04-30 | 8.8 |
-| 29 | Robotic Strip Cropping | grant | ARREVOLUTION LTD, HARPER ADAMS UNIVERSITY, NP HOLL | 2024-01-01 | 8.8 |
-| 30 | Mobile Assisted Reconstruction In Orthopaedics: extended to the fully automated surgical n | grant | SMART SURGICAL SOLUTIONS LTD, IMPERIAL COLLEGE LON | 2023-04-30 | 8.8 |
-| 31 | OPTIclean UV | grant | HUDSON & SANDERS LIMITED, HARPER ADAMS UNIVERSITY, | 2024-05-31 | 8.8 |
-| 32 | Trustworthy Machine Learning by Demonstration | grant | OLO ROBOTICS LTD | 2023-04-30 | 8.8 |
-| 33 | Agri-Robotics Regulatory Network (ARRNet) | grant | UK AGRI-TECH CENTRE LIMITED, THE MANUFACTURING TEC | 2025-02-01 | 8.8 |
-| 34 | ZeptoTrack - Miniature Optical Tracking System for Robotic Surgery and Surgical Navigation | grant | T.J.SMITH AND NEPHEW,LIMITED, IMPERIAL COLLEGE LON | 2023-06-30 | 8.65 |
-| 35 | Leap-Ahead Power and Tethering (LAPT) Program for Remote Offshore Inspections | grant | HONUWORX LTD, CELLULA ROBOTICS LTD. | 2023-03-01 | 8.53 |
-| 36 | AGRI-OPENCORE. Accelerated delivery of robotic crop harvesting systems for horticulture | grant | APS PRODUCE LIMITED, WOOTZANO LIMITED, DOGTOOTH TE | 2023-03-31 | 8.37 |
-| 37 | BROM-BOT | grant | BROMPTON BICYCLE LIMITED, ABB LIMITED, EKC GROUP | 2023-11-01 | 8.35 |
-| 38 | IRAD: Integrating Robotics, AI and Data to reduce shipping GHG emissions | grant | INNVOTEK LTD, ABERDEEN HARBOUR BOARD, OFFSHORE REN | 2025-08-31 | 8.3 |
-| 39 | ABC - Adaptive, Biomimetic, Cost-effective collaborative robots for next-gen smart farming | grant | WILKIN & SONS LIMITED, UNIVERSITY OF ESSEX | 2024-05-31 | 8.3 |
-| 40 | SmartAnthroSkin: Co-Moulded Soft-Electronic and Multilayer Silicone Skin Systems for Next- | grant | ANTHROTEK LTD | 2026-04-30 | 8.3 |
-| 41 | Dynamically Adaptive Prosthetic Limbs Enabled by Autonomous Soft Robotic Interfaces | grant | UNHINDR LTD, IMPERIAL COLLEGE LONDON | 2024-03-31 | 8.3 |
-| 42 | Usability and Ergonomics of wearable robots | grant | MONTESNOWDON LIMITED | 2024-03-01 | 8.3 |
-| 43 | Robotic Operations for Optimised Tree-planting | grant | RIVERSIDE FARM JK LIMITED, RE-GENUS LIMITED, B J W | 2026-04-30 | 8.3 |
-| 44 | Production process of innovative next-generation agricultural tools (PRO-POINT) | grant | SHS ONE TECHNOLOGIES LTD | 2025-07-31 | 8.3 |
-| 45 | 'Plant-INK' (Intelligent Nozzle Kinematics) - A Proof of Concept 'InkJet' type applicator  | grant | AGRISYNTH LTD | 2025-03-31 | 8.3 |
-| 46 | LYRA - Learning and Yielded Reconfigurable Autonomy | grant | ROSS INNOVATION LTD | 2025-11-01 | 8.3 |
-| 47 | OrthoAdjust - Shoulder Balancer | grant | T.J.SMITH AND NEPHEW,LIMITED, MARTURION ELECTRONIC | 2024-03-01 | 8.3 |
-| 48 | BerryBot - Operational Robotic Harvesting Service for UK Raspberries | grant | FIELDWORK ROBOTICS LIMITED, PERFORMANCE PROJECTS L | 2023-09-30 | 8.26 |
-| 49 | Agaricus Robotic Harvester | grant | AGARICUS ROBOTICS LTD, LITTLEPORT MUSHROOM FARMS L | 2023-09-30 | 8.26 |
-| 50 | University of Essex and Skyships Automotive Limited KTP 22_23 R2 | grant | THE UNIVERSITY OF ESSEX, SKYSHIPS AUTOMOTIVE LIMIT | 2023-06-14 | 8.17 |
-| 51 | FinerForecasts - Biologically Driven Soft-Fruit Resource Optimisation, Labour & Yield Fore | grant | FRUITCAST LIMITED, W B CHAMBERS FARMS LIMITED, UNI | 2023-08-31 | 8.15 |
-| 52 | A Targeted Autonomous Inspection Service for Offshore Wind | grant | SULMARA SUBSEA LIMITED, UNIVERSITY OF STRATHCLYDE | 2022-12-01 | 8.12 |
-| 53 | High Accuracy Collaborative Robotic Manipulator Development | grant | EXACTA ROBOTS LIMITED | 2023-05-31 | 8.12 |
-| 54 | Demonstrating Advanced AI-Assisted Autonomous Mobile Robots for Warehousing | grant | CYCLOPIC LTD, UNIVERSITY OF SURREY | 2024-08-31 | 8.0 |
-| 55 | Autonomous Construction Sites | grant | MACHINES FOR HUMANS LTD, BRUNEL UNIVERSITY LONDON | 2024-09-30 | 8.0 |
-| 56 | AI driven affordable zero emission robot for soil health and fertiliser optimisation and c | grant | AUTODISCOVERY LTD. | 2022-11-01 | 7.98 |
-| 57 | A Digital Twin Simulation Platform for an AI-powered AMR for Warehousing | grant | CYCLOPIC LTD, UNIVERSITY OF SURREY | 2023-07-31 | 7.9 |
-| 58 | AI-based vision for automating cable handling and insertions in manufacturing with robots | grant | CAMBRIAN ROBOTICS LIMITED | 2022-09-30 | 7.84 |
-| 59 | Experimental Analysis of Parameters Influencing Bone Burring | grant | T.J.SMITH AND NEPHEW,LIMITED, NPL MANAGEMENT LIMIT | 2024-04-30 | 7.8 |
-| 60 | Amphibian UWILD: remote robotic platform for underwater inspection in lieu of drydocking | grant | INNVOTEK LTD, INSPECTAHIRE INSTRUMENT CO. LIMITED | 2024-06-30 | 7.8 |
-| 61 | A Space Warehouse Concept and Ecosystem to Energize European OSAM | grant | FRAUNHOFER GESELLSCHAFT ZUR FORDERUNG DER ANGEWAND | 2024-01-01 | 7.8 |
-| 62 | Accessing hard-to-reach areas with Advanced and Breakthrough Innovation for reLiable In-si | grant | FUNDACION DEVELOPIA (ES), TEKNOLOGIAN TUTKIMUSKESK | 2024-10-01 | 7.8 |
-| 63 | Robotic Endovascular Access for Critical Treatment | grant | Nanoflex Robotics AG (CH) | 2026-10-01 | 7.8 |
-| 64 | SIMPL (Space, Information, Mobility, Power and machine Learning) | grant | TRUE POSITION ROBOTICS LIMITED | 2025-06-30 | 7.8 |
-| 65 | Robo-sprayer | grant | OXDRIVE LIMITED, UNIVERSITY OF LINCOLN, HOUSEHAM S | 2023-09-30 | 7.79 |
-| 66 | Integrated Human-Augmented Robotics and Intelligent Sensing Platform for Precision Viticul | grant | EXTEND ROBOTICS LIMITED, SAFFRON GRANGE VINEYARD L | 2023-08-31 | 7.7 |
-| 67 | Metal Recycling and Reuse System for Agricultural Robots | grant | ROBOTRIKS LTD. | 2023-05-31 | 7.7 |
-| 68 | Automated Sewer Defect Identification for Rapid Sewer Inspection (ASDER)– An application o | grant | INTELLIGENTUM LIMITED | 2023-05-31 | 7.7 |
-| 69 | Cablebot - the cable mounted poultry welfare monitoring robot | grant | HUDSON & SANDERS LIMITED, PONDUS LIMITED, HARPER A | 2023-08-31 | 7.7 |
-| 70 | Thrust-vectoring Drone Delivery and Remote Operation of a Wind Turbine Blade Autonomous Re | grant | MISSION AUTONOMY LTD | 2022-11-01 | 7.66 |
-| 71 | Autonomous soil health monitoring services for net zero agriculture | grant | LISTT.IO LTD | 2022-11-01 | 7.66 |
-| 72 | Introducing a new generation of robotic single-use colonoscopes | grant | ATLAS ENDOSCOPY LIMITED | 2023-01-01 | 7.57 |
-| 73 | Next generation predictive maintenance for wind turbine blade/hub/rotor through novel onli | grant | SENSONICS LIMITED, UNIVERSITY OF HUDDERSFIELD, THE | 2023-01-01 | 7.57 |
-| 74 | Human centred design for a new generation of prosthetics for active use – knee joint | grant | 3B ADVISORY LIMITED, CAMBRIDGE PROSTHETICS INNOVAT | 2023-01-01 | 7.57 |
-| 75 | Localisation and Navigation of a robot on an offshore wind turbine blade using intelligent | grant | BLADEBUG LIMITED, IMPERIAL COLLEGE LONDON, OFFSHOR | 2022-09-30 | 7.53 |
-| 76 | Self-configuring multi-step robotic work-flows | grant | FRAUNHOFER GESELLSCHAFT ZUR FORDERUNG DER ANGEWAND | 2023-10-01 | 7.51 |
-| 77 | Productising a robotic asparagus picker | grant | AUTOPICKR LTD, ST ROBOTICS LTD, CAMBRIDGE ASPARAGU | 2023-03-31 | 7.51 |
-| 78 | Autonomous Full Farming for Optimised Regenerative and Wholesome Agriculture with Robotics | grant | Nature Robots GmbH (DE) | 2025-05-01 | 7.5 |
-| 79 | Foundation AGI model for Industrial Robots | grant | Superintelligence Computing Systems SICSAI AB (SE) | 2025-07-01 | 7.5 |
-| 80 | Handling and Sorting delicate objects using Acoustophoresis | grant | ACOUSTOFAB LTD (UK) | 2025-08-01 | 7.5 |
-| 81 | PlaTform for Autonomous Robotic Housing | grant | Space Solar Engineering Limited (UK), THE UNIVERSI | 2026-09-01 | 7.5 |
-| 82 | Autonomous Robotic Inspection and Manipulation via Elastic Hybrid Vision-Language-Action ( | grant | ENERGY ROBOTICS GMBH (DE) | 2026-09-01 | 7.5 |
-| 83 | Empowering EU Logistics and Manufacturing with Cooperative Hybrid-Kinematic Robots | grant | COGNIBOTICS AB (SE) | 2026-10-01 | 7.5 |
-| 84 | Advanced AI and RobotIcS for autonomous task pErformance | grant | JEPCO (GLEBE) LIMITED | 2024-01-01 | 7.5 |
-| 85 | Amphibian LARS&DMS: Launch, Recovery and Debris Management Systems to accelerate use of ro | grant | INNVOTEK LTD, ABERDEEN HARBOUR BOARD, OFFSHORE REN | 2024-11-01 | 7.3 |
-| 86 | ADAPT-AB - AI-enabled Edge Data Acquisition and Autonomous Decision-Making Infrastructure  | grant | RESISTELL AG (CH) | 2026-09-01 | 7.3 |
-| 87 | IRIFIO: Digital Sustainability | grant | I3D ROBOTICS LTD | 2025-11-01 | 7.3 |
-| 88 | Miniaturised ultrasonic scalpel for robotic surgical procedures | grant | NAMI SURGICAL | 2022-07-31 | 7.28 |
-| 89 | Loggerhead - An Uncrewed Submersible Mothership for Subsea Robotic Operations | grant | HONUWORX LTD, OFFSHORE RENEWABLE ENERGY CATAPULT | 2022-05-31 | 7.28 |
-| 90 | Robotic Arable Polyculture Farming | grant | NP HOLLOWAY & SON, ARREVOLUTION LTD, HARPER ADAMS  | 2022-07-31 | 7.26 |
-| 91 | Industrial Research of ROC for swarm operations | grant | ACUA OCEAN LIMITED | 2022-09-30 | 7.23 |
-| 92 | Revolutionising colonoscopy - New Product Introduction of a painless magnetic endoscope | grant | ATLAS ENDOSCOPY LIMITED | 2023-04-30 | 7.2 |
-| 93 | Pre-clinical R&D of ALIS (Automated Laparoscopic Instrument Stabiliser) to deliver “solo”  | grant | SMART SURGICAL APPLIANCES LIMITED, UNIVERSITY OF H | 2023-11-01 | 7.19 |
-| 94 | Quantitative modelling of SCALED material properties | grant | NK TECHNOLOGY LTD | 2023-03-31 | 7.12 |
-| 95 | Advanced,  trustworthy AI and data solutions for individualised automated milking & feedin | grant | TECHNISCHE UNIVERSITAET WIEN (AT), ARISTOTELIO PAN | 2023-10-01 | 7.04 |
-| 96 | Damage Detection and Diagnostic Platform for Wind Turbines | grant | ILOSTA LTD | 2022-11-01 | 7.03 |
-| 97 | Solar for Ice to Thrust | grant | TECH TOUR EUROPE SA (BE), TECHNISCHE UNIVERSITAET  | 2024-09-01 | 7.0 |
-| 98 | Swarm-based Inverted Fabrication for Timber Buildings | grant | LUDWIG-MAXIMILIANS-UNIVERSITAET MUENCHEN (DE), TEC | 2026-10-01 | 7.0 |
-| 99 | Mobility for Visually Impaired Persons Regardless of physical location and urban interfere | grant | Makesense Technology Limited (UK) | 2026-08-01 | 7.0 |
-| 100 | Mitigating AI Risks: Enhancing Large Language Model Safety in Robot Control | grant | NEWCASTLE UNIVERSITY | 2025-03-31 | 6.8 |
+| 1 | Continuous Fiber Manufacturing for Industry | grant | MOI COMPOSITES SRL (IT) | 2024-06-01 | 6.5 |
+| 2 | ADDITIVE TO PREDICTIVE MANUFACTURING FOR MULTISTOREY CONSTRUCTION USING LEARNING BY PRINTI | grant | TECHNISCHE UNIVERSITAET MUENCHEN (DE), TECHNION RE | 2024-10-01 | 6.5 |
+| 3 | Debris EXtraction Tools for Extra-terrestrial Recycling | grant | SENER AEROESPACIAL SOCIEDAD ANONIMA (ES), UNIVERSI | 2025-10-01 | 6.5 |
+| 4 | EXOAIM - Empowering autonomy through Inclusive digital eXosuits for peOple with physicAl a | grant | REGION HOVEDSTADEN (DK), VRIJE UNIVERSITEIT BRUSSE | 2026-06-01 | 6.5 |
+| 5 | BRICKS: Building Robotic Intelligence and Modular Construction Kit System | grant | Robosintesi Srl (IT), FONDAZIONE ISTITUTO ITALIANO | 2026-11-01 | 6.5 |
+| 6 | Autonomous Longtime Aquatic Biodiversity and Ecology Monitoring Robot | grant | SYRION INSTITUT ZUR FORDERUNG SYSTEMISCHER FORSCHU | 2025-01-01 | 6.5 |
 
 ## 🔗 Clustered Ventures — repeat or cross-source signal
 
 > Companies/institutions appearing across multiple grants or multiple sources -- the strongest kind of evidence this tool can surface, since one grant could be noise but sustained activity usually isn't. Clustered from the full scored candidate pool, not just the signals below, so a company can appear here even if only one of its grants made the ranked list.
-
-### UK AGRI-TECH CENTRE LIMITED — 2 signals, aggregate score 11.3
-
-- **Sources:** gtr
-- **Why clustered:** +1.0 clustered: 2 distinct projects
-- **Company register:** UK AGRI-TECH CENTRE LIMITED (15297794) · inc. 2023-11 (3.0y, maturing) · SIC 01610/01629/72110 · York, YO10 · 10 active officer(s): BENNETT, Timothy Mark, CARTER, Jacqueline Sian, COOK, Dean Alexander
-- **Contributing signals:**
-  - [gtr] Progressive Agri-Robotics Regulatory Network (2024-03-01, score 10.3)
-  - [gtr] Agri-Robotics Regulatory Network (ARRNet) (2025-02-01, score 8.8)
 
 ### DOGTOOTH TECHNOLOGIES LIMITED — 2 signals, aggregate score 10.8
 
@@ -159,34 +56,6 @@
 - **Contributing signals:**
   - [gtr] High-Speed Semi-Autonomous Fruit Picking Device - Collaborative Development (2025-12-01, score 9.8)
   - [gtr] High Efficiency Automated Fruit Harvesting Feasibility Analysis (2025-04-30, score 9.8)
-
-### T.J.SMITH AND NEPHEW,LIMITED — 3 signals, aggregate score 10.65
-
-- **Sources:** gtr
-- **Why clustered:** +2.0 clustered: 3 distinct projects
-- **Company register:** T.J.SMITH AND NEPHEW,LIMITED (00093994) · inc. 1907-07 (119.4y, established) · SIC 20590/32500 · England, HU3 · controlled by Smith & Nephew Trading Group Limited [75-100% shares, 75-100% votes, appoints directors] · 4 active officer(s): BARRACLOUGH, Helen Louise, MACKINNON, John Roderick, SMITH, Alex
-- **Contributing signals:**
-  - [gtr] ZeptoTrack - Miniature Optical Tracking System for Robotic Surgery and Surgical Navigation (2023-06-30, score 8.65)
-  - [gtr] OrthoAdjust - Shoulder Balancer (2024-03-01, score 8.3)
-  - [gtr] Experimental Analysis of Parameters Influencing Bone Burring (2024-04-30, score 7.8)
-
-### AUTOPICKR LTD — 2 signals, aggregate score 10.5
-
-- **Sources:** gtr
-- **Why clustered:** +1.0 clustered: 2 distinct projects
-- **Company register:** AUTOPICKR LTD (14049040) · **liquidation** · inc. 2022-04 (4.6y, maturing) · SIC 71129 · Norwich, NR2 · controlled by Dr David Norman Sands [25-50% shares, 25-50% votes, appoints directors] · 1 active officer(s): SANDS, David Norman, Dr
-- **Contributing signals:**
-  - [gtr] Project Viticulture- Vineyard applications for a multi-functional agri-robotics platform (2024-06-30, score 9.5)
-  - [gtr] Productising a robotic asparagus picker (2023-03-31, score 7.51)
-
-### CAMBRIDGE ASPARAGUS LTD — 2 signals, aggregate score 10.5
-
-- **Sources:** gtr
-- **Why clustered:** +1.0 clustered: 2 distinct projects
-- **Company register:** CAMBRIDGE ASPARAGUS LTD (10496278) · inc. 2016-11 (10.0y, established) · SIC 01130 · Cambridge, CB22 · controlled by Mr Nicholas Harman Rumble [25-50% shares, 25-50% votes]; Mrs Julia Rumble [25-50% votes]; Mr Scott Rumble [25-50% shares, 25-50% votes] · 3 active officer(s): RUMBLE, Julia, RUMBLE, Nicholas Harman, RUMBLE, Scott
-- **Contributing signals:**
-  - [gtr] Project Viticulture- Vineyard applications for a multi-functional agri-robotics platform (2024-06-30, score 9.5)
-  - [gtr] Productising a robotic asparagus picker (2023-03-31, score 7.51)
 
 ### I3D ROBOTICS LTD — 2 signals, aggregate score 10.49
 
@@ -252,6 +121,15 @@
   - [gtr] Leap-Ahead Power and Tethering (LAPT) Program for Remote Offshore Inspections (2023-03-01, score 8.53)
   - [gtr] Loggerhead - An Uncrewed Submersible Mothership for Subsea Robotic Operations (2022-05-31, score 7.28)
 
+### AUTOPICKR LTD — 2 signals, aggregate score 9.5
+
+- **Sources:** gtr
+- **Why clustered:** +1.0 clustered: 2 distinct projects
+- **Company register:** AUTOPICKR LTD (14049040) · **liquidation** · inc. 2022-04 (4.6y, maturing) · SIC 71129 · Norwich, NR2 · controlled by Dr David Norman Sands [25-50% shares, 25-50% votes, appoints directors] · 1 active officer(s): SANDS, David Norman, Dr
+- **Contributing signals:**
+  - [gtr] Project Viticulture- Vineyard applications for a multi-functional agri-robotics platform (2024-06-30, score 8.5)
+  - [gtr] Productising a robotic asparagus picker (2023-03-31, score 7.51)
+
 ### EXTEND ROBOTICS LIMITED — 2 signals, aggregate score 9.37
 
 - **Sources:** gtr
@@ -313,15 +191,6 @@
   - [gtr] Pre-clinical R&D of ALIS (Automated Laparoscopic Instrument Stabiliser) to deliver “solo” keyhole surgery and more cost-effective medical procedures. (2023-11-01, score 7.19)
   - [gtr] ALIS (Automated Laparoscopic Instrument Stabiliser) to enable “solo” keyhole surgery and more cost-effective medical procedures. (2022-05-31, score 6.03)
 
-### THE OPEN GROUP LIMITED — 2 signals, aggregate score 7.5
-
-- **Sources:** gtr
-- **Why clustered:** +1.0 clustered: 2 distinct projects
-- **Company register:** THE OPEN GROUP LIMITED (02134862) · inc. 1987-05 (39.5y, established) · SIC 62020 · Reading, RG1 · controlled by Mr Steven David Nunn [significant influence or control] · 2 active officer(s): SCOTT, James Richard, NUNN, Steven David
-- **Contributing signals:**
-  - [gtr] AI4Work: Human-centric Digital Twin Approaches to Trustworthy AI and Robotics for Improved Working Conditions (2024-01-01, score 6.5)
-  - [gtr] SOPRANO - Socially-Acceptable and Trustworthy Human-Robot Teaming for Agile Industries (2023-09-30, score 6.2)
-
 ### QUASSET BV — 2 signals, aggregate score 7.3
 
 - **Sources:** cordis
@@ -330,122 +199,114 @@
   - [cordis] Optimising Technology Infrastructures for European Leadership in Inspection and Maintenance (2026-06-01, score 6.3)
   - [cordis] Safe Inspection and Maintenance supporting workers with modular robots, Artificial intelligence, and augmented Reality (2022-09-01, score 4.83)
 
-### SWITZERLAND INNOVATION PARK BIEL/BIENNE AG — 2 signals, aggregate score 6.57
-
-- **Sources:** cordis
-- **Why clustered:** +1.0 clustered: 2 distinct projects
-- **Contributing signals:**
-  - [cordis] Twinning to build an industrial ecosystem around the core principles of Industry4.0 and the Digital Twin (2023-01-01, score 5.57)
-  - [cordis] Twinning to build an industrial ecosystem for Physical AI, Agentic AI and AR/XR as the enabling principles of Industry5.0 (2027-02-01, score 5.05)
-
 ## Full ranked list
 
 | # | Title | Type | Organisation | Date | Score |
 |---|---|---|---|---|---|
-| 1 | 🆕 PRESTO- Parallel low-cost multi seedling Transplanting robot | grant | VERSATILE ROBOTX | 2024-09-30 | 10.8 |
-| 2 | 🆕 A general-purpose configuration management system for highly configurable systems validate | grant | OMNISCIENT INNOVATIONS LTD, UNIVERSITY OF OXFORD | 2025-01-01 | 10.3 |
-| 3 | 🆕 Automation of broccoli picking to reduce cost, reduce labour dependency and create additio | grant | UPCYCLED PLANT POWER (UPP) LTD | 2024-06-30 | 10.3 |
-| 4 | 🆕 Progressive Agri-Robotics Regulatory Network | grant | UK AGRI-TECH CENTRE LIMITED, UNIVERSITY OF LINCOLN | 2024-03-01 | 10.3 |
-| 5 | 🆕 Scalable AI integration module for RideScan AI | grant | RIDESCAN LTD | 2025-11-01 | 10.3 |
-| 6 | 🆕 Autonomous Bio-nutrient Recovery from Organic Waste (ABROW) | grant | INTELLIDIGEST LTD, SRUC, CRAIGIES FARMING LTD, RBH | 2025-09-30 | 10.3 |
-| 7 | 🆕 HiRes-Soils: Robotic platforms for high resolution maps of soil carbon and GHG emissions | grant | ARWAC LIMITED, UNIVERSITY OF LINCOLN, FARMB LABS L | 2024-07-31 | 10.3 |
-| 8 | 🆕 ORTUS | grant | DOGTOOTH TECHNOLOGIES LIMITED | 2024-03-31 | 9.8 |
-| 9 | 🆕 O.S.I.R.I.S. - Offshore Swarm for Inspection and Renewable Infrastructure Servicing | grant | OLO ROBOTICS LTD, OFFSHORE RENEWABLE ENERGY CATAPU | 2024-12-01 | 9.8 |
-| 10 | 🆕 High-Speed Semi-Autonomous Fruit Picking Device - Collaborative Development | grant | NEURABOTICS LTD, HAYGROVE LIMITED, GERWYN VAUGHAN, | 2025-12-01 | 9.8 |
-| 11 | 🆕 High Efficiency Automated Fruit Harvesting Feasibility Analysis | grant | NEURABOTICS LTD | 2025-04-30 | 9.8 |
-| 12 | 🆕 AI-Powered Motor Interface for Neural Decoding | grant | AXONCTRL LTD | 2025-11-01 | 9.8 |
-| 13 | 🆕 Mealworm Biorefinery | grant | CHITEXO LIMITED | 2025-04-30 | 9.8 |
-| 14 | 🆕 Improving the resilience of cereal grains and oilseeds in storage and transportation via n | grant | CROVER LTD, MORLEY FARMS LIMITED, ASSOCIATED BRITI | 2023-12-01 | 9.79 |
-| 15 | 🆕 FLEXBOT - Building a [Fl]exible, [Ex]tensible Co[bo]t Pla[t]form for Farmers | grant | UK AGRI-TECH CENTRE LIMITED, UNIVERSITY OF SURREY, | 2023-09-30 | 9.7 |
-| 16 | 🆕 An imitation learning robotics platform to create low-cost adaptable automation solutions  | grant | LEAP AUTOMATION LIMITED, M.& W.MACK LIMITED, UNIVE | 2024-05-31 | 9.5 |
-| 17 | 🆕 Robotic fieldsman | grant | BRADLEY FARMS, HARPER ADAMS UNIVERSITY | 2023-09-30 | 9.5 |
-| 18 | 🆕 Project Viticulture- Vineyard applications for a multi-functional agri-robotics platform | grant | AUTOPICKR LTD, COOPERS CROFT, CAMBRIDGE ASPARAGUS  | 2024-06-30 | 9.5 |
-| 19 | 🆕 RoFab-4iDM: Robotic Fabrication of Tunnel Services using Industry 4.0 for Intelligent Dist | grant | I3D ROBOTICS LTD, UNIVERSITY OF SHEFFIELD, TUNNEL  | 2023-12-01 | 9.49 |
-| 20 | 🆕 Active assessment method for hand rehabilitation analysis | grant | BIOLIBERTY LTD | 2023-08-31 | 9.37 |
-| 21 | 🆕 Project Insight - Embedding AI into Horticulture | grant | ANTOBOT LTD. | 2024-03-31 | 9.3 |
-| 22 | 🆕 Hyperspectral Tissue Differentiation with High-Resolution 3D Stereoscopic Vision for Minim | grant | HYPERVISION SURGICAL LTD | 2024-09-30 | 9.3 |
-| 23 | 🆕 Human-robot collaboration and dynamic material handling optimisation in factory and wareho | grant | SONODOT LTD, UNIVERSITY OF BATH | 2023-06-30 | 9.08 |
-| 24 | 🆕 AIDA: - AI based Drone-port Automation for higher productivity, scalability and removing h | grant | INTELIPORTS LIMITED, MOTION ROBOTICS LIMITED | 2023-08-31 | 8.91 |
-| 25 | 🆕 SMART 2 ( Sandwich Making Autonomous Robotic Technology 2 ) | grant | INDUSTRIAL ROBOTIC SOLUTIONS LTD, AROUND NOON LIMI | 2023-11-01 | 8.86 |
-| 26 | 🆕 Ultrasonic Scalpel Driving System for Robotic Assisted Surgery | grant | NAMI SURGICAL | 2024-05-31 | 8.8 |
-| 27 | 🆕 BerryAdopt: Driving On-Farm Adoption of Robotic Raspberry Pickers | grant | PLACE UK LIMITED, LITTYWOOD FARM LIMITED, FIELDWOR | 2026-04-30 | 8.8 |
-| 28 | 🆕 Next-gen Robotics for Weed Detection and Management | grant | BROADWELL MANOR FARM, August Farms | 2026-04-30 | 8.8 |
-| 29 | 🆕 Robotic Strip Cropping | grant | ARREVOLUTION LTD, HARPER ADAMS UNIVERSITY, NP HOLL | 2024-01-01 | 8.8 |
-| 30 | 🆕 Mobile Assisted Reconstruction In Orthopaedics: extended to the fully automated surgical n | grant | SMART SURGICAL SOLUTIONS LTD, IMPERIAL COLLEGE LON | 2023-04-30 | 8.8 |
-| 31 | 🆕 OPTIclean UV | grant | HUDSON & SANDERS LIMITED, HARPER ADAMS UNIVERSITY, | 2024-05-31 | 8.8 |
-| 32 | 🆕 Trustworthy Machine Learning by Demonstration | grant | OLO ROBOTICS LTD | 2023-04-30 | 8.8 |
-| 33 | 🆕 Agri-Robotics Regulatory Network (ARRNet) | grant | UK AGRI-TECH CENTRE LIMITED, THE MANUFACTURING TEC | 2025-02-01 | 8.8 |
-| 34 | 🆕 ZeptoTrack - Miniature Optical Tracking System for Robotic Surgery and Surgical Navigation | grant | T.J.SMITH AND NEPHEW,LIMITED, IMPERIAL COLLEGE LON | 2023-06-30 | 8.65 |
-| 35 | 🆕 Leap-Ahead Power and Tethering (LAPT) Program for Remote Offshore Inspections | grant | HONUWORX LTD, CELLULA ROBOTICS LTD. | 2023-03-01 | 8.53 |
-| 36 | 🆕 AGRI-OPENCORE. Accelerated delivery of robotic crop harvesting systems for horticulture | grant | APS PRODUCE LIMITED, WOOTZANO LIMITED, DOGTOOTH TE | 2023-03-31 | 8.37 |
-| 37 | 🆕 BROM-BOT | grant | BROMPTON BICYCLE LIMITED, ABB LIMITED, EKC GROUP | 2023-11-01 | 8.35 |
-| 38 | 🆕 IRAD: Integrating Robotics, AI and Data to reduce shipping GHG emissions | grant | INNVOTEK LTD, ABERDEEN HARBOUR BOARD, OFFSHORE REN | 2025-08-31 | 8.3 |
-| 39 | 🆕 ABC - Adaptive, Biomimetic, Cost-effective collaborative robots for next-gen smart farming | grant | WILKIN & SONS LIMITED, UNIVERSITY OF ESSEX | 2024-05-31 | 8.3 |
-| 40 | 🆕 SmartAnthroSkin: Co-Moulded Soft-Electronic and Multilayer Silicone Skin Systems for Next- | grant | ANTHROTEK LTD | 2026-04-30 | 8.3 |
-| 41 | 🆕 Dynamically Adaptive Prosthetic Limbs Enabled by Autonomous Soft Robotic Interfaces | grant | UNHINDR LTD, IMPERIAL COLLEGE LONDON | 2024-03-31 | 8.3 |
-| 42 | 🆕 Usability and Ergonomics of wearable robots | grant | MONTESNOWDON LIMITED | 2024-03-01 | 8.3 |
-| 43 | 🆕 Robotic Operations for Optimised Tree-planting | grant | RIVERSIDE FARM JK LIMITED, RE-GENUS LIMITED, B J W | 2026-04-30 | 8.3 |
-| 44 | 🆕 Production process of innovative next-generation agricultural tools (PRO-POINT) | grant | SHS ONE TECHNOLOGIES LTD | 2025-07-31 | 8.3 |
-| 45 | 🆕 'Plant-INK' (Intelligent Nozzle Kinematics) - A Proof of Concept 'InkJet' type applicator  | grant | AGRISYNTH LTD | 2025-03-31 | 8.3 |
-| 46 | 🆕 LYRA - Learning and Yielded Reconfigurable Autonomy | grant | ROSS INNOVATION LTD | 2025-11-01 | 8.3 |
-| 47 | 🆕 OrthoAdjust - Shoulder Balancer | grant | T.J.SMITH AND NEPHEW,LIMITED, MARTURION ELECTRONIC | 2024-03-01 | 8.3 |
-| 48 | 🆕 BerryBot - Operational Robotic Harvesting Service for UK Raspberries | grant | FIELDWORK ROBOTICS LIMITED, PERFORMANCE PROJECTS L | 2023-09-30 | 8.26 |
-| 49 | 🆕 Agaricus Robotic Harvester | grant | AGARICUS ROBOTICS LTD, LITTLEPORT MUSHROOM FARMS L | 2023-09-30 | 8.26 |
-| 50 | 🆕 University of Essex and Skyships Automotive Limited KTP 22_23 R2 | grant | THE UNIVERSITY OF ESSEX, SKYSHIPS AUTOMOTIVE LIMIT | 2023-06-14 | 8.17 |
-| 51 | 🆕 FinerForecasts - Biologically Driven Soft-Fruit Resource Optimisation, Labour & Yield Fore | grant | FRUITCAST LIMITED, W B CHAMBERS FARMS LIMITED, UNI | 2023-08-31 | 8.15 |
-| 52 | 🆕 A Targeted Autonomous Inspection Service for Offshore Wind | grant | SULMARA SUBSEA LIMITED, UNIVERSITY OF STRATHCLYDE | 2022-12-01 | 8.12 |
-| 53 | 🆕 High Accuracy Collaborative Robotic Manipulator Development | grant | EXACTA ROBOTS LIMITED | 2023-05-31 | 8.12 |
-| 54 | 🆕 Demonstrating Advanced AI-Assisted Autonomous Mobile Robots for Warehousing | grant | CYCLOPIC LTD, UNIVERSITY OF SURREY | 2024-08-31 | 8.0 |
-| 55 | 🆕 Autonomous Construction Sites | grant | MACHINES FOR HUMANS LTD, BRUNEL UNIVERSITY LONDON | 2024-09-30 | 8.0 |
-| 56 | 🆕 AI driven affordable zero emission robot for soil health and fertiliser optimisation and c | grant | AUTODISCOVERY LTD. | 2022-11-01 | 7.98 |
-| 57 | 🆕 A Digital Twin Simulation Platform for an AI-powered AMR for Warehousing | grant | CYCLOPIC LTD, UNIVERSITY OF SURREY | 2023-07-31 | 7.9 |
-| 58 | 🆕 AI-based vision for automating cable handling and insertions in manufacturing with robots | grant | CAMBRIAN ROBOTICS LIMITED | 2022-09-30 | 7.84 |
-| 59 | 🆕 Experimental Analysis of Parameters Influencing Bone Burring | grant | T.J.SMITH AND NEPHEW,LIMITED, NPL MANAGEMENT LIMIT | 2024-04-30 | 7.8 |
-| 60 | 🆕 Amphibian UWILD: remote robotic platform for underwater inspection in lieu of drydocking | grant | INNVOTEK LTD, INSPECTAHIRE INSTRUMENT CO. LIMITED | 2024-06-30 | 7.8 |
-| 61 | 🆕 A Space Warehouse Concept and Ecosystem to Energize European OSAM | grant | FRAUNHOFER GESELLSCHAFT ZUR FORDERUNG DER ANGEWAND | 2024-01-01 | 7.8 |
-| 62 | 🆕 Accessing hard-to-reach areas with Advanced and Breakthrough Innovation for reLiable In-si | grant | FUNDACION DEVELOPIA (ES), TEKNOLOGIAN TUTKIMUSKESK | 2024-10-01 | 7.8 |
-| 63 | 🆕 Robotic Endovascular Access for Critical Treatment | grant | Nanoflex Robotics AG (CH) | 2026-10-01 | 7.8 |
-| 64 | 🆕 SIMPL (Space, Information, Mobility, Power and machine Learning) | grant | TRUE POSITION ROBOTICS LIMITED | 2025-06-30 | 7.8 |
-| 65 | 🆕 Robo-sprayer | grant | OXDRIVE LIMITED, UNIVERSITY OF LINCOLN, HOUSEHAM S | 2023-09-30 | 7.79 |
-| 66 | 🆕 Integrated Human-Augmented Robotics and Intelligent Sensing Platform for Precision Viticul | grant | EXTEND ROBOTICS LIMITED, SAFFRON GRANGE VINEYARD L | 2023-08-31 | 7.7 |
-| 67 | 🆕 Metal Recycling and Reuse System for Agricultural Robots | grant | ROBOTRIKS LTD. | 2023-05-31 | 7.7 |
-| 68 | 🆕 Automated Sewer Defect Identification for Rapid Sewer Inspection (ASDER)– An application o | grant | INTELLIGENTUM LIMITED | 2023-05-31 | 7.7 |
-| 69 | 🆕 Cablebot - the cable mounted poultry welfare monitoring robot | grant | HUDSON & SANDERS LIMITED, PONDUS LIMITED, HARPER A | 2023-08-31 | 7.7 |
-| 70 | 🆕 Thrust-vectoring Drone Delivery and Remote Operation of a Wind Turbine Blade Autonomous Re | grant | MISSION AUTONOMY LTD | 2022-11-01 | 7.66 |
-| 71 | 🆕 Autonomous soil health monitoring services for net zero agriculture | grant | LISTT.IO LTD | 2022-11-01 | 7.66 |
-| 72 | 🆕 Introducing a new generation of robotic single-use colonoscopes | grant | ATLAS ENDOSCOPY LIMITED | 2023-01-01 | 7.57 |
-| 73 | 🆕 Next generation predictive maintenance for wind turbine blade/hub/rotor through novel onli | grant | SENSONICS LIMITED, UNIVERSITY OF HUDDERSFIELD, THE | 2023-01-01 | 7.57 |
-| 74 | 🆕 Human centred design for a new generation of prosthetics for active use – knee joint | grant | 3B ADVISORY LIMITED, CAMBRIDGE PROSTHETICS INNOVAT | 2023-01-01 | 7.57 |
-| 75 | 🆕 Localisation and Navigation of a robot on an offshore wind turbine blade using intelligent | grant | BLADEBUG LIMITED, IMPERIAL COLLEGE LONDON, OFFSHOR | 2022-09-30 | 7.53 |
-| 76 | 🆕 Self-configuring multi-step robotic work-flows | grant | FRAUNHOFER GESELLSCHAFT ZUR FORDERUNG DER ANGEWAND | 2023-10-01 | 7.51 |
-| 77 | 🆕 Productising a robotic asparagus picker | grant | AUTOPICKR LTD, ST ROBOTICS LTD, CAMBRIDGE ASPARAGU | 2023-03-31 | 7.51 |
-| 78 | 🆕 Autonomous Full Farming for Optimised Regenerative and Wholesome Agriculture with Robotics | grant | Nature Robots GmbH (DE) | 2025-05-01 | 7.5 |
-| 79 | 🆕 Foundation AGI model for Industrial Robots | grant | Superintelligence Computing Systems SICSAI AB (SE) | 2025-07-01 | 7.5 |
-| 80 | 🆕 Handling and Sorting delicate objects using Acoustophoresis | grant | ACOUSTOFAB LTD (UK) | 2025-08-01 | 7.5 |
-| 81 | 🆕 PlaTform for Autonomous Robotic Housing | grant | Space Solar Engineering Limited (UK), THE UNIVERSI | 2026-09-01 | 7.5 |
-| 82 | 🆕 Autonomous Robotic Inspection and Manipulation via Elastic Hybrid Vision-Language-Action ( | grant | ENERGY ROBOTICS GMBH (DE) | 2026-09-01 | 7.5 |
-| 83 | 🆕 Empowering EU Logistics and Manufacturing with Cooperative Hybrid-Kinematic Robots | grant | COGNIBOTICS AB (SE) | 2026-10-01 | 7.5 |
-| 84 | 🆕 Advanced AI and RobotIcS for autonomous task pErformance | grant | JEPCO (GLEBE) LIMITED | 2024-01-01 | 7.5 |
-| 85 | 🆕 Amphibian LARS&DMS: Launch, Recovery and Debris Management Systems to accelerate use of ro | grant | INNVOTEK LTD, ABERDEEN HARBOUR BOARD, OFFSHORE REN | 2024-11-01 | 7.3 |
-| 86 | 🆕 ADAPT-AB - AI-enabled Edge Data Acquisition and Autonomous Decision-Making Infrastructure  | grant | RESISTELL AG (CH) | 2026-09-01 | 7.3 |
-| 87 | 🆕 IRIFIO: Digital Sustainability | grant | I3D ROBOTICS LTD | 2025-11-01 | 7.3 |
-| 88 | 🆕 Miniaturised ultrasonic scalpel for robotic surgical procedures | grant | NAMI SURGICAL | 2022-07-31 | 7.28 |
-| 89 | 🆕 Loggerhead - An Uncrewed Submersible Mothership for Subsea Robotic Operations | grant | HONUWORX LTD, OFFSHORE RENEWABLE ENERGY CATAPULT | 2022-05-31 | 7.28 |
-| 90 | 🆕 Robotic Arable Polyculture Farming | grant | NP HOLLOWAY & SON, ARREVOLUTION LTD, HARPER ADAMS  | 2022-07-31 | 7.26 |
-| 91 | 🆕 Industrial Research of ROC for swarm operations | grant | ACUA OCEAN LIMITED | 2022-09-30 | 7.23 |
-| 92 | 🆕 Revolutionising colonoscopy - New Product Introduction of a painless magnetic endoscope | grant | ATLAS ENDOSCOPY LIMITED | 2023-04-30 | 7.2 |
-| 93 | 🆕 Pre-clinical R&D of ALIS (Automated Laparoscopic Instrument Stabiliser) to deliver “solo”  | grant | SMART SURGICAL APPLIANCES LIMITED, UNIVERSITY OF H | 2023-11-01 | 7.19 |
-| 94 | 🆕 Quantitative modelling of SCALED material properties | grant | NK TECHNOLOGY LTD | 2023-03-31 | 7.12 |
-| 95 | 🆕 Advanced,  trustworthy AI and data solutions for individualised automated milking & feedin | grant | TECHNISCHE UNIVERSITAET WIEN (AT), ARISTOTELIO PAN | 2023-10-01 | 7.04 |
-| 96 | 🆕 Damage Detection and Diagnostic Platform for Wind Turbines | grant | ILOSTA LTD | 2022-11-01 | 7.03 |
-| 97 | 🆕 Solar for Ice to Thrust | grant | TECH TOUR EUROPE SA (BE), TECHNISCHE UNIVERSITAET  | 2024-09-01 | 7.0 |
-| 98 | 🆕 Swarm-based Inverted Fabrication for Timber Buildings | grant | LUDWIG-MAXIMILIANS-UNIVERSITAET MUENCHEN (DE), TEC | 2026-10-01 | 7.0 |
-| 99 | 🆕 Mobility for Visually Impaired Persons Regardless of physical location and urban interfere | grant | Makesense Technology Limited (UK) | 2026-08-01 | 7.0 |
-| 100 | 🆕 Mitigating AI Risks: Enhancing Large Language Model Safety in Robot Control | grant | NEWCASTLE UNIVERSITY | 2025-03-31 | 6.8 |
+| 1 | PRESTO- Parallel low-cost multi seedling Transplanting robot | grant | VERSATILE ROBOTX | 2024-09-30 | 10.8 |
+| 2 | A general-purpose configuration management system for highly configurable systems validate | grant | OMNISCIENT INNOVATIONS LTD, UNIVERSITY OF OXFORD | 2025-01-01 | 10.3 |
+| 3 | Automation of broccoli picking to reduce cost, reduce labour dependency and create additio | grant | UPCYCLED PLANT POWER (UPP) LTD | 2024-06-30 | 10.3 |
+| 4 | Scalable AI integration module for RideScan AI | grant | RIDESCAN LTD | 2025-11-01 | 10.3 |
+| 5 | HiRes-Soils: Robotic platforms for high resolution maps of soil carbon and GHG emissions | grant | ARWAC LIMITED, FARMB LABS LTD, UNIVERSITY OF LINCO | 2024-07-31 | 10.3 |
+| 6 | ORTUS | grant | DOGTOOTH TECHNOLOGIES LIMITED | 2024-03-31 | 9.8 |
+| 7 | O.S.I.R.I.S. - Offshore Swarm for Inspection and Renewable Infrastructure Servicing | grant | OLO ROBOTICS LTD, OFFSHORE RENEWABLE ENERGY CATAPU | 2024-12-01 | 9.8 |
+| 8 | Progressive Agri-Robotics Regulatory Network | grant | UK AGRI-TECH CENTRE LIMITED, CROP HEALTH AND PROTE | 2024-03-01 | 9.8 |
+| 9 | High-Speed Semi-Autonomous Fruit Picking Device - Collaborative Development | grant | NEURABOTICS LTD, GERWYN VAUGHAN, ABERYSTWYTH UNIVE | 2025-12-01 | 9.8 |
+| 10 | High Efficiency Automated Fruit Harvesting Feasibility Analysis | grant | NEURABOTICS LTD | 2025-04-30 | 9.8 |
+| 11 | AI-Powered Motor Interface for Neural Decoding | grant | AXONCTRL LTD | 2025-11-01 | 9.8 |
+| 12 | Improving the resilience of cereal grains and oilseeds in storage and transportation via n | grant | CROVER LTD, MORLEY FARMS LIMITED, CAMGRAIN STORES  | 2023-12-01 | 9.79 |
+| 13 | An imitation learning robotics platform to create low-cost adaptable automation solutions  | grant | LEAP AUTOMATION LIMITED, M.& W.MACK LIMITED, UNIVE | 2024-05-31 | 9.5 |
+| 14 | RoFab-4iDM: Robotic Fabrication of Tunnel Services using Industry 4.0 for Intelligent Dist | grant | I3D ROBOTICS LTD, UNIVERSITY OF SHEFFIELD, TUNNEL  | 2023-12-01 | 9.49 |
+| 15 | Active assessment method for hand rehabilitation analysis | grant | BIOLIBERTY LTD | 2023-08-31 | 9.37 |
+| 16 | Project Insight - Embedding AI into Horticulture | grant | ANTOBOT LTD. | 2024-03-31 | 9.3 |
+| 17 | Hyperspectral Tissue Differentiation with High-Resolution 3D Stereoscopic Vision for Minim | grant | HYPERVISION SURGICAL LTD | 2024-09-30 | 9.3 |
+| 18 | Autonomous Bio-nutrient Recovery from Organic Waste (ABROW) | grant | INTELLIDIGEST LTD, RBH HOSPITALITY MANAGEMENT LIMI | 2025-09-30 | 9.3 |
+| 19 | Mobile Assisted Reconstruction In Orthopaedics: extended to the fully automated surgical n | grant | SMART SURGICAL SOLUTIONS LTD, IMPERIAL COLLEGE LON | 2023-04-30 | 9.3 |
+| 20 | SmartAnthroSkin: Co-Moulded Soft-Electronic and Multilayer Silicone Skin Systems for Next- | grant | ANTHROTEK LTD | 2026-04-30 | 9.3 |
+| 21 | Production process of innovative next-generation agricultural tools (PRO-POINT) | grant | SHS ONE TECHNOLOGIES LTD | 2025-07-31 | 9.3 |
+| 22 | FLEXBOT - Building a [Fl]exible, [Ex]tensible Co[bo]t Pla[t]form for Farmers | grant | UK AGRI-TECH CENTRE LIMITED, LUTTON FARMS LIMITED, | 2023-09-30 | 9.2 |
+| 23 | Human-robot collaboration and dynamic material handling optimisation in factory and wareho | grant | SONODOT LTD, UNIVERSITY OF BATH | 2023-06-30 | 9.08 |
+| 24 | AIDA: - AI based Drone-port Automation for higher productivity, scalability and removing h | grant | INTELIPORTS LIMITED, MOTION ROBOTICS LIMITED | 2023-08-31 | 8.91 |
+| 25 | SMART 2 ( Sandwich Making Autonomous Robotic Technology 2 ) | grant | INDUSTRIAL ROBOTIC SOLUTIONS LTD, AROUND NOON LIMI | 2023-11-01 | 8.86 |
+| 26 | Ultrasonic Scalpel Driving System for Robotic Assisted Surgery | grant | NAMI SURGICAL | 2024-05-31 | 8.8 |
+| 27 | BerryAdopt: Driving On-Farm Adoption of Robotic Raspberry Pickers | grant | PLACE UK LIMITED, LITTYWOOD FARM LIMITED, FIELDWOR | 2026-04-30 | 8.8 |
+| 28 | Robotic Strip Cropping | grant | ARREVOLUTION LTD, HARPER ADAMS UNIVERSITY, NP HOLL | 2024-01-01 | 8.8 |
+| 29 | OPTIclean UV | grant | HUDSON & SANDERS LIMITED, BIOCARE UV LIMITED, HARP | 2024-05-31 | 8.8 |
+| 30 | Trustworthy Machine Learning by Demonstration | grant | OLO ROBOTICS LTD | 2023-04-30 | 8.8 |
+| 31 | LYRA - Learning and Yielded Reconfigurable Autonomy | grant | ROSS INNOVATION LTD | 2025-11-01 | 8.8 |
+| 32 | ZeptoTrack - Miniature Optical Tracking System for Robotic Surgery and Surgical Navigation | grant | T.J.SMITH AND NEPHEW,LIMITED, MARTURION ELECTRONIC | 2023-06-30 | 8.65 |
+| 33 | Human centred design for a new generation of prosthetics for active use – knee joint | grant | 3B ADVISORY LIMITED, CAMBRIDGE PROSTHETICS INNOVAT | 2023-01-01 | 8.57 |
+| 34 | Leap-Ahead Power and Tethering (LAPT) Program for Remote Offshore Inspections | grant | HONUWORX LTD, CELLULA ROBOTICS LTD. | 2023-03-01 | 8.53 |
+| 35 | Project Viticulture- Vineyard applications for a multi-functional agri-robotics platform | grant | AUTOPICKR LTD, COOPERS CROFT, CAMBRIDGE ASPARAGUS  | 2024-06-30 | 8.5 |
+| 36 | Autonomous Construction Sites | grant | MACHINES FOR HUMANS LTD, BRUNEL UNIVERSITY LONDON | 2024-09-30 | 8.5 |
+| 37 | AGRI-OPENCORE. Accelerated delivery of robotic crop harvesting systems for horticulture | grant | APS PRODUCE LIMITED, MUDDY MACHINES LTD, WOOTZANO  | 2023-03-31 | 8.37 |
+| 38 | BROM-BOT | grant | BROMPTON BICYCLE LIMITED, ABB LIMITED, EKC GROUP | 2023-11-01 | 8.35 |
+| 39 | IRAD: Integrating Robotics, AI and Data to reduce shipping GHG emissions | grant | INNVOTEK LTD, OFFSHORE RENEWABLE ENERGY CATAPULT,  | 2025-08-31 | 8.3 |
+| 40 | Dynamically Adaptive Prosthetic Limbs Enabled by Autonomous Soft Robotic Interfaces | grant | UNHINDR LTD, IMPERIAL COLLEGE LONDON | 2024-03-31 | 8.3 |
+| 41 | Usability and Ergonomics of wearable robots | grant | MONTESNOWDON LIMITED | 2024-03-01 | 8.3 |
+| 42 | Robotic Operations for Optimised Tree-planting | grant | RIVERSIDE FARM JK LIMITED, B J W KEEN FORESTRY & C | 2026-04-30 | 8.3 |
+| 43 | 'Plant-INK' (Intelligent Nozzle Kinematics) - A Proof of Concept 'InkJet' type applicator  | grant | AGRISYNTH LTD | 2025-03-31 | 8.3 |
+| 44 | OrthoAdjust - Shoulder Balancer | grant | T.J.SMITH AND NEPHEW,LIMITED, MARTURION ELECTRONIC | 2024-03-01 | 8.3 |
+| 45 | BerryBot - Operational Robotic Harvesting Service for UK Raspberries | grant | FIELDWORK ROBOTICS LIMITED, PERFORMANCE PROJECTS L | 2023-09-30 | 8.26 |
+| 46 | Agaricus Robotic Harvester | grant | AGARICUS ROBOTICS LTD, LITTLEPORT MUSHROOM FARMS L | 2023-09-30 | 8.26 |
+| 47 | Automated Sewer Defect Identification for Rapid Sewer Inspection (ASDER)– An application o | grant | INTELLIGENTUM LIMITED | 2023-05-31 | 8.2 |
+| 48 | Autonomous soil health monitoring services for net zero agriculture | grant | LISTT.IO LTD | 2022-11-01 | 8.16 |
+| 49 | FinerForecasts - Biologically Driven Soft-Fruit Resource Optimisation, Labour & Yield Fore | grant | FRUITCAST LIMITED, W B CHAMBERS FARMS LIMITED, UNI | 2023-08-31 | 8.15 |
+| 50 | A Targeted Autonomous Inspection Service for Offshore Wind | grant | SULMARA SUBSEA LIMITED, UNIVERSITY OF STRATHCLYDE | 2022-12-01 | 8.12 |
+| 51 | High Accuracy Collaborative Robotic Manipulator Development | grant | EXACTA ROBOTS LIMITED | 2023-05-31 | 8.12 |
+| 52 | Demonstrating Advanced AI-Assisted Autonomous Mobile Robots for Warehousing | grant | CYCLOPIC LTD, UNIVERSITY OF SURREY | 2024-08-31 | 8.0 |
+| 53 | Handling and Sorting delicate objects using Acoustophoresis | grant | ACOUSTOFAB LTD (UK) | 2025-08-01 | 8.0 |
+| 54 | PlaTform for Autonomous Robotic Housing | grant | Space Solar Engineering Limited (UK), THE UNIVERSI | 2026-09-01 | 8.0 |
+| 55 | AI driven affordable zero emission robot for soil health and fertiliser optimisation and c | grant | AUTODISCOVERY LTD. | 2022-11-01 | 7.98 |
+| 56 | A Digital Twin Simulation Platform for an AI-powered AMR for Warehousing | grant | CYCLOPIC LTD, UNIVERSITY OF SURREY | 2023-07-31 | 7.9 |
+| 57 | AI-based vision for automating cable handling and insertions in manufacturing with robots | grant | CAMBRIAN ROBOTICS LIMITED | 2022-09-30 | 7.84 |
+| 58 | Amphibian UWILD: remote robotic platform for underwater inspection in lieu of drydocking | grant | INNVOTEK LTD, INSPECTAHIRE INSTRUMENT CO. LIMITED | 2024-06-30 | 7.8 |
+| 59 | A Space Warehouse Concept and Ecosystem to Energize European OSAM | grant | FRAUNHOFER GESELLSCHAFT ZUR FORDERUNG DER ANGEWAND | 2024-01-01 | 7.8 |
+| 60 | Accessing hard-to-reach areas with Advanced and Breakthrough Innovation for reLiable In-si | grant | FUNDACION DEVELOPIA (ES), TEKNOLOGIAN TUTKIMUSKESK | 2024-10-01 | 7.8 |
+| 61 | Robotic Endovascular Access for Critical Treatment | grant | Nanoflex Robotics AG (CH) | 2026-10-01 | 7.8 |
+| 62 | Robo-sprayer | grant | OXDRIVE LIMITED, UNIVERSITY OF LINCOLN, HOUSEHAM S | 2023-09-30 | 7.79 |
+| 63 | Integrated Human-Augmented Robotics and Intelligent Sensing Platform for Precision Viticul | grant | EXTEND ROBOTICS LIMITED, SAFFRON GRANGE VINEYARD L | 2023-08-31 | 7.7 |
+| 64 | Metal Recycling and Reuse System for Agricultural Robots | grant | ROBOTRIKS LTD. | 2023-05-31 | 7.7 |
+| 65 | Cablebot - the cable mounted poultry welfare monitoring robot | grant | HUDSON & SANDERS LIMITED, PONDUS LIMITED, HARPER A | 2023-08-31 | 7.7 |
+| 66 | Thrust-vectoring Drone Delivery and Remote Operation of a Wind Turbine Blade Autonomous Re | grant | MISSION AUTONOMY LTD | 2022-11-01 | 7.66 |
+| 67 | Introducing a new generation of robotic single-use colonoscopes | grant | ATLAS ENDOSCOPY LIMITED | 2023-01-01 | 7.57 |
+| 68 | Localisation and Navigation of a robot on an offshore wind turbine blade using intelligent | grant | BLADEBUG LIMITED, IMPERIAL COLLEGE LONDON, OFFSHOR | 2022-09-30 | 7.53 |
+| 69 | Self-configuring multi-step robotic work-flows | grant | FRAUNHOFER GESELLSCHAFT ZUR FORDERUNG DER ANGEWAND | 2023-10-01 | 7.51 |
+| 70 | Productising a robotic asparagus picker | grant | AUTOPICKR LTD, CAMBRIDGE ASPARAGUS LTD, ST ROBOTIC | 2023-03-31 | 7.51 |
+| 71 | Autonomous Full Farming for Optimised Regenerative and Wholesome Agriculture with Robotics | grant | Nature Robots GmbH (DE) | 2025-05-01 | 7.5 |
+| 72 | Foundation AGI model for Industrial Robots | grant | Superintelligence Computing Systems SICSAI AB (SE) | 2025-07-01 | 7.5 |
+| 73 | Autonomous Robotic Inspection and Manipulation via Elastic Hybrid Vision-Language-Action ( | grant | ENERGY ROBOTICS GMBH (DE) | 2026-09-01 | 7.5 |
+| 74 | Empowering EU Logistics and Manufacturing with Cooperative Hybrid-Kinematic Robots | grant | COGNIBOTICS AB (SE) | 2026-10-01 | 7.5 |
+| 75 | Advanced AI and RobotIcS for autonomous task pErformance | grant | JEPCO (GLEBE) LIMITED | 2024-01-01 | 7.5 |
+| 76 | Amphibian LARS&DMS: Launch, Recovery and Debris Management Systems to accelerate use of ro | grant | INNVOTEK LTD, OFFSHORE RENEWABLE ENERGY CATAPULT,  | 2024-11-01 | 7.3 |
+| 77 | ADAPT-AB - AI-enabled Edge Data Acquisition and Autonomous Decision-Making Infrastructure  | grant | RESISTELL AG (CH) | 2026-09-01 | 7.3 |
+| 78 | IRIFIO: Digital Sustainability | grant | I3D ROBOTICS LTD | 2025-11-01 | 7.3 |
+| 79 | Miniaturised ultrasonic scalpel for robotic surgical procedures | grant | NAMI SURGICAL | 2022-07-31 | 7.28 |
+| 80 | Loggerhead - An Uncrewed Submersible Mothership for Subsea Robotic Operations | grant | HONUWORX LTD, OFFSHORE RENEWABLE ENERGY CATAPULT | 2022-05-31 | 7.28 |
+| 81 | Robotic Arable Polyculture Farming | grant | NP HOLLOWAY & SON, ARREVOLUTION LTD, HARPER ADAMS  | 2022-07-31 | 7.26 |
+| 82 | Industrial Research of ROC for swarm operations | grant | ACUA OCEAN LIMITED | 2022-09-30 | 7.23 |
+| 83 | Revolutionising colonoscopy - New Product Introduction of a painless magnetic endoscope | grant | ATLAS ENDOSCOPY LIMITED | 2023-04-30 | 7.2 |
+| 84 | Pre-clinical R&D of ALIS (Automated Laparoscopic Instrument Stabiliser) to deliver “solo”  | grant | SMART SURGICAL APPLIANCES LIMITED, UNIVERSITY OF H | 2023-11-01 | 7.19 |
+| 85 | University of Essex and Skyships Automotive Limited KTP 22_23 R2 | grant | THE UNIVERSITY OF ESSEX, SKYSHIPS AUTOMOTIVE LIMIT | 2023-06-14 | 7.17 |
+| 86 | Quantitative modelling of SCALED material properties | grant | NK TECHNOLOGY LTD | 2023-03-31 | 7.12 |
+| 87 | Advanced,  trustworthy AI and data solutions for individualised automated milking & feedin | grant | TECHNISCHE UNIVERSITAET WIEN (AT), ARISTOTELIO PAN | 2023-10-01 | 7.04 |
+| 88 | Damage Detection and Diagnostic Platform for Wind Turbines | grant | ILOSTA LTD | 2022-11-01 | 7.03 |
+| 89 | Robotic fieldsman | grant | BRADLEY FARMS, HARPER ADAMS UNIVERSITY | 2023-09-30 | 7.0 |
+| 90 | Solar for Ice to Thrust | grant | TECH TOUR EUROPE SA (BE), TECHNISCHE UNIVERSITAET  | 2024-09-01 | 7.0 |
+| 91 | Mobility for Visually Impaired Persons Regardless of physical location and urban interfere | grant | Makesense Technology Limited (UK) | 2026-08-01 | 7.0 |
+| 92 | SIMPL (Space, Information, Mobility, Power and machine Learning) | grant | TRUE POSITION ROBOTICS LIMITED | 2025-06-30 | 6.8 |
+| 93 | Mitigating AI Risks: Enhancing Large Language Model Safety in Robot Control | grant | NEWCASTLE UNIVERSITY | 2025-03-31 | 6.8 |
+| 94 | Next generation predictive maintenance for wind turbine blade/hub/rotor through novel onli | grant | SENSONICS LIMITED, THE NATURAL POWER CONSULTANTS L | 2023-01-01 | 6.57 |
+| 95 | 🆕 Continuous Fiber Manufacturing for Industry | grant | MOI COMPOSITES SRL (IT) | 2024-06-01 | 6.5 |
+| 96 | 🆕 ADDITIVE TO PREDICTIVE MANUFACTURING FOR MULTISTOREY CONSTRUCTION USING LEARNING BY PRINTI | grant | TECHNISCHE UNIVERSITAET MUENCHEN (DE), TECHNION RE | 2024-10-01 | 6.5 |
+| 97 | 🆕 Debris EXtraction Tools for Extra-terrestrial Recycling | grant | SENER AEROESPACIAL SOCIEDAD ANONIMA (ES), UNIVERSI | 2025-10-01 | 6.5 |
+| 98 | 🆕 EXOAIM - Empowering autonomy through Inclusive digital eXosuits for peOple with physicAl a | grant | REGION HOVEDSTADEN (DK), VRIJE UNIVERSITEIT BRUSSE | 2026-06-01 | 6.5 |
+| 99 | 🆕 BRICKS: Building Robotic Intelligence and Modular Construction Kit System | grant | Robosintesi Srl (IT), FONDAZIONE ISTITUTO ITALIANO | 2026-11-01 | 6.5 |
+| 100 | 🆕 Autonomous Longtime Aquatic Biodiversity and Ecology Monitoring Robot | grant | SYRION INSTITUT ZUR FORDERUNG SYSTEMISCHER FORSCHU | 2025-01-01 | 6.5 |
 
 ## Detail
 
-### [1] PRESTO- Parallel low-cost multi seedling Transplanting robot 🆕
+### [1] PRESTO- Parallel low-cost multi seedling Transplanting robot
 
 - **Type:** grant
 - **Organisation(s):** VERSATILE ROBOTX
@@ -457,7 +318,7 @@
 
 Flagged on: domain match: dexterous, gripper, motion planning, robot; funder: Innovate UK; priority funder.
 
-### [2] A general-purpose configuration management system for highly configurable systems validated in automated logistics. 🆕
+### [2] A general-purpose configuration management system for highly configurable systems validated in automated logistics.
 
 - **Type:** grant
 - **Organisation(s):** OMNISCIENT INNOVATIONS LTD, UNIVERSITY OF OXFORD
@@ -469,7 +330,7 @@ Flagged on: domain match: dexterous, gripper, motion planning, robot; funder: In
 
 Flagged on: domain match: mobile robot, robotic, robotics, automated; funder: Innovate UK; priority funder.
 
-### [3] Automation of broccoli picking to reduce cost, reduce labour dependency and create additional value streams. 🆕
+### [3] Automation of broccoli picking to reduce cost, reduce labour dependency and create additional value streams.
 
 - **Type:** grant
 - **Organisation(s):** UPCYCLED PLANT POWER (UPP) LTD
@@ -481,21 +342,7 @@ Flagged on: domain match: mobile robot, robotic, robotics, automated; funder: In
 
 Flagged on: domain match: robotic, agricultur, automation, crop; funder: Innovate UK; priority funder.
 
-### [4] Progressive Agri-Robotics Regulatory Network 🆕
-
-- **Type:** grant
-- **Organisation(s):** UK AGRI-TECH CENTRE LIMITED, UNIVERSITY OF LINCOLN, AGRI-EPI CENTRE LIMITED, CROP HEALTH AND PROTECTION LIMITED
-- **People:** Nehme El Jorr
-- **Date:** 2024-03-01
-- **Company register:** UK AGRI-TECH CENTRE LIMITED (15297794) · inc. 2023-11 (3.0y, maturing) · SIC 01610/01629/72110 · York, YO10 · 10 active officer(s): BENNETT, Timothy Mark, CARTER, Jacqueline Sian, COOK, Dean Alexander
-- **Company register:** AGRI-EPI CENTRE LIMITED (09922991) · inc. 2015-12 (11.0y, established) · SIC 01610/01629/72110 · York, YO10 · controlled by Uk Agri-Tech Centre Limited [75-100% shares, 75-100% votes, appoints directors] · 3 active officer(s): LEA, Jonathan David, MCLEAN, Steven James, QUINN, Peter
-- **Company register:** CROP HEALTH AND PROTECTION LIMITED (09922979) · inc. 2015-12 (11.0y, established) · SIC 01610 · York, YO10 · controlled by Uk Agri-Tech Centre Limited [75-100% shares, 75-100% votes, appoints directors] · 3 active officer(s): LEA, Jonathan David, MCLEAN, Steven James, QUINN, Peter
-- **Score:** 10.3 (domain match: robotics, agricultur, automation, construction; funder: Innovate UK; priority funder; grant category: Collaborative R&D; topic proximity: 6 matched term(s) (+3.00); recency factor 1.00 (age 1007d); company organisation present (+2.50); commercial/spin-out grant track ('Collaborative R&D') (+2.00); known UK funder tie-breaker (+0.30); recent company, 3.0y since incorporation (+0.50))
-- **Link:** https://gtr.ukri.org/projects?ref=10112955
-
-Flagged on: domain match: robotics, agricultur, automation, construction; funder: Innovate UK; priority funder.
-
-### [5] Scalable AI integration module for RideScan AI 🆕
+### [4] Scalable AI integration module for RideScan AI
 
 - **Type:** grant
 - **Organisation(s):** RIDESCAN LTD
@@ -507,23 +354,10 @@ Flagged on: domain match: robotics, agricultur, automation, construction; funder
 
 Flagged on: domain match: robot, robotic, robotics, automated; funder: Innovate UK; priority funder.
 
-### [6] Autonomous Bio-nutrient Recovery from Organic Waste (ABROW) 🆕
+### [5] HiRes-Soils: Robotic platforms for high resolution maps of soil carbon and GHG emissions
 
 - **Type:** grant
-- **Organisation(s):** INTELLIDIGEST LTD, SRUC, CRAIGIES FARMING LTD, RBH HOSPITALITY MANAGEMENT LIMITED
-- **People:** Ifeyinwa Kanu
-- **Date:** 2025-09-30
-- **Company register:** INTELLIDIGEST LTD (SC544884) · inc. 2016-09 (10.2y, established) · SIC 28990/47910/82990 · Edinburgh, EH8 · controlled by Mrs Ifeyinwa Rita Kanu [75-100% shares] · 1 active officer(s): KANU, Ifeyinwa Rita, Dr
-- **Company register:** CRAIGIES FARMING LTD (SC824237) · inc. 2024-09 (2.2y, young) · SIC 01500/47290/56101 · Edinburgh, EH30 · controlled by Mrs Kirsteen Scott Hamilton Sinclair [50-75% shares, 50-75% votes, appoints directors] · 4 active officer(s): CAMERON, Gordon David, SINCLAIR, John George, SINCLAIR, Kirsteen Scott Hamilton
-- **Score:** 10.3 (domain match: robot, agricultur, crop, farm; funder: Innovate UK; priority funder; grant category: Collaborative R&D; topic proximity: 5 matched term(s) (+2.50); recency factor 1.00 (age 429d); company organisation present (+2.50); commercial/spin-out grant track ('Collaborative R&D') (+2.00); known UK funder tie-breaker (+0.30); young company, 2.2y since incorporation (+1.00))
-- **Link:** https://gtr.ukri.org/projects?ref=10150169
-
-Flagged on: domain match: robot, agricultur, crop, farm; funder: Innovate UK; priority funder.
-
-### [7] HiRes-Soils: Robotic platforms for high resolution maps of soil carbon and GHG emissions 🆕
-
-- **Type:** grant
-- **Organisation(s):** ARWAC LIMITED, UNIVERSITY OF LINCOLN, FARMB LABS LTD
+- **Organisation(s):** ARWAC LIMITED, FARMB LABS LTD, UNIVERSITY OF LINCOLN
 - **People:** Rachael Dudley
 - **Date:** 2024-07-31
 - **Company register:** ARWAC LIMITED (11608523) · inc. 2018-10 (8.2y, established) · SIC 28302 · Peterborough, PE3 · controlled by Mr Nicholas Peter Webster [75-100% shares, 75-100% votes, appoints directors] · 3 active officer(s): BREWSTER, Philip Jeffrey, DUDLEY, Rachael Mary, WEBSTER, Nicholas Peter
@@ -533,7 +367,7 @@ Flagged on: domain match: robot, agricultur, crop, farm; funder: Innovate UK; pr
 
 Flagged on: domain match: autonomous navigation, robotic, robotics, agricultur; funder: Innovate UK; priority funder.
 
-### [8] ORTUS 🆕
+### [6] ORTUS
 
 - **Type:** grant
 - **Organisation(s):** DOGTOOTH TECHNOLOGIES LIMITED
@@ -545,7 +379,7 @@ Flagged on: domain match: autonomous navigation, robotic, robotics, agricultur; 
 
 Flagged on: domain match: robot, robotic, agricultur, farm; funder: Innovate UK; priority funder.
 
-### [9] O.S.I.R.I.S. - Offshore Swarm for Inspection and Renewable Infrastructure Servicing 🆕
+### [7] O.S.I.R.I.S. - Offshore Swarm for Inspection and Renewable Infrastructure Servicing
 
 - **Type:** grant
 - **Organisation(s):** OLO ROBOTICS LTD, OFFSHORE RENEWABLE ENERGY CATAPULT, ACUA OCEAN LIMITED
@@ -558,20 +392,31 @@ Flagged on: domain match: robot, robotic, agricultur, farm; funder: Innovate UK;
 
 Flagged on: domain match: robot, robotic, robotics, farm; funder: Innovate UK; priority funder.
 
-### [10] High-Speed Semi-Autonomous Fruit Picking Device - Collaborative Development 🆕
+### [8] Progressive Agri-Robotics Regulatory Network
 
 - **Type:** grant
-- **Organisation(s):** NEURABOTICS LTD, HAYGROVE LIMITED, GERWYN VAUGHAN, ABERYSTWYTH UNIVERSITY
+- **Organisation(s):** UK AGRI-TECH CENTRE LIMITED, CROP HEALTH AND PROTECTION LIMITED, AGRI-EPI CENTRE LIMITED, UNIVERSITY OF LINCOLN
+- **People:** Nehme El Jorr
+- **Date:** 2024-03-01
+- **Company register:** CROP HEALTH AND PROTECTION LIMITED (09922979) · inc. 2015-12 (11.0y, established) · SIC 01610 · York, YO10 · controlled by Uk Agri-Tech Centre Limited [75-100% shares, 75-100% votes, appoints directors] · 3 active officer(s): LEA, Jonathan David, MCLEAN, Steven James, QUINN, Peter
+- **Score:** 9.8 (domain match: robotics, agricultur, automation, construction; funder: Innovate UK; priority funder; grant category: Collaborative R&D; topic proximity: 6 matched term(s) (+3.00); recency factor 1.00 (age 1007d); company organisation present (+2.50); commercial/spin-out grant track ('Collaborative R&D') (+2.00); known UK funder tie-breaker (+0.30))
+- **Link:** https://gtr.ukri.org/projects?ref=10112955
+
+Flagged on: domain match: robotics, agricultur, automation, construction; funder: Innovate UK; priority funder.
+
+### [9] High-Speed Semi-Autonomous Fruit Picking Device - Collaborative Development
+
+- **Type:** grant
+- **Organisation(s):** NEURABOTICS LTD, GERWYN VAUGHAN, ABERYSTWYTH UNIVERSITY, HAYGROVE LIMITED
 - **People:** Marcus Burnham
 - **Date:** 2025-12-01
 - **Company register:** NEURABOTICS LTD (14568297) · inc. 2023-01 (3.9y, maturing) · SIC 28302/72190 · Aberystwyth, SY23 · controlled by Mr Marcus George Burnham [75-100% shares, 75-100% votes, appoints directors] · 1 active officer(s): BURNHAM, Marcus George
-- **Company register:** HAYGROVE LIMITED (03266992) · inc. 1996-10 (30.1y, established) · SIC 01250/25110/46610 · Herefordshire, HR8 · controlled by Haygrove Summit Supervisory Ltd [75-100% shares, 75-100% votes, appoints directors] · 5 active officer(s): FRANCIS, Sarah Jane, DAVISON, Angus James, DIXON, Beverly Joan
 - **Score:** 9.8 (domain match: gripper, robotic, farm, harvest; funder: Innovate UK; priority funder; grant category: Collaborative R&D; topic proximity: 5 matched term(s) (+2.50); recency factor 1.00 (age 367d); company organisation present (+2.50); commercial/spin-out grant track ('Collaborative R&D') (+2.00); known UK funder tie-breaker (+0.30); recent company, 3.9y since incorporation (+0.50))
 - **Link:** https://gtr.ukri.org/projects?ref=10169640
 
 Flagged on: domain match: gripper, robotic, farm, harvest; funder: Innovate UK; priority funder.
 
-### [11] High Efficiency Automated Fruit Harvesting Feasibility Analysis 🆕
+### [10] High Efficiency Automated Fruit Harvesting Feasibility Analysis
 
 - **Type:** grant
 - **Organisation(s):** NEURABOTICS LTD
@@ -583,7 +428,7 @@ Flagged on: domain match: gripper, robotic, farm, harvest; funder: Innovate UK; 
 
 Flagged on: domain match: robotic, automated, farm, harvest; funder: Innovate UK; priority funder.
 
-### [12] AI-Powered Motor Interface for Neural Decoding 🆕
+### [11] AI-Powered Motor Interface for Neural Decoding
 
 - **Type:** grant
 - **Organisation(s):** AXONCTRL LTD
@@ -595,47 +440,20 @@ Flagged on: domain match: robotic, automated, farm, harvest; funder: Innovate UK
 
 Flagged on: domain match: exoskeleton, assistive, automated, commercialis; funder: Innovate UK; priority funder.
 
-### [13] Mealworm Biorefinery 🆕
+### [12] Improving the resilience of cereal grains and oilseeds in storage and transportation via next generation Integrated Pest Management (IPM)
 
 - **Type:** grant
-- **Organisation(s):** CHITEXO LIMITED
-- **People:** Emma Strong
-- **Date:** 2025-04-30
-- **Company register:** CHITEXO LIMITED (16129830) · inc. 2024-12 (2.0y, young) · SIC 72110 · Pwllheli, LL53
-- **Score:** 9.8 (domain match: exoskeleton, crop, farm, manufacturing; funder: Innovate UK; priority funder; grant category: Grant for R&D; topic proximity: 4 matched term(s) (+2.00); recency factor 1.00 (age 582d); company organisation present (+2.50); commercial/spin-out grant track ('Grant for R&D') (+2.00); known UK funder tie-breaker (+0.30); young company, 2.0y since incorporation (+1.00))
-- **Link:** https://gtr.ukri.org/projects?ref=10151655
-
-Flagged on: domain match: exoskeleton, crop, farm, manufacturing; funder: Innovate UK; priority funder.
-
-### [14] Improving the resilience of cereal grains and oilseeds in storage and transportation via next generation Integrated Pest Management (IPM) 🆕
-
-- **Type:** grant
-- **Organisation(s):** CROVER LTD, MORLEY FARMS LIMITED, ASSOCIATED BRITISH PORTS, HOLKHAM FARMING COMPANY LIMITED, CAMGRAIN STORES LIMITED
+- **Organisation(s):** CROVER LTD, MORLEY FARMS LIMITED, CAMGRAIN STORES LIMITED, HOLKHAM FARMING COMPANY LIMITED, ASSOCIATED BRITISH PORTS
 - **People:** Lorenzo Conti
 - **Date:** 2023-12-01
 - **Company register:** CROVER LTD (SC597529) · inc. 2018-05 (8.5y, established) · SIC 71129/72190/74100 · Edinburgh, EH14 · controlled by Dr Lorenzo Conti [75-100% shares, 75-100% votes, appoints directors] · 2 active officer(s): CONTI, Lorenzo, Dr, KNIGHT, Jonathan David, Dr
-- **Company register:** MORLEY FARMS LIMITED (04873909) · inc. 2003-08 (23.3y, established) · SIC 01110 · Wymondham, NR18 · controlled by The Morley Agricultural Foundation [75-100% shares] 🎓 university-linked · 3 active officer(s): CANHAM, Michaela Elizabeth, HADINGHAM, Ben, WILBOURN, Richard
-- **Company register:** HOLKHAM FARMING COMPANY LIMITED (03161187) · inc. 1996-02 (30.8y, established) · SIC 01110 · Norfolk, NR23 · controlled by Lord Thomas Edward Leicester [75-100% shares, 75-100% votes] · 6 active officer(s): BARNETT, Harry Frank, BEAMISH, James, COKE, Rupert John, The Hon
+- **Company register:** CAMGRAIN STORES LIMITED (IP23885R)
 - **Score:** 9.79 (domain match: robot, robotic, agricultur, farm; funder: Innovate UK; priority funder; grant category: Grant for R&D; topic proximity: 6 matched term(s) (+3.00); recency factor 1.00 (age 1098d); company organisation present (+2.50); commercial/spin-out grant track ('Grant for R&D') (+2.00); known UK funder tie-breaker (+0.30))
 - **Link:** https://gtr.ukri.org/projects?ref=10084535
 
 Flagged on: domain match: robot, robotic, agricultur, farm; funder: Innovate UK; priority funder.
 
-### [15] FLEXBOT - Building a [Fl]exible, [Ex]tensible Co[bo]t Pla[t]form for Farmers 🆕
-
-- **Type:** grant
-- **Organisation(s):** UK AGRI-TECH CENTRE LIMITED, UNIVERSITY OF SURREY, MA & MP STOCKWELL, AGRI-EPI CENTRE LIMITED, DOGTOOTH TECHNOLOGIES LIMITED, ANTOBOT LTD., FOX ROBOTICS LIMITED, HALL HUNTER PARTNERSHIP (FARMING), F.A.SECRETT,LIMITED, LUTTON FARMS LIMITED
-- **People:** UK ATC Projects Team
-- **Date:** 2023-09-30
-- **Company register:** UK AGRI-TECH CENTRE LIMITED (15297794) · inc. 2023-11 (3.0y, maturing) · SIC 01610/01629/72110 · York, YO10 · 10 active officer(s): BENNETT, Timothy Mark, CARTER, Jacqueline Sian, COOK, Dean Alexander
-- **Company register:** AGRI-EPI CENTRE LIMITED (09922991) · inc. 2015-12 (11.0y, established) · SIC 01610/01629/72110 · York, YO10 · controlled by Uk Agri-Tech Centre Limited [75-100% shares, 75-100% votes, appoints directors] · 3 active officer(s): LEA, Jonathan David, MCLEAN, Steven James, QUINN, Peter
-- **Company register:** DOGTOOTH TECHNOLOGIES LIMITED (09079342) · inc. 2014-06 (12.5y, established) · SIC 71129 · Royston, SG8 · 6 active officer(s): VAN DER WALT, Paul, AU, Kelvin Wing-Wah, HERAUD, Jorge Andres
-- **Score:** 9.7 (domain match: cobot, robot, robotics, crop; funder: ISCF; grant category: Collaborative R&D; topic proximity: 6 matched term(s) (+3.00); recency factor 0.94 (age 1160d); company organisation present (+2.50); commercial/spin-out grant track ('Collaborative R&D') (+2.00); recent company, 3.0y since incorporation (+0.50))
-- **Link:** https://gtr.ukri.org/projects?ref=10067785
-
-Flagged on: domain match: cobot, robot, robotics, crop; funder: ISCF; grant category: Collaborative R&D.
-
-### [16] An imitation learning robotics platform to create low-cost adaptable automation solutions for agricultural processing 🆕
+### [13] An imitation learning robotics platform to create low-cost adaptable automation solutions for agricultural processing
 
 - **Type:** grant
 - **Organisation(s):** LEAP AUTOMATION LIMITED, M.& W.MACK LIMITED, UNIVERSITY OF ABERDEEN
@@ -648,32 +466,7 @@ Flagged on: domain match: cobot, robot, robotics, crop; funder: ISCF; grant cate
 
 Flagged on: domain match: robot, robotics, agricultur, automation; funder: TMF; grant category: Collaborative R&D.
 
-### [17] Robotic fieldsman 🆕
-
-- **Type:** grant
-- **Organisation(s):** BRADLEY FARMS, HARPER ADAMS UNIVERSITY
-- **People:** Philip Bradley
-- **Date:** 2023-09-30
-- **Score:** 9.5 (domain match: robotic, robotics, agricultur, automation; funder: Innovate UK; priority funder; grant category: Grant for R&D; topic proximity: 6 matched term(s) (+3.00); recency factor 0.94 (age 1160d); company organisation present (+2.50); commercial/spin-out grant track ('Grant for R&D') (+2.00); known UK funder tie-breaker (+0.30))
-- **Link:** https://gtr.ukri.org/projects?ref=10080016
-
-Flagged on: domain match: robotic, robotics, agricultur, automation; funder: Innovate UK; priority funder.
-
-### [18] Project Viticulture- Vineyard applications for a multi-functional agri-robotics platform 🆕
-
-- **Type:** grant
-- **Organisation(s):** AUTOPICKR LTD, COOPERS CROFT, CAMBRIDGE ASPARAGUS LTD, WINES OF GREAT BRITAIN LIMITED
-- **People:** Kyle-James Keen
-- **Date:** 2024-06-30
-- **Company register:** AUTOPICKR LTD (14049040) · **liquidation** · inc. 2022-04 (4.6y, maturing) · SIC 71129 · Norwich, NR2 · controlled by Dr David Norman Sands [25-50% shares, 25-50% votes, appoints directors] · 1 active officer(s): SANDS, David Norman, Dr
-- **Company register:** CAMBRIDGE ASPARAGUS LTD (10496278) · inc. 2016-11 (10.0y, established) · SIC 01130 · Cambridge, CB22 · controlled by Mr Nicholas Harman Rumble [25-50% shares, 25-50% votes]; Mrs Julia Rumble [25-50% votes]; Mr Scott Rumble [25-50% shares, 25-50% votes] · 3 active officer(s): RUMBLE, Julia, RUMBLE, Nicholas Harman, RUMBLE, Scott
-- **Company register:** WINES OF GREAT BRITAIN LIMITED (03211716) · inc. 1996-06 (30.5y, established) · SIC 94990 · Louth, LN11 · 12 active officer(s): JORDAN, Gillian, AWTY, Edward Wreford, GEORGE, Jane
-- **Score:** 9.5 (domain match: end-effector, robot, robotic, robotics; funder: ISCF; grant category: Collaborative R&D; topic proximity: 6 matched term(s) (+3.00); recency factor 1.00 (age 886d); company organisation present (+2.50); commercial/spin-out grant track ('Collaborative R&D') (+2.00))
-- **Link:** https://gtr.ukri.org/projects?ref=10100814
-
-Flagged on: domain match: end-effector, robot, robotic, robotics; funder: ISCF; grant category: Collaborative R&D.
-
-### [19] RoFab-4iDM: Robotic Fabrication of Tunnel Services using Industry 4.0 for Intelligent Distributed Manufacturing 🆕
+### [14] RoFab-4iDM: Robotic Fabrication of Tunnel Services using Industry 4.0 for Intelligent Distributed Manufacturing
 
 - **Type:** grant
 - **Organisation(s):** I3D ROBOTICS LTD, UNIVERSITY OF SHEFFIELD, TUNNEL ENGINEERING SERVICES (U.K.) LTD., MILNE RESEARCH LIMITED
@@ -687,7 +480,7 @@ Flagged on: domain match: end-effector, robot, robotic, robotics; funder: ISCF; 
 
 Flagged on: domain match: robotic, robotics, automated, construction; funder: SPF; grant category: Collaborative R&D.
 
-### [20] Active assessment method for hand rehabilitation analysis 🆕
+### [15] Active assessment method for hand rehabilitation analysis
 
 - **Type:** grant
 - **Organisation(s):** BIOLIBERTY LTD
@@ -699,7 +492,7 @@ Flagged on: domain match: robotic, robotics, automated, construction; funder: SP
 
 Flagged on: domain match: actuator, exoskeleton, robotic, robotics; funder: Innovate UK; priority funder.
 
-### [21] Project Insight - Embedding AI into Horticulture 🆕
+### [16] Project Insight - Embedding AI into Horticulture
 
 - **Type:** grant
 - **Organisation(s):** ANTOBOT LTD.
@@ -711,7 +504,7 @@ Flagged on: domain match: actuator, exoskeleton, robotic, robotics; funder: Inno
 
 Flagged on: domain match: robotic, agricultur, crop, farm; funder: Innovate UK; priority funder.
 
-### [22] Hyperspectral Tissue Differentiation with High-Resolution 3D Stereoscopic Vision for Minimally Invasive Surgery 🆕
+### [17] Hyperspectral Tissue Differentiation with High-Resolution 3D Stereoscopic Vision for Minimally Invasive Surgery
 
 - **Type:** grant
 - **Organisation(s):** HYPERVISION SURGICAL LTD
@@ -723,7 +516,69 @@ Flagged on: domain match: robotic, agricultur, crop, farm; funder: Innovate UK; 
 
 Flagged on: domain match: robotic, commercialis, minimally invasive, surgery; funder: Innovate UK; priority funder.
 
-### [23] Human-robot collaboration and dynamic material handling optimisation in factory and warehouse settings 🆕
+### [18] Autonomous Bio-nutrient Recovery from Organic Waste (ABROW)
+
+- **Type:** grant
+- **Organisation(s):** INTELLIDIGEST LTD, RBH HOSPITALITY MANAGEMENT LIMITED, CRAIGIES FARMING LTD, SRUC
+- **People:** Ifeyinwa Kanu
+- **Date:** 2025-09-30
+- **Company register:** INTELLIDIGEST LTD (SC544884) · inc. 2016-09 (10.2y, established) · SIC 28990/47910/82990 · Edinburgh, EH8 · controlled by Mrs Ifeyinwa Rita Kanu [75-100% shares] · 1 active officer(s): KANU, Ifeyinwa Rita, Dr
+- **Score:** 9.3 (domain match: robot, agricultur, crop, farm; funder: Innovate UK; priority funder; grant category: Collaborative R&D; topic proximity: 5 matched term(s) (+2.50); recency factor 1.00 (age 429d); company organisation present (+2.50); commercial/spin-out grant track ('Collaborative R&D') (+2.00); known UK funder tie-breaker (+0.30))
+- **Link:** https://gtr.ukri.org/projects?ref=10150169
+
+Flagged on: domain match: robot, agricultur, crop, farm; funder: Innovate UK; priority funder.
+
+### [19] Mobile Assisted Reconstruction In Orthopaedics: extended to the fully automated surgical navigation system
+
+- **Type:** grant
+- **Organisation(s):** SMART SURGICAL SOLUTIONS LTD, IMPERIAL COLLEGE LONDON
+- **People:** Shuqiao Xie
+- **Date:** 2023-04-30
+- **Company register:** SMART SURGICAL SOLUTIONS LTD (13925044) · inc. 2022-02 (4.8y, maturing) · SIC 72110 · Barnet, EN4 · controlled by Pierluigi Cuomo [25-50% shares, 25-50% votes]; Shuqiao Xie [25-50% shares, 25-50% votes] · 4 active officer(s): BULL, Anthony Michael James, Professor, CUOMO, Pierluigi, HANAMAN, Marco
+- **Score:** 9.3 (domain match: robot, robotic, automated, construction; funder: Innovate UK; priority funder; grant category: Collaborative R&D; topic proximity: 6 matched term(s) (+3.00); recency factor 0.80 (age 1313d); company organisation present (+2.50); commercial/spin-out grant track ('Collaborative R&D') (+2.00); known UK funder tie-breaker (+0.30); recent company, 4.8y since incorporation (+0.50))
+- **Link:** https://gtr.ukri.org/projects?ref=10049308
+
+Flagged on: domain match: robot, robotic, automated, construction; funder: Innovate UK; priority funder.
+
+### [20] SmartAnthroSkin: Co-Moulded Soft-Electronic and Multilayer Silicone Skin Systems for Next-Generation Healthcare Devices
+
+- **Type:** grant
+- **Organisation(s):** ANTHROTEK LTD
+- **People:** Raoul Peltier
+- **Date:** 2026-04-30
+- **Company register:** ANTHROTEK LTD (15811411) · inc. 2024-07 (2.4y, young) · SIC 22190/32500/71121 · Newmarket, CB8 · controlled by Dr Raoul Peltier [50-75% shares, 50-75% votes, appoints directors] · 2 active officer(s): PELTIER, Raoul, Dr, ROLLAND, Matthieu John
+- **Score:** 9.3 (domain match: soft robot; funder: Innovate UK; priority funder; grant category: Collaborative R&D; topic proximity: 1 matched term(s) (+0.50), strong-term match (+1.00); recency factor 1.00 (age 217d); company organisation present (+2.50); commercial/spin-out grant track ('Collaborative R&D') (+2.00); known UK funder tie-breaker (+0.30); young company, 2.4y since incorporation (+1.00))
+- **Link:** https://gtr.ukri.org/projects?ref=10188511
+
+Flagged on: domain match: soft robot; funder: Innovate UK; priority funder.
+
+### [21] Production process of innovative next-generation agricultural tools (PRO-POINT)
+
+- **Type:** grant
+- **Organisation(s):** SHS ONE TECHNOLOGIES LTD
+- **People:** Pavels Sevcenko
+- **Date:** 2025-07-31
+- **Company register:** SHS ONE TECHNOLOGIES LTD (16047146) · inc. 2024-10 (2.1y, young) · SIC 72190 · Newmarket, CB8 · controlled by Dr Pavels Sevcenko [75-100% shares, 75-100% votes, appoints directors] · 1 active officer(s): SEVCENKO, Pavels, Dr
+- **Score:** 9.3 (domain match: robotic arm; funder: Innovate UK; priority funder; grant category: Grant for R&D; topic proximity: 1 matched term(s) (+0.50), strong-term match (+1.00); recency factor 1.00 (age 490d); company organisation present (+2.50); commercial/spin-out grant track ('Grant for R&D') (+2.00); known UK funder tie-breaker (+0.30); young company, 2.1y since incorporation (+1.00))
+- **Link:** https://gtr.ukri.org/projects?ref=10148010
+
+Flagged on: domain match: robotic arm; funder: Innovate UK; priority funder.
+
+### [22] FLEXBOT - Building a [Fl]exible, [Ex]tensible Co[bo]t Pla[t]form for Farmers
+
+- **Type:** grant
+- **Organisation(s):** UK AGRI-TECH CENTRE LIMITED, LUTTON FARMS LIMITED, F.A.SECRETT,LIMITED, ANTOBOT LTD., MA & MP STOCKWELL, HALL HUNTER PARTNERSHIP (FARMING), FOX ROBOTICS LIMITED, DOGTOOTH TECHNOLOGIES LIMITED, AGRI-EPI CENTRE LIMITED, UNIVERSITY OF SURREY
+- **People:** UK ATC Projects Team
+- **Date:** 2023-09-30
+- **Company register:** F.A.SECRETT,LIMITED (00427249) · inc. 1947-01 (79.9y, established) · SIC 01130/47290 · Godalming, GU8 · controlled by Fas Holdings Ltd [75-100% shares, 75-100% votes, appoints directors] · 4 active officer(s): LAUNDY, Naomi Jane Secrett, SECRETT, Charles Lincoln, SECRETT, Gregory
+- **Company register:** ANTOBOT LTD. (10033314) · inc. 2016-02 (10.8y, established) · SIC 32990/62090/72190 · Cambridge, CB1 · controlled by Dr Hao Wu [25-50% shares, 25-50% votes, appoints directors] · 2 active officer(s): QIN, Chen, WU, Hao, Dr
+- **Company register:** FOX ROBOTICS LIMITED (11042745) · **liquidation** · inc. 2017-11 (9.1y, established) · SIC 28990/72190 · 84-87 Queens Road, BN1 · controlled by Mr Henry Orlando Acevedo Lopez [significant influence or control] · 2 active officer(s): LOPEZ, Henry Orlando Acevedo, SOANES, Paul Henry
+- **Score:** 9.2 (domain match: cobot, robot, robotics, crop; funder: ISCF; grant category: Collaborative R&D; topic proximity: 6 matched term(s) (+3.00); recency factor 0.94 (age 1160d); company organisation present (+2.50); commercial/spin-out grant track ('Collaborative R&D') (+2.00))
+- **Link:** https://gtr.ukri.org/projects?ref=10067785
+
+Flagged on: domain match: cobot, robot, robotics, crop; funder: ISCF; grant category: Collaborative R&D.
+
+### [23] Human-robot collaboration and dynamic material handling optimisation in factory and warehouse settings
 
 - **Type:** grant
 - **Organisation(s):** SONODOT LTD, UNIVERSITY OF BATH
@@ -735,7 +590,7 @@ Flagged on: domain match: robotic, commercialis, minimally invasive, surgery; fu
 
 Flagged on: domain match: robot, robotics, automated, automation; funder: Innovate UK; priority funder.
 
-### [24] AIDA: - AI based Drone-port Automation for higher productivity, scalability and removing human error 🆕
+### [24] AIDA: - AI based Drone-port Automation for higher productivity, scalability and removing human error
 
 - **Type:** grant
 - **Organisation(s):** INTELIPORTS LIMITED, MOTION ROBOTICS LIMITED
@@ -748,7 +603,7 @@ Flagged on: domain match: robot, robotics, automated, automation; funder: Innova
 
 Flagged on: domain match: robot, robotic, robotics, automation; funder: Innovate UK; priority funder.
 
-### [25] SMART 2 ( Sandwich Making Autonomous Robotic Technology 2 ) 🆕
+### [25] SMART 2 ( Sandwich Making Autonomous Robotic Technology 2 )
 
 - **Type:** grant
 - **Organisation(s):** INDUSTRIAL ROBOTIC SOLUTIONS LTD, AROUND NOON LIMITED, RAYNOR FOODS LIMITED, CASTALIA INNOVATION LIMITED
@@ -762,7 +617,7 @@ Flagged on: domain match: robot, robotic, robotics, automation; funder: Innovate
 
 Flagged on: domain match: gripper, robot, robotic, assembly; funder: ISCF; grant category: Collaborative R&D.
 
-### [26] Ultrasonic Scalpel Driving System for Robotic Assisted Surgery 🆕
+### [26] Ultrasonic Scalpel Driving System for Robotic Assisted Surgery
 
 - **Type:** grant
 - **Organisation(s):** NAMI SURGICAL
@@ -774,32 +629,20 @@ Flagged on: domain match: gripper, robot, robotic, assembly; funder: ISCF; grant
 
 Flagged on: domain match: robotic arm, surgical robot; funder: Innovate UK; priority funder.
 
-### [27] BerryAdopt: Driving On-Farm Adoption of Robotic Raspberry Pickers 🆕
+### [27] BerryAdopt: Driving On-Farm Adoption of Robotic Raspberry Pickers
 
 - **Type:** grant
 - **Organisation(s):** PLACE UK LIMITED, LITTYWOOD FARM LIMITED, FIELDWORK ROBOTICS LIMITED
 - **People:** Robert Merrall
 - **Date:** 2026-04-30
 - **Company register:** PLACE UK LIMITED (04155171) · inc. 2001-02 (25.8y, established) · SIC 01250/01290/10390 · Norwich, NR12 · controlled by R & Jm Place Limited [75-100% shares, 75-100% votes] · 3 active officer(s): BARTRAM, Noel Frederick, SIMONS, Linda Sarah, SMITH, Matthew
-- **Company register:** LITTYWOOD FARM LIMITED (06133635) · inc. 2007-03 (19.8y, established) · SIC 01240/01250 · Stafford, ST18 · controlled by Steven William Busby [50-75% shares, 50-75% votes, appoints directors]; Mr George Francis Busby [25-50% shares, 25-50% votes] · 2 active officer(s): BUSBY, George Francis, BUSBY, Steven William
 - **Company register:** FIELDWORK ROBOTICS LIMITED (10432153) · inc. 2016-10 (10.1y, established) · SIC 28302 · Exmouth, EX8 · 4 active officer(s): CRAWFORD, Seth Howard, FULTON, David Brian, POLLOCK, Jonathan William Campbell
 - **Score:** 8.8 (domain match: robot, robotic, farm, harvest; funder: Innovate UK; priority funder; grant category: Collaborative R&D; topic proximity: 4 matched term(s) (+2.00); recency factor 1.00 (age 217d); company organisation present (+2.50); commercial/spin-out grant track ('Collaborative R&D') (+2.00); known UK funder tie-breaker (+0.30))
 - **Link:** https://gtr.ukri.org/projects?ref=10186380
 
 Flagged on: domain match: robot, robotic, farm, harvest; funder: Innovate UK; priority funder.
 
-### [28] Next-gen Robotics for Weed Detection and Management 🆕
-
-- **Type:** grant
-- **Organisation(s):** BROADWELL MANOR FARM, August Farms
-- **People:** Laura Beaumont
-- **Date:** 2026-04-30
-- **Score:** 8.8 (domain match: legged robot, quadruped robot; funder: Innovate UK; priority funder; grant category: Collaborative R&D; topic proximity: 2 matched term(s) (+1.00), strong-term match (+1.00); recency factor 1.00 (age 217d); company organisation present (+2.50); commercial/spin-out grant track ('Collaborative R&D') (+2.00); known UK funder tie-breaker (+0.30))
-- **Link:** https://gtr.ukri.org/projects?ref=10183012
-
-Flagged on: domain match: legged robot, quadruped robot; funder: Innovate UK; priority funder.
-
-### [29] Robotic Strip Cropping 🆕
+### [28] Robotic Strip Cropping
 
 - **Type:** grant
 - **Organisation(s):** ARREVOLUTION LTD, HARPER ADAMS UNIVERSITY, NP HOLLOWAY & SON
@@ -811,21 +654,10 @@ Flagged on: domain match: legged robot, quadruped robot; funder: Innovate UK; pr
 
 Flagged on: domain match: robot, robotic, crop, farm; funder: Innovate UK; priority funder.
 
-### [30] Mobile Assisted Reconstruction In Orthopaedics: extended to the fully automated surgical navigation system 🆕
+### [29] OPTIclean UV
 
 - **Type:** grant
-- **Organisation(s):** SMART SURGICAL SOLUTIONS LTD, IMPERIAL COLLEGE LONDON
-- **People:** Shuqiao Xie
-- **Date:** 2023-04-30
-- **Score:** 8.8 (domain match: robot, robotic, automated, construction; funder: Innovate UK; priority funder; grant category: Collaborative R&D; topic proximity: 6 matched term(s) (+3.00); recency factor 0.80 (age 1313d); company organisation present (+2.50); commercial/spin-out grant track ('Collaborative R&D') (+2.00); known UK funder tie-breaker (+0.30))
-- **Link:** https://gtr.ukri.org/projects?ref=10049308
-
-Flagged on: domain match: robot, robotic, automated, construction; funder: Innovate UK; priority funder.
-
-### [31] OPTIclean UV 🆕
-
-- **Type:** grant
-- **Organisation(s):** HUDSON & SANDERS LIMITED, HARPER ADAMS UNIVERSITY, BIOCARE UV LIMITED
+- **Organisation(s):** HUDSON & SANDERS LIMITED, BIOCARE UV LIMITED, HARPER ADAMS UNIVERSITY
 - **People:** David Tunks
 - **Date:** 2024-05-31
 - **Company register:** HUDSON & SANDERS LIMITED (04415152) · inc. 2002-04 (24.6y, established) · SIC 01629 · Chesterfield, S40 · controlled by Applied Holdings Ltd [75-100% shares, 75-100% votes, appoints directors] · 1 active officer(s): SPELLER, David James
@@ -835,7 +667,7 @@ Flagged on: domain match: robot, robotic, automated, construction; funder: Innov
 
 Flagged on: domain match: robot, robotic, agricultur, farm; funder: Innovate UK; priority funder.
 
-### [32] Trustworthy Machine Learning by Demonstration 🆕
+### [30] Trustworthy Machine Learning by Demonstration
 
 - **Type:** grant
 - **Organisation(s):** OLO ROBOTICS LTD
@@ -847,22 +679,22 @@ Flagged on: domain match: robot, robotic, agricultur, farm; funder: Innovate UK;
 
 Flagged on: domain match: robot, robotic, teleoperation, automation; funder: Innovate UK; priority funder.
 
-### [33] Agri-Robotics Regulatory Network (ARRNet) 🆕
+### [31] LYRA - Learning and Yielded Reconfigurable Autonomy
 
 - **Type:** grant
-- **Organisation(s):** UK AGRI-TECH CENTRE LIMITED, THE MANUFACTURING TECHNOLOGY CENTRE LIMITED, UNIVERSITY OF LINCOLN, HARPER ADAMS UNIVERSITY
-- **People:** UK ATC Projects Team
-- **Date:** 2025-02-01
-- **Company register:** UK AGRI-TECH CENTRE LIMITED (15297794) · inc. 2023-11 (3.0y, maturing) · SIC 01610/01629/72110 · York, YO10 · 10 active officer(s): BENNETT, Timothy Mark, CARTER, Jacqueline Sian, COOK, Dean Alexander
-- **Score:** 8.8 (domain match: agricultural robot; funder: Innovate UK; priority funder; grant category: Collaborative R&D; topic proximity: 1 matched term(s) (+0.50), strong-term match (+1.00); recency factor 1.00 (age 670d); company organisation present (+2.50); commercial/spin-out grant track ('Collaborative R&D') (+2.00); known UK funder tie-breaker (+0.30); recent company, 3.0y since incorporation (+0.50))
-- **Link:** https://gtr.ukri.org/projects?ref=10139702
+- **Organisation(s):** ROSS INNOVATION LTD
+- **People:** Philip Norman
+- **Date:** 2025-11-01
+- **Company register:** ROSS INNOVATION LTD (14676855) · inc. 2023-02 (3.8y, maturing) · SIC 71129 · Carlisle, CA4 · controlled by Mrs Branwen Vaughan Norman [25-50% shares, 25-50% votes]; Mr Philip Ross Norman [25-50% shares, 25-50% votes] · 2 active officer(s): NORMAN, Branwen Vaughan, NORMAN, Philip Ross
+- **Score:** 8.8 (domain match: robotic arm; funder: Innovate UK; priority funder; grant category: Fast Start Response; topic proximity: 1 matched term(s) (+0.50), strong-term match (+1.00); recency factor 1.00 (age 397d); company organisation present (+2.50); commercial/spin-out grant track ('Fast Start Response') (+2.00); known UK funder tie-breaker (+0.30); recent company, 3.8y since incorporation (+0.50))
+- **Link:** https://gtr.ukri.org/projects?ref=10172270
 
-Flagged on: domain match: agricultural robot; funder: Innovate UK; priority funder.
+Flagged on: domain match: robotic arm; funder: Innovate UK; priority funder.
 
-### [34] ZeptoTrack - Miniature Optical Tracking System for Robotic Surgery and Surgical Navigation 🆕
+### [32] ZeptoTrack - Miniature Optical Tracking System for Robotic Surgery and Surgical Navigation
 
 - **Type:** grant
-- **Organisation(s):** T.J.SMITH AND NEPHEW,LIMITED, IMPERIAL COLLEGE LONDON, MARTURION ELECTRONICS LIMITED
+- **Organisation(s):** T.J.SMITH AND NEPHEW,LIMITED, MARTURION ELECTRONICS LIMITED, IMPERIAL COLLEGE LONDON
 - **People:** Darren Wilson
 - **Date:** 2023-06-30
 - **Company register:** T.J.SMITH AND NEPHEW,LIMITED (00093994) · inc. 1907-07 (119.4y, established) · SIC 20590/32500 · England, HU3 · controlled by Smith & Nephew Trading Group Limited [75-100% shares, 75-100% votes, appoints directors] · 4 active officer(s): BARRACLOUGH, Helen Louise, MACKINNON, John Roderick, SMITH, Alex
@@ -872,7 +704,20 @@ Flagged on: domain match: agricultural robot; funder: Innovate UK; priority fund
 
 Flagged on: domain match: robotic arm, robotic surgery, surgical robot; funder: Innovate UK; priority funder.
 
-### [35] Leap-Ahead Power and Tethering (LAPT) Program for Remote Offshore Inspections 🆕
+### [33] Human centred design for a new generation of prosthetics for active use – knee joint
+
+- **Type:** grant
+- **Organisation(s):** 3B ADVISORY LIMITED, CAMBRIDGE PROSTHETICS INNOVATIONS LIMITED
+- **People:** Stephen Blakeley
+- **Date:** 2023-01-01
+- **Company register:** 3B ADVISORY LTD (17085756) · inc. 2026-03 (0.7y, very young) · SIC 70229 · London, N1 7 · controlled by Mr Joseph Thomas Marti [75-100% shares, 75-100% votes, appoints directors] · 1 active officer(s): MARTI, Joseph Thomas
+- **Company register:** CAMBRIDGE PROSTHETICS INNOVATIONS LIMITED (12695370) · **dissolved** · inc. 2020-06 (6.4y, maturing) · SIC 74100 · Cambridge, CB21 · controlled by Dr Philip John Blakeley [25-50% shares, 25-50% votes, appoints directors]; Rockmoss Limited [25-50% shares, 25-50% votes]; Mr Stephen Thomas Blakeley [significant influence or control] · 3 active officer(s): BLAKELEY, Philip John, Dr, BLAKELEY, Stephen Thomas, KIRKER, Stephen Gilbert Bamford, Dr
+- **Score:** 8.57 (domain match: legged, robotic, commercialis, rehabilitation; funder: Innovate UK; priority funder; grant category: Collaborative R&D; topic proximity: 4 matched term(s) (+2.00); recency factor 0.69 (age 1432d); company organisation present (+2.50); commercial/spin-out grant track ('Collaborative R&D') (+2.00); known UK funder tie-breaker (+0.30); young company, 0.7y since incorporation (+1.00))
+- **Link:** https://gtr.ukri.org/projects?ref=10048888
+
+Flagged on: domain match: legged, robotic, commercialis, rehabilitation; funder: Innovate UK; priority funder.
+
+### [34] Leap-Ahead Power and Tethering (LAPT) Program for Remote Offshore Inspections
 
 - **Type:** grant
 - **Organisation(s):** HONUWORX LTD, CELLULA ROBOTICS LTD.
@@ -884,21 +729,46 @@ Flagged on: domain match: robotic arm, robotic surgery, surgical robot; funder: 
 
 Flagged on: domain match: robot, robotic, robotics, inspection; funder: Innovate UK; priority funder.
 
-### [36] AGRI-OPENCORE. Accelerated delivery of robotic crop harvesting systems for horticulture 🆕
+### [35] Project Viticulture- Vineyard applications for a multi-functional agri-robotics platform
 
 - **Type:** grant
-- **Organisation(s):** APS PRODUCE LIMITED, WOOTZANO LIMITED, DOGTOOTH TECHNOLOGIES LIMITED, SAGA ROBOTICS LIMITED, EXTEND ROBOTICS LIMITED, MUDDY MACHINES LTD, UNIVERSITY OF LINCOLN, XIHELM LIMITED
+- **Organisation(s):** AUTOPICKR LTD, COOPERS CROFT, CAMBRIDGE ASPARAGUS LTD, WINES OF GREAT BRITAIN LIMITED
+- **People:** Kyle-James Keen
+- **Date:** 2024-06-30
+- **Company register:** AUTOPICKR LTD (14049040) · **liquidation** · inc. 2022-04 (4.6y, maturing) · SIC 71129 · Norwich, NR2 · controlled by Dr David Norman Sands [25-50% shares, 25-50% votes, appoints directors] · 1 active officer(s): SANDS, David Norman, Dr
+- **Company register:** WINES OF GREAT BRITAIN LIMITED (03211716) · inc. 1996-06 (30.5y, established) · SIC 94990 · Louth, LN11 · 12 active officer(s): JORDAN, Gillian, AWTY, Edward Wreford, GEORGE, Jane
+- **Score:** 8.5 (domain match: end-effector, robot, robotic, robotics; funder: ISCF; grant category: Collaborative R&D; topic proximity: 6 matched term(s) (+3.00); recency factor 1.00 (age 886d); company organisation present (+2.50); commercial/spin-out grant track ('Collaborative R&D') (+2.00); established company, 30.5y since incorporation (-1.00))
+- **Link:** https://gtr.ukri.org/projects?ref=10100814
+
+Flagged on: domain match: end-effector, robot, robotic, robotics; funder: ISCF; grant category: Collaborative R&D.
+
+### [36] Autonomous Construction Sites
+
+- **Type:** grant
+- **Organisation(s):** MACHINES FOR HUMANS LTD, BRUNEL UNIVERSITY LONDON
+- **People:** Thomas Shrive
+- **Date:** 2024-09-30
+- **Company register:** MACHINES FOR HUMANS LTD (15142598) · inc. 2023-09 (3.2y, maturing) · SIC 46510 · Farnborough, GU14 · controlled by Mr Thomas Oliver Shrive [25-50% shares, 25-50% votes, appoints directors]; Mr Orlando Mason [25-50% shares, 25-50% votes, appoints directors] · 2 active officer(s): MASON, Orlando, SHRIVE, Thomas Oliver
+- **Score:** 8.5 (domain match: humanoid robot; funder: TMF; grant category: Collaborative R&D; topic proximity: 1 matched term(s) (+0.50), strong-term match (+1.00); recency factor 1.00 (age 794d); company organisation present (+2.50); commercial/spin-out grant track ('Collaborative R&D') (+2.00); recent company, 3.2y since incorporation (+0.50))
+- **Link:** https://gtr.ukri.org/projects?ref=10122058
+
+Flagged on: domain match: humanoid robot; funder: TMF; grant category: Collaborative R&D.
+
+### [37] AGRI-OPENCORE. Accelerated delivery of robotic crop harvesting systems for horticulture
+
+- **Type:** grant
+- **Organisation(s):** APS PRODUCE LIMITED, MUDDY MACHINES LTD, WOOTZANO LIMITED, XIHELM LIMITED, SAGA ROBOTICS LIMITED, DOGTOOTH TECHNOLOGIES LIMITED, EXTEND ROBOTICS LIMITED, UNIVERSITY OF LINCOLN
 - **People:** Amy Robinson
 - **Date:** 2023-03-31
-- **Company register:** APS PRODUCE LIMITED (03394705) · inc. 1997-06 (29.4y, established) · SIC 01190 · Chichester, PO20 · controlled by A Pearson Holdings Ltd [75-100% shares, 75-100% votes, appoints directors] · 2 active officer(s): FROGLEY, Nicolette Ann, HUSSAIN, Nasair
+- **Company register:** MUDDY MACHINES LTD (12651176) · **liquidation** · inc. 2020-06 (6.5y, maturing) · SIC 71121 · Cambridge, CB1 · controlled by Regenerate Ventures Limited [significant influence or control]; Mr Christopher Bernard Chavasse [25-50% shares, 25-50% votes, appoints directors] · 2 active officer(s): CHAVASSE, Christopher Bernard, KEEN, Dominic John
 - **Company register:** WOOTZANO LIMITED (SC597126) · **liquidation** · inc. 2018-05 (8.6y, established) · SIC 26110/26400/32990 · Edinburgh, EH3 · controlled by Dr Atif Syed [50-75% shares, 50-75% votes, appoints directors] · 2 active officer(s): MFMAC SECRETARIES LIMITED, PAINE, Samuel John Baumann
-- **Company register:** DOGTOOTH TECHNOLOGIES LIMITED (09079342) · inc. 2014-06 (12.5y, established) · SIC 71129 · Royston, SG8 · 6 active officer(s): VAN DER WALT, Paul, AU, Kelvin Wing-Wah, HERAUD, Jorge Andres
+- **Company register:** XIHELM LIMITED (10184001) · **dissolved** · inc. 2016-05 (10.5y, established) · SIC 62012 · Leeds, LS1 · controlled by Mr Alexander Gerko [25-50% shares, 25-50% votes] · 2 active officer(s): DIGHERO, Robert Simon, KENT, James
 - **Score:** 8.37 (domain match: robot, robotic, robotics, automation; funder: ISCF; grant category: Collaborative R&D; topic proximity: 6 matched term(s) (+3.00); recency factor 0.77 (age 1343d); company organisation present (+2.50); commercial/spin-out grant track ('Collaborative R&D') (+2.00))
 - **Link:** https://gtr.ukri.org/projects?ref=10041179
 
 Flagged on: domain match: robot, robotic, robotics, automation; funder: ISCF; grant category: Collaborative R&D.
 
-### [37] BROM-BOT 🆕
+### [38] BROM-BOT
 
 - **Type:** grant
 - **Organisation(s):** BROMPTON BICYCLE LIMITED, ABB LIMITED, EKC GROUP
@@ -911,10 +781,10 @@ Flagged on: domain match: robot, robotic, robotics, automation; funder: ISCF; gr
 
 Flagged on: domain match: robot, robotic, robotics, assembly; funder: ISCF; grant category: Collaborative R&D.
 
-### [38] IRAD: Integrating Robotics, AI and Data to reduce shipping GHG emissions 🆕
+### [39] IRAD: Integrating Robotics, AI and Data to reduce shipping GHG emissions
 
 - **Type:** grant
-- **Organisation(s):** INNVOTEK LTD, ABERDEEN HARBOUR BOARD, OFFSHORE RENEWABLE ENERGY CATAPULT
+- **Organisation(s):** INNVOTEK LTD, OFFSHORE RENEWABLE ENERGY CATAPULT, ABERDEEN HARBOUR BOARD
 - **People:** Shahid Mughal
 - **Date:** 2025-08-31
 - **Company register:** INNVOTEK LTD (07154455) · inc. 2010-02 (16.8y, established) · SIC 62090/71122/72190 · Birmingham, B25 · controlled by Mr Shahid Nadeem Mughal [75-100% shares, 75-100% votes, appoints directors] · 1 active officer(s): MUGHAL, Shahid Nadeem
@@ -923,95 +793,56 @@ Flagged on: domain match: robot, robotic, robotics, assembly; funder: ISCF; gran
 
 Flagged on: domain match: autonomous navigation, robotic, robotics, inspection; funder: Innovate UK; priority funder.
 
-### [39] ABC - Adaptive, Biomimetic, Cost-effective collaborative robots for next-gen smart farming 🆕
-
-- **Type:** grant
-- **Organisation(s):** WILKIN & SONS LIMITED, UNIVERSITY OF ESSEX
-- **People:** Andrey Ivanov
-- **Date:** 2024-05-31
-- **Score:** 8.3 (domain match: collaborative robot; funder: Innovate UK; priority funder; grant category: Collaborative R&D; topic proximity: 1 matched term(s) (+0.50), strong-term match (+1.00); recency factor 1.00 (age 916d); company organisation present (+2.50); commercial/spin-out grant track ('Collaborative R&D') (+2.00); known UK funder tie-breaker (+0.30))
-- **Link:** https://gtr.ukri.org/projects?ref=10102296
-
-Flagged on: domain match: collaborative robot; funder: Innovate UK; priority funder.
-
-### [40] SmartAnthroSkin: Co-Moulded Soft-Electronic and Multilayer Silicone Skin Systems for Next-Generation Healthcare Devices 🆕
-
-- **Type:** grant
-- **Organisation(s):** ANTHROTEK LTD
-- **People:** Raoul Peltier
-- **Date:** 2026-04-30
-- **Score:** 8.3 (domain match: soft robot; funder: Innovate UK; priority funder; grant category: Collaborative R&D; topic proximity: 1 matched term(s) (+0.50), strong-term match (+1.00); recency factor 1.00 (age 217d); company organisation present (+2.50); commercial/spin-out grant track ('Collaborative R&D') (+2.00); known UK funder tie-breaker (+0.30))
-- **Link:** https://gtr.ukri.org/projects?ref=10188511
-
-Flagged on: domain match: soft robot; funder: Innovate UK; priority funder.
-
-### [41] Dynamically Adaptive Prosthetic Limbs Enabled by Autonomous Soft Robotic Interfaces 🆕
+### [40] Dynamically Adaptive Prosthetic Limbs Enabled by Autonomous Soft Robotic Interfaces
 
 - **Type:** grant
 - **Organisation(s):** UNHINDR LTD, IMPERIAL COLLEGE LONDON
 - **People:** Ugur Tanriverdi
 - **Date:** 2024-03-31
+- **Company register:** UNHINDR LTD (11628628) · inc. 2018-10 (8.1y, established) · SIC 32500/72190 · London, E15 · controlled by Mr Ugur Tanriverdi [50-75% shares, 25-50% votes, appoints directors]; Prof. Firat Guder [25-50% shares, 25-50% votes] · 1 active officer(s): TANRIVERDI, Ugur
 - **Score:** 8.3 (domain match: soft robot; funder: Innovate UK; priority funder; grant category: Collaborative R&D; topic proximity: 1 matched term(s) (+0.50), strong-term match (+1.00); recency factor 1.00 (age 977d); company organisation present (+2.50); commercial/spin-out grant track ('Collaborative R&D') (+2.00); known UK funder tie-breaker (+0.30))
 - **Link:** https://gtr.ukri.org/projects?ref=10095028
 
 Flagged on: domain match: soft robot; funder: Innovate UK; priority funder.
 
-### [42] Usability and Ergonomics of wearable robots 🆕
+### [41] Usability and Ergonomics of wearable robots
 
 - **Type:** grant
 - **Organisation(s):** MONTESNOWDON LIMITED
 - **People:** Harry Moseley
 - **Date:** 2024-03-01
+- **Company register:** MONTESNOWDON LIMITED (11294625) · inc. 2018-04 (8.7y, established) · SIC 74100 · High Wycombe, HP13 · controlled by The Frank Stephenson Group Limited [75-100% shares, 75-100% votes, appoints directors]; Mr Frank Stephenson [25-50% shares, 25-50% votes] · 4 active officer(s): MOSELEY, Harry James Stanley, NICHOLLS, Holly Jane Suzanne, STEPHENSON, Frank
 - **Score:** 8.3 (domain match: wearable robot; funder: Innovate UK; priority funder; grant category: Collaborative R&D; topic proximity: 1 matched term(s) (+0.50), strong-term match (+1.00); recency factor 1.00 (age 1007d); company organisation present (+2.50); commercial/spin-out grant track ('Collaborative R&D') (+2.00); known UK funder tie-breaker (+0.30))
 - **Link:** https://gtr.ukri.org/projects?ref=10087481
 
 Flagged on: domain match: wearable robot; funder: Innovate UK; priority funder.
 
-### [43] Robotic Operations for Optimised Tree-planting 🆕
+### [42] Robotic Operations for Optimised Tree-planting
 
 - **Type:** grant
-- **Organisation(s):** RIVERSIDE FARM JK LIMITED, RE-GENUS LIMITED, B J W KEEN FORESTRY & CONSERVATION, LOWLAND MEADOWS LTD
+- **Organisation(s):** RIVERSIDE FARM JK LIMITED, B J W KEEN FORESTRY & CONSERVATION, RE-GENUS LIMITED, LOWLAND MEADOWS LTD
 - **People:** Keith Geary
 - **Date:** 2026-04-30
+- **Company register:** RE-GENUS LIMITED (16214288) · **liquidation** · inc. 2025-01 (1.8y, young) · SIC 02100/02400/20150 · Elland, HX5 · controlled by Mr Daniel Ralph Iddon [50-75% shares, 50-75% votes, appoints directors] · 3 active officer(s): CRITCHLOW, Katie, IDDON, Daniel Ralph, NYE, Martin John
+- **Company register:** LOWLAND MEADOWS LTD (13686077) · inc. 2021-10 (5.1y, maturing) · SIC 74901 · Taunton, TA3 · controlled by Mr Edmund Alexander Donell [25-50% shares, 25-50% votes, appoints directors]; Benjamin Phillip Jones [25-50% shares, 25-50% votes, appoints directors] · 1 active officer(s): DONELL, Edmund Alexander
 - **Score:** 8.3 (domain match: robotic, agricultur, farm; funder: Innovate UK; priority funder; grant category: Collaborative R&D; topic proximity: 3 matched term(s) (+1.50); recency factor 1.00 (age 217d); company organisation present (+2.50); commercial/spin-out grant track ('Collaborative R&D') (+2.00); known UK funder tie-breaker (+0.30))
 - **Link:** https://gtr.ukri.org/projects?ref=10186208
 
 Flagged on: domain match: robotic, agricultur, farm; funder: Innovate UK; priority funder.
 
-### [44] Production process of innovative next-generation agricultural tools (PRO-POINT) 🆕
-
-- **Type:** grant
-- **Organisation(s):** SHS ONE TECHNOLOGIES LTD
-- **People:** Pavels Sevcenko
-- **Date:** 2025-07-31
-- **Score:** 8.3 (domain match: robotic arm; funder: Innovate UK; priority funder; grant category: Grant for R&D; topic proximity: 1 matched term(s) (+0.50), strong-term match (+1.00); recency factor 1.00 (age 490d); company organisation present (+2.50); commercial/spin-out grant track ('Grant for R&D') (+2.00); known UK funder tie-breaker (+0.30))
-- **Link:** https://gtr.ukri.org/projects?ref=10148010
-
-Flagged on: domain match: robotic arm; funder: Innovate UK; priority funder.
-
-### [45] 'Plant-INK' (Intelligent Nozzle Kinematics) - A Proof of Concept 'InkJet' type applicator for ultra-precise liquid application to plants to control problems in agriculture, horticulture, amenity and domestic markets 🆕
+### [43] 'Plant-INK' (Intelligent Nozzle Kinematics) - A Proof of Concept 'InkJet' type applicator for ultra-precise liquid application to plants to control problems in agriculture, horticulture, amenity and domestic markets
 
 - **Type:** grant
 - **Organisation(s):** AGRISYNTH LTD
 - **People:** Colin Herbert
 - **Date:** 2025-03-31
+- **Company register:** AGRISYNTH LTD (13456358) · inc. 2021-06 (5.5y, maturing) · SIC 62012 · Eye, IP21 · controlled by Mr Colin David Herbert [50-75% shares, 50-75% votes, appoints directors] · 2 active officer(s): HERBERT, Colin David, VARGAS, Gloria Leah
 - **Score:** 8.3 (domain match: agricultural robot; funder: Innovate UK; priority funder; grant category: Grant for R&D; topic proximity: 1 matched term(s) (+0.50), strong-term match (+1.00); recency factor 1.00 (age 612d); company organisation present (+2.50); commercial/spin-out grant track ('Grant for R&D') (+2.00); known UK funder tie-breaker (+0.30))
 - **Link:** https://gtr.ukri.org/projects?ref=10143651
 
 Flagged on: domain match: agricultural robot; funder: Innovate UK; priority funder.
 
-### [46] LYRA - Learning and Yielded Reconfigurable Autonomy 🆕
-
-- **Type:** grant
-- **Organisation(s):** ROSS INNOVATION LTD
-- **People:** Philip Norman
-- **Date:** 2025-11-01
-- **Score:** 8.3 (domain match: robotic arm; funder: Innovate UK; priority funder; grant category: Fast Start Response; topic proximity: 1 matched term(s) (+0.50), strong-term match (+1.00); recency factor 1.00 (age 397d); company organisation present (+2.50); commercial/spin-out grant track ('Fast Start Response') (+2.00); known UK funder tie-breaker (+0.30))
-- **Link:** https://gtr.ukri.org/projects?ref=10172270
-
-Flagged on: domain match: robotic arm; funder: Innovate UK; priority funder.
-
-### [47] OrthoAdjust - Shoulder Balancer 🆕
+### [44] OrthoAdjust - Shoulder Balancer
 
 - **Type:** grant
 - **Organisation(s):** T.J.SMITH AND NEPHEW,LIMITED, MARTURION ELECTRONICS LIMITED
@@ -1024,10 +855,10 @@ Flagged on: domain match: robotic arm; funder: Innovate UK; priority funder.
 
 Flagged on: domain match: actuator, robot, mobility; funder: Innovate UK; priority funder.
 
-### [48] BerryBot - Operational Robotic Harvesting Service for UK Raspberries 🆕
+### [45] BerryBot - Operational Robotic Harvesting Service for UK Raspberries
 
 - **Type:** grant
-- **Organisation(s):** FIELDWORK ROBOTICS LIMITED, PERFORMANCE PROJECTS LIMITED, HALL HUNTER PARTNERSHIP (FARMING), OXDRIVE LIMITED
+- **Organisation(s):** FIELDWORK ROBOTICS LIMITED, PERFORMANCE PROJECTS LIMITED, OXDRIVE LIMITED, HALL HUNTER PARTNERSHIP (FARMING)
 - **People:** Allan Turpie
 - **Date:** 2023-09-30
 - **Company register:** FIELDWORK ROBOTICS LIMITED (10432153) · inc. 2016-10 (10.1y, established) · SIC 28302 · Exmouth, EX8 · 4 active officer(s): CRAWFORD, Seth Howard, FULTON, David Brian, POLLOCK, Jonathan William Campbell
@@ -1038,62 +869,79 @@ Flagged on: domain match: actuator, robot, mobility; funder: Innovate UK; priori
 
 Flagged on: domain match: agricultural robot, harvesting robot; funder: ISCF; grant category: Collaborative R&D.
 
-### [49] Agaricus Robotic Harvester 🆕
+### [46] Agaricus Robotic Harvester
 
 - **Type:** grant
 - **Organisation(s):** AGARICUS ROBOTICS LTD, LITTLEPORT MUSHROOM FARMS LLP, UNIVERSITY OF LINCOLN
 - **People:** Bashir Al-Diri
 - **Date:** 2023-09-30
+- **Company register:** AGARICUS ROBOTICS LTD (13561943) · inc. 2021-08 (5.3y, maturing) · SIC 72190 · Lincoln, LN6 · controlled by Dr Bashir Ibrahim Ayash Al-Diri [50-75% shares, 50-75% votes] · 5 active officer(s): AL-DIRI, Bashir Ibrahim Ayash, Dr, DAYSON, Karl Thomas, Professor, O'MAHONY, James Henry
 - **Score:** 8.26 (domain match: harvesting robot, robotic arm; funder: ISCF; grant category: Collaborative R&D; topic proximity: 2 matched term(s) (+1.00), strong-term match (+1.00); recency factor 0.94 (age 1160d); company organisation present (+2.50); commercial/spin-out grant track ('Collaborative R&D') (+2.00))
 - **Link:** https://gtr.ukri.org/projects?ref=10072961
 
 Flagged on: domain match: harvesting robot, robotic arm; funder: ISCF; grant category: Collaborative R&D.
 
-### [50] University of Essex and Skyships Automotive Limited KTP 22_23 R2 🆕
+### [47] Automated Sewer Defect Identification for Rapid Sewer Inspection (ASDER)– An application of Privacy and Transparency-Focused Artificial Intelligence
 
 - **Type:** grant
-- **Organisation(s):** THE UNIVERSITY OF ESSEX, SKYSHIPS AUTOMOTIVE LIMITED
-- **People:** Robert Schatten
-- **Date:** 2023-06-14
-- **Score:** 8.17 (domain match: cobot, robot, automation, manufacturing; funder: Innovate UK; priority funder; grant category: Knowledge Transfer Partnership; topic proximity: 4 matched term(s) (+2.00); recency factor 0.84 (age 1268d); company organisation present (+2.50); commercial/spin-out grant track ('Knowledge Transfer Partnership') (+2.00); known UK funder tie-breaker (+0.30))
-- **Link:** https://gtr.ukri.org/projects?ref=10038863
+- **Organisation(s):** INTELLIGENTUM LIMITED
+- **People:** Idayat Alaka
+- **Date:** 2023-05-31
+- **Company register:** INTELLIGENTUM LIMITED (14758765) · inc. 2023-03 (3.7y, maturing) · SIC 62020 · Birmingham, B31 · controlled by Mrs Rukayat Abimbola Ojurongbe-Alaka [25-50% shares, 25-50% votes, appoints directors] · 1 active officer(s): OJURONGBE-ALAKA, Rukayat Abimbola
+- **Score:** 8.2 (domain match: inspection robot; funder: Innovate UK; priority funder; grant category: Grant for R&D; topic proximity: 1 matched term(s) (+0.50), strong-term match (+1.00); recency factor 0.83 (age 1282d); company organisation present (+2.50); commercial/spin-out grant track ('Grant for R&D') (+2.00); known UK funder tie-breaker (+0.30); recent company, 3.7y since incorporation (+0.50))
+- **Link:** https://gtr.ukri.org/projects?ref=10076017
 
-Flagged on: domain match: cobot, robot, automation, manufacturing; funder: Innovate UK; priority funder.
+Flagged on: domain match: inspection robot; funder: Innovate UK; priority funder.
 
-### [51] FinerForecasts - Biologically Driven Soft-Fruit Resource Optimisation, Labour & Yield Forecasts at Plant Granularity. 🆕
+### [48] Autonomous soil health monitoring services for net zero agriculture
+
+- **Type:** grant
+- **Organisation(s):** LISTT.IO LTD
+- **People:** Kristof Hayes
+- **Date:** 2022-11-01
+- **Company register:** LISTT.IO LTD (14247156) · inc. 2022-07 (4.4y, maturing) · SIC 62020/71122/72190 · Norwich, NR4 · controlled by Mr Kristof Gabor Hayes [75-100% shares, 75-100% votes, appoints directors] · 1 active officer(s): HAYES, Kristof Gabor
+- **Score:** 8.16 (domain match: robot, robotics, agricultur, farm; funder: Innovate UK; priority funder; grant category: Grant for R&D; topic proximity: 5 matched term(s) (+2.50); recency factor 0.64 (age 1493d); company organisation present (+2.50); commercial/spin-out grant track ('Grant for R&D') (+2.00); known UK funder tie-breaker (+0.30); recent company, 4.4y since incorporation (+0.50))
+- **Link:** https://gtr.ukri.org/projects?ref=10046114
+
+Flagged on: domain match: robot, robotics, agricultur, farm; funder: Innovate UK; priority funder.
+
+### [49] FinerForecasts - Biologically Driven Soft-Fruit Resource Optimisation, Labour & Yield Forecasts at Plant Granularity.
 
 - **Type:** grant
 - **Organisation(s):** FRUITCAST LIMITED, W B CHAMBERS FARMS LIMITED, UNIVERSITY OF LINCOLN
 - **People:** Raymond Martin
 - **Date:** 2023-08-31
+- **Company register:** FRUITCAST LIMITED (13576684) · inc. 2021-08 (5.3y, maturing) · SIC 01610/62090 · Lincoln, LN2 · controlled by Mr James George Dobson [25-50% shares] · 6 active officer(s): BROWNLIE, Linda Jane, DOBSON, James George, HUMPHRIES, Stuart
 - **Score:** 8.15 (domain match: robotics, crop, farm, harvest; funder: ISCF; grant category: Collaborative R&D; topic proximity: 4 matched term(s) (+2.00); recency factor 0.91 (age 1190d); company organisation present (+2.50); commercial/spin-out grant track ('Collaborative R&D') (+2.00))
 - **Link:** https://gtr.ukri.org/projects?ref=10072185
 
 Flagged on: domain match: robotics, crop, farm, harvest; funder: ISCF; grant category: Collaborative R&D.
 
-### [52] A Targeted Autonomous Inspection Service for Offshore Wind 🆕
+### [50] A Targeted Autonomous Inspection Service for Offshore Wind
 
 - **Type:** grant
 - **Organisation(s):** SULMARA SUBSEA LIMITED, UNIVERSITY OF STRATHCLYDE
 - **People:** Jim Gardiner
 - **Date:** 2022-12-01
+- **Company register:** SULMARA SUBSEA LIMITED (SC606923) · inc. 2018-08 (8.3y, established) · SIC 82990 · Aberdeen, AB10 · controlled by Sulmara Subsea International Limited [75-100% shares, 75-100% votes, appoints directors] · 3 active officer(s): STRONACHS SECRETARIES LIMITED, MCBARRON, Kevin, MCDAID, Colin John
 - **Score:** 8.12 (domain match: robotics, asset integrity, automated, farm; funder: Innovate UK; priority funder; grant category: Collaborative R&D; topic proximity: 6 matched term(s) (+3.00); recency factor 0.66 (age 1463d); company organisation present (+2.50); commercial/spin-out grant track ('Collaborative R&D') (+2.00); known UK funder tie-breaker (+0.30))
 - **Link:** https://gtr.ukri.org/projects?ref=10035837
 
 Flagged on: domain match: robotics, asset integrity, automated, farm; funder: Innovate UK; priority funder.
 
-### [53] High Accuracy Collaborative Robotic Manipulator Development 🆕
+### [51] High Accuracy Collaborative Robotic Manipulator Development
 
 - **Type:** grant
 - **Organisation(s):** EXACTA ROBOTS LIMITED
 - **People:** Tom Bryars
 - **Date:** 2023-05-31
+- **Company register:** EXACTA ROBOTS LIMITED (13065770) · inc. 2020-12 (6.0y, maturing) · SIC 71121 · Stockbridge, SO20 · controlled by Mr Thomas Lindsay Bryars [75-100% shares, 75-100% votes, appoints directors] · 2 active officer(s): BRYARS, Martin Joel, BRYARS, Thomas Lindsay
 - **Score:** 8.12 (domain match: collaborative robot, robotic arm; funder: Innovate UK; priority funder; grant category: Grant for R&D; topic proximity: 2 matched term(s) (+1.00), strong-term match (+1.00); recency factor 0.83 (age 1282d); company organisation present (+2.50); commercial/spin-out grant track ('Grant for R&D') (+2.00); known UK funder tie-breaker (+0.30))
 - **Link:** https://gtr.ukri.org/projects?ref=10076221
 
 Flagged on: domain match: collaborative robot, robotic arm; funder: Innovate UK; priority funder.
 
-### [54] Demonstrating Advanced AI-Assisted Autonomous Mobile Robots for Warehousing 🆕
+### [52] Demonstrating Advanced AI-Assisted Autonomous Mobile Robots for Warehousing
 
 - **Type:** grant
 - **Organisation(s):** CYCLOPIC LTD, UNIVERSITY OF SURREY
@@ -1105,29 +953,44 @@ Flagged on: domain match: collaborative robot, robotic arm; funder: Innovate UK;
 
 Flagged on: domain match: autonomous mobile robot; funder: TMF; grant category: Collaborative R&D.
 
-### [55] Autonomous Construction Sites 🆕
+### [53] Handling and Sorting delicate objects using Acoustophoresis
 
 - **Type:** grant
-- **Organisation(s):** MACHINES FOR HUMANS LTD, BRUNEL UNIVERSITY LONDON
-- **People:** Thomas Shrive
-- **Date:** 2024-09-30
-- **Score:** 8.0 (domain match: humanoid robot; funder: TMF; grant category: Collaborative R&D; topic proximity: 1 matched term(s) (+0.50), strong-term match (+1.00); recency factor 1.00 (age 794d); company organisation present (+2.50); commercial/spin-out grant track ('Collaborative R&D') (+2.00))
-- **Link:** https://gtr.ukri.org/projects?ref=10122058
+- **Organisation(s):** ACOUSTOFAB LTD (UK)
+- **People:** unnamed
+- **Date:** 2025-08-01
+- **Company register:** ACOUSTOFAB LTD (15182244) · inc. 2023-10 (3.2y, maturing) · SIC 26511/62012/71129 · London, E1 2 · 4 active officer(s): CROCKER, Adam George, BANSAL, Shubhi, Dr., PADMANABHAN, Vivek
+- **Score:** 8.0 (domain match: robotic, agricultur, automation, maintenance; topic proximity: 6 matched term(s) (+3.00); recency factor 1.00 (age 489d); company organisation present (+2.50); recent company, 3.2y since incorporation (+0.50))
+- **Link:** https://cordis.europa.eu/project/id/101246409
 
-Flagged on: domain match: humanoid robot; funder: TMF; grant category: Collaborative R&D.
+Flagged on: domain match: robotic, agricultur, automation, maintenance; topic proximity: 6 matched term(s) (+3.00); recency factor 1.00 (age 489d).
 
-### [56] AI driven affordable zero emission robot for soil health and fertiliser optimisation and carbon negative agriculture 🆕
+### [54] PlaTform for Autonomous Robotic Housing
+
+- **Type:** grant
+- **Organisation(s):** Space Solar Engineering Limited (UK), THE UNIVERSITY OF SHEFFIELD (UK), AUTOMATED ARCHITECTURE LTD (UK), FRAUNHOFER GESELLSCHAFT ZUR FORDERUNG DER ANGEWANDTEN FORSCHUNG EV (DE), AGENCIA ESTATAL CONSEJO SUPERIOR DE INVESTIGACIONES CIENTIFICAS (ES), TECHNISCHE UNIVERSITEIT DELFT (NL)
+- **People:** unnamed
+- **Date:** 2026-09-01
+- **Company register:** SPACE SOLAR ENGINEERING LIMITED (14588523) · inc. 2023-01 (3.9y, maturing) · SIC 30300/72190 · Newbury, RG19 · controlled by Space Solar Group Holdings Limited [75-100% shares, 75-100% votes, appoints directors] · 2 active officer(s): ADLEN, Samuel, Dr, SOLTAU, Martin Henry David
+- **Company register:** AUTOMATED ARCHITECTURE LTD (11852002) · inc. 2019-02 (7.8y, established) · SIC 62011/62012/71111 · Bristol, BS5 · controlled by Gilles Retsin [25-50% shares, 25-50% votes]; Mollie Elizabeth Claypool [25-50% shares, 25-50% votes] · 3 active officer(s): BAKER, Samuel James, CLAYPOOL, Mollie, RETSIN, Gilles
+- **Score:** 8.0 (domain match: manipulator, mobile robot, robot, robotic; topic proximity: 6 matched term(s) (+3.00); recency factor 1.00 (age 93d); company organisation present (+2.50); recent company, 3.9y since incorporation (+0.50))
+- **Link:** https://cordis.europa.eu/project/id/101307365
+
+Flagged on: domain match: manipulator, mobile robot, robot, robotic; topic proximity: 6 matched term(s) (+3.00); recency factor 1.00 (age 93d).
+
+### [55] AI driven affordable zero emission robot for soil health and fertiliser optimisation and carbon negative agriculture
 
 - **Type:** grant
 - **Organisation(s):** AUTODISCOVERY LTD.
 - **People:** Aron Kisdi
 - **Date:** 2022-11-01
+- **Company register:** AUTODISCOVERY LTD. (12525628) · inc. 2020-03 (6.7y, maturing) · SIC 46180/72190 · Wantage, OX12 · controlled by Mr Aron Kisdi [75-100% shares, 75-100% votes, appoints directors] · 1 active officer(s): KISDI, Aron
 - **Score:** 7.98 (domain match: robot, agricultur, automation, crop; funder: Innovate UK; priority funder; grant category: Grant for R&D; topic proximity: 6 matched term(s) (+3.00); recency factor 0.64 (age 1493d); company organisation present (+2.50); commercial/spin-out grant track ('Grant for R&D') (+2.00); known UK funder tie-breaker (+0.30))
 - **Link:** https://gtr.ukri.org/projects?ref=10043170
 
 Flagged on: domain match: robot, agricultur, automation, crop; funder: Innovate UK; priority funder.
 
-### [57] A Digital Twin Simulation Platform for an AI-powered AMR for Warehousing 🆕
+### [56] A Digital Twin Simulation Platform for an AI-powered AMR for Warehousing
 
 - **Type:** grant
 - **Organisation(s):** CYCLOPIC LTD, UNIVERSITY OF SURREY
@@ -1139,30 +1002,19 @@ Flagged on: domain match: robot, agricultur, automation, crop; funder: Innovate 
 
 Flagged on: domain match: autonomous mobile robot; funder: Innovate UK; priority funder.
 
-### [58] AI-based vision for automating cable handling and insertions in manufacturing with robots 🆕
+### [57] AI-based vision for automating cable handling and insertions in manufacturing with robots
 
 - **Type:** grant
 - **Organisation(s):** CAMBRIAN ROBOTICS LIMITED
 - **People:** David Main
 - **Date:** 2022-09-30
+- **Company register:** CAMBRIAN ROBOTICS LIMITED (13150490) · inc. 2021-01 (5.9y, maturing) · SIC 62012/62090 · London, NW5 · 1 active officer(s): SATORI, Miika
 - **Score:** 7.84 (domain match: robot, robotic, robotics, assembly; funder: Innovate UK; priority funder; grant category: Collaborative R&D; topic proximity: 6 matched term(s) (+3.00); recency factor 0.61 (age 1525d); company organisation present (+2.50); commercial/spin-out grant track ('Collaborative R&D') (+2.00); known UK funder tie-breaker (+0.30))
 - **Link:** https://gtr.ukri.org/projects?ref=10032961
 
 Flagged on: domain match: robot, robotic, robotics, assembly; funder: Innovate UK; priority funder.
 
-### [59] Experimental Analysis of Parameters Influencing Bone Burring 🆕
-
-- **Type:** grant
-- **Organisation(s):** T.J.SMITH AND NEPHEW,LIMITED, NPL MANAGEMENT LIMITED
-- **People:** Darren Wilson
-- **Date:** 2024-04-30
-- **Company register:** T.J.SMITH AND NEPHEW,LIMITED (00093994) · inc. 1907-07 (119.4y, established) · SIC 20590/32500 · England, HU3 · controlled by Smith & Nephew Trading Group Limited [75-100% shares, 75-100% votes, appoints directors] · 4 active officer(s): BARRACLOUGH, Helen Louise, MACKINNON, John Roderick, SMITH, Alex
-- **Score:** 7.8 (domain match: robot, commercialis, surgery, surgical; funder: Innovate UK; priority funder; grant category: Collaborative R&D; topic proximity: 4 matched term(s) (+2.00); recency factor 1.00 (age 947d); company organisation present (+2.50); commercial/spin-out grant track ('Collaborative R&D') (+2.00); known UK funder tie-breaker (+0.30); established company, 119.4y since incorporation (-1.00))
-- **Link:** https://gtr.ukri.org/projects?ref=10105840
-
-Flagged on: domain match: robot, commercialis, surgery, surgical; funder: Innovate UK; priority funder.
-
-### [60] Amphibian UWILD: remote robotic platform for underwater inspection in lieu of drydocking 🆕
+### [58] Amphibian UWILD: remote robotic platform for underwater inspection in lieu of drydocking
 
 - **Type:** grant
 - **Organisation(s):** INNVOTEK LTD, INSPECTAHIRE INSTRUMENT CO. LIMITED
@@ -1175,7 +1027,7 @@ Flagged on: domain match: robot, commercialis, surgery, surgical; funder: Innova
 
 Flagged on: domain match: autonomous navigation, robot, robotic, inspection; funder: Innovate UK; priority funder.
 
-### [61] A Space Warehouse Concept and Ecosystem to Energize European OSAM 🆕
+### [59] A Space Warehouse Concept and Ecosystem to Energize European OSAM
 
 - **Type:** grant
 - **Organisation(s):** FRAUNHOFER GESELLSCHAFT ZUR FORDERUNG DER ANGEWANDTEN FORSCHUNG EV (DE), SPACE APPLICATIONS SERVICES NV (BE), SOCIETE NATIONALE DE CONSTRUCTION AEROSPATIALE SONACA SA (BE), UNIVERSITY OF YORK (UK), THALES ALENIA SPACE FRANCE SAS (FR)
@@ -1186,7 +1038,7 @@ Flagged on: domain match: autonomous navigation, robot, robotic, inspection; fun
 
 Flagged on: domain match: robotic, robotic manipulator, robotics, automated; target country present: FR; topic proximity: 6 matched term(s) (+3.00).
 
-### [62] Accessing hard-to-reach areas with Advanced and Breakthrough Innovation for reLiable In-situ characterization of a faciliTY 🆕
+### [60] Accessing hard-to-reach areas with Advanced and Breakthrough Innovation for reLiable In-situ characterization of a faciliTY
 
 - **Type:** grant
 - **Organisation(s):** FUNDACION DEVELOPIA (ES), TEKNOLOGIAN TUTKIMUSKESKUS VTT OY (FI), COMMISSARIAT A L ENERGIE ATOMIQUE ET AUX ENERGIES ALTERNATIVES (FR), INSTITUTT FOR ENERGITEKNIKK STI (NO), STUDIECENTRUM VOOR KERNENERGIE / CENTRE D'ETUDE DE L'ENERGIE NUCLEAIRE (BE), COSTRUZIONI APPARECCHIATURE ELETTRONICHE NUCLEARI CAEN SPA (IT), SIGMA INGEGNERIA SRL (IT), FLYABILITY SA (CH)
@@ -1197,7 +1049,7 @@ Flagged on: domain match: robotic, robotic manipulator, robotics, automated; tar
 
 Flagged on: domain match: robot, robotic, automation, decommissioning; target country present: CH, FR; topic proximity: 6 matched term(s) (+3.00).
 
-### [63] Robotic Endovascular Access for Critical Treatment 🆕
+### [61] Robotic Endovascular Access for Critical Treatment
 
 - **Type:** grant
 - **Organisation(s):** Nanoflex Robotics AG (CH)
@@ -1208,18 +1060,7 @@ Flagged on: domain match: robot, robotic, automation, decommissioning; target co
 
 Flagged on: domain match: robotic, robotics, teleoperated, teleoperation; target country present: CH; topic proximity: 6 matched term(s) (+3.00).
 
-### [64] SIMPL (Space, Information, Mobility, Power and machine Learning) 🆕
-
-- **Type:** grant
-- **Organisation(s):** TRUE POSITION ROBOTICS LIMITED
-- **People:** Roger Holden
-- **Date:** 2025-06-30
-- **Score:** 7.8 (domain match: mobile robot, robot, assembly, automated; funder: Innovate UK; priority funder; grant category: Legacy Department of Trade & Industry; topic proximity: 6 matched term(s) (+3.00); recency factor 1.00 (age 521d); company organisation present (+2.50); known UK funder tie-breaker (+0.30))
-- **Link:** https://gtr.ukri.org/projects?ref=10153614
-
-Flagged on: domain match: mobile robot, robot, assembly, automated; funder: Innovate UK; priority funder.
-
-### [65] Robo-sprayer 🆕
+### [62] Robo-sprayer
 
 - **Type:** grant
 - **Organisation(s):** OXDRIVE LIMITED, UNIVERSITY OF LINCOLN, HOUSEHAM SPRAYERS LIMITED
@@ -1232,42 +1073,31 @@ Flagged on: domain match: mobile robot, robot, assembly, automated; funder: Inno
 
 Flagged on: domain match: agricultural robot; funder: ISCF; grant category: Collaborative R&D.
 
-### [66] Integrated Human-Augmented Robotics and Intelligent Sensing Platform for Precision Viticulture 🆕
+### [63] Integrated Human-Augmented Robotics and Intelligent Sensing Platform for Precision Viticulture
 
 - **Type:** grant
 - **Organisation(s):** EXTEND ROBOTICS LIMITED, SAFFRON GRANGE VINEYARD LIMITED, QUEEN MARY UNIVERSITY OF LONDON
 - **People:** Robert O'Keefe
 - **Date:** 2023-08-31
 - **Company register:** EXTEND ROBOTICS LIMITED (12171849) · inc. 2019-08 (7.3y, established) · SIC 74909 · London, WC2H · controlled by Chang Liu [50-75% shares] · 2 active officer(s): KEEN, Dominic John, LIU, Chang
-- **Company register:** SAFFRON GRANGE VINEYARD LIMITED (06734715) · inc. 2008-10 (18.1y, established) · SIC 11020 · Cambridge, CB25 · controlled by Mrs Rossalyn Gratton Edwards [25-50% shares, 25-50% votes]; Mr Paul Anthony Edwards [25-50% shares, 25-50% votes] · 2 active officer(s): EDWARDS, Paul Anthony, EDWARDS, Rossalyn Gratton
 - **Score:** 7.7 (domain match: robotic arm; funder: ISCF; grant category: Collaborative R&D; topic proximity: 1 matched term(s) (+0.50), strong-term match (+1.00); recency factor 0.91 (age 1190d); company organisation present (+2.50); commercial/spin-out grant track ('Collaborative R&D') (+2.00))
 - **Link:** https://gtr.ukri.org/projects?ref=10074371
 
 Flagged on: domain match: robotic arm; funder: ISCF; grant category: Collaborative R&D.
 
-### [67] Metal Recycling and Reuse System for Agricultural Robots 🆕
+### [64] Metal Recycling and Reuse System for Agricultural Robots
 
 - **Type:** grant
 - **Organisation(s):** ROBOTRIKS LTD.
 - **People:** Jake Shaw-Sutton
 - **Date:** 2023-05-31
+- **Company register:** ROBOTRIKS LTD. (11141665) · inc. 2018-01 (8.9y, established) · SIC 71129 · Par, PL24 · controlled by Mr Khaian Marsh [25-50% shares]; Mr Jake Gibson [25-50% shares] · 2 active officer(s): MARSH, Khaian, SHAW-SUTTON, Jake Fisker
 - **Score:** 7.7 (domain match: agricultural robot; funder: Innovate UK; priority funder; grant category: Grant for R&D; topic proximity: 1 matched term(s) (+0.50), strong-term match (+1.00); recency factor 0.83 (age 1282d); company organisation present (+2.50); commercial/spin-out grant track ('Grant for R&D') (+2.00); known UK funder tie-breaker (+0.30))
 - **Link:** https://gtr.ukri.org/projects?ref=10073617
 
 Flagged on: domain match: agricultural robot; funder: Innovate UK; priority funder.
 
-### [68] Automated Sewer Defect Identification for Rapid Sewer Inspection (ASDER)– An application of Privacy and Transparency-Focused Artificial Intelligence 🆕
-
-- **Type:** grant
-- **Organisation(s):** INTELLIGENTUM LIMITED
-- **People:** Idayat Alaka
-- **Date:** 2023-05-31
-- **Score:** 7.7 (domain match: inspection robot; funder: Innovate UK; priority funder; grant category: Grant for R&D; topic proximity: 1 matched term(s) (+0.50), strong-term match (+1.00); recency factor 0.83 (age 1282d); company organisation present (+2.50); commercial/spin-out grant track ('Grant for R&D') (+2.00); known UK funder tie-breaker (+0.30))
-- **Link:** https://gtr.ukri.org/projects?ref=10076017
-
-Flagged on: domain match: inspection robot; funder: Innovate UK; priority funder.
-
-### [69] Cablebot - the cable mounted poultry welfare monitoring robot 🆕
+### [65] Cablebot - the cable mounted poultry welfare monitoring robot
 
 - **Type:** grant
 - **Organisation(s):** HUDSON & SANDERS LIMITED, PONDUS LIMITED, HARPER ADAMS UNIVERSITY
@@ -1280,29 +1110,19 @@ Flagged on: domain match: inspection robot; funder: Innovate UK; priority funder
 
 Flagged on: domain match: robot, automated, farm; funder: ISCF; grant category: Collaborative R&D.
 
-### [70] Thrust-vectoring Drone Delivery and Remote Operation of a Wind Turbine Blade Autonomous Repair Manipulator (VECTARM) 🆕
+### [66] Thrust-vectoring Drone Delivery and Remote Operation of a Wind Turbine Blade Autonomous Repair Manipulator (VECTARM)
 
 - **Type:** grant
 - **Organisation(s):** MISSION AUTONOMY LTD
 - **People:** Sina Sareh
 - **Date:** 2022-11-01
+- **Company register:** MISSION AUTONOMY LTD (13125498) · inc. 2021-01 (5.9y, maturing) · SIC 32990/71121/72190 · Richmond, TW9 · controlled by Dr Sina Sareh [75-100% shares, 75-100% votes, appoints directors] · 1 active officer(s): SAREH, Sina, Dr
 - **Score:** 7.66 (domain match: manipulator, robotic, commercialis, maintenance; funder: Innovate UK; priority funder; grant category: Grant for R&D; topic proximity: 5 matched term(s) (+2.50); recency factor 0.64 (age 1493d); company organisation present (+2.50); commercial/spin-out grant track ('Grant for R&D') (+2.00); known UK funder tie-breaker (+0.30))
 - **Link:** https://gtr.ukri.org/projects?ref=10045215
 
 Flagged on: domain match: manipulator, robotic, commercialis, maintenance; funder: Innovate UK; priority funder.
 
-### [71] Autonomous soil health monitoring services for net zero agriculture 🆕
-
-- **Type:** grant
-- **Organisation(s):** LISTT.IO LTD
-- **People:** Kristof Hayes
-- **Date:** 2022-11-01
-- **Score:** 7.66 (domain match: robot, robotics, agricultur, farm; funder: Innovate UK; priority funder; grant category: Grant for R&D; topic proximity: 5 matched term(s) (+2.50); recency factor 0.64 (age 1493d); company organisation present (+2.50); commercial/spin-out grant track ('Grant for R&D') (+2.00); known UK funder tie-breaker (+0.30))
-- **Link:** https://gtr.ukri.org/projects?ref=10046114
-
-Flagged on: domain match: robot, robotics, agricultur, farm; funder: Innovate UK; priority funder.
-
-### [72] Introducing a new generation of robotic single-use colonoscopes 🆕
+### [67] Introducing a new generation of robotic single-use colonoscopes
 
 - **Type:** grant
 - **Organisation(s):** ATLAS ENDOSCOPY LIMITED
@@ -1314,40 +1134,19 @@ Flagged on: domain match: robot, robotics, agricultur, farm; funder: Innovate UK
 
 Flagged on: domain match: robot, robotic, manufacturing, surgical; funder: Innovate UK; priority funder.
 
-### [73] Next generation predictive maintenance for wind turbine blade/hub/rotor through novel online condition monitoring/root cause analysis: MONTURWIND 🆕
-
-- **Type:** grant
-- **Organisation(s):** SENSONICS LIMITED, UNIVERSITY OF HUDDERSFIELD, THE NATURAL POWER CONSULTANTS LIMITED
-- **People:** Russell King
-- **Date:** 2023-01-01
-- **Score:** 7.57 (domain match: robotic, inspection, maintenance, offshore; funder: Innovate UK; priority funder; grant category: Collaborative R&D; topic proximity: 4 matched term(s) (+2.00); recency factor 0.69 (age 1432d); company organisation present (+2.50); commercial/spin-out grant track ('Collaborative R&D') (+2.00); known UK funder tie-breaker (+0.30))
-- **Link:** https://gtr.ukri.org/projects?ref=10041137
-
-Flagged on: domain match: robotic, inspection, maintenance, offshore; funder: Innovate UK; priority funder.
-
-### [74] Human centred design for a new generation of prosthetics for active use – knee joint 🆕
-
-- **Type:** grant
-- **Organisation(s):** 3B ADVISORY LIMITED, CAMBRIDGE PROSTHETICS INNOVATIONS LIMITED
-- **People:** Stephen Blakeley
-- **Date:** 2023-01-01
-- **Score:** 7.57 (domain match: legged, robotic, commercialis, rehabilitation; funder: Innovate UK; priority funder; grant category: Collaborative R&D; topic proximity: 4 matched term(s) (+2.00); recency factor 0.69 (age 1432d); company organisation present (+2.50); commercial/spin-out grant track ('Collaborative R&D') (+2.00); known UK funder tie-breaker (+0.30))
-- **Link:** https://gtr.ukri.org/projects?ref=10048888
-
-Flagged on: domain match: legged, robotic, commercialis, rehabilitation; funder: Innovate UK; priority funder.
-
-### [75] Localisation and Navigation of a robot on an offshore wind turbine blade using intelligent algorithms 🆕
+### [68] Localisation and Navigation of a robot on an offshore wind turbine blade using intelligent algorithms
 
 - **Type:** grant
 - **Organisation(s):** BLADEBUG LIMITED, IMPERIAL COLLEGE LONDON, OFFSHORE RENEWABLE ENERGY CATAPULT
 - **People:** Christopher Cieslak
 - **Date:** 2022-09-30
+- **Company register:** BLADEBUG LIMITED (09347013) · inc. 2014-12 (12.0y, established) · SIC 28990 · London, NW10 · controlled by Nexxis International Holdings Pty Limited [75-100% shares] · 2 active officer(s): ALESSANDRINO, Adam, DE SILVEIRA, Jason Lawrence
 - **Score:** 7.53 (domain match: robot, robotic, inspection, maintenance; funder: Innovate UK; priority funder; grant category: Collaborative R&D; topic proximity: 5 matched term(s) (+2.50); recency factor 0.61 (age 1525d); company organisation present (+2.50); commercial/spin-out grant track ('Collaborative R&D') (+2.00); known UK funder tie-breaker (+0.30))
 - **Link:** https://gtr.ukri.org/projects?ref=10033977
 
 Flagged on: domain match: robot, robotic, inspection, maintenance; funder: Innovate UK; priority funder.
 
-### [76] Self-configuring multi-step robotic work-flows 🆕
+### [69] Self-configuring multi-step robotic work-flows
 
 - **Type:** grant
 - **Organisation(s):** FRAUNHOFER GESELLSCHAFT ZUR FORDERUNG DER ANGEWANDTEN FORSCHUNG EV (DE), MARPOSS SOCIETA PER AZIONI (IT), OTTO FUCHS KG (DE), SAFE METAL (FR), ECOLE CENTRALE DE LYON (FR), ACS-SOLUTIONS GMBH (DE), PROFACTOR GMBH (AT)
@@ -1358,21 +1157,20 @@ Flagged on: domain match: robot, robotic, inspection, maintenance; funder: Innov
 
 Flagged on: domain match: robot, robotic, automated, automation; target country present: FR; topic proximity: 6 matched term(s) (+3.00).
 
-### [77] Productising a robotic asparagus picker 🆕
+### [70] Productising a robotic asparagus picker
 
 - **Type:** grant
-- **Organisation(s):** AUTOPICKR LTD, ST ROBOTICS LTD, CAMBRIDGE ASPARAGUS LTD
+- **Organisation(s):** AUTOPICKR LTD, CAMBRIDGE ASPARAGUS LTD, ST ROBOTICS LTD
 - **People:** Robyn Sands
 - **Date:** 2023-03-31
 - **Company register:** AUTOPICKR LTD (14049040) · **liquidation** · inc. 2022-04 (4.6y, maturing) · SIC 71129 · Norwich, NR2 · controlled by Dr David Norman Sands [25-50% shares, 25-50% votes, appoints directors] · 1 active officer(s): SANDS, David Norman, Dr
 - **Company register:** ST ROBOTICS LTD (09035479) · inc. 2014-05 (12.6y, established) · SIC 74100 · Downham Market, PE38 · controlled by Dr David Norman Sands [75-100% shares, 75-100% votes, appoints directors] · 1 active officer(s): SANDS, David Norman, Dr
-- **Company register:** CAMBRIDGE ASPARAGUS LTD (10496278) · inc. 2016-11 (10.0y, established) · SIC 01130 · Cambridge, CB22 · controlled by Mr Nicholas Harman Rumble [25-50% shares, 25-50% votes]; Mrs Julia Rumble [25-50% votes]; Mr Scott Rumble [25-50% shares, 25-50% votes] · 3 active officer(s): RUMBLE, Julia, RUMBLE, Nicholas Harman, RUMBLE, Scott
 - **Score:** 7.51 (domain match: robotic arm; funder: Innovate UK; priority funder; grant category: Collaborative R&D; topic proximity: 1 matched term(s) (+0.50), strong-term match (+1.00); recency factor 0.77 (age 1343d); company organisation present (+2.50); commercial/spin-out grant track ('Collaborative R&D') (+2.00); known UK funder tie-breaker (+0.30))
 - **Link:** https://gtr.ukri.org/projects?ref=10056544
 
 Flagged on: domain match: robotic arm; funder: Innovate UK; priority funder.
 
-### [78] Autonomous Full Farming for Optimised Regenerative and Wholesome Agriculture with Robotics and Deep-Learning 🆕
+### [71] Autonomous Full Farming for Optimised Regenerative and Wholesome Agriculture with Robotics and Deep-Learning
 
 - **Type:** grant
 - **Organisation(s):** Nature Robots GmbH (DE)
@@ -1383,7 +1181,7 @@ Flagged on: domain match: robotic arm; funder: Innovate UK; priority funder.
 
 Flagged on: domain match: autonomous navigation, robot, robotics, agricultur; topic proximity: 6 matched term(s) (+3.00); recency factor 1.00 (age 581d).
 
-### [79] Foundation AGI model for Industrial Robots 🆕
+### [72] Foundation AGI model for Industrial Robots
 
 - **Type:** grant
 - **Organisation(s):** Superintelligence Computing Systems SICSAI AB (SE)
@@ -1394,29 +1192,7 @@ Flagged on: domain match: autonomous navigation, robot, robotics, agricultur; to
 
 Flagged on: domain match: robot, robotics, automation, logistics; topic proximity: 6 matched term(s) (+3.00); recency factor 1.00 (age 520d).
 
-### [80] Handling and Sorting delicate objects using Acoustophoresis 🆕
-
-- **Type:** grant
-- **Organisation(s):** ACOUSTOFAB LTD (UK)
-- **People:** unnamed
-- **Date:** 2025-08-01
-- **Score:** 7.5 (domain match: robotic, agricultur, automation, maintenance; topic proximity: 6 matched term(s) (+3.00); recency factor 1.00 (age 489d); company organisation present (+2.50))
-- **Link:** https://cordis.europa.eu/project/id/101246409
-
-Flagged on: domain match: robotic, agricultur, automation, maintenance; topic proximity: 6 matched term(s) (+3.00); recency factor 1.00 (age 489d).
-
-### [81] PlaTform for Autonomous Robotic Housing 🆕
-
-- **Type:** grant
-- **Organisation(s):** Space Solar Engineering Limited (UK), THE UNIVERSITY OF SHEFFIELD (UK), AUTOMATED ARCHITECTURE LTD (UK), FRAUNHOFER GESELLSCHAFT ZUR FORDERUNG DER ANGEWANDTEN FORSCHUNG EV (DE), AGENCIA ESTATAL CONSEJO SUPERIOR DE INVESTIGACIONES CIENTIFICAS (ES), TECHNISCHE UNIVERSITEIT DELFT (NL)
-- **People:** unnamed
-- **Date:** 2026-09-01
-- **Score:** 7.5 (domain match: manipulator, mobile robot, robot, robotic; topic proximity: 6 matched term(s) (+3.00); recency factor 1.00 (age 93d); company organisation present (+2.50))
-- **Link:** https://cordis.europa.eu/project/id/101307365
-
-Flagged on: domain match: manipulator, mobile robot, robot, robotic; topic proximity: 6 matched term(s) (+3.00); recency factor 1.00 (age 93d).
-
-### [82] Autonomous Robotic Inspection and Manipulation via Elastic Hybrid Vision-Language-Action (EH-VLA) models 🆕
+### [73] Autonomous Robotic Inspection and Manipulation via Elastic Hybrid Vision-Language-Action (EH-VLA) models
 
 - **Type:** grant
 - **Organisation(s):** ENERGY ROBOTICS GMBH (DE)
@@ -1427,7 +1203,7 @@ Flagged on: domain match: manipulator, mobile robot, robot, robotic; topic proxi
 
 Flagged on: domain match: humanoid, robot, robotic, robotics; topic proximity: 6 matched term(s) (+3.00); recency factor 1.00 (age 93d).
 
-### [83] Empowering EU Logistics and Manufacturing with Cooperative Hybrid-Kinematic Robots 🆕
+### [74] Empowering EU Logistics and Manufacturing with Cooperative Hybrid-Kinematic Robots
 
 - **Type:** grant
 - **Organisation(s):** COGNIBOTICS AB (SE)
@@ -1438,21 +1214,22 @@ Flagged on: domain match: humanoid, robot, robotic, robotics; topic proximity: 6
 
 Flagged on: domain match: robot, robotic, robotics, automation; topic proximity: 6 matched term(s) (+3.00); recency factor 1.00 (age 63d).
 
-### [84] Advanced AI and RobotIcS for autonomous task pErformance 🆕
+### [75] Advanced AI and RobotIcS for autonomous task pErformance
 
 - **Type:** grant
 - **Organisation(s):** JEPCO (GLEBE) LIMITED
 - **People:** Simon Goddard
 - **Date:** 2024-01-01
+- **Company register:** JEPCO (GLEBE) LIMITED (11317830) · inc. 2018-04 (8.6y, established) · SIC 01130 · Spalding, PE12 · controlled by Jepco (Soiless Systems) Limited [75-100% shares, 75-100% votes, appoints directors] · 3 active officer(s): GODDARD, Simon, KIRTON, Stephanie Lorraine, PICCAVER, Stuart William
 - **Score:** 7.5 (domain match: end-effector, mobile robot, robot, robotic; funder: Horizon Europe Guarantee; grant category: EU-Funded; topic proximity: 6 matched term(s) (+3.00); recency factor 1.00 (age 1067d); company organisation present (+2.50))
 - **Link:** https://gtr.ukri.org/projects?ref=10114919
 
 Flagged on: domain match: end-effector, mobile robot, robot, robotic; funder: Horizon Europe Guarantee; grant category: EU-Funded.
 
-### [85] Amphibian LARS&DMS: Launch, Recovery and Debris Management Systems to accelerate use of robotic cleaning and decrease fuel consumption and GHG emissions in cargo and other maritime vessels. 🆕
+### [76] Amphibian LARS&DMS: Launch, Recovery and Debris Management Systems to accelerate use of robotic cleaning and decrease fuel consumption and GHG emissions in cargo and other maritime vessels.
 
 - **Type:** grant
-- **Organisation(s):** INNVOTEK LTD, ABERDEEN HARBOUR BOARD, OFFSHORE RENEWABLE ENERGY CATAPULT
+- **Organisation(s):** INNVOTEK LTD, OFFSHORE RENEWABLE ENERGY CATAPULT, ABERDEEN HARBOUR BOARD
 - **People:** Shahid Mughal
 - **Date:** 2024-11-01
 - **Company register:** INNVOTEK LTD (07154455) · inc. 2010-02 (16.8y, established) · SIC 62090/71122/72190 · Birmingham, B25 · controlled by Mr Shahid Nadeem Mughal [75-100% shares, 75-100% votes, appoints directors] · 1 active officer(s): MUGHAL, Shahid Nadeem
@@ -1461,7 +1238,7 @@ Flagged on: domain match: end-effector, mobile robot, robot, robotic; funder: Ho
 
 Flagged on: domain match: robot, robotic, inspection; funder: Innovate UK; priority funder.
 
-### [86] ADAPT-AB - AI-enabled Edge Data Acquisition and Autonomous Decision-Making Infrastructure for Automated Antibiotic Discovery 🆕
+### [77] ADAPT-AB - AI-enabled Edge Data Acquisition and Autonomous Decision-Making Infrastructure for Automated Antibiotic Discovery
 
 - **Type:** grant
 - **Organisation(s):** RESISTELL AG (CH)
@@ -1472,7 +1249,7 @@ Flagged on: domain match: robot, robotic, inspection; funder: Innovate UK; prior
 
 Flagged on: domain match: robotics, automated, automation, commercialis; target country present: CH; topic proximity: 5 matched term(s) (+2.50).
 
-### [87] IRIFIO: Digital Sustainability 🆕
+### [78] IRIFIO: Digital Sustainability
 
 - **Type:** grant
 - **Organisation(s):** I3D ROBOTICS LTD
@@ -1484,7 +1261,7 @@ Flagged on: domain match: robotics, automated, automation, commercialis; target 
 
 Flagged on: domain match: robotic, robotics, construction, inspection; funder: Innovate UK; priority funder.
 
-### [88] Miniaturised ultrasonic scalpel for robotic surgical procedures 🆕
+### [79] Miniaturised ultrasonic scalpel for robotic surgical procedures
 
 - **Type:** grant
 - **Organisation(s):** NAMI SURGICAL
@@ -1496,7 +1273,7 @@ Flagged on: domain match: robotic, robotics, construction, inspection; funder: I
 
 Flagged on: domain match: robotic arm, robotic surgery, surgical robot; funder: Innovate UK; priority funder.
 
-### [89] Loggerhead - An Uncrewed Submersible Mothership for Subsea Robotic Operations 🆕
+### [80] Loggerhead - An Uncrewed Submersible Mothership for Subsea Robotic Operations
 
 - **Type:** grant
 - **Organisation(s):** HONUWORX LTD, OFFSHORE RENEWABLE ENERGY CATAPULT
@@ -1508,7 +1285,7 @@ Flagged on: domain match: robotic arm, robotic surgery, surgical robot; funder: 
 
 Flagged on: domain match: robot, robotic, robotics, inspection; funder: Innovate UK; priority funder.
 
-### [90] Robotic Arable Polyculture Farming 🆕
+### [81] Robotic Arable Polyculture Farming
 
 - **Type:** grant
 - **Organisation(s):** NP HOLLOWAY & SON, ARREVOLUTION LTD, HARPER ADAMS UNIVERSITY
@@ -1520,7 +1297,7 @@ Flagged on: domain match: robot, robotic, robotics, inspection; funder: Innovate
 
 Flagged on: domain match: robotic, robotics, agricultur, crop; funder: ISCF; grant category: Collaborative R&D.
 
-### [91] Industrial Research of ROC for swarm operations 🆕
+### [82] Industrial Research of ROC for swarm operations
 
 - **Type:** grant
 - **Organisation(s):** ACUA OCEAN LIMITED
@@ -1532,7 +1309,7 @@ Flagged on: domain match: robotic, robotics, agricultur, crop; funder: ISCF; gra
 
 Flagged on: domain match: robotics, automation, commercialis, offshore; funder: Innovate UK; priority funder.
 
-### [92] Revolutionising colonoscopy - New Product Introduction of a painless magnetic endoscope 🆕
+### [83] Revolutionising colonoscopy - New Product Introduction of a painless magnetic endoscope
 
 - **Type:** grant
 - **Organisation(s):** ATLAS ENDOSCOPY LIMITED
@@ -1544,7 +1321,7 @@ Flagged on: domain match: robotics, automation, commercialis, offshore; funder: 
 
 Flagged on: domain match: robot, surgical; funder: Innovate UK; priority funder.
 
-### [93] Pre-clinical R&D of ALIS (Automated Laparoscopic Instrument Stabiliser) to deliver “solo” keyhole surgery and more cost-effective medical procedures. 🆕
+### [84] Pre-clinical R&D of ALIS (Automated Laparoscopic Instrument Stabiliser) to deliver “solo” keyhole surgery and more cost-effective medical procedures.
 
 - **Type:** grant
 - **Organisation(s):** SMART SURGICAL APPLIANCES LIMITED, UNIVERSITY OF HERTFORDSHIRE HIGHER EDUCATION CORPORATION
@@ -1556,18 +1333,31 @@ Flagged on: domain match: robot, surgical; funder: Innovate UK; priority funder.
 
 Flagged on: domain match: robotic arm; funder: Innovate UK; priority funder.
 
-### [94] Quantitative modelling of SCALED material properties 🆕
+### [85] University of Essex and Skyships Automotive Limited KTP 22_23 R2
+
+- **Type:** grant
+- **Organisation(s):** THE UNIVERSITY OF ESSEX, SKYSHIPS AUTOMOTIVE LIMITED
+- **People:** Robert Schatten
+- **Date:** 2023-06-14
+- **Company register:** SKYSHIPS AUTOMOTIVE LIMITED (03546846) · inc. 1998-04 (28.6y, established) · SIC 29310 · Braintree, CM7 · 5 active officer(s): IVES, William Francis, DICKISON, Adam Tony, MANDYAM KRISHNAKUMAR, Hrishikesh
+- **Score:** 7.17 (domain match: cobot, robot, automation, manufacturing; funder: Innovate UK; priority funder; grant category: Knowledge Transfer Partnership; topic proximity: 4 matched term(s) (+2.00); recency factor 0.84 (age 1268d); company organisation present (+2.50); commercial/spin-out grant track ('Knowledge Transfer Partnership') (+2.00); known UK funder tie-breaker (+0.30); established company, 28.6y since incorporation (-1.00))
+- **Link:** https://gtr.ukri.org/projects?ref=10038863
+
+Flagged on: domain match: cobot, robot, automation, manufacturing; funder: Innovate UK; priority funder.
+
+### [86] Quantitative modelling of SCALED material properties
 
 - **Type:** grant
 - **Organisation(s):** NK TECHNOLOGY LTD
 - **People:** Natalie Kerres
 - **Date:** 2023-03-31
+- **Company register:** NK TECHNOLOGY LTD (12906921) · inc. 2020-09 (6.2y, maturing) · SIC 74100 · London, N1 7 · controlled by Natalie Carolin Kerres [75-100% shares, 75-100% votes, appoints directors] · 1 active officer(s): KERRES, Natalie Carolin
 - **Score:** 7.12 (domain match: exoskeleton, mobility; funder: Innovate UK; priority funder; grant category: Grant for R&D; topic proximity: 2 matched term(s) (+1.00); recency factor 0.77 (age 1343d); company organisation present (+2.50); commercial/spin-out grant track ('Grant for R&D') (+2.00); known UK funder tie-breaker (+0.30))
 - **Link:** https://gtr.ukri.org/projects?ref=10050058
 
 Flagged on: domain match: exoskeleton, mobility; funder: Innovate UK; priority funder.
 
-### [95] Advanced,  trustworthy AI and data solutions for individualised automated milking & feeding of dairy cows 🆕
+### [87] Advanced,  trustworthy AI and data solutions for individualised automated milking & feeding of dairy cows
 
 - **Type:** grant
 - **Organisation(s):** TECHNISCHE UNIVERSITAET WIEN (AT), ARISTOTELIO PANEPISTIMIO THESSALONIKIS (EL), LELY INDUSTRIES NV (NL), ALPES LASERS SA (CH), UNIVERSITAT AUTONOMA DE BARCELONA (ES), CY.R.I.C CYPRUS RESEARCH AND INNOVATION CENTER LTD (CY), EREVNITIKO PANEPISTIMIAKO INSTITOUTO SYSTIMATON EPIKOINONION KAI YPOLOGISTON (EL)
@@ -1578,18 +1368,30 @@ Flagged on: domain match: exoskeleton, mobility; funder: Innovate UK; priority f
 
 Flagged on: domain match: robotics, agricultur, automated, farm; target country present: CH; topic proximity: 5 matched term(s) (+2.50).
 
-### [96] Damage Detection and Diagnostic Platform for Wind Turbines 🆕
+### [88] Damage Detection and Diagnostic Platform for Wind Turbines
 
 - **Type:** grant
 - **Organisation(s):** ILOSTA LTD
 - **People:** Saber Khayatzadeh
 - **Date:** 2022-11-01
+- **Company register:** ILOSTA LTD (SC620068) · inc. 2019-02 (7.8y, established) · SIC 71122/71129 · Glasgow, G1 5 · controlled by Dr Saber Khayatzadeh [75-100% shares, 75-100% votes, appoints directors] · 2 active officer(s): KHAYATZADEH, Saber, Dr, PERKINS, Howard
 - **Score:** 7.03 (domain match: robot, decommissioning, inspection; funder: Innovate UK; priority funder; grant category: Grant for R&D; topic proximity: 3 matched term(s) (+1.50); recency factor 0.64 (age 1493d); company organisation present (+2.50); commercial/spin-out grant track ('Grant for R&D') (+2.00); known UK funder tie-breaker (+0.30))
 - **Link:** https://gtr.ukri.org/projects?ref=10044011
 
 Flagged on: domain match: robot, decommissioning, inspection; funder: Innovate UK; priority funder.
 
-### [97] Solar for Ice to Thrust 🆕
+### [89] Robotic fieldsman
+
+- **Type:** grant
+- **Organisation(s):** BRADLEY FARMS, HARPER ADAMS UNIVERSITY
+- **People:** Philip Bradley
+- **Date:** 2023-09-30
+- **Score:** 7.0 (domain match: robotic, robotics, agricultur, automation; funder: Innovate UK; priority funder; grant category: Grant for R&D; topic proximity: 6 matched term(s) (+3.00); recency factor 0.94 (age 1160d); commercial/spin-out grant track ('Grant for R&D') (+2.00); known UK funder tie-breaker (+0.30))
+- **Link:** https://gtr.ukri.org/projects?ref=10080016
+
+Flagged on: domain match: robotic, robotics, agricultur, automation; funder: Innovate UK; priority funder.
+
+### [90] Solar for Ice to Thrust
 
 - **Type:** grant
 - **Organisation(s):** TECH TOUR EUROPE SA (BE), TECHNISCHE UNIVERSITAET MUENCHEN (DE), TECH TOUR GLOBAL EOOD (BG), UNIVERSITE DU LUXEMBOURG (LU), ENDUROSAT AD (BG)
@@ -1600,29 +1402,31 @@ Flagged on: domain match: robot, decommissioning, inspection; funder: Innovate U
 
 Flagged on: domain match: robotics, assembly, harvest, manufacturing; topic proximity: 5 matched term(s) (+2.50); recency factor 1.00 (age 823d).
 
-### [98] Swarm-based Inverted Fabrication for Timber Buildings 🆕
-
-- **Type:** grant
-- **Organisation(s):** LUDWIG-MAXIMILIANS-UNIVERSITAET MUENCHEN (DE), TECHNISCHE UNIVERSITAET MUENCHEN (DE), THE UNIVERSITY OF BIRMINGHAM (UK), UNIVERSITA DI PISA (IT), SYDDANSK UNIVERSITET (DK), UNIVERSITY OF BRISTOL (UK), FOSTER + PARTNERS LIMITED (UK), TECHNISCHE UNIVERSITEIT DELFT (NL)
-- **People:** unnamed
-- **Date:** 2026-10-01
-- **Score:** 7.0 (domain match: robotic, robotics, assembly, construction; topic proximity: 5 matched term(s) (+2.50); recency factor 1.00 (age 63d); company organisation present (+2.50))
-- **Link:** https://cordis.europa.eu/project/id/101306368
-
-Flagged on: domain match: robotic, robotics, assembly, construction; topic proximity: 5 matched term(s) (+2.50); recency factor 1.00 (age 63d).
-
-### [99] Mobility for Visually Impaired Persons Regardless of physical location and urban interference challenges 🆕
+### [91] Mobility for Visually Impaired Persons Regardless of physical location and urban interference challenges
 
 - **Type:** grant
 - **Organisation(s):** Makesense Technology Limited (UK)
 - **People:** unnamed
 - **Date:** 2026-08-01
+- **Company register:** MAKESENSE TECHNOLOGY LIMITED (13462567) · inc. 2021-06 (5.5y, maturing) · SIC 26400/72190 · London, SW8 · controlled by Robert Martin Quinn [25-50% shares, 25-50% votes, appoints directors] · 3 active officer(s): DE WINTON, Henry, DOLAN, Camilla, QUINN, Robert Martin, Dr.
 - **Score:** 7.0 (domain match: haptic, construction, manufacturing, mobility; topic proximity: 5 matched term(s) (+2.50); recency factor 1.00 (age 124d); company organisation present (+2.50))
 - **Link:** https://cordis.europa.eu/project/id/101331720
 
 Flagged on: domain match: haptic, construction, manufacturing, mobility; topic proximity: 5 matched term(s) (+2.50); recency factor 1.00 (age 124d).
 
-### [100] Mitigating AI Risks: Enhancing Large Language Model Safety in Robot Control 🆕
+### [92] SIMPL (Space, Information, Mobility, Power and machine Learning)
+
+- **Type:** grant
+- **Organisation(s):** TRUE POSITION ROBOTICS LIMITED
+- **People:** Roger Holden
+- **Date:** 2025-06-30
+- **Company register:** TRUE POSITION ROBOTICS LIMITED (05476116) · inc. 2005-06 (21.5y, established) · SIC 62090 · Lichfield, WS13 · controlled by Mercia Nominees [25-50% shares, 25-50% votes]; Mr Roger Holden [25-50% shares, 25-50% votes]; Mrs Clare Holden [25-50% shares, 25-50% votes] · 3 active officer(s): HOLDEN, Clare, HOLDEN, Roger, MERCIA FUND MANAGEMENT (NOMINEES) LIMITED
+- **Score:** 6.8 (domain match: mobile robot, robot, assembly, automated; funder: Innovate UK; priority funder; grant category: Legacy Department of Trade & Industry; topic proximity: 6 matched term(s) (+3.00); recency factor 1.00 (age 521d); company organisation present (+2.50); known UK funder tie-breaker (+0.30); established company, 21.5y since incorporation (-1.00))
+- **Link:** https://gtr.ukri.org/projects?ref=10153614
+
+Flagged on: domain match: mobile robot, robot, assembly, automated; funder: Innovate UK; priority funder.
+
+### [93] Mitigating AI Risks: Enhancing Large Language Model Safety in Robot Control
 
 - **Type:** grant
 - **Organisation(s):** NEWCASTLE UNIVERSITY
@@ -1633,5 +1437,86 @@ Flagged on: domain match: haptic, construction, manufacturing, mobility; topic p
 
 Flagged on: domain match: robot, robotic, robotics, automation; funder: Innovate UK; priority funder.
 
+### [94] Next generation predictive maintenance for wind turbine blade/hub/rotor through novel online condition monitoring/root cause analysis: MONTURWIND
+
+- **Type:** grant
+- **Organisation(s):** SENSONICS LIMITED, THE NATURAL POWER CONSULTANTS LIMITED, UNIVERSITY OF HUDDERSFIELD
+- **People:** Russell King
+- **Date:** 2023-01-01
+- **Company register:** SENSONICS LIMITED (03346114) · inc. 1997-04 (29.7y, established) · SIC 26110/26301/26511 · Hertfordshire, HP4 · controlled by Sensonics Holdings Limited [75-100% shares, 75-100% votes] · 3 active officer(s): CROWIE, Kevin, KING, Russell, THOMPSON, Nicholas Richard
+- **Company register:** THE NATURAL POWER CONSULTANTS LIMITED (SC177881) · inc. 1997-08 (29.3y, established) · SIC 74901 · Castle Douglas, DG7 · controlled by Fred. Olsen Limited [75-100% shares, 75-100% votes, appoints directors] · 7 active officer(s): NASH, Richard Matthews, BORIA-SEGARRA, Isabel, Dr, EMERY, Nicholas Andrew
+- **Score:** 6.57 (domain match: robotic, inspection, maintenance, offshore; funder: Innovate UK; priority funder; grant category: Collaborative R&D; topic proximity: 4 matched term(s) (+2.00); recency factor 0.69 (age 1432d); company organisation present (+2.50); commercial/spin-out grant track ('Collaborative R&D') (+2.00); known UK funder tie-breaker (+0.30); established company, 29.7y since incorporation (-1.00))
+- **Link:** https://gtr.ukri.org/projects?ref=10041137
+
+Flagged on: domain match: robotic, inspection, maintenance, offshore; funder: Innovate UK; priority funder.
+
+### [95] Continuous Fiber Manufacturing for Industry 🆕
+
+- **Type:** grant
+- **Organisation(s):** MOI COMPOSITES SRL (IT)
+- **People:** unnamed
+- **Date:** 2024-06-01
+- **Score:** 6.5 (domain match: path planning, robotics, automation, manufacturing; topic proximity: 4 matched term(s) (+2.00); recency factor 1.00 (age 915d); company organisation present (+2.50))
+- **Link:** https://cordis.europa.eu/project/id/101161751
+
+Flagged on: domain match: path planning, robotics, automation, manufacturing; topic proximity: 4 matched term(s) (+2.00); recency factor 1.00 (age 915d).
+
+### [96] ADDITIVE TO PREDICTIVE MANUFACTURING FOR MULTISTOREY CONSTRUCTION USING LEARNING BY PRINTING AND NETWORKED ROBOTICS 🆕
+
+- **Type:** grant
+- **Organisation(s):** TECHNISCHE UNIVERSITAET MUENCHEN (DE), TECHNION RESEARCH AND DEVELOPMENT FOUNDATION LTD (IL), DANMARKS TEKNISKE UNIVERSITET (DK), FENIX TNT SRO (CZ), TECHNION - ISRAEL INSTITUTE OF TECHNOLOGY (IL), TECHNISCHE UNIVERSITEIT EINDHOVEN (NL), WASP SRL (IT)
+- **People:** unnamed
+- **Date:** 2024-10-01
+- **Score:** 6.5 (domain match: robotic, robotics, construction, manufacturing; topic proximity: 4 matched term(s) (+2.00); recency factor 1.00 (age 793d); company organisation present (+2.50))
+- **Link:** https://cordis.europa.eu/project/id/101162318
+
+Flagged on: domain match: robotic, robotics, construction, manufacturing; topic proximity: 4 matched term(s) (+2.00); recency factor 1.00 (age 793d).
+
+### [97] Debris EXtraction Tools for Extra-terrestrial Recycling 🆕
+
+- **Type:** grant
+- **Organisation(s):** SENER AEROESPACIAL SOCIEDAD ANONIMA (ES), UNIVERSIDAD DE ALICANTE (ES), MOLIRI OU (EE), VIMOTEK AB (SE), MAGDRIVE LTD (UK), CRANFIELD UNIVERSITY (UK)
+- **People:** unnamed
+- **Date:** 2025-10-01
+- **Company register:** MAGDRIVE LTD (12206174) · inc. 2019-09 (7.2y, established) · SIC 51220 · Harwell Oxford, OX11 · controlled by Dr. Thomas Albert Clayson [significant influence or control] · 3 active officer(s): CLAYSON, Thomas Albert, Dr., NIEDER, Harald, STOKES, Mark Yasu
+- **Score:** 6.5 (domain match: robotic, assembly, harvest, recycling; topic proximity: 4 matched term(s) (+2.00); recency factor 1.00 (age 428d); company organisation present (+2.50))
+- **Link:** https://cordis.europa.eu/project/id/101223360
+
+Flagged on: domain match: robotic, assembly, harvest, recycling; topic proximity: 4 matched term(s) (+2.00); recency factor 1.00 (age 428d).
+
+### [98] EXOAIM - Empowering autonomy through Inclusive digital eXosuits for peOple with physicAl and motor ImpairMents and disabilities 🆕
+
+- **Type:** grant
+- **Organisation(s):** REGION HOVEDSTADEN (DK), VRIJE UNIVERSITEIT BRUSSEL (BE), IUVO SRL (IT), AMICOS-ASOCIACION AMICOS PARA A ATENCION E INTEGRACION DE PERSOAS CON DISCAPACIDADE INTELECTUAL AUTISMO PARALISE - DANO CEREBRAL E AS SUAS FAMILIAS (ES), STRENTEX INNOVATIONS DOO NOVI SAD (RS), DANMARKS TEKNISKE UNIVERSITET (DK), FUNDACIO EURECAT (ES), OUT OF THE BOX INTERNATIONAL (BE)
+- **People:** unnamed
+- **Date:** 2026-06-01
+- **Score:** 6.5 (domain match: exoskeleton, exosuit, assistive, rehabilitation; topic proximity: 4 matched term(s) (+2.00); recency factor 1.00 (age 185d); company organisation present (+2.50))
+- **Link:** https://cordis.europa.eu/project/id/101290940
+
+Flagged on: domain match: exoskeleton, exosuit, assistive, rehabilitation; topic proximity: 4 matched term(s) (+2.00); recency factor 1.00 (age 185d).
+
+### [99] BRICKS: Building Robotic Intelligence and Modular Construction Kit System 🆕
+
+- **Type:** grant
+- **Organisation(s):** Robosintesi Srl (IT), FONDAZIONE ISTITUTO ITALIANO DI TECNOLOGIA (IT), RHEINISCHE FRIEDRICH-WILHELMS-UNIVERSITAT BONN (DE), LIBERA UNIVERSITA DI BOLZANO (IT), GABLOK (BE)
+- **People:** unnamed
+- **Date:** 2026-11-01
+- **Score:** 6.5 (domain match: robot, robotic, assembly, construction; topic proximity: 4 matched term(s) (+2.00); recency factor 1.00 (age 32d); company organisation present (+2.50))
+- **Link:** https://cordis.europa.eu/project/id/101307186
+
+Flagged on: domain match: robot, robotic, assembly, construction; topic proximity: 4 matched term(s) (+2.00); recency factor 1.00 (age 32d).
+
+### [100] Autonomous Longtime Aquatic Biodiversity and Ecology Monitoring Robot 🆕
+
+- **Type:** grant
+- **Organisation(s):** SYRION INSTITUT ZUR FORDERUNG SYSTEMISCHER FORSCHUNG UND INNOVATION (AT), OESTERREICHISCHE BUNDESFORSTE AG (AT), UNIVERSITY OF DURHAM (UK), UNIVERSITE LIBRE DE BRUXELLES (BE), SCUOLA SUPERIORE DI STUDI UNIVERSITARI E DI PERFEZIONAMENTO S ANNA (IT), UNIVERSITAET GRAZ (AT), CARBON KAPTURE (MULROY BAY) LTD (UK)
+- **People:** unnamed
+- **Date:** 2025-01-01
+- **Company register:** CARBON KAPTURE (MULROY BAY) LTD (14789630) · inc. 2023-04 (3.6y, maturing) · SIC 74909 · Southampton, SO32 · 4 active officer(s): GUNSTOCK, Howard Marc, PATEL, Krishna, REES, Paul Keri
+- **Score:** 6.5 (domain match: robot, robotic, automated; topic proximity: 3 matched term(s) (+1.50); recency factor 1.00 (age 701d); company organisation present (+2.50); recent company, 3.6y since incorporation (+0.50))
+- **Link:** https://cordis.europa.eu/project/id/101181363
+
+Flagged on: domain match: robot, robotic, automated; topic proximity: 3 matched term(s) (+1.50); recency factor 1.00 (age 701d).
+
 ---
-_Generated 2026-12-03T14:29:52. Data: UKRI Gateway to Research + CORDIS (EU Horizon Europe). Cross-source clustering (Phase 4) now live; patents and incorporations land in later phases._
+_Generated 2026-12-03T14:36:21. Data: UKRI Gateway to Research + CORDIS (EU Horizon Europe). Cross-source clustering (Phase 4) now live; patents and incorporations land in later phases._
