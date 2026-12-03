@@ -171,9 +171,14 @@ def summarise(profile: dict[str, Any], psc: Optional[dict[str, Any]],
             "control": _describe_natures(item.get("natures_of_control") or []),
         })
     offs = []
+    seen_officers: set[str] = set()
     for item in (officers or {}).get("items", []) or []:
         if item.get("resigned_on"):
             continue
+        oname = " ".join((item.get("name") or "").upper().split())
+        if oname in seen_officers:      # same person in several roles (director + secretary)
+            continue
+        seen_officers.add(oname)
         offs.append({
             "name": item.get("name", ""),
             "role": item.get("officer_role", ""),
@@ -221,6 +226,72 @@ def stage_hint(info: dict[str, Any]) -> str:
     return "established"
 
 
+DEAD_STATUSES = {
+    "liquidation", "dissolved", "administration", "receivership", "converted-closed",
+    "insolvency-proceedings", "closed", "removed",
+}
+_FOREIGN_PARENT_RE = re.compile(
+    r"\b(INC|INCORPORATED|CORP|CORPORATION|LLC|LLP US|GMBH|AG|B\.?V|N\.?V|S\.?A|AB|OY|APS|PTY|SAS|SARL|KK)\.?$",
+    re.I,
+)
+
+
+def is_dead(info: dict[str, Any]) -> bool:
+    return (info.get("status") or "").lower() in DEAD_STATUSES
+
+
+def foreign_parent(info: dict[str, Any]) -> bool:
+    """A corporate controller whose name carries a non-UK legal form (Inc, GmbH, ...)."""
+    return any(
+        p.get("type") in ("company", "legal-person") and _FOREIGN_PARENT_RE.search((p.get("name") or "").strip())
+        for p in info.get("psc", [])
+    )
+
+
+# Score adjustments from the register (applied after enrichment, see apply_register_adjustments).
+AGE_YOUNG_BONUS = 1.0        # < 3 years since incorporation
+AGE_RECENT_BONUS = 0.5       # 3 to < 5 years
+AGE_OLD_PENALTY = -1.0       # > 15 years: established firm with grant income, not a new venture
+DEAD_COMPANY_PENALTY = -3.0  # liquidation / dissolved / administration
+
+
+def register_adjustment(info: dict[str, Any]) -> tuple[float, str]:
+    if is_dead(info):
+        return DEAD_COMPANY_PENALTY, f"company {info.get('status')} per register ({DEAD_COMPANY_PENALTY:+.2f})"
+    age = age_years(info)
+    if age is None:
+        return 0.0, ""
+    if age < 3:
+        return AGE_YOUNG_BONUS, f"young company, {age}y since incorporation ({AGE_YOUNG_BONUS:+.2f})"
+    if age < 5:
+        return AGE_RECENT_BONUS, f"recent company, {age}y since incorporation ({AGE_RECENT_BONUS:+.2f})"
+    if age > 15:
+        return AGE_OLD_PENALTY, f"established company, {age}y since incorporation ({AGE_OLD_PENALTY:+.2f})"
+    return 0.0, ""
+
+
+def apply_register_adjustments(signals: list[Signal]) -> int:
+    """Nudge scores using register facts. Idempotent per signal. When a signal
+    has several matched companies, a dead one only counts if all are dead;
+    otherwise the most favourable live company decides. Returns signals changed."""
+    changed = 0
+    for s in signals:
+        infos = list((s.raw.get("company_info") or {}).values())
+        if not infos or s.raw.get("register_adjusted"):
+            continue
+        live = [i for i in infos if not is_dead(i)]
+        if live:
+            delta, reason = max((register_adjustment(i) for i in live), key=lambda t: t[0])
+        else:
+            delta, reason = register_adjustment(infos[0])
+        s.raw["register_adjusted"] = True
+        if delta and reason:
+            s.score = round(s.score + delta, 2)
+            s.score_reasons.append(reason)
+            changed += 1
+    return changed
+
+
 def format_company_info(info: dict[str, Any]) -> str:
     """One compact line for the markdown report."""
     bits = [f"{info.get('name') or ''} ({info.get('number', '')})"]
@@ -241,12 +312,16 @@ def format_company_info(info: dict[str, Any]) -> str:
         shown = "; ".join(
             f"{p['name']}" + (f" [{p['control']}]" if p.get("control") else "") for p in pscs[:3]
         )
-        tag = " 🎓 university-linked" if university_linked(info) else ""
+        tag = (" 🎓 university-linked" if university_linked(info) else "") + (
+            " 🌍 foreign parent" if foreign_parent(info) else "")
         bits.append(f"controlled by {shown}{tag}")
-    n = info.get("active_officer_count")
-    if n:
-        names = ", ".join(o["name"] for o in (info.get("officers") or [])[:3])
-        bits.append(f"{n} active officer(s): {names}")
+    uniq: dict[str, str] = {}
+    for o in info.get("officers") or []:      # cached entries may predate dedupe in summarise()
+        uniq.setdefault(" ".join((o.get("name") or "").upper().split()), o.get("name") or "")
+    if uniq:
+        n = info.get("active_officer_count") or len(uniq)
+        n = min(n, len(uniq)) if n == len(info.get("officers") or []) else n
+        bits.append(f"{n} active officer(s): " + ", ".join(list(uniq.values())[:3]))
     return " · ".join(bits)
 
 

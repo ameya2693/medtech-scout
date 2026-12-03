@@ -172,8 +172,26 @@ def is_company_org(name: str) -> bool:
     return bool(_COMPANY_SUFFIX_RE.search(name))
 
 
+# Large established corporates: they show up in consortia but are not the early-stage
+# ventures this tool scouts. They earn no company bonus and never anchor a cluster.
+LARGE_CORPORATE_MARKERS = [
+    "MEDTRONIC", "SIEMENS", "ROCHE", "ABBOTT", "THERMO FISHER", "BECTON", "DANAHER",
+    "PHILIPS", "GE HEALTHCARE", "BIOMERIEUX", "ILLUMINA", "QIAGEN", "AGILENT",
+    "JOHNSON & JOHNSON", "JOHNSON AND JOHNSON", "SANOFI", "NOVARTIS", "ASTRAZENECA",
+    "GLAXOSMITHKLINE", "PFIZER", "INFINEON", "BOSCH", "BAYER", "MERCK", "BIO-RAD",
+    "SYSMEX", "BECKMAN", "HOLOGIC", "PERKINELMER", "REVVITY", "CEPHEID",
+]
+_LARGE_CORPORATE_RE = re.compile(
+    r"\b(" + "|".join(re.escape(m) for m in LARGE_CORPORATE_MARKERS) + r")\b", re.I
+)
+
+
+def is_large_corporate(name: str) -> bool:
+    return bool(name) and bool(_LARGE_CORPORATE_RE.search(name))
+
+
 def any_company_org(organisations: list[str]) -> bool:
-    return any(is_company_org(o) for o in organisations)
+    return any(is_company_org(o) and not is_large_corporate(o) for o in organisations)
 
 
 # --- Commercial vs. academic-track grant classification ---------------------

@@ -126,16 +126,25 @@ def main(argv: list[str] | None = None) -> int:
         len(ventures), len(multi_signal_ventures),
     )
 
-    # Companies House enrichment (display-only; no-op without COMPANIES_HOUSE_API_KEY).
-    # Covers the report's signals plus every signal inside a multi-signal cluster.
+    # Companies House enrichment (no-op without COMPANIES_HOUSE_API_KEY). Order matters
+    # when the per-run call cap bites: repeat-funded clusters first, then the report's
+    # signals, then the rest of the candidate pool (cached, so later runs finish the job).
     try:
         to_enrich: dict[int, object] = {}
-        for v in multi_signal_ventures:      # repeat-funded companies first
+        for v in multi_signal_ventures:
             for s in v.signals:
                 to_enrich[id(s)] = s
         for s in scored:
             to_enrich.setdefault(id(s), s)
+        for s in candidates:
+            to_enrich.setdefault(id(s), s)
         companies_house.enrich(list(to_enrich.values()))
+        changed = companies_house.apply_register_adjustments(candidates)
+        if changed:
+            logger.info("Register adjustments changed %d scores; re-ranking and re-clustering", changed)
+            candidates = sorted(candidates, key=lambda s: s.score, reverse=True)
+            scored = candidates[: args.limit]
+            ventures = build_ventures(candidates)
     except Exception as exc:  # noqa: BLE001 - enrichment must never break a run
         logger.warning("Companies House enrichment failed, continuing without it: %s", exc)
 
