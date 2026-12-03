@@ -1,0 +1,55 @@
+name: Quantum Venture Scout
+
+on:
+  schedule:
+    # Mondays 10:30 UTC: after medtech (07:00), seed (08:00) and semis (09:00),
+    # so the bots don't push the shared caches at the same moment.
+    - cron: '30 10 * * 1'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: quantum-scout
+  cancel-in-progress: false
+
+jobs:
+  run-scout:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      SCOUT_DOMAIN: quantum
+    steps:
+      - name: Check out repo
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Offline tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Run the quantum scout
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          COMPANIES_HOUSE_API_KEY: ${{ secrets.COMPANIES_HOUSE_API_KEY }}
+        run: python run.py -v
+
+      - name: Commit and push report + state
+        run: |
+          git config user.name "medtech-scout-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add reports/ state/   # state/quantum/history.json + the shared GtR / Companies House caches
+          if git diff --cached --quiet; then echo "Nothing new to commit"; exit 0; fi
+          git commit -m "Automated quantum run: $(date -u +'%Y-%m-%d')"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push && exit 0
+            sleep 10
+          done
+          exit 1

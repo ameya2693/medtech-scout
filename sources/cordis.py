@@ -25,7 +25,7 @@ from typing import Any, Optional
 
 import requests
 
-from core.domain import matches_domain
+from core.domain import is_stoplisted_title, matches_domain
 from core.models import Signal, SignalType
 
 logger = logging.getLogger(__name__)
@@ -194,18 +194,24 @@ def fetch_signals() -> list[Signal]:
         return []
 
     orgs_by_project: dict[str, list[tuple[str, str]]] = {}
+    coordinator_by_project: dict[str, str] = {}
     for row in org_rows:
         pid = row.get(org_cols["project_id"], "")
         name = row.get(org_cols["name"], "")
         country = (row.get(org_cols["country"], "") or "").upper()
         if pid and name:
             orgs_by_project.setdefault(pid, []).append((name, country))
+            role = (row.get(org_cols["role"], "") or "").strip().lower()
+            if "coordinator" in role and pid not in coordinator_by_project:
+                coordinator_by_project[pid] = f"{name} ({country})" if country else name
 
     signals: list[Signal] = []
     for row in proj_rows:
         pid = row.get(proj_cols["id"], "")
         title = (row.get(proj_cols["title"]) or "").strip()
         objective = (row.get(proj_cols["objective"]) or "").strip()
+        if is_stoplisted_title(title):
+            continue
         combined = f"{title} {objective}"
 
         is_match, matched_terms = matches_domain(combined)
@@ -225,7 +231,11 @@ def fetch_signals() -> list[Signal]:
             signal_date=_parse_date(row.get(proj_cols.get("start_date", ""), "")),
             url=f"https://cordis.europa.eu/project/id/{pid}" if pid else "",
             external_id=pid,
-            raw={"org_countries": sorted(org_countries), "matched_terms": matched_terms},
+            raw={
+                "org_countries": sorted(org_countries),
+                "matched_terms": matched_terms,
+                "lead_org_name": coordinator_by_project.get(pid, ""),
+            },
         )
         sig.score_reasons.append(f"domain match: {', '.join(matched_terms[:4])}")
         if org_countries & TARGET_COUNTRIES:

@@ -25,7 +25,7 @@ import logging
 import re
 from collections import Counter, defaultdict
 
-from core.domain import is_company_org, is_large_corporate
+from core.domain import PROFILE_ORG_STOPLIST, is_company_org, is_large_corporate
 from core.models import Signal, Venture
 
 logger = logging.getLogger(__name__)
@@ -34,7 +34,7 @@ _COUNTRY_SUFFIX_RE = re.compile(r"\s*\([A-Z]{2,3}\)\s*$")
 _TRAILING_PUNCT_RE = re.compile(r"[.,;:]+$")
 _WHITESPACE_RE = re.compile(r"\s+")
 _LEGAL_SUFFIX_RE = re.compile(
-    r"\s+(LTD|LIMITED|LLC|PLC|INC|INCORPORATED|CORP|CORPORATION|GMBH|SA|SRL|BV|AG|AB|OY|NV|SARL|PTY LTD|PTY)\.?$"
+    r"\s+(LTD|LIMITED|LLC|PLC|INC|INCORPORATED|CORP|CORPORATION|GMBH|SA|SRL|BV|AG|AB|OY|NV|SARL|SAS|SASU|APS|SPA|PTY LTD|PTY)\.?$"
 )
 _NON_ALNUM_RE = re.compile(r"[^A-Z0-9 ]+")
 
@@ -44,7 +44,7 @@ ORG_STOPLIST = {
     # other companies' grants but are not the venture being scouted:
     "LGC", "LGC GROUP", "CENTRE FOR PROCESS INNOVATION",
     "TEKNOLOGIAN TUTKIMUSKESKUS VTT",
-}
+} | PROFILE_ORG_STOPLIST
 # Name fragments of generic consultancies / management shells that tell us
 # nothing about a product company.
 LOW_SIGNAL_NAME_PARTS = ("CONSULTING", "CONSULTANCY", " MANAGEMENT")

@@ -7,12 +7,18 @@ Select a profile with the SCOUT_DOMAIN environment variable:
                                       photonics / PICs, chip design (RISC-V), MEMS, power electronics,
                                       packaging, neuromorphic, 2D materials
 
+    SCOUT_DOMAIN=quantum              quantum computing, sensing, timing, communications, enabling hardware
+
 A profile may also carry optional keys:
     title                    report heading
     extra_academic_markers   sector research / catapult / network bodies (never treated as companies)
     extra_large_corporates   sector incumbents (no company bonus, never anchor a cluster)
     cpc_classes              CPC classes for the (not yet built) patent phase
     ip_categories            technology areas used to flag findings for the patent phase
+    org_stoplist             exact normalised names that never anchor a cluster or lead
+    title_stoplist           regexes; GtR/CORDIS projects whose TITLE matches are dropped
+    gtr_max_pages            GtR pages (x25 records) per search term, default 8
+    company_led_list         True -> also write the full list of company-led projects
 
 Note: matching is substring-based (no word boundaries), so short acronyms such as
 "GaN", "SiC", "InP" or "ASIC" must only appear inside longer phrases, otherwise
@@ -237,6 +243,69 @@ PROFILES: dict[str, dict] = {
             },
         },
     },
+    "quantum": {
+        "label": "quantum technologies (computing, sensing, timing, communications, enabling hardware)",
+        "title": "Quantum Venture Scout",
+        "platform_terms": [
+            "qubit", "superconducting", "josephson", "trapped ion", "trapped-ion",
+            "ion trap", "neutral atom", "cold atom", "ultracold atom", "rydberg",
+            "silicon spin", "spin qubit", "photonic quantum", "single photon",
+            "single-photon", "entangled photon", "entanglement", "squeezed light",
+            "nitrogen-vacancy", "nv centre", "nv center", "quantum dot",
+            "optical lattice", "atom interferometer", "atom interferometry",
+            "optically pumped magnetometer", "atomic magnetometer",
+            "quantum magnetometer", "atomic clock", "optical clock",
+            "cryogenic", "cryostat", "dilution refrigerator", "cryo-cmos",
+            "quantum memory", "quantum error correction", "error correction",
+            "quantum algorithm", "quantum annealing", "quantum compiler",
+        ],
+        "application_terms": [
+            "quantum computing", "quantum computer", "quantum computation",
+            "quantum sensing", "quantum sensor", "quantum communication",
+            "quantum key distribution", "qkd", "quantum network", "quantum internet",
+            "quantum-safe", "quantum safe", "quantum secure", "quantum simulation",
+            "quantum software", "quantum advantage", "fault-tolerant", "fault tolerant",
+            "quantum imaging", "quantum navigation", "quantum timing",
+            "positioning, navigation and timing", "pnt", "gravimetry", "gravimeter",
+            "magnetoencephalography", "quantum technolog",
+        ],
+        "strong_terms": [
+            "superconducting qubit", "trapped-ion quantum", "trapped ion quantum",
+            "silicon spin qubit", "photonic quantum comput", "neutral atom quantum",
+            "quantum key distribution", "atomic clock", "optical atomic clock",
+            "chip-scale atomic clock", "quantum gravimeter", "cold atom interferomet",
+            "optically pumped magnetometer", "quantum error correction",
+            "quantum computer", "quantum sensor", "dilution refrigerator",
+            "quantum software", "quantum network",
+        ],
+        "gtr_search_terms": [
+            "quantum computing", "quantum sensing", "quantum communication",
+            "quantum key distribution", "atomic clock", "superconducting qubit",
+            "trapped ion", "silicon spin qubit", "photonic quantum",
+            "quantum software", "cryogenic",
+        ],
+        "priority_funders": {"EPSRC", "Innovate UK", "STFC"},
+        # National labs, NQCC (hosted by STFC/UKRI), hubs and Catapults are not
+        # ventures. "catapult" and NPL are already in the base markers.
+        "extra_academic_markers": [
+            "national quantum computing centre", "nqcc", "quantum hub",
+            "technology hub", "facilities council",
+            "uk research and innovation", "defence science and technology",
+        ],
+        "extra_large_corporates": [
+            "IBM", "GOOGLE", "TOSHIBA", "BT", "BRITISH TELECOMMUNICATIONS",
+            "AIRBUS", "THALES",
+        ],
+        "org_stoplist": [
+            "NPL", "NATIONAL PHYSICAL LABORATORY", "NATIONAL QUANTUM COMPUTING CENTRE",
+        ],
+        # The UK Quantum Technology Hubs (and their partnership-resource calls)
+        # are big academic programme grants; drop them by title.
+        "title_stoplist": [r"\bhubs?\b"],
+        "cpc_classes": ["G06N10", "H04L9", "B82Y10", "G04F5", "G01R33", "H10N60", "G01V7"],
+        "gtr_max_pages": 20,
+        "company_led_list": True,
+    },
 }
 
 DOMAIN_NAME = os.environ.get("SCOUT_DOMAIN", "medtech").strip().lower() or "medtech"
@@ -262,6 +331,20 @@ _DEFAULT_CPC = {
     "climate": ["H01M", "C25B", "Y02E", "Y02P", "Y02C", "F24T", "B01D53"],
 }
 CPC_CLASSES = list(_PROFILE.get("cpc_classes") or _DEFAULT_CPC.get(DOMAIN_NAME, []))
+
+GTR_MAX_PAGES = int(_PROFILE.get("gtr_max_pages", 8))
+COMPANY_LED_LIST = bool(_PROFILE.get("company_led_list", False))
+
+_TITLE_STOPLIST_RE = (
+    re.compile("|".join(_PROFILE["title_stoplist"]), re.I)
+    if _PROFILE.get("title_stoplist") else None
+)
+
+
+def is_stoplisted_title(title: str) -> bool:
+    """True if a project title matches the profile's title stoplist (e.g. the
+    UK Quantum Technology Hubs). Such projects are dropped at the source."""
+    return bool(_TITLE_STOPLIST_RE and title and _TITLE_STOPLIST_RE.search(title))
 
 _STRONG_RE = re.compile("|".join(re.escape(t) for t in STRONG_TERMS), re.I)
 _PLATFORM_RE = re.compile("|".join(re.escape(t) for t in PLATFORM_TERMS), re.I)
@@ -295,6 +378,7 @@ COMPANY_SUFFIXES = [
     "ltd", "limited", "llc", "plc", "inc", "incorporated", "corp", "corporation",
     "gmbh", "sa", "s.a.", "srl", "s.r.l.", "bv", "b.v.", "ag", "ab", "oy",
     "nv", "n.v.", "sarl", "s.a.r.l.", "kft", "sp. z o.o.", "spzoo",
+    "sas", "sasu", "s.a.s.", "aps", "spa", "s.p.a.",
 ]
 ACADEMIC_MARKERS = [
     "university", "universit", "college", "institute of", "institute",
@@ -335,6 +419,10 @@ LARGE_CORPORATE_MARKERS = [
     "GLAXOSMITHKLINE", "PFIZER", "INFINEON", "BOSCH", "BAYER", "MERCK", "BIO-RAD",
     "SYSMEX", "BECKMAN", "HOLOGIC", "PERKINELMER", "REVVITY", "CEPHEID",
 ] + list(_PROFILE.get("extra_large_corporates", []))
+
+# Exact normalised names (see core.cluster.normalize_org_name / company_key)
+# that never anchor a cluster or count as a company lead.
+PROFILE_ORG_STOPLIST = {n.upper() for n in _PROFILE.get("org_stoplist", [])}
 _LARGE_CORPORATE_RE = re.compile(
     "|".join(
         (r"^\s*" + re.escape(m[1:]) if m.startswith("^") else r"\b" + re.escape(m)) + r"\b"
@@ -380,3 +468,27 @@ def grant_category_track(category: str) -> str:
     if _ACADEMIC_CATEGORY_RE.search(category):
         return "academic"
     return "neutral"
+
+
+# --- Company-led projects ----------------------------------------------------
+
+def lead_org_is_company(signal) -> bool:
+    """True when the project's LEAD organisation (GtR LEAD_ORG / CORDIS
+    coordinator, stored in raw["lead_org_name"]) is a company that this tool
+    scouts: not academic, not a large corporate, not on the stoplist.
+
+    Innovate UK leads with no academic marker count as companies even without
+    a Ltd suffix (same inference sources/gtr.py makes)."""
+    lead = (signal.raw.get("lead_org_name") or "").strip()
+    if not lead:
+        return False
+    bare = re.sub(r"\s*\([A-Z]{2,3}\)\s*$", "", lead).upper()
+    if is_large_corporate(bare) or bare.rstrip(".") in PROFILE_ORG_STOPLIST:
+        return False
+    if _ACADEMIC_MARKER_RE.search(bare):
+        return False
+    if is_company_org(bare):
+        return True
+    return signal.source == "gtr" and (
+        bool(signal.raw.get("lead_org_regnum")) or signal.raw.get("funder") == "Innovate UK"
+    )

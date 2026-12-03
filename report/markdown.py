@@ -144,6 +144,7 @@ def build_report(
     ventures: Optional[list[Venture]] = None,
     title: str = "Medtech Venture Scout",
     ip_findings: Optional[tuple[list, list]] = None,
+    extra_sections: Optional[list[str]] = None,
 ) -> str:
     report_date = report_date or date.today()
     commentary_by_idx = _parse_claude_commentary(commentary, len(signals))
@@ -180,6 +181,9 @@ def build_report(
 
     if ip_findings:
         lines.extend(_ip_section(*ip_findings))
+
+    if extra_sections:
+        lines.extend(extra_sections)
 
     lines.append("## Full ranked list")
     lines.append("")

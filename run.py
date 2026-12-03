@@ -37,9 +37,10 @@ except ImportError:
     pass
 
 from core.cluster import build_ventures
-from core.domain import DOMAIN_LABEL, DOMAIN_NAME, DOMAIN_TITLE
+from core.domain import COMPANY_LED_LIST, DOMAIN_LABEL, DOMAIN_NAME, DOMAIN_TITLE, lead_org_is_company
 from core.ip_priority import patent_priorities
 from core.score import score_signals
+from report import company_led
 from report.markdown import build_report
 from sources import companies_house
 from sources import cordis, gtr
@@ -119,6 +120,20 @@ def main(argv: list[str] | None = None) -> int:
     candidate_pool_size = max(args.limit * 3, 150)
     candidates = preliminary[:candidate_pool_size]
 
+    if COMPANY_LED_LIST:
+        # Small-pool domains: resolve the lead organisation of EVERY signal so
+        # the full company-led list doesn't depend on the preliminary cut, and
+        # make sure all company-led projects get full resolution and scoring.
+        logger.info("Resolving lead organisations for all %d signals (company-led list)...", len(preliminary))
+        try:
+            gtr.resolve_lead_orgs(preliminary)
+        except Exception:
+            logger.exception("Lead-organisation resolution failed; company-led list may be incomplete")
+        in_pool = {id(s) for s in candidates}
+        extra = [s for s in preliminary if id(s) not in in_pool and lead_org_is_company(s)]
+        candidates = candidates + extra
+        logger.info("Added %d company-led signals outside the preliminary pool", len(extra))
+
     logger.info("Resolving organisation/person names for %d candidates...", len(candidates))
     try:
         gtr.resolve_names(candidates)
@@ -179,13 +194,23 @@ def main(argv: list[str] | None = None) -> int:
 
     logger.info("Building report...")
     ip_findings = patent_priorities(candidates)
+    out_path = args.out or (DEFAULT_OUT_DIR / f"{REPORT_PREFIX}-{date.today().isoformat()}.md")
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+
+    extra_sections = None
+    if COMPANY_LED_LIST:
+        csv_name = (out_path.stem.replace("-scout-", "-company-led-") if "-scout-" in out_path.stem
+                    else out_path.stem + "-company-led")
+        csv_path = out_path.with_name(csv_name + ".csv")
+        n_led = company_led.write_csv(candidates, csv_path)
+        logger.info("Company-led list: %d projects written to %s", n_led, csv_path)
+        extra_sections = company_led.markdown_section(candidates, csv_name=csv_path.name)
+
     report_text = build_report(
         scored, new_keys=new_keys, commentary=commentary, ventures=ventures,
         domain_label=DOMAIN_LABEL, title=DOMAIN_TITLE, ip_findings=ip_findings,
+        extra_sections=extra_sections,
     )
-
-    out_path = args.out or (DEFAULT_OUT_DIR / f"{REPORT_PREFIX}-{date.today().isoformat()}.md")
-    out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_text(report_text, encoding="utf-8")
     logger.info("Report written to %s", out_path)
 

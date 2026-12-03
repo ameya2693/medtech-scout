@@ -94,6 +94,21 @@ The GtR name cache and Companies House cache are shared.
 SCOUT_DOMAIN=semis python run.py -v
 ```
 
+- `quantum`: quantum computing, sensing, timing and communications. 11 GtR terms (quantum
+  computing, quantum sensing, quantum communication, quantum key distribution, atomic clock,
+  superconducting qubit, trapped ion, silicon spin qubit, photonic quantum, quantum software,
+  cryogenic). NQCC, NPL, STFC/UKRI, Dstl and Catapults are never companies; projects titled
+  "Hub" (the Quantum Technology Hubs) are dropped; IBM, Google, Toshiba, BT, Airbus and
+  Thales get no company bonus and never anchor a cluster. The company pool is small, so
+  every run resolves the lead organisation of every matching project and writes the full
+  list of company-led projects (GtR lead org / CORDIS coordinator is a company) to
+  `reports/quantum/quantum-company-led-<date>.csv` plus a report section, for hand review.
+  Weekly via `.github/workflows/quantum.yml` (Mondays 10:30 UTC).
+
+```bash
+SCOUT_DOMAIN=quantum python run.py -v
+```
+
 ## Design notes
 
 - **`core/domain.py` is the one file to edit** if you want to widen or narrow

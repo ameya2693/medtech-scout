@@ -31,7 +31,10 @@ from typing import Any, Iterator, Optional
 
 import requests
 
-from core.domain import _ACADEMIC_MARKER_RE, gtr_search_terms, matches_domain, PRIORITY_FUNDERS
+from core.domain import (
+    _ACADEMIC_MARKER_RE, GTR_MAX_PAGES, PRIORITY_FUNDERS, gtr_search_terms,
+    is_stoplisted_title, matches_domain,
+)
 from core.models import Signal, SignalType
 from state.store import load_name_cache, save_name_cache
 
@@ -39,7 +42,7 @@ logger = logging.getLogger(__name__)
 
 BASE_URL = "https://gtr.ukri.org/gtr/api"
 PAGE_SIZE = 25          # GtR requires page size >= 10; 25 keeps request count reasonable
-MAX_PAGES_PER_QUERY = 8  # safety cap: 8 * 25 = 200 records per search term (see README re: tuning)
+MAX_PAGES_PER_QUERY = GTR_MAX_PAGES  # safety cap per search term (x25 records); profile key gtr_max_pages, default 8
 REQUEST_TIMEOUT = 30
 RETRY_ATTEMPTS = 3
 RETRY_BACKOFF_SECONDS = 2
@@ -174,6 +177,8 @@ def _project_to_signal(project: dict[str, Any]) -> Optional[Signal]:
         technical = html.unescape(project.get("techAbstractText") or "").strip()
         summary = abstract or technical
 
+        if is_stoplisted_title(title):
+            return None
         combined_text = f"{title} {summary}"
         is_match, matched_terms = matches_domain(combined_text)
         if not is_match:
@@ -396,3 +401,31 @@ def resolve_names(signals: list[Signal]) -> None:
             logger.info("Inferred company (Innovate UK lead, no regNumber): %s", lead_entry["name"])
         s.raw["org_has_regnum"] = has_regnum
         s.people = [person_cache[pid] for pid in s.raw.get("person_ids", []) if pid in person_cache]
+
+
+def resolve_lead_orgs(signals: list[Signal]) -> None:
+    """Resolve ONLY the lead organisation of every GtR signal (cheap compared
+    with resolve_names: one org lookup per unique lead, shared cache, no
+    people). Sets raw["lead_org_name"] and raw["lead_org_regnum"], which
+    core.domain.lead_org_is_company uses to build the full company-led list
+    before the candidate pool is cut."""
+    cache = load_name_cache()
+    org_cache: dict[str, Any] = cache.setdefault("organisations", {})
+    lead_ids = {s.raw.get("lead_org_id") for s in signals if s.source == "gtr"} - {"", None}
+    missing = [
+        oid for oid in lead_ids
+        if not isinstance(org_cache.get(oid), dict) or "reg_number" not in org_cache[oid]
+    ]
+    logger.info("Resolving lead organisations: %d unique, %d not cached", len(lead_ids), len(missing))
+    for i, oid in enumerate(missing, start=1):
+        details = _fetch_org_details(oid)
+        if details:
+            org_cache[oid] = details
+        if i % 200 == 0:
+            save_name_cache(cache)  # checkpoint: a killed run still keeps its lookups
+    save_name_cache(cache)
+    for s in signals:
+        entry = org_cache.get(s.raw.get("lead_org_id") or "")
+        if isinstance(entry, dict) and entry.get("name"):
+            s.raw["lead_org_name"] = entry["name"]
+            s.raw["lead_org_regnum"] = entry.get("reg_number", "")
