@@ -209,15 +209,27 @@ def fetch_signals(*, today: Optional[date] = None) -> list[Signal]:
     today = today or date.today()
     since = today - timedelta(days=LOOKBACK_DAYS)
     countries = sorted(TARGET_COUNTRIES)
+    # Cursor paging past page 1 needs an API key (HTTP 401 seen live, Dec 2026). Without a
+    # key, try plain page numbers instead and stop at the first refusal.
+    has_key = bool(os.environ.get("OPENALEX_API_KEY", "").strip())
     cursor = "*"
     seen: dict[str, Signal] = {}
     pages = works = 0
     while cursor and pages < MAX_PAGES:
+        params = {"filter": _filter(since, countries), "per-page": PER_PAGE, "select": SELECT}
+        if has_key:
+            params["cursor"] = cursor
+        else:
+            params["page"] = pages + 1
         try:
-            data = _get({"filter": _filter(since, countries), "per-page": PER_PAGE,
-                         "cursor": cursor, "select": SELECT})
+            data = _get(params)
         except OpenAlexError as exc:
-            logger.error("OpenAlex page %d failed: %s", pages + 1, exc)
+            msg = str(exc)
+            if "401" in msg and not has_key:
+                logger.error("OpenAlex refused page %d without an API key; add the OPENALEX_API_KEY "
+                             "secret (free at https://openalex.org/settings/api) to read all pages", pages + 1)
+            else:
+                logger.error("OpenAlex page %d failed: %s", pages + 1, msg[:300])
             break
         pages += 1
         results = data.get("results") or []
@@ -231,8 +243,9 @@ def fetch_signals(*, today: Optional[date] = None) -> list[Signal]:
             sig = work_to_signal(w)
             if sig:
                 seen[sig.dedup_key()] = sig
-        cursor = (data.get("meta") or {}).get("next_cursor")
-        if not results:
+        if has_key:
+            cursor = (data.get("meta") or {}).get("next_cursor")
+        if not results or len(results) < PER_PAGE:
             break
     logger.info("OpenAlex: %d works read over %d pages, %d company-affiliated domain signals",
                 works, pages, len(seen))

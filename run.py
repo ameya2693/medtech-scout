@@ -45,7 +45,7 @@ from core.ip_priority import patent_priorities
 from core.score import score_signals
 from core.subsector import assign_subsectors
 from report import company_led
-from report.markdown import _watchlist_section, build_filtered_report, build_report
+from report.markdown import _watchlist_section, ai_native_section, build_filtered_report, build_report
 from sources import companies_house
 from sources import cordis, gtr
 from state.store import DEFAULT_STATE_PATH, load_seen_keys, save_seen_keys
@@ -234,6 +234,8 @@ def main(argv: list[str] | None = None) -> int:
     logger.info("Diffing against previous state (%s)...", args.state_path)
     seen_before = load_seen_keys(args.state_path)
     current_keys = {s.dedup_key() for s in scored}
+    if AI_NATIVE:   # papers/GitHub/HF rank in their own section, so track them too
+        current_keys |= {s.dedup_key() for s in candidates if s.source in ("openalex", "github", "huggingface")}
     new_keys = current_keys - seen_before
     logger.info("%d signals new since last run", len(new_keys))
 
@@ -263,7 +265,8 @@ def main(argv: list[str] | None = None) -> int:
     report_kwargs = {}
     if AI_NATIVE:
         pipeline_keys = {company_key(o) for s in candidates for o in s.organisations}
-        extra_sections = (extra_sections or []) + _watchlist_section(load_watchlist(), pipeline_keys)
+        extra_sections = ((extra_sections or []) + ai_native_section(candidates, new_keys)
+                          + _watchlist_section(load_watchlist(), pipeline_keys))
         report_kwargs = {
             "data_sources": "UKRI Gateway to Research + CORDIS (EU Horizon Europe) + OpenAlex "
                             "(papers incl. arXiv) + GitHub + Hugging Face",

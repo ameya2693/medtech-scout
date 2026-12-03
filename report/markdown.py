@@ -349,3 +349,35 @@ def build_report(
         "Cross-source clustering (Phase 4) now live; patents and incorporations land in later phases._"
     )
     return "\n".join(lines)
+
+
+def ai_native_section(signals: list[Signal], new_keys: set[str], limit: int = 30) -> list[str]:
+    """Papers, GitHub orgs and Hugging Face orgs ranked on their own. Their scores are not
+    comparable with grants (no commercial-track bonus), so in one list they never surface."""
+    picks = [s for s in sorted(signals, key=lambda x: -x.score)
+             if s.source in ("openalex", "github", "huggingface")][:limit]
+    if not picks:
+        return []
+    lines = [
+        "## 🧪 AI-native signals — papers, GitHub and Hugging Face",
+        "",
+        "> Ranked separately from grants. Papers: OpenAlex works with a UK/EU/India company "
+        "affiliation (big tech and subsidiaries dropped). GitHub: young orgs publishing deep-tech AI "
+        "code. Hugging Face: published models/datasets from a company found elsewhere.",
+        "",
+        "| # | Source | Title | Company | Region | Company evidence | Date | Score |",
+        "|---|---|---|---|---|---|---|---|",
+    ]
+    for i, s in enumerate(picks, 1):
+        mark = "🆕 " if s.dedup_key() in new_keys else ""
+        orgs = ", ".join(s.raw.get("company_orgs") or s.organisations[:1]) or "—"
+        title = s.title.replace("|", "/")[:80]
+        if s.url:
+            title = f"[{title}]({s.url})"
+        cells = [str(i), s.source, f"{mark}{title}", orgs.replace("|", "/")[:50],
+                 ", ".join(s.raw.get("regions") or []) or "—",
+                 (s.raw.get("company_evidence") or "—").replace("|", "/")[:60],
+                 s.signal_date.isoformat() if s.signal_date else "—", str(s.score)]
+        lines.append("| " + " | ".join(cells) + " |")
+    lines.append("")
+    return lines

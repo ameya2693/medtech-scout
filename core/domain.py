@@ -402,12 +402,15 @@ PROFILES: dict[str, dict] = {
             "J.P. MORGAN", "JPMORGAN", "GOLDMAN SACHS", "LLOYDS", "HSBC", "BARCLAYS", "FUJITSU",
             "SPOTIFY", "HONDA", "BOSTON CONSULTING", "MCKINSEY", "COHERE", "ELSEVIER", "SPRINGER",
             "SYSTEMS, APPLICATIONS", "BLOOMBERG", "THOMSON REUTERS", "PHILIPS", "NOKIA BELL",
+            "CADENCE DESIGN", "SYNOPSYS", "SIEMENS INDUSTRY SOFTWARE",
         ],
         # Research bodies specific to AI that the generic academic markers miss.
         "extra_academic_markers": [
             "alan turing", "hartree centre", "inria", "dfki", "ellis unit", "cineca",
             "barcelona supercomputing", "iit ", "indian institute", "iisc", "tifr", "csir",
             "c-dac", "centre for development of advanced computing", "allen institute",
+            # seen in the first live run (3 Dec 2026): hospital groups and research GmbHs
+            "humanitas", "angewandte mikro", "istituto", "instituto", "fondazione",
         ],
         "cpc_classes": ["G06N", "G06N3", "G06N20", "G16B40", "G16C20", "G16H50", "G06V", "G05B13"],
     },

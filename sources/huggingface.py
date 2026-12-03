@@ -209,8 +209,12 @@ def corroborate(signals: list[Signal], *, client: Optional[Client] = None,
             entry = {"fetched": date.today().isoformat(), "info": info}
             cache[key] = entry
             checked += 1
-        if entry.get("info"):
-            out.append(to_signal(display, entry["info"]))
+        info = entry.get("info")
+        # An org with nothing published is a placeholder account, not corroboration
+        # (first live run: 13 of 17 name matches had 0 models, 0 datasets, 0 spaces).
+        if info and (int(info.get("models") or 0) + int(info.get("datasets") or 0)
+                     + int(info.get("spaces") or 0)) > 0:
+            out.append(to_signal(display, info))
     _save(cache, cache_path)
-    logger.info("Hugging Face: %d companies checked this run, %d with an org", checked, len(out))
+    logger.info("Hugging Face: %d companies checked this run, %d with a non-empty org", checked, len(out))
     return out

@@ -184,3 +184,27 @@ def test_openalex_emits_small_target_company_and_skips_subsidiary():
     assert "Fujitsu (GB)" not in s.raw["company_orgs"]
     assert s.raw["regions"] == ["India", "UK"] and s.raw["company_confidence"] == 1.0
     assert s.people == ["A. Founder", "D. Startup"]
+
+
+class EmptyHF(FakeHF):
+    def get(self, path, params=None):
+        if path.endswith("/overview"):
+            return {"fullname": "Acme AI Ltd", "numModels": 0, "numDatasets": 0, "numSpaces": 0, "numFollowers": 1}
+        if path == "/models":
+            return []
+        return super().get(path, params)
+
+
+def test_empty_hugging_face_org_is_not_corroboration(tmp_path):
+    gh = github_orgs.org_to_signal(_org(), REPOS, TODAY)
+    assert huggingface.corroborate(score_signals([gh], today=TODAY), client=EmptyHF(),
+                                   cache_path=tmp_path / "hf.json") == []
+
+
+def test_ai_native_section_lists_non_grant_signals():
+    from report.markdown import ai_native_section
+    gh = github_orgs.org_to_signal(_org(), REPOS, TODAY)
+    grant = Signal(source="gtr", signal_type=SignalType.GRANT, title="g", external_id="G9", raw={"matched_terms": []})
+    lines = ai_native_section(score_signals([gh, grant], today=TODAY), {gh.dedup_key()})
+    body = "\n".join(lines)
+    assert "GitHub org Acme AI" in body and "| gtr |" not in body and "🆕" in body
