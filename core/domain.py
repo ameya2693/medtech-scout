@@ -15,6 +15,8 @@ A profile may also carry optional keys:
     extra_large_corporates   sector incumbents (no company bonus, never anchor a cluster)
     cpc_classes              CPC classes for the (not yet built) patent phase
     ip_categories            technology areas used to flag findings for the patent phase
+    weak_terms               generic terms that pass the domain gate but earn no topic points
+                             (when set, application terms are weak too)
     org_stoplist             exact normalised names that never anchor a cluster or lead
     title_stoplist           regexes; GtR/CORDIS projects whose TITLE matches are dropped
     gtr_max_pages            GtR pages (x25 records) per search term, default 8
@@ -160,8 +162,16 @@ PROFILES: dict[str, dict] = {
             "quantum computing", "quantum technolog", "artificial intelligence", "machine learning",
             "edge computing", "computing", "low power", "low-power", "energy-efficient",
             "energy efficient", "energy efficiency", "sensor", "sensing", "imaging", "display",
-            "foundry", "fabrication", "manufactur", "supply chain", "commercialis", "commercializ",
-            "prototype", "scale-up", "efficiency", "bandwidth", "renewable", "grid",
+            "foundry", "bandwidth", "renewable", "grid",
+        ],
+        # Generic words: they still help an abstract pass the domain gate, but earn no
+        # topic-proximity points, so "semiconductor ... manufacturing" can't outrank
+        # "GaN HEMT" or "silicon photonics". All application terms are treated as weak too.
+        "weak_terms": [
+            "semiconductor", "photonic", "wafer", "transistor", "cmos", "integrated circuit",
+            "microelectronic", "nanoelectronic", "waveguide", "microchip", "silicon chip",
+            "semiconductor chip", "microcontroller", "microprocessor", "fpga", "epitaxial",
+            "power electronics", "power device", "power module", "graphene", "mems",
         ],
         "strong_terms": [
             "compound semiconductor", "silicon carbide", "gallium nitride", "gallium oxide",
@@ -194,6 +204,9 @@ PROFILES: dict[str, dict] = {
             "imec", "cea-leti", "commissariat a l energie", "tyndall", "silicon saxony",
             "joanneum", "sintef", "toegepast natuurwetenschappelijk", "consiglio nazionale",
             "facilities council", "electronics skills foundation",
+            # seen in the first live run (3 Dec 2026): research labs, test houses, consultancies
+            "angewandte mikro und optoelektronik", "silicon austria labs", "tuv nord",
+            "alter technology", "eura ag", "oboe ipr",
         ],
         # Upper-case, word-bounded. A leading '^' anchors to the start of the name, so
         # 'Arm Limited' hits but 'Robotic Arm Ltd' does not.
@@ -207,7 +220,7 @@ PROFILES: dict[str, dict] = {
             "OSRAM", "NEXPERIA", "VISHAY", "MICROCHIP TECHNOLOGY", "IQE", "OXFORD INSTRUMENTS",
             "COHERENT", "LUMENTUM", "AIXTRON", "SPTS", "SONY", "IBM", "HUAWEI", "NOKIA",
             "ERICSSON", "BRITISH TELECOMMUNICATIONS", "THALES", "BAE SYSTEMS", "LEONARDO",
-            "AIRBUS", "ROLLS-ROYCE", "JAGUAR LAND ROVER",
+            "AIRBUS", "ROLLS-ROYCE", "JAGUAR LAND ROVER", "MELLANOX", "TOSHIBA", "SEAGATE",
         ],
         "ip_categories": {
             "wide-bandgap power devices": {
@@ -217,13 +230,15 @@ PROFILES: dict[str, dict] = {
                 "cpc": ["H10D", "H01L21/02", "H02M"], "weight": 1.0,
             },
             "photonic integration": {
-                "terms": ["photonic", "silicon nitride waveguide", "lithium niobate", "co-packaged optics",
+                "terms": ["silicon photonic", "integrated photonic", "photonic integrated", "photonic chip",
+                          "silicon nitride waveguide", "lithium niobate", "co-packaged optics",
                           "optical transceiver", "vcsel", "laser diode", "semiconductor laser",
                           "quantum dot laser", "indium phosphide", "micro-led", "microled", "photodetector"],
                 "cpc": ["G02B6/12", "G02F1", "H01S5", "H10H"], "weight": 1.0,
             },
             "packaging and heterogeneous integration": {
-                "terms": ["packaging", "heterogeneous integration", "3d integration", "through-silicon via",
+                "terms": ["semiconductor packaging", "advanced packaging", "chip packaging",
+                          "heterogeneous integration", "3d integration", "through-silicon via",
                           "wafer bonding", "hybrid bonding", "flip-chip", "chiplet"],
                 "cpc": ["H01L23", "H01L25", "H01L21/50"], "weight": 1.0,
             },
@@ -232,7 +247,8 @@ PROFILES: dict[str, dict] = {
                 "cpc": ["G06N3/063", "H10B", "H10N"], "weight": 1.0,
             },
             "epitaxy and materials growth": {
-                "terms": ["epitax", "mocvd", "molecular beam epitaxy", "wafer", "substrate"],
+                "terms": ["epitax", "mocvd", "molecular beam epitaxy", "crystal growth",
+                          "sic wafer", "sic substrate", "gan substrate"],
                 "cpc": ["C30B", "C23C16", "H01L21/02"], "weight": 0.9,
             },
             "MEMS": {
@@ -330,6 +346,12 @@ DOMAIN_TITLE = _PROFILE.get("title") or f"{DOMAIN_NAME.capitalize()} Venture Sco
 if DOMAIN_NAME == "medtech":
     DOMAIN_TITLE = "Medtech Venture Scout"
 IP_CATEGORIES: dict[str, dict] = _PROFILE.get("ip_categories", {})
+# Terms that count for the domain gate but earn no topic-proximity points (empty for
+# medtech/climate, so their scoring is unchanged).
+WEAK_TERMS: set[str] = (
+    {t.lower() for t in _PROFILE.get("weak_terms", [])}
+    | ({t.lower() for t in _PROFILE["application_terms"]} if _PROFILE.get("weak_terms") else set())
+)
 PLATFORM_TERMS = _PROFILE["platform_terms"]
 APPLICATION_TERMS = _PROFILE["application_terms"]
 STRONG_TERMS = _PROFILE["strong_terms"]

@@ -122,12 +122,15 @@ def _ip_section(company_rows: list, university_rows: list) -> list[str]:
         lines.append("")
     if university_rows:
         lines += ["### University-led projects with no company yet", "",
-                  "| Priority | Lead institution | Project | Technology area | CPC to query |",
+                  "> Ranked by technology area and grant score; no company exists yet, so these are "
+                  "watch items rather than High/Medium/Low priorities.",
+                  "",
+                  "| # | Lead institution | Project | Technology area | CPC to query |",
                   "|---|---|---|---|---|"]
-        for f in university_rows:
+        for i, f in enumerate(university_rows, start=1):
             s = f.signals[0]
             lines.append(
-                f"| {f.label} ({f.priority}) | {f.name} | {s.title.replace('|', '/')[:80]} | "
+                f"| {i} | {f.name} | {s.title.replace('|', '/')[:80]} | "
                 f"{', '.join(f.areas[:2])} | {', '.join(f.cpc[:5])} |"
             )
         lines.append("")

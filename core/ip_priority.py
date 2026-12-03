@@ -18,11 +18,12 @@ No external calls; works on whatever the run already holds.
 """
 from __future__ import annotations
 
+import re
 from dataclasses import dataclass, field
 from typing import Optional
 
 from core.cluster import _anchor_companies, company_key
-from core.domain import IP_CATEGORIES, _ACADEMIC_MARKER_RE, is_company_org
+from core.domain import IP_CATEGORIES, STRONG_TERMS, WEAK_TERMS, _ACADEMIC_MARKER_RE, is_company_org
 from core.models import Signal
 from sources.companies_house import age_years, is_dead
 
@@ -36,6 +37,9 @@ HIGH, MEDIUM = 3.0, 2.0
 
 MAX_COMPANY_ROWS = 12
 MAX_UNIVERSITY_ROWS = 6
+MAX_CONSORTIUM_ORGS = 8
+_STRONG = {t.lower() for t in STRONG_TERMS}
+_UNI_RE = re.compile(r"universit|college|school of|institut|hochschule|politecnic|polytechn", re.I)
 
 
 @dataclass
@@ -75,13 +79,19 @@ def classify(signals: list[Signal]) -> tuple[float, list[str], list[str]]:
     return hits[0][1]["weight"], [h[0] for h in hits], cpc
 
 
+def _specific(s: Signal) -> bool:
+    """At least one matched term that is not a generic (weak) word."""
+    return any(t not in WEAK_TERMS for t in s.raw.get("matched_terms", []))
+
+
 def _universities(signals: list[Signal]) -> list[str]:
+    """Academic / research partners, actual universities first."""
     out: list[str] = []
     for s in signals:
         for o in s.organisations:
             if not is_company_org(o) and _ACADEMIC_MARKER_RE.search(o) and o not in out:
                 out.append(o)
-    return out
+    return sorted(out, key=lambda o: not _UNI_RE.search(o))
 
 
 def _company_info_for(key: str, signals: list[Signal]) -> Optional[dict]:
@@ -102,6 +112,9 @@ def _company_findings(candidates: list[Signal]) -> list[IPFinding]:
 
     findings: list[IPFinding] = []
     for key, sigs in by_company.items():
+        sigs = [s for s in sigs if _specific(s)]
+        if not sigs:
+            continue
         weight, areas, cpc = classify(sigs)
         if not areas:
             continue
@@ -119,8 +132,8 @@ def _company_findings(candidates: list[Signal]) -> list[IPFinding]:
         elif age is not None and age < 5:
             priority += YOUNG_BONUS + (VERY_YOUNG_EXTRA if age < 3 else 0.0)
             if unis:
-                why.append(f"{age}y-old company with a university partner ({unis[0]}): check whether core IP "
-                           "is assigned to the company or licensed from the university")
+                why.append(f"{age}y-old company with a research partner ({unis[0]}): check whether core IP "
+                           "is assigned to the company or licensed from that partner")
             else:
                 why.append(f"{age}y-old company: check whether founders' filings are assigned to it")
         elif age is not None and age > 15:
@@ -129,7 +142,7 @@ def _company_findings(candidates: list[Signal]) -> list[IPFinding]:
 
         if unis and not (age is not None and age < 5):
             priority += UNIVERSITY_PARTNER_BONUS
-            why.append(f"university partner ({unis[0]}): joint or university-owned filings would show who holds the IP")
+            why.append(f"research partner ({unis[0]}): joint or partner-owned filings would show who holds the IP")
         elif unis:
             priority += UNIVERSITY_PARTNER_BONUS
 
@@ -151,14 +164,16 @@ def _company_findings(candidates: list[Signal]) -> list[IPFinding]:
 
 
 def _university_findings(candidates: list[Signal]) -> list[IPFinding]:
-    pool = [s for s in candidates if s.organisations and not _anchor_companies(s)]
+    pool = [s for s in candidates
+            if s.organisations and len(s.organisations) <= MAX_CONSORTIUM_ORGS and not _anchor_companies(s)
+            and any(t in _STRONG for t in s.raw.get("matched_terms", []))]
     pool = [s for s in pool if s.raw.get("grant_category", "").lower().find("studentship") < 0]
     out: list[IPFinding] = []
     for s in sorted(pool, key=lambda s: s.score, reverse=True):
         weight, areas, cpc = classify([s])
         if weight < 0.8:
             continue
-        unis = _universities([s])
+        unis = [u for u in _universities([s]) if _UNI_RE.search(u)]
         if not unis:
             continue
         out.append(IPFinding(

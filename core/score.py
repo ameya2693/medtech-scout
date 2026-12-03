@@ -30,7 +30,7 @@ from __future__ import annotations
 
 from datetime import date
 
-from core.domain import PRIORITY_FUNDERS, STRONG_TERMS, any_company_org, grant_category_track
+from core.domain import PRIORITY_FUNDERS, STRONG_TERMS, WEAK_TERMS, any_company_org, grant_category_track
 from core.models import Signal, SignalType
 
 # How recent is "recent"? Translational grants stay relevant signal for a
@@ -76,9 +76,12 @@ _STRONG_TERMS_LOWER = {t.lower() for t in STRONG_TERMS}
 
 def _topic_proximity_score(signal: Signal) -> tuple[float, str]:
     terms = signal.raw.get("matched_terms", [])
-    n = min(len(terms), TOPIC_TERM_CAP)
+    specific = [t for t in terms if t not in WEAK_TERMS]   # WEAK_TERMS is empty for medtech
+    n = min(len(specific), TOPIC_TERM_CAP)
     score = n * TOPIC_TERM_WEIGHT
     reason = f"topic proximity: {n} matched term(s) (+{score:.2f})"
+    if len(specific) < len(terms):
+        reason += f", {len(terms) - len(specific)} generic term(s) not counted"
     if any(t in _STRONG_TERMS_LOWER for t in terms):
         score += STRONG_TERM_BONUS
         reason += f", strong-term match (+{STRONG_TERM_BONUS:.2f})"
