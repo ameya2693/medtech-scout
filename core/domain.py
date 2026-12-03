@@ -186,7 +186,7 @@ PROFILES: dict[str, dict] = {
             "facilities council", "electronics skills foundation",
             # seen in the first live run (3 Dec 2026): research labs, test houses, consultancies
             "angewandte mikro und optoelektronik", "silicon austria labs", "tuv nord",
-            "alter technology", "eura ag", "oboe ipr",
+            "alter technology", "eura ag", "oboe ipr", "manufacturing technology centre", "sciprom",
         ],
         # Upper-case, word-bounded. A leading '^' anchors to the start of the name, so
         # 'Arm Limited' hits but 'Robotic Arm Ltd' does not.
@@ -201,10 +201,13 @@ PROFILES: dict[str, dict] = {
             "COHERENT", "LUMENTUM", "AIXTRON", "SPTS", "SONY", "IBM", "HUAWEI", "NOKIA",
             "ERICSSON", "BRITISH TELECOMMUNICATIONS", "THALES", "BAE SYSTEMS", "LEONARDO",
             "AIRBUS", "ROLLS-ROYCE", "JAGUAR LAND ROVER", "MELLANOX", "TOSHIBA", "SEAGATE",
+            "TELEDYNE", "SENKO", "FILTRONIC",
         ],
         "ip_categories": {
             "wide-bandgap power devices": {
-                "terms": ["silicon carbide", "sic ", "4h-sic", "gallium nitride", "gan-", "gan ",
+                # leading spaces matter: "gan " alone matches "began", "sic " matches "basic"
+                "terms": ["silicon carbide", " sic ", " sic-", "4h-sic", "3c-sic", "gallium nitride",
+                          " gan ", " gan-",
                           "gallium oxide", "ga2o3", "wide bandgap", "wide-bandgap",
                           "power semiconductor", "power device", "power module"],
                 "cpc": ["H10D", "H01L21/02", "H02M"], "weight": 1.0,
@@ -243,7 +246,7 @@ PROFILES: dict[str, dict] = {
             # Design IP is often kept as trade secret / licensed RTL rather than patented,
             # so a patent search tells you less here.
             "chip design and architecture": {
-                "terms": ["risc-v", "chip design", "asic", "system-on-chip", "system on chip",
+                "terms": ["risc-v", "chip design", " asic", "system-on-chip", "system on chip",
                           "electronic design automation", "processor", "accelerator", "fpga"],
                 "cpc": ["G06F30", "G06F15/78", "G06F9/30"], "weight": 0.6,
             },
