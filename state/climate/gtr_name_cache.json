@@ -178,7 +178,11 @@
       "has_regnum": false,
       "reg_number": ""
     },
-    "F1441F1E-4CB8-4D16-8114-829A9122FCCF": "UNIVERSITY OF ULSTER",
+    "F1441F1E-4CB8-4D16-8114-829A9122FCCF": {
+      "name": "UNIVERSITY OF ULSTER",
+      "has_regnum": false,
+      "reg_number": ""
+    },
     "4A830112-CD1E-42C1-8454-42028551908B": {
       "name": "INVITRON LIMITED",
       "has_regnum": false,
@@ -325,7 +329,11 @@
       "reg_number": ""
     },
     "CF7AAB45-4593-4C45-BE52-3DBA113D780E": "CAPILLARY FILM TECHNOLOGY LTD",
-    "8B595132-049C-4500-A9B6-EE31F57B1B88": "UNIVERSITY OF EDINBURGH",
+    "8B595132-049C-4500-A9B6-EE31F57B1B88": {
+      "name": "UNIVERSITY OF EDINBURGH",
+      "has_regnum": false,
+      "reg_number": ""
+    },
     "A201A118-ECDC-42E1-B04D-9A5FE042B05D": "OXFORD NANOIMAGING LIMITED",
     "B2ACBF49-D3F4-422C-B86D-08E99112DBF1": "CARDIFF UNIVERSITY",
     "8983B985-12A7-407C-8118-A914F92732A0": "UNIVERSITY OF HULL",
@@ -577,6 +585,1011 @@
       "name": "QUEEN MARY UNIVERSITY OF LONDON",
       "has_regnum": false,
       "reg_number": ""
+    },
+    "FE99120A-F71B-4B7D-9B86-6A92DCBEB456": {
+      "name": "BARINGA PARTNERS LLP",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "422ED10C-6175-42A7-9702-A6CA03B51670": {
+      "name": "AMERESCO LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "7D308620-83E3-4441-AD10-2BE93A50D0C3": {
+      "name": "COPPER CONSULTANCY LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "7EB8D798-FAAB-490A-B4CD-90630D10CC22": {
+      "name": "CARISBROOKE SHIPPING LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "B04AB427-1886-4300-A4A1-C7AF708D99F7": {
+      "name": "WATERWHELM LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "C9206FC2-3961-46D6-8438-529EA4CE9D9E": {
+      "name": "THE MANUFACTURING TECHNOLOGY CENTRE LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "FF9A4CEB-ABBA-4A3F-AC44-B0D16E4ACF78": {
+      "name": "UNIVERSITY OF SOUTH WALES",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "C17C0392-40CF-44CF-8A6C-32F44194E4E9": {
+      "name": "PYTERRA LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "489B01AD-F1AB-48E5-84C9-7579AA8C41C1": {
+      "name": "I C CONSULTANTS LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "BC49C61D-4B94-40BC-9025-5D603A939217": {
+      "name": "ASSOCIATED BRITISH PORTS",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "DB45E092-D9F5-4608-8528-D79F20885F07": {
+      "name": "UNIVERSITY OF NEWCASTLE UPON TYNE",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "3FAC965D-9137-4AA2-A7A3-A049C003C88B": {
+      "name": "LUX INDUSTRIES LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "4DC1A199-686B-49EA-AF1F-487738C40280": {
+      "name": "CLING SYSTEMS AB",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "D0842C1D-2887-470F-8F11-D3336A7E9E46": {
+      "name": "HYDROLUMINUM LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "2E9C4010-E3CF-4920-8F9E-A8E52A0B6D70": {
+      "name": "MARTIN WARD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "FDECC7AC-94AA-4BD8-B527-842F681913CC": {
+      "name": "MARLEC ENGINEERING COMPANY LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "15672063-15A7-4609-9165-DD10B66B1CB2": {
+      "name": "LINCOLN STORM LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "90CC4E2B-4DC0-4A28-AFD9-48A4338A41BE": {
+      "name": "WALES & WEST UTILITIES LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "10549A66-EB8B-48C0-B477-EAD51BB31235": {
+      "name": "E3DESIGN LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "B949DDAC-714E-493C-8F82-1E5579EB5506": {
+      "name": "ALL-I@MOVEO LTD.",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "F75FAF70-DB68-4911-B03E-7CAEE0ACD875": {
+      "name": "GREEN GAUNTTLET LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "82A7FD98-BACB-4676-8A7C-20ACBEBB958E": {
+      "name": "UNIVERSITY OF ST ANDREWS",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "00E073D4-6C65-440B-B31A-80F6432EAB0D": {
+      "name": "GENCOA LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "4B584FEC-EEF5-47DB-9FDD-4C2A3D3CE8D7": {
+      "name": "UNIVERSITY OF YORK",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "E75B965D-C65D-435E-A4AC-6F84D63BB085": {
+      "name": "MONTROSE PORT AUTHORITY",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "BC4D0218-3234-4BC7-8B8D-728F4FB5F883": {
+      "name": "OFFSHORE RENEWABLE ENERGY CATAPULT",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "406C96CA-D967-48D1-B9F0-2FF62324C8DE": {
+      "name": "SMART METERING SYSTEMS PLC",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "136BCDA0-8369-48C9-99A7-B4E86AE72EFF": {
+      "name": "HERIOT-WATT UNIVERSITY",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "C4FA2C96-80B9-4847-A57B-CDD865E76EAA": {
+      "name": "PAMAFRICA GREEN POWER GENERATION COMPANY LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "AE8992CA-2082-48C0-9C93-3A8F9A66D2DD": {
+      "name": "SEABOUND CARBON LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "1230DEC7-EDC1-438A-AE76-30535072CB6B": {
+      "name": "SSR SYSTEMS ENGINEERING LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "07758CE8-B289-4C6D-AA9F-A7AF4690A64D": {
+      "name": "TRANSFORMATIONAL ENERGY LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "2FE5A1AE-3221-4C22-9A9E-C8E67EB62CE8": {
+      "name": "THINKCLOCK LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "582BDBAC-74DC-4584-B1B2-38BF79EC5A62": {
+      "name": "SMART GRID CONTROLS LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "B094179D-3737-462D-BF79-30B7C0338BF4": {
+      "name": "SOUTHAMPTON CITY COUNCIL",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "53A79392-D389-4395-884D-2F2D652D357F": {
+      "name": "NEELA BIOTECH LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "B183CA27-359C-41DF-9A15-26C0C42786AE": {
+      "name": "MICRO THERMAL ENERGY LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "058384E1-A28E-44A2-9981-F430A29DD5F1": {
+      "name": "WSP UK LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "5BB41470-5961-45B8-BCFA-73AA043D7BDA": {
+      "name": "JG MARITIME SOLUTIONS LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "DAC8DE16-73A7-42E4-8CE2-93CA027D131B": {
+      "name": "MAT ZERO HEAT LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "EB3E834D-F088-4E8A-98BC-7728C073C6C1": {
+      "name": "SOLTROPY LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "F6FD3838-6132-4A65-AE25-80F657FC212E": {
+      "name": "TEESSIDE UNIVERSITY",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "1AC22E54-0C53-432C-854E-AA2305CCE76D": {
+      "name": "ASTUTE CENTRE OF EXCELLENCE",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "CA76F1DC-B33D-474F-A7FC-930A36C10114": {
+      "name": "AVANZE DYNAMICS LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "75B2C02E-38CD-4787-ABBE-459732D1048B": {
+      "name": "UNIVERSITY OF STRATHCLYDE",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "AA042DDB-BE14-4021-A12B-BD9E4594CC5B": {
+      "name": "HINCKLEY EWASTE RECYCLING",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "1F07A428-6D76-4340-B6AC-A450DA165356": {
+      "name": "THE BIORENEWABLES DEVELOPMENT CENTRE LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "3957D133-16A1-43C6-A509-49A3C1EED064": {
+      "name": "KINGS COLLEGE LONDON",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "7367D0F6-8CBC-41BF-BE95-F66AFD0D30B4": {
+      "name": "LATENT DRIVE LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "E6D4A16D-E4E3-4E8E-B127-0DA8DD9E78B9": {
+      "name": "GRAPHENERGYTECH LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "408150AF-20D9-41A2-BB94-CEF294FE29A9": {
+      "name": "ALTILIUM METALS LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "162F6361-BB2A-4D63-951B-F5C3051A4B9F": {
+      "name": "NORTHERN POWERGRID LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "B3463281-EA54-465E-8FE1-D39B568E9916": {
+      "name": "NORTHERN POWERGRID (NORTHEAST) LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "419F48AB-53D5-4DA8-9BDE-E3B14CC4D11A": {
+      "name": "PORTLAND PORT LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "005FF5FB-5D22-42DA-BCBD-696E64557B2D": {
+      "name": "SEVERNNET LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "937CDF5A-7AE3-4B27-9010-51A367B2A7E4": {
+      "name": "MECHAPRES LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "A7511831-607B-4196-A226-870292A6A98D": {
+      "name": "UNIVERSITY OF CAMBRIDGE",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "6D166435-C6A0-4C86-A83D-4F96E46C019E": {
+      "name": "LANE CLARK & PEACOCK LLP",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "F8E12FB9-68AA-4D6C-BAB8-BDFB7DD247E8": {
+      "name": "CYANOCAPTURE LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "0BB501DC-8E79-41A1-90EA-6AB498CF9DB9": {
+      "name": "ARTEMIS TECHNOLOGIES LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "2354B811-F826-4E87-800B-9C69E3E606A7": {
+      "name": "EWASTE INTEL COLLECTORS LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "312AFAAB-5308-4125-A190-2AD1C2E9E5DC": {
+      "name": "COX POWERTRAIN LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "22505964-7B83-49CA-8DE9-649AF1CF70BB": {
+      "name": "LOMAR LABS UK LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "842C42EF-DA92-4FA9-8D02-0E6CD3D7468B": {
+      "name": "KI HYDROGEN LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "69B5D1A9-DC03-48CD-8BA0-62228DE35D57": {
+      "name": "EMERALD GREEN POWER LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "3752C582-8ECB-4F5D-8AEC-AF25C79FB680": {
+      "name": "E.ON UK PLC",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "D53CD2A0-563A-4D3E-BF91-4908A562C9B5": {
+      "name": "CRANFIELD UNIVERSITY",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "1DB1D95E-D1C7-4A47-AD48-99A0DF12A101": {
+      "name": "SKIBRO TECHNOLOGIES LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "46A7AB22-625C-49CA-B9F3-63DD2F5FC080": {
+      "name": "THERMOELECTRIC CONVERSION SYSTEMS LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "D1DC10BD-4210-4AEC-851B-60AAD9F85CCF": {
+      "name": "RENEWABLE CIRCLE SOLUTIONS (PTY) LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "FF348F08-C2B2-4CCA-815D-EB5AC7945470": {
+      "name": "TIWAKIKI CONSULTING LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "E7C12FF0-984A-4BCF-954D-E5A9053D35A6": {
+      "name": "DEEP TECH CONSULTING LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "AB62A12D-12D6-4250-BA77-1F847FFB45ED": {
+      "name": "PHOTOCENTRIC LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "82F0BBB9-343C-4FBF-B640-CADBF244DFC5": {
+      "name": "FREEPORT EAST LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "0C25415E-75DA-4C35-8520-AB6068A087A4": {
+      "name": "BPP CABLES LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "A3D2E20D-595C-45D4-B768-52FDCF7CB4F6": {
+      "name": "SIMANALYTICA LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "1387B5FA-712C-4A6D-9D8D-A1658F8B9EEC": {
+      "name": "NATIONAL GRID ELECTRICITY DISTRIBUTION PLC",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "30D06DE8-5DE2-4CC6-B2A8-0E2C73B80F2F": {
+      "name": "UK POWER NETWORKS (OPERATIONS) LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "BEDEA3CE-63BD-4295-844C-B516524C19A9": {
+      "name": "ULTIMA FORMA LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "F64CD775-FA0D-48BA-A6CD-FCD600A8E854": {
+      "name": "DFDS LOGISTICS LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "BC1F04A5-2D5C-45C7-B98C-3115BA513F7D": {
+      "name": "MONBAT AD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "2B8F7B5A-B981-4D52-B425-4232DC3F9824": {
+      "name": "TREE ASSOCIATES LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "D62D0A31-F627-4EF8-9B4B-4C87AB1C852E": {
+      "name": "BRUNEL UNIVERSITY LONDON",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "7DC515B0-17C1-4D4E-85FD-D4FFE4F617F7": {
+      "name": "DECIBELS LAB PRIVATE LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "BA8DF777-8B9C-4180-B846-1E17E26D5AC0": {
+      "name": "LOGAN ENERGY LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "61739FB4-D606-445C-AC3E-DB820A389C27": {
+      "name": "NYOBOLT LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "7BFC7EBE-F761-4DB1-BEAE-76562C92DCF8": {
+      "name": "BRAMBLE ENERGY LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "2C7FA3AC-D527-4D62-8FAE-6E6046ED34BB": {
+      "name": "COVENTRY UNIVERSITY",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "2EBCC169-13F8-4E3A-B92F-95BE8AC88DF6": {
+      "name": "UNIVERSITY OF NOTTINGHAM",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "564CA7BA-9837-4DFD-8D83-87A461001F71": {
+      "name": "LUCIDEON LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "CF6CDDC8-6BB2-48D3-968E-D1AF0DF7AF18": {
+      "name": "STANDARD MICROFINANCE BANK LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "D360ED82-BF18-47D9-90B7-D22644016704": {
+      "name": "TARGE TOWING LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "254CBA51-C13C-4B3C-8196-496DF9A2C5F2": {
+      "name": "FORTH PORTS LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "5052AB84-BDCC-4045-9718-78EB4F450232": {
+      "name": "CELLOOP LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "397C1F3D-28CB-44AA-8FEF-4A250604EDCE": {
+      "name": "University of Warwick",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "A296694A-A43D-4181-8D62-D7EC65F0568D": {
+      "name": "ENGAS GLOBAL LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "A568EB91-AA0C-469E-9779-FDEA4A560FAC": {
+      "name": "RENEW'N'ABLE MALAWI",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "63E9E9CF-D600-4229-BFD7-F240F824AC7C": {
+      "name": "MITSUBISHI HC CAPITAL UK PLC",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "1498242D-2307-4EAF-9DCC-A4DD195A25AC": {
+      "name": "COOKE AQUACULTURE SCOTLAND LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "87EF5D83-25E5-4BB4-949A-F08A2391778E": {
+      "name": "NEW COLLEGE DURHAM",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "CE545469-A59F-4D04-AD8A-96102A9621CA": {
+      "name": "UNIVERSITY OF THE WEST OF ENGLAND",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "242DBE30-F3EB-430E-A56C-30B5BB280B90": {
+      "name": "CARNOT LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "996CA397-2680-41F4-A481-87AD3D8B2DE0": {
+      "name": "CLEAN AIR POWER GT LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "DE535B2D-C681-4990-9F2F-2A8A5C97956E": {
+      "name": "FABRICNANO LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "75A75B3B-B8DF-4656-8E60-82A71A05EB37": {
+      "name": "UNIVERSITY OF NORTHAMPTON",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "363F318C-DDA4-4E09-9FAD-557A085B7D86": {
+      "name": "FARADAI LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "BF06A9A3-6C15-41DE-A65F-97E4ED3F46AF": {
+      "name": "NANOLAYR UK LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "B902B392-ACE3-4FBF-90F1-D241CAB6C556": {
+      "name": "ELECTRA COMMERCIAL VEHICLES LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "F97D4398-E1E6-4DA3-9013-7108348E231A": {
+      "name": "R.S. BRUCE (METALS & MACHINERY) LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "4D0CE15B-57EE-4450-B7B3-F305B86EE7BE": {
+      "name": "CATTEWATER HARBOUR COMMISSIONERS",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "1268AFFE-5474-4C9A-8CD5-8B1C76A1937F": {
+      "name": "UNIVERSITY OF THE WEST OF SCOTLAND",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "C2C4FF6C-414A-4BB0-90C3-0D3C0C4CEA33": {
+      "name": "BUBLSHOP LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "A381D3BE-58A3-4CE2-94EE-70E47C96E01E": {
+      "name": "ENERGY CARBON LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "C34CBC7B-97E2-4BBB-8045-F27A404D83A0": {
+      "name": "LARNE HARBOUR LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "8DCD09BF-74A2-435D-BF33-0A7207C1B3BC": {
+      "name": "LONDON METROPOLITAN UNIVERSITY",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "F3A20A95-5F51-4750-AF52-577EB24B2B66": {
+      "name": "B9 ENERGY STORAGE LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "DE7B3F00-604A-4229-89C0-AA5D413E657C": {
+      "name": "BATRI LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "8D1633F6-A13B-461F-AD16-84E8FF1F3FC1": {
+      "name": "NORTH NORTHAMPTONSHIRE COUNCIL",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "08B6A911-226A-483D-9521-5653E6C121A4": {
+      "name": "GENUINE H2 LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "B840354E-0560-4A52-94B8-CDEA9187E689": {
+      "name": "SOUTHERN ELECTRIC POWER DISTRIBUTION PLC",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "B584FD4B-817B-495C-AA42-DE98D4E1C9A0": {
+      "name": "TEER COATINGS LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "F8862901-F387-42F3-9509-0A7C4F4078F8": {
+      "name": "WEST OF ENGLAND COMBINED AUTHORITY",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "CE097741-9B70-4D2B-8153-A9CBBEAD512B": {
+      "name": "FIRST CORPORATE SHIPPING LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "5A277FFC-044A-4932-B730-C3724BB8A01C": {
+      "name": "MATERIA.AI LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "9FD7E03B-279C-469A-968A-5D1CB0B71682": {
+      "name": "DALKIA ENERGY SERVICES LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "793243C1-A703-4F4B-B402-6BE21CE452A0": {
+      "name": "STAR REFRIGERATION LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "416590A0-FDFC-430D-9828-97ABD997A439": {
+      "name": "CATAGEN LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "5585CB40-3B7F-4BE2-B9F6-1BAA7B0C0B77": {
+      "name": "SALINE BUSINESS SERVICES LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "500E4AC6-62F8-4106-B46B-B71DF689953E": {
+      "name": "LEEDS CITY COUNCIL",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "D0760E4A-0BC1-4E3E-8265-B2192190B4B2": {
+      "name": "IMPACT LABORATORIES LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "EFC3401D-6D0E-4A04-AC2A-6B36F10A411E": {
+      "name": "PLUSZERO POWER LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "19A3C472-E9FE-4068-8919-40BFD265266F": {
+      "name": "NEO-FOSSIL LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "53F0D3A5-5F07-4D35-B57B-2FFEE0333668": {
+      "name": "ENERGY DIAGNOSTICS LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "B190A5F8-6ACB-482A-8C52-911887527B09": {
+      "name": "DFDS SEAWAYS PLC",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "B06AA33A-3E21-47D6-BBE1-565F142684B4": {
+      "name": "TIONTECH LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "B8AD2300-DC22-46D2-BEE2-30114EEEB01D": {
+      "name": "LEVISTOR LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "355E6BCA-19CD-427C-AA2C-F9E22150196A": {
+      "name": "TRUST ELECTRIC HEATING LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "3D07887A-E448-41C0-94D9-FF1960551393": {
+      "name": "DISTRICT EATING LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "0FA6997C-36CD-40E1-B36A-D90DE97F3718": {
+      "name": "CENTRE FOR ENERGY EQUALITY LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "007D2233-7121-4AA1-81E8-F23EEC5A2F05": {
+      "name": "BRISTOL CITY COUNCIL",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "BA92FB9C-76CF-45FF-A2A4-AAFEF59E6B05": {
+      "name": "NORTH SOMERSET COUNCIL",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "5766C35B-B0BD-4D02-A349-912140525BC0": {
+      "name": "SOLVETEQ LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "CE34E2EE-BCF1-4BE1-A575-721628404FE4": {
+      "name": "HYDROGEN WAVES LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "A53D7A4A-0105-47D5-9ED1-7D16D3456BEE": {
+      "name": "RUX ENERGY UK LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "47AC5C0C-6553-4E0E-B591-65899B6059E4": {
+      "name": "UNIVERSITY OF BIRMINGHAM",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "C750B69A-9867-4D2E-BCB1-9975E3257A55": {
+      "name": "CELLMINE LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "42D44AB8-2534-4A7C-A599-7BC5FA00762A": {
+      "name": "SEVERNSIDE CARBON CAPTURE AND SHIPPING HUB LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "2A6F67AE-78BC-42C3-AF62-E45CE03D96A1": {
+      "name": "EQONIC GROUP LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "A933C3FF-DCA7-4882-86B9-630BFAC67F58": {
+      "name": "HINCKLEY EWASTE RECYCLING UK LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "473CE9C5-68FF-4F3F-AB19-C50EDDA29B1B": {
+      "name": "HYDROSTAR EUROPE LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "3E8EA145-02B2-4CD3-B720-4AB453574B13": {
+      "name": "RUNNYMEDE BOROUGH COUNCIL",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "8119BFDC-FFAA-4E0F-8DF1-2DC4D86B5678": {
+      "name": "ENERGY INNOVATION CENTRE LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "96851522-561F-460B-8423-806DE375ABF0": {
+      "name": "SWANBARTON LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "C4914D92-7FED-4388-85E2-8CFEB39DEEB9": {
+      "name": "JEANIUS TECHNOLOGIES LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "9D2EB31E-E965-49ED-A49A-E95FFD22D861": {
+      "name": "STFC - LABORATORIES",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "856511AC-110D-44C0-A4DB-4E367B70ED12": {
+      "name": "ATLANTIC NANOSYSTEMS LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "FB190B19-A5BA-4188-8ED4-BFAF81A64558": {
+      "name": "EDF ENERGY R&D UK CENTRE LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "C40D1369-1539-45EF-B722-EF7E3B4AC133": {
+      "name": "AM CENTRE OF EXCELLENCE LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "26CA063A-E8C0-4B7F-ABC7-D779E70DA837": {
+      "name": "EXOLUM VENTURES, LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "633557ED-E3FD-48E6-BC5B-245EC884A4B2": {
+      "name": "ILLUMION LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "426A26C0-37D7-45BA-B0AC-7FC49BC54AE8": {
+      "name": "TEPEO LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "99053C8D-E5B9-4161-8546-0B83B2FDF9A1": {
+      "name": "DYNAMIC THERMAL SYSTEMS LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "D4AEBBB7-7D62-48F5-8C26-CED8FDD2A497": {
+      "name": "LONDON SOUTH BANK UNIVERSITY",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "C84AA537-B8AA-4DA7-AF50-B7ECA490F2DE": {
+      "name": "LOUGHBOROUGH UNIVERSITY",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "1A68D227-B801-413C-9113-875CF3C37001": {
+      "name": "RECYCLUS GROUP LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "8647C68E-935E-4C4A-BF43-3C787283249F": {
+      "name": "WD HYDROTECH LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "5836101A-F414-4144-A8E8-520B6950D362": {
+      "name": "ELECTRIC CORBY CIC",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "D813783C-03C7-4453-B9BC-1DA08E641896": {
+      "name": "STAX ENGINEERING LLC",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "EE0BBAC6-6315-436A-B67C-44A34986C383": {
+      "name": "BETTER PLANET (UK) LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "4AA6EB4F-3B9A-448D-8621-46883255E78C": {
+      "name": "BLACK COUNTRY INDUSTRIAL CLUSTER LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "A6CAF5BD-2F5D-45B8-98A9-F10542AD7D4B": {
+      "name": "DB AGRI LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "62CE23F5-5781-4EBA-A726-16A9FD6535F3": {
+      "name": "TOGETHER HOUSING ASSOCIATION LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "6F3F01BE-B645-424E-8C31-DD3505296170": {
+      "name": "LLOYD'S REGISTER EMEA",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "3E4C5BC1-2039-42AA-8DB3-52FE73A3F054": {
+      "name": "CITY SCIENCE CORPORATION LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "66C632A1-1E56-4B98-A58B-3B4F7ACED1FE": {
+      "name": "INFLO LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "8BB505B7-D03F-4C5C-8668-D20D2AFBC6BD": {
+      "name": "THIRD ENERGY ONSHORE LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "B53D8E07-7308-4025-A530-3FEEC4742143": {
+      "name": "PASSIV UK LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "6F8B10D7-D890-4E4C-80E5-BD6EF671823A": {
+      "name": "ZODAN SOLUTIONS LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "49CE1A16-66A9-4F59-A70D-33185F63078F": {
+      "name": "TUV SUD LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "9ABA5506-56EA-4660-8371-BDD2F50F75CB": {
+      "name": "AIR VIEW ENGINEERING LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "314FD698-B1EC-4B40-A91F-631969908834": {
+      "name": "ADAPTAVATE LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "70C31DAE-E9E1-4CD2-BC76-88D7CCBCBA1E": {
+      "name": "AED ENERGY LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "353DAB43-669F-45F4-82AC-FB8A001409AE": {
+      "name": "THE EUROPEAN MARINE ENERGY CENTRE LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "FAABF2EB-AEB2-4A67-A79E-39B8F8121932": {
+      "name": "UNIVERSITY OF SHEFFIELD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "BCEF4DDE-7EBB-4D97-9C5B-9F277C1FEE13": {
+      "name": "UNIVERSITY OF EXETER",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "DEB586FC-751D-430A-8E6E-8357D4D6838E": {
+      "name": "INTERNATIONAL LEAD ASSOCIATION",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "5C959CA4-28C3-4B12-B1D0-2199B9C6D760": {
+      "name": "FUTURE VALUE NIUGINI LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "AC05598D-7F3B-4F87-9F8F-FE21EF5E63D5": {
+      "name": "DWR CYMRU CYFYNGEDIG",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "EECE9560-7D44-418F-B4A0-AF4EDBC6DE45": {
+      "name": "HYDROGEN SOUTH WEST",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "A5B5F689-AAFB-4BD2-BBF4-3C40CF7CCEBF": {
+      "name": "MOONLIGHT ENERGY LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "4F273F3F-9009-467F-B852-F7BB4866DF68": {
+      "name": "BRUNEL UNIVERSITY LONDON",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "20ED6426-CC17-4155-AC5F-79147C0419F8": {
+      "name": "WSW MARINE LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "9D3ABF1C-8644-43F4-B878-A26A3150FC39": {
+      "name": "MUTUAL ENERGY LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "4CB4D24E-F388-435E-99C1-AFFCACFCBF9E": {
+      "name": "SCOTTISH HYDRO ELECTRIC POWER DISTRIBUTION PLC",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "5BBFAFEF-65EE-4BC1-9314-28DD4B124C5D": {
+      "name": "SO-COOL SOLUTIONS LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "167848BE-10F5-4B75-9DD8-19B042CF9146": {
+      "name": "CHARTWELL MARINE LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "05FBBAFE-C3DC-48FC-B8B5-5DFE08654D92": {
+      "name": "CLIMATE EMERGE & INNOVATION DEVELOPMENT SOLUTIONS HUB",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "F1541D38-EB31-403E-B1CD-AD92004561F8": {
+      "name": "WILD HYDROGEN LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "9B38DE30-85EC-4A97-B9B9-1D0E87FAEC4E": {
+      "name": "UNIVERSITY OF PRETORIA",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "ECD2C2C4-3BF5-453F-9C5E-B4D5596E5E90": {
+      "name": "ENERGIA HYDROGEN LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "919C5087-B465-4A4F-BD68-BEE215309125": {
+      "name": "ICAX LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
     }
   },
   "persons": {
@@ -809,6 +1822,117 @@
     "EF181BD8-4867-491B-9218-F1C0C6DEB230": "Julien Gautrot",
     "E786DEDF-39C5-4F9A-8314-C7604AB1EBB3": "Martin Knight",
     "94DDABE5-8520-45DF-AD53-66CF32B94D6B": "Nicolas Szita",
-    "122E2890-0016-4F4B-8A4A-27CE59D528D1": "Xavier Griffin"
+    "122E2890-0016-4F4B-8A4A-27CE59D528D1": "Xavier Griffin",
+    "9284CE49-8953-4038-BCE1-5F6FFFD941F4": "Saransh Aggarwal",
+    "A1C32AA7-1972-49E4-A24D-800790C9C24E": "Lois Warne",
+    "8A165E69-3124-42E6-8FF5-2F9FFBE10E68": "Michael Sims",
+    "EB436BD1-D19A-413D-9CC9-4C8A9E41B5ED": "Elaine McNamara",
+    "EC94D4A3-B973-4992-A9A0-EEBF32ECF771": "Sri Hollema",
+    "EA9CE043-E2B4-4670-ADB1-A60FD525255B": "Andrew Goodwin",
+    "B4FFD371-EE4B-4D03-B3E6-872A08C1F9FD": "Tim Cantle-Jones",
+    "A2E644DD-0E5F-4FC5-A59C-A02A5E43B596": "Michael Davies",
+    "D5F8A097-448B-4B3B-B023-2160EBF5DDC3": "Ben Davies",
+    "E8097200-9DF8-479F-A8B5-E3A2E3F623EA": "Oliver Weber",
+    "40BA89F0-15FF-4FA0-9C04-E2A19E8D9DEF": "Maeva Khachfe",
+    "736B9116-BEF5-468B-ABE5-F0E551B73443": "Nick Bolton",
+    "0C23A748-F467-4CF4-8971-33F36F43A94E": "Clare Grey",
+    "F2C4E807-F4C8-44E5-B745-2A842DF87F48": "Adam Feldman",
+    "5652D1A0-23F3-4238-8A12-AD6A753AF27A": "Richard Wood",
+    "F98642B4-0887-4D15-924C-78BF4FD04144": "Stuart Speake",
+    "DB37C0F4-FDA8-4E27-BD8A-801101DCEE89": "Stephen Weatherley",
+    "61CBEF71-027B-467E-BC38-618F1544E9C0": "Chris Lee",
+    "1A0EBFD1-80DB-4917-AB38-93127DF92A29": "Tonia Stengelin",
+    "482A5E38-8534-46E9-A211-26FED0B60EDF": "Harriet Higgins",
+    "B55FF2D0-73F6-40EA-B495-17EDAFDA3241": "Frazer Ely",
+    "865E63DC-FA19-4A40-A697-658A127F339C": "Thomas Delaney",
+    "6A754D48-2377-4AC3-9951-3E7F5847CDF0": "Andrew Ross",
+    "E9CFE70A-A29C-4BA0-AB9F-12AC07A63AEF": "Ravina Bains",
+    "53A90E2B-5E78-44D1-9E41-1E17F8F80E97": "Mark Evans",
+    "1EAD1987-43A3-49A3-BC93-2869AB19F5A0": "Ross Bibby",
+    "7E831733-D7E5-4F00-A770-5704CE2D2F2B": "Jonathan Kerr",
+    "439C955D-2245-4B9C-BA8C-9416F52FEA79": "Jim Lavin",
+    "0C4B401A-AD55-4996-9165-07921E9D15A2": "Chetan Laddha",
+    "28582531-AB5E-449F-B824-BA9D58CF9092": "Akshay Rao",
+    "32294C30-CA38-41F8-AE1E-628EC425AD23": "Ehsan Sabet",
+    "70604220-3C76-4D55-B906-7CF425C2AD46": "SIMON OLIVER",
+    "0312BE11-D103-4816-B88F-246454D59FF7": "JEREMY HOWARD-KNIGHT",
+    "8C5EF966-D06C-44A4-A2C1-B3444BE3C821": "Ben Turner",
+    "F2DE7496-37B5-48B0-BB25-E62178F343D4": "Yetunde Okunoren",
+    "52A49D2A-F07A-4435-87C3-1556091BE176": "Martin Ward",
+    "01A3605D-D406-4306-AA42-0255941C5DAC": "Martin Guerin Kanouo Siegning",
+    "1E4FEAF9-2806-44BF-B8C5-61AF72F1B167": "Grant Aarons",
+    "5D5BDB7A-D4FA-444B-B9A3-A5975D525576": "Simon King",
+    "614A90E5-9282-4341-93A3-DF9E613294A6": "Cathryn Langley",
+    "C738E0BF-DB0B-41DF-84DE-FB0B9A11AAE2": "Jas Kandola",
+    "D2F7422D-7E6D-4F90-9C36-E0203FF66493": "Cuneyt Ozturk",
+    "89D05AB3-CF8E-4460-80AB-8F312E41E75D": "Dimitar Kutsarov",
+    "538362B2-9B58-486D-BC16-BFCCBD6DBB2D": "Babu Devnarayan Choudhary",
+    "B79661B8-87ED-40D5-B1D8-672F6A0B32E2": "Deepanshu Singh",
+    "14220D4C-FE9F-4A13-B19B-8488E9319212": "Qiang Zhang",
+    "3B7BEA91-78C4-4D75-9F8E-0D51686EEB51": "Uma Sagaram",
+    "4F68662A-A3B0-46EF-A149-B9412B5A23D7": "Joshua Rees-Garbutt",
+    "06CEC378-B630-40BA-9A90-7D2CC3C5D4E4": "Victor Bellido-Gonzalez",
+    "D4ADE134-11AA-4BA3-8B05-6D50D17D4847": "Fiona Rooney",
+    "52CD0AEF-32F6-4134-B58D-5E92EBD0C0B0": "Ryan Teggart",
+    "D20F13D3-6BBF-448E-BD4C-D25C6D6677D8": "Claire Heron",
+    "DBC601FE-8541-4C59-A651-A654B90B8C8D": "Tonia Stengelin",
+    "EB016DA1-FD45-475A-9620-AB0F39633776": "Mohsen Ghavami",
+    "6068EF9D-8E02-4C4A-97CA-DCCE328D4A5D": "Jean Kallikadan Lona",
+    "90EBFFB7-10C5-4EBF-B1EC-282930383864": "Christian Marston",
+    "4CD358A1-69FA-4767-95E9-3E84DF2514EE": "Mohammad Ruhail Gulzar",
+    "9510A5B0-BBC6-4D60-9DAF-6811EF065A56": "Gemma Ennis",
+    "145E4C7C-1596-44B7-A6A2-BB4BB05045CF": "Hailin Sun",
+    "639A7EB1-3A63-4997-8D45-5542F99B4EB9": "Emmanuel Igbinovia",
+    "8C4DC5C1-8EC1-4873-93B5-E8A92808ADD7": "Ryan Bissett",
+    "0A08ABE2-94F6-43FB-B681-38EEDE350010": "Daniel Murray",
+    "E3B34441-4B44-4109-91B0-4B0D8735D39D": "Simon Rathbone",
+    "9AC4194C-D4EE-4EE6-9BFB-6D92B8DF0BA8": "Coventry University Knowledge Exchange Team",
+    "4CF19454-2DB7-4B41-9C22-F2B705FEE39D": "Henning Sirringhaus",
+    "66FAF415-35C2-4802-B7A5-AF883D758449": "Kieran O'Keeffe",
+    "8E2249A1-3226-44F6-942E-54EED60400E5": "Marianna Digka",
+    "280CB250-3A34-4323-AB38-B5BDCA87021C": "John Dilleen",
+    "F12C86D7-6DDC-4DA8-8AF2-6408CBFF7C07": "Azam Hedayati",
+    "D35E1712-89EE-4717-A661-F841730EF221": "Tian Xu",
+    "7486472A-8CBC-4737-A6CB-DF5E048CD97D": "Carol Thomson",
+    "D1C925BD-2DBB-4FBE-AC16-24042700EB0F": "Iyva Obogas",
+    "C7F6D24A-8318-4742-9590-15539C38C993": "Iain McCulloch",
+    "41768C32-AB70-46E0-91D7-48086D8B5AB5": "Alex Petrie",
+    "D9262753-9338-4378-B26F-084D07298D39": "Daniel Hoare",
+    "7C00534C-82C1-4D82-A1AB-992195E7802A": "Nildo Costa",
+    "70DE3B80-2CE6-47C5-940D-466B40530B05": "Loughborough KTP Office",
+    "EE3598E7-9A10-4742-951E-D133AEB3952C": "David Arscott",
+    "8D2492B8-84C2-4EB7-85B7-EE790FF63726": "Ola Hekselman",
+    "91337E2F-1AC1-4C82-8DA5-882FD29292B8": "Samuel Stranks",
+    "04095156-C2A3-4238-B09D-B15383D7B296": "Amit Roy",
+    "0E75B529-237F-44F7-A59D-D98AE1DBFF83": "Wayne Saggers",
+    "257731FA-165C-45DF-804E-9E8E379186B1": "Nathan Reynolds",
+    "62638F3A-0A92-4ED8-9CE7-6BEFD6B9E926": "Christian Marston",
+    "F57245C8-36DC-436E-9E8F-3D6FB773175A": "Friday Ehiguese",
+    "2232F0DF-9077-409F-ABC1-C5303AA7C741": "Giuseppe Sercia",
+    "B7A1D593-E02F-42C4-96ED-8B61194A3653": "Sian Dutton",
+    "E7C7DDD3-C74B-4FDC-95A2-3ABD05FAEAC1": "Xinyan Wang",
+    "D38C2135-C913-44E2-89EE-4A23E9254240": "Hua Zhao",
+    "556AE6B5-EA6C-4EF5-9F76-85CFB6955A20": "Neil Greenham",
+    "61114F3D-55D3-4E2D-9734-C692CE41840D": "Changzhao Jiang",
+    "CE36023E-0AAE-4544-9ADF-51D32768CFD5": "Hugo Bronstein",
+    "9BE7DD74-9F59-4F23-B29B-A350DF8BE6A2": "Jeffrey Ive",
+    "22032A95-B567-4034-8929-BF4D73BA6E0C": "Carl Telford",
+    "C45042C3-0DBA-4EC9-8BC0-1D3E3A138B1B": "Lucy Randolph",
+    "C48BD11A-0291-40D7-80EB-2521F5406B1A": "Bartomeu Monserrat",
+    "F04836BE-5011-4C4C-8333-E274DBAE6CD2": "William Nock",
+    "124261E2-9744-432C-87CC-0975E69CE034": "Amir Ghaffari",
+    "AD329D1B-9552-434E-8ED5-C0BEF9B8AC47": "Heidi Tomlin",
+    "8DF64E4A-63F2-4F5C-BD97-6BF264E6BAF8": "Ian Gordon",
+    "3CD8A905-FEDC-45A8-822F-68FB47EFC845": "Jennifer Young",
+    "6413F1ED-2879-4C7D-9C76-931AEEF46D86": "Henry Story",
+    "BA052A6B-F71D-4E48-B11D-C146CE9DA9A3": "Marcel Steward",
+    "23EF7350-E7C6-44AD-ACA3-B4528D802AFB": "Brent Sherwood",
+    "165FC2F5-941A-470B-A4FA-DC4646076A7C": "Osama Bin Rehan",
+    "5E0EA2C5-873A-4720-81CF-40FF7AE99F17": "Rod Davies",
+    "0CBCEEE4-E339-4D8F-9BA0-73BFEDE0759E": "Chris Carver",
+    "03A59561-8DC2-40AA-80D8-CDE5E4859371": "Helle Ehrenreich",
+    "83F847CA-978E-4729-BAA3-17050C35E4A0": "Carl Banbury",
+    "02739909-AA10-44E4-8CE8-0F98A96D02A4": "Stephen Hughes",
+    "5273B44D-0016-4714-8892-9E136B88ECA7": "Tom Andrews"
   }
 }
