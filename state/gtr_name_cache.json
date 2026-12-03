@@ -3478,6 +3478,51 @@
       "name": "NAMI SURGICAL",
       "has_regnum": false,
       "reg_number": ""
+    },
+    "F66CEFF6-813D-48E1-B382-3370080B6607": {
+      "name": "CREATEC LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "FA8EBC64-44BB-453F-9176-9F63CE7BCC47": {
+      "name": "NATIONAL INST OF AGRICULTURAL BOTANY",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "6EBBFCCA-7E2D-4BCF-8501-E475F6E7356E": {
+      "name": "INSPHERE LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "D2040820-AA7E-4407-B221-978BAE2035AE": {
+      "name": "C.WRIGHT & SON GEDNEY LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "458EC4BA-3AA9-4E08-8677-0D43C06E990B": {
+      "name": "FORTH ENGINEERING (CUMBRIA) LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "5F8915AC-8108-45EC-817D-E0123EFD9E9E": {
+      "name": "SHEFFIELD HALLAM UNIVERSITY",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "E3889ED5-F4CB-4841-9448-95B8940DF24B": {
+      "name": "DOCK ROBOTICS LTD.",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "9B3048D9-A436-4E4E-BD21-E1ABAAE6CF2F": {
+      "name": "UNIVERSITY OF ESSEX",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "2473EE63-028D-457A-98B2-8A78084BA5A3": {
+      "name": "UNIVERSITY OF HERTFORDSHIRE HIGHER EDUCATION CORPORATION",
+      "has_regnum": false,
+      "reg_number": ""
     }
   },
   "persons": {
@@ -4511,6 +4556,82 @@
     "0BF09AEF-2451-4545-B612-878361C817D7": "Iman Mohagheghian",
     "2304A85B-0B7C-4737-A3B3-3D9803E43363": "Roger Holden",
     "A2AA39EC-0309-438D-B26A-C15E598AD501": "David Park",
-    "5E129369-9750-4439-81DC-1F46E355ABDC": "Yuanchang Liu"
+    "5E129369-9750-4439-81DC-1F46E355ABDC": "Yuanchang Liu",
+    "2767D7D2-0D27-42AE-8326-E6081E92D6DB": "Charl Faul",
+    "5CA6111A-243A-4C31-A4BD-E252F873C4DA": "S\u00e9bastien Rochat",
+    "3BAD6789-3865-4760-8C0E-4A2CEDF8C1A0": "Asimina Kazakidi",
+    "7340D98A-386A-4FAB-925F-F932347A51E5": "Mohamed Elsawy",
+    "106434CD-00FC-4745-BD80-62741EFDACC0": "Jonathan Rossiter",
+    "5005F522-F3D1-440E-B7E7-0C0F3140B7A8": "Grant Stewart",
+    "909D6F86-FFCE-4D03-B98B-574978685131": "Alessandro Masullo",
+    "1CDD8A6C-5634-48BD-9B7A-4D3AEB700AD4": "Will Wenmiao Shu",
+    "03357172-5293-4ADD-95A8-1F5C52E15F99": "David Lowry",
+    "54989C37-02FD-453E-9D14-A29FEF554180": "Leah Morris",
+    "FA98795B-FF79-4FC4-8FAB-39E547945329": "Emma Hart",
+    "611E4744-B7D1-4273-A376-2B3D34F7AA5C": "Carlos Cifuentes",
+    "B2E43E2F-CC3E-467D-8B91-A1373848F4DB": "Wulf Dettmer",
+    "553C105B-F032-4C24-869E-216016A878B6": "Nigel Harris",
+    "BA2757E0-A521-4766-ADB2-5AACFA65E351": "Craig Davey",
+    "9E7EDC38-3D2C-43E1-84E1-E9D01E341E26": "Dario Farina",
+    "435EA2E8-7EA5-4B70-91A5-D6009B1FFF99": "George Mylonas",
+    "E85936CC-B1B8-4401-A858-700DE869B865": "David Shorthouse",
+    "E5035654-90A9-4921-B523-4009C1F8AF48": "Evangelos Mazomenos",
+    "F088F107-193D-4A7D-9B08-3F25F8CCFD22": "Spyros Masouros",
+    "4F7F0A22-D6FA-48D5-8CC9-193FD49B31E7": "Lee Margetts",
+    "6913452F-088C-4B8C-959E-192127349C27": "Joshua Barnfather",
+    "22AAD861-6179-48CA-8757-E3066D4AEA84": "Janice Tsui",
+    "1CA7E889-7362-46E7-8AEC-0017F1DBA534": "Danail Stoyanov",
+    "0E253FD4-2CC8-45DB-926F-C6E28E073A00": "William Sellers",
+    "018675E1-ED82-4C13-9FE9-E6BB531B5995": "Arjan Buis",
+    "7958F0FE-64D9-4018-9107-E482D8446AA2": "Julian Teare",
+    "DE8CF6E5-A541-4EBB-91F4-2B54C80047BA": "Michael Cook",
+    "B0D95CFD-4834-4BF9-BE93-FD8DAB9C0DFC": "Sotirios Tsaftaris",
+    "C36A86A8-8C5A-4F12-B905-2A78E8EE2FCB": "Farshid Amirabdollahian",
+    "EDF3B217-D9BF-4AB8-8955-00F1698260C0": "Ioanna Kampitaki",
+    "C3F514DD-C545-49B1-88E2-413CBD82ACA2": "Nader Francis",
+    "4321DF99-BC44-4AFF-B8A1-4D9F5B5F8310": "Ketao Zhang",
+    "A2C56161-9586-408C-BD59-1C131BC8C32C": "Katherine Finegan",
+    "86A04864-D489-4255-B5A1-BFD1EC8AB4F7": "Paul Balcombe",
+    "FF855520-6287-4FEC-9DEE-13796B5DB2F4": "Sara Abad Guaman",
+    "D9EB421F-8BA2-4B74-B97F-1444ADE11907": "Andrew Conn",
+    "E76602CF-9322-45FB-A4AE-BC15345B2670": "Christine Evers",
+    "E5C89F8D-58E5-4D3C-934A-EF8E64672348": "Nisha Patel",
+    "AB579551-9C96-415F-A0F9-BA45B491C796": "Martin Garrad",
+    "00310501-241C-4537-AD9E-31FC01831497": "Majid Taghavi",
+    "F70057FD-AD33-424A-B323-B1AA6B8CCCD1": "Chris Kent",
+    "0866545E-2E39-4626-97B6-994707BBF5FC": "Emily Henderson",
+    "C969AC5D-57E9-4A91-9E89-7C6947FE39D5": "Stamatia Giannarou",
+    "54874620-1F69-447C-80B0-0BE2C98B0A63": "Rebecca Fisher",
+    "12AFB8F2-8C14-49CE-8EE6-1DE715BAFEB1": "Ali Kafash Hoshiar",
+    "F237C42A-4536-4AE0-AE8A-F8721DA30085": "Xichun Luo",
+    "57E08918-8A6F-4B1A-877E-C27B1864EF27": "Rachel Wright",
+    "62EB5536-FFFA-43F5-8D22-AE40FF7FCD36": "Alessandro Di Nuovo",
+    "DB51DFF3-7E31-470E-AA58-3F3D4FA15205": "Matthew Hennessy",
+    "325D1B90-2019-4126-BE26-B86977EBAA46": "Chloe Ferguson",
+    "B223A0AD-51A3-41C9-9433-C7AE3421EDC8": "Patricia Connolly",
+    "8BDF8AD3-A9AF-4646-A756-A912966CEB32": "Angelo Cangelosi",
+    "999C64E1-2966-42C2-BE16-1B42BCB64575": "Alessandro Astolfi",
+    "DF8DBB91-67C7-4179-9490-2D5886CED886": "Marcela Cristina Munera Ramirez",
+    "B748EA4A-35F7-4C90-A479-849FA6C49728": "Jeremy Opie",
+    "195336F7-D993-406D-8B9F-9723B54B5774": "Daniele Dini",
+    "E2824A9D-9920-4132-A621-94F3F41255CA": "Chennakesava Kadapa",
+    "0C859E86-E9FF-49CF-80BA-89A55119F687": "Martin Birchall",
+    "9A9135C4-3DD5-4D3D-96F5-7C945BDFE793": "Daniel Elson",
+    "0E69FE6F-8C48-410B-A1E8-97ADCC0DFB41": "Mostafa Nabawy",
+    "6A2EE70C-7DF1-4AB5-97A4-554ED0AFE218": "Burak Temelkuran",
+    "27706C9A-DEBD-4E1D-AD65-CEBD0458DB5F": "Enrico Costanza",
+    "0479AAFC-EA2F-465E-A9D8-8B02C44C63D5": "Mary Cramp",
+    "B1C17F43-C018-48F3-9E4A-F9B930F43ED0": "Wenhui Song",
+    "B081FC6E-ACE7-42EF-B42C-D15DCF3ECCB7": "Telmo De Menezes E Silva Filho",
+    "A30831E9-A507-48EF-8B6A-C650E0992939": "Ian Craddock",
+    "A4B73CE3-5D78-4388-874A-A18982828D1A": "Ara Darzi",
+    "1FEEAC62-AC37-45C0-AB6F-48CA0CE6ACD2": "Ferdinando Rodriguez Y Baena",
+    "774C5BFA-D80A-4B28-89C2-72C289E17BB9": "Zoltan Takats",
+    "5BA988C9-46EB-4241-B8A2-6AF67905E15F": "Djordje Peric",
+    "CC78FDE0-C5D0-49FF-B528-EF07D5B54FA5": "Dominic Jones",
+    "28323807-D5D1-4FFA-8507-EA7EB845C950": "Gabriella Pizzuto",
+    "132A1367-E2B0-4009-B348-FF2F6F553997": "Mokarram Hossain",
+    "9A0E0964-9712-466C-8B64-B8E85BBB3D54": "Kevin O'Neill",
+    "7CFF0679-AC85-4D83-B9C3-9FC29569D290": "Yu Wu"
   }
 }

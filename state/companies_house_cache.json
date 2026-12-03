@@ -2363,6 +2363,26 @@
   "SELLAFIELD": {
    "fetched": "2026-12-03",
    "number": "01002607"
+  },
+  "DOCK ROBOTICS": {
+   "fetched": "2026-12-03",
+   "number": "13762988"
+  },
+  "INSPHERE": {
+   "fetched": "2026-12-03",
+   "number": "08769144"
+  },
+  "CREATEC": {
+   "fetched": "2026-12-03",
+   "number": "07293648"
+  },
+  "TANGI0": {
+   "fetched": "2026-12-03",
+   "number": "09787762"
+  },
+  "TOUCHLAB": {
+   "fetched": "2026-12-03",
+   "number": "SC607401"
   }
  },
  "14552565": {
@@ -20617,6 +20637,196 @@
     }
    ],
    "active_officer_count": 12
+  }
+ },
+ "13762988": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "13762988",
+   "name": "DOCK ROBOTICS LTD.",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2021-11-24",
+   "sic_codes": [
+    "71121"
+   ],
+   "place": "Hull, HU1",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Dr Joshua David Barnfather",
+     "type": "individual",
+     "control": "75-100% shares, 75-100% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "PARKINSON, Victoria Susan",
+     "role": "secretary",
+     "appointed": "2023-05-15"
+    },
+    {
+     "name": "BARNFATHER, Joshua David, Dr",
+     "role": "director",
+     "appointed": "2021-11-24"
+    }
+   ],
+   "active_officer_count": 2
+  }
+ },
+ "08769144": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "08769144",
+   "name": "INSPHERE LTD",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2013-11-11",
+   "sic_codes": [
+    "72190"
+   ],
+   "place": "Bristol, BS16",
+   "has_charges": false,
+   "psc": [],
+   "officers": [
+    {
+     "name": "HOUSE, Timothy",
+     "role": "director",
+     "appointed": "2024-05-09"
+    },
+    {
+     "name": "TAYLOR, Bryan Lloyd",
+     "role": "director",
+     "appointed": "2025-05-12"
+    }
+   ],
+   "active_officer_count": 2
+  }
+ },
+ "07293648": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "07293648",
+   "name": "CREATEC LTD",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2010-06-23",
+   "sic_codes": [
+    "72190"
+   ],
+   "place": "Cockermouth, CA13",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Westmorland Gearing Limited",
+     "type": "company",
+     "control": "25-50% shares, 25-50% votes"
+    },
+    {
+     "name": "Mr Matthew Paul Mellor",
+     "type": "individual",
+     "control": "50-75% shares, 50-75% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "CLARK, David John",
+     "role": "director",
+     "appointed": "2019-09-13"
+    },
+    {
+     "name": "MELLOR, Matthew Paul",
+     "role": "director",
+     "appointed": "2010-09-10"
+    },
+    {
+     "name": "NEWSOM, William David",
+     "role": "director",
+     "appointed": "2022-04-06"
+    },
+    {
+     "name": "STARKIE, Joanne",
+     "role": "director",
+     "appointed": "2022-10-01"
+    }
+   ],
+   "active_officer_count": 4
+  }
+ },
+ "09787762": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "09787762",
+   "name": "TANGI0 LTD",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2015-09-21",
+   "sic_codes": [
+    "72190"
+   ],
+   "place": "London, SW15",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Dr Liucheng Guo",
+     "type": "individual",
+     "control": "significant influence or control"
+    },
+    {
+     "name": "Mr Ming Kong",
+     "type": "individual",
+     "control": "50-75% shares, 50-75% votes"
+    }
+   ],
+   "officers": [
+    {
+     "name": "GUO, Liucheng, Dr",
+     "role": "director",
+     "appointed": "2016-11-21"
+    },
+    {
+     "name": "KONG, Ming",
+     "role": "director",
+     "appointed": "2015-09-21"
+    },
+    {
+     "name": "XU, Jingjing",
+     "role": "director",
+     "appointed": "2026-01-09"
+    }
+   ],
+   "active_officer_count": 3
+  }
+ },
+ "SC607401": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "SC607401",
+   "name": "TOUCHLAB LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2018-09-06",
+   "sic_codes": [
+    "26400",
+    "72190"
+   ],
+   "place": "Riccarton, EH14",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Mr Zakareya Elmo Hussein",
+     "type": "individual",
+     "control": "50-75% shares, 50-75% votes"
+    }
+   ],
+   "officers": [
+    {
+     "name": "HUSSEIN, Zakareya Elmo",
+     "role": "director",
+     "appointed": "2018-09-06"
+    }
+   ],
+   "active_officer_count": 1
   }
  }
 }
