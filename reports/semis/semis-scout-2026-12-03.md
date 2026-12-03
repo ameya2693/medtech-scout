@@ -2,7 +2,7 @@
 
 **Domain:** semiconductors / photonics (compound semis, silicon photonics, chip design, MEMS, power electronics, packaging)  
 **Signals this run:** 100  
-**New since last run:** 49  
+**New since last run:** 2  
 
 > Scouting funnel: grants (earliest) → patents → incorporations → funding rounds (latest). Signals are ranked by topic proximity, company vs. university, and commercial vs. academic grant track — see "score reasons" per item.
 
@@ -10,55 +10,8 @@
 
 | # | Title | Type | Organisation | Date | Score |
 |---|---|---|---|---|---|
-| 1 | START-SEMI (Skills, Talent, And Re-education Training for Semiconductors) | grant | SWANSEA UNIVERSITY, University of Warwick, UNIVERS | 2023-07-31 | 8.1 |
-| 2 | PECVD for LEO | grant | SPACE FORGE LIMITED | 2023-07-31 | 7.9 |
-| 3 | Validation of Process to Increase Life of Semiconductor Equipment & Improve Process Yields | grant | AESIN LIMITED | 2023-05-31 | 7.7 |
-| 4 | Semiconductor Higher Technical Skills Academy Wales: Recruitment, Retention & Upskilling | grant | IUNGO SOLUTIONS LIMITED, WJEC CBAC LIMITED | 2023-08-31 | 7.7 |
-| 5 | NASP NeuroVoice: Development of Brain-Mimicking Chip for Improved Hearing and Speaking Exp | grant | POLYN TECHNOLOGY LIMITED | 2023-04-30 | 7.6 |
-| 6 | Time-resolved spectroscopic and microscopic measurements of multiple quantum well (MQW) on | grant | PORO TECHNOLOGIES LTD, NPL MANAGEMENT LIMITED | 2023-03-01 | 7.41 |
-| 7 | A 120GHz Miniaturised Radar Sensor | grant | MMIC-LAB UK LTD | 2023-02-01 | 7.32 |
-| 8 | POWERDRIVE: Novel POWER moDule aRchItecture for cost effeciVE PEMD manufacture | grant | DYCOTEC MATERIALS LTD, COMPOUND SEMICONDUCTOR APPL | 2023-03-31 | 7.21 |
-| 9 | Energy-efficient Third Generation Bipolar Technology (ENERGY-3GBT) | grant | DYCOTEC MATERIALS LTD, SIEMENS PUBLIC LIMITED COMP | 2022-06-30 | 7.15 |
-| 10 | Liquid Brain: Neuromorphic sensing and computing platform for high-throughput screening of | grant | APOHA LIMITED | 2022-12-01 | 7.12 |
-| 11 | Wafer production for more efficient LEDs | grant | KUBOS SEMICONDUCTORS LTD | 2022-11-01 | 7.03 |
-| 12 | Photonic breadboards: next generation components for net-zero photonics research | grant | LIGHT TRACE PHOTONICS LTD | 2022-11-01 | 7.03 |
-| 13 | Adaptive microcombs for innovative connectivity in datacenter applications and optical clo | grant | UNIVERSITEIT GENT (BE), HAMAMATSU PHOTONICS A/S (D | 2024-08-01 | 7.0 |
-| 14 | Low Cost and SWAP High Density Packaging for Future RADAR | grant | FILTRONIC BROADBAND LIMITED | 2023-07-31 | 6.9 |
-| 15 | ExpLoring Lithium tantalate on Insulator PhoTonic Integrated Circuits | grant | ECOLE POLYTECHNIQUE FEDERALE DE LAUSANNE (CH), KAR | 2025-02-01 | 6.8 |
-| 16 | Neuromorphic Quantum-Inspired Optimization and Simulation | grant | STICHTING RADBOUD UNIVERSITEIT (NL), IBM RESEARCH  | 2026-03-01 | 6.8 |
-| 17 | Photonic Integrated Circuit Packaging ACademy (PICPAC) | grant | BAY PHOTONICS LTD, DAVIES & BELL LTD, SOUTH DEVON  | 2023-07-31 | 6.6 |
-| 18 | Heterogeneously integrated Multi- material Photonic Chiplets for Neuromorphic Photonic Tra | grant | AKHETONICS GMBH (DE), ARISTOTELIO PANEPISTIMIO THE | 2024-10-01 | 6.5 |
-| 19 | A cutting-edge digital dispensing system for next-gen electronics manufacturing | grant | REOPHOTONICS LTD (IL) | 2024-10-01 | 6.5 |
-| 20 | Self-Sustained Photonic Systems through Autonomous Loss Harvesting | grant | SIEC BADAWCZA LUKASIEWICZ - INSTYTUT MIKROELEKTRON | 2026-03-01 | 6.5 |
-| 21 | Lead-free Perovskite Memristors for Energy Efficient Sensing and Computing | grant | AKADEMIA GORNICZO-HUTNICZA IM. STANISLAWA STASZICA | 2026-12-01 | 6.5 |
-| 22 | Project FCDC | grant | VIRITECH LTD, THE MANUFACTURING TECHNOLOGY CENTRE  | 2023-05-31 | 6.4 |
-| 23 | Validating the sensing and electronic properties of 2-Dimensional (2D) materials | grant | DZP TECHNOLOGIES LIMITED, NPL MANAGEMENT LIMITED | 2025-06-30 | 6.3 |
-| 24 | GREEN AGILE SEMICONDUCTOR PRODUCTION | grant | KYUNGHEE UNIVERSITY-INDUSTRY COOPERATION FOUNDATIO | 2024-01-01 | 6.3 |
-| 25 | Fourier-Domain TRx solutions enabling widespread realisation of 6G | grant | INCIRT GMBH (DE), YEDITEPE UNIVERSITY VAKIF (TR),  | 2024-01-01 | 6.3 |
-| 26 | Neuromorphic Polariton Accelerator | grant | UNIWERSYTET WARSZAWSKI (PL), BRIGHT SOLUTIONS SRL  | 2024-02-01 | 6.3 |
-| 27 | Frequency-agile integrated photonic light sources across the visible and near-infrared spe | grant | TOP-GAN SP ZOO (PL), DEEPLIGHT SA (CH), ECOLE POLY | 2024-10-01 | 6.3 |
-| 28 | Disordered metasurfaces with ultimate information capacity for near-infrared spectroscopy | grant | WILLIAM MARSH RICE UNIVERSITY (US), CARL ZEISS AG  | 2025-05-01 | 6.3 |
-| 29 | HIGH-EFFICIENCY HIGH-POWER LASER BEAMING IN-SPACE SYSTEMS BASED ON SIC | grant | FRIEDRICH-ALEXANDER-UNIVERSITAET ERLANGEN-NUERNBER | 2024-10-01 | 6.3 |
-| 30 | EUROPEAN SPACE-GRADE OPTICAL TRANSCEIVERS FOR HIGH SPEED INTRA-SATELLITE INTERCONNECTS AND | grant | ADVEOTEC SAS (FR), IHP GMBH - LEIBNIZ INSTITUTE FO | 2025-03-01 | 6.3 |
-| 31 | Cavity-Integrated Electro-Optics: Measuring, Converting and Manipulating Microwaves with L | grant | INSTITUTE OF SCIENCE AND TECHNOLOGY AUSTRIA (AT),  | 2025-02-01 | 6.3 |
-| 32 | Next-generation semiconductor technologies | grant | TUOTEKEHITYS OY TAMLINK (FI), AUMOVIO TECHNOLOGIES | 2026-05-01 | 6.3 |
-| 33 | Hybrid-responsive mEm-devices for neuROinspired computiNg | grant | CONSEJO NACIONAL DE INVESTIGACIONES CIENTIFICAS Y  | 2026-09-01 | 6.3 |
-| 34 | Photonic Integrated Mode-Locked Laser | grant | REFLEKRON OY (FI), EDWATEC S.A. (CH), ECOLE POLYTE | 2026-05-01 | 6.3 |
-| 35 | Speckle-free Photonics Integrated Circuit based Light Engine Using Superluminescent Diodes | grant | DISPELIX OY (FI), CARL ZEISS VISION INTERNATIONAL  | 2026-07-01 | 6.3 |
-| 36 | Critical Onboard Space Microprocessors for Independent Capabilities on 7 nm | grant | Xiphera oy (FI), NANOXPLORE DESIGN SERVICES (FR),  | 2026-06-01 | 6.3 |
-| 37 | 2D Materials to boost ferroelectric integrated photonic | grant | RIGAS TEHNISKA UNIVERSITATE (LV), LUMIPHASE AG (CH | 2026-09-01 | 6.3 |
-| 38 | Microcomb Photonic Engine | grant | DUBLIN CITY UNIVERSITY (IE), X-CELEPRINT LIMITED ( | 2023-12-01 | 6.29 |
-| 39 | Multiswtichable Two-dimensional Covalent Organic Framework-based Optoelectronics | grant | GRAPHENEA SA (ES), UNIVERSITE DE STRASBOURG (FR) | 2023-11-01 | 6.19 |
-| 40 | Multi-lane, high-power Photonic Integrated Circuit-based Erbium-Doped Amplifier | grant | LIGENTEC FRANCE (FR), EDWATEC S.A. (CH), ECOLE POL | 2023-06-01 | 6.12 |
-| 41 | Transforming Net Zero with Ultrawide Bandgap Semiconductor Device Technology (REWIRE) | grant | University of Bristol | 2024-03-31 | 6.1 |
-| 42 | Graphene-based All-Optical Technology Platform for Secure Internet of Things | grant | AKHETONICS GMBH (DE), IHP GMBH - LEIBNIZ INSTITUTE | 2023-10-01 | 6.1 |
-| 43 | Engineering of new 2D materials phases not existing in Nature | grant | UNIVERSITEIT LEIDEN (NL), EUROPEAN SYNCHROTRON RAD | 2023-10-01 | 6.1 |
-| 44 | Evidencing and enabling the market for silicon carbide technology. | grant | ADVANCED FURNACE TECHNOLOGY LTD. | 2022-11-01 | 6.03 |
-| 45 | High-Density Lithium Niobate Photonic Integrated Circuits | grant | VLC PHOTONICS SL (ES), ECOLE POLYTECHNIQUE FEDERAL | 2023-05-01 | 6.01 |
-| 46 | n-ary spintronics-based edge computing co-processor for artificial intelligence | grant | INTERACTIVE FULLY ELECTRICAL VEHICLES SRL (IT), VR | 2024-02-01 | 6.0 |
-| 47 | Photonic Integrated Circuits For Access System in Telecom | grant | PICADVANCED, SA (PT) | 2024-03-01 | 6.0 |
-| 48 | Coherent Comb for Co-Packaged Optics | grant | PILOT PHOTONICS LTD (IE) | 2024-04-01 | 6.0 |
-| 49 | Anticounterfeiting solution based on integrated circuits implementing high-entropy physica | grant | QUANTAVIS SRL (IT) | 2024-07-01 | 6.0 |
+| 1 | Twinning to develop ELTE's research and innovation capacity in quantum reservoir computing | grant | LINKOPINGS UNIVERSITET (SE), INTELLIGENTSIA CONSUL | 2024-09-01 | 6.0 |
+| 2 | MOde LOcKing for Advanced Sensing and Imaging) | grant | IBSEN PHOTONICS AS (DK), SUPERLIGHT PHOTONICS BV ( | 2024-08-01 | 6.0 |
 
 ## 🔗 Clustered Ventures — repeat or cross-source signal
 
@@ -96,16 +49,6 @@
   - [gtr] Liquid Brain: Revolutionising Antibody-Target Binding and Developability Analysis with Neuromorphic Sensing and Computing (2025-01-01, score 8.3)
   - [gtr] Apoha: Cross-cutting technology to support adoption of synthetic biology food systems (2023-08-31, score 8.0)
   - [gtr] Liquid Brain: Neuromorphic sensing and computing platform for high-throughput screening of antibody developability (2022-12-01, score 7.12)
-
-### SENKO ADVANCED COMPONENTS (EURO) LIMITED — 3 signals, aggregate score 10.3
-
-- **Sources:** gtr
-- **Why clustered:** +2.0 clustered: 3 distinct projects
-- **Company register:** SENKO ADVANCED COMPONENTS (EURO) LIMITED (02999350) · inc. 1994-12 (32.0y, established) · SIC 26309 · Basingstoke, RG24 · controlled by Mr Ryosuke Okura [significant influence or control] · 1 active officer(s): OKURA, Ryosuke
-- **Contributing signals:**
-  - [gtr] PAQNet - Packaging Advancements for Quantum Networks (2025-03-31, score 8.3)
-  - [gtr] Optical Insertion Loss Measurement for PIC Coupling (2024-04-30, score 7.3)
-  - [gtr] HIKARU (2025-05-31, score 7.3)
 
 ### PORO TECHNOLOGIES LTD — 2 signals, aggregate score 9.8
 
@@ -208,15 +151,6 @@
   - [gtr] POWERDRIVE: Novel POWER moDule aRchItecture for cost effeciVE PEMD manufacture (2023-03-31, score 7.21)
   - [gtr] Energy-efficient Third Generation Bipolar Technology (ENERGY-3GBT) (2022-06-30, score 7.15)
 
-### THE MANUFACTURING TECHNOLOGY CENTRE LIMITED — 2 signals, aggregate score 8.15
-
-- **Sources:** gtr
-- **Why clustered:** +1.0 clustered: 2 distinct projects
-- **Company register:** THE MANUFACTURING TECHNOLOGY CENTRE LIMITED (06815480) · inc. 2009-02 (17.8y, established) · SIC 72190 · Coventry, CV7 · controlled by The University Of Birmingham [25-50% votes]; Loughborough University [25-50% votes]; The University Of Nottingham [25-50% votes] 🎓 university-linked · 12 active officer(s): THOMPSON, Nicole Dominique, CONWAY, Paul, Prof., ENGEL, Natascha
-- **Contributing signals:**
-  - [gtr] Energy-efficient Third Generation Bipolar Technology (ENERGY-3GBT) (2022-06-30, score 7.15)
-  - [gtr] Project FCDC (2023-05-31, score 6.4)
-
 ### DEEPLIGHT SA — 2 signals, aggregate score 8.04
 
 - **Sources:** cordis
@@ -232,15 +166,6 @@
 - **Contributing signals:**
   - [cordis] Frequency-agile lasers for photonic sensing (2023-10-01, score 7.04)
   - [cordis] Nano electro-optomechanical programmable integrated circuits (2023-03-01, score 5.48)
-
-### FILTRONIC BROADBAND LIMITED — 2 signals, aggregate score 8.0
-
-- **Sources:** gtr
-- **Why clustered:** +1.0 clustered: 2 distinct projects
-- **Company register:** FILTRONIC BROADBAND LIMITED (03398105) · inc. 1997-07 (29.4y, established) · SIC 26110 · Sedgefield, TS21 · controlled by Filtronic Plc [75-100% shares, 75-100% votes, appoints directors] · 4 active officer(s): SHAW, Sarah Louise, BLACK, Mark John, EDINGTON, Nathaniel
-- **Contributing signals:**
-  - [gtr] OPTIME-PA: Optimal MMIC Design of E-Band Power Amplifiers for Satcom using Dedicated Measurements and Non-Linear Modelling (2023-08-31, score 7.0)
-  - [gtr] Low Cost and SWAP High Density Packaging for Future RADAR (2023-07-31, score 6.9)
 
 ### MENLO SYSTEMS GMBH — 2 signals, aggregate score 8.0
 
@@ -265,14 +190,6 @@
 - **Contributing signals:**
   - [cordis] Heterogeneously integrated Multi- material Photonic Chiplets for Neuromorphic Photonic Transfer Learning AI Engines (2024-10-01, score 6.5)
   - [cordis] Graphene-based All-Optical Technology Platform for Secure Internet of Things (2023-10-01, score 6.1)
-
-### SCIPROM SARL — 2 signals, aggregate score 7.3
-
-- **Sources:** cordis
-- **Why clustered:** +1.0 clustered: 2 distinct projects
-- **Contributing signals:**
-  - [cordis] Fourier-Domain TRx solutions enabling widespread realisation of 6G (2024-01-01, score 6.3)
-  - [cordis] Nanomechanical Hardware Platforms for Edge Computing (2023-01-01, score 4.22)
 
 ### TAIPRO ENGINEERING SA — 2 signals, aggregate score 7.3
 
@@ -362,14 +279,6 @@
   - [cordis] Plug-&-Play Superconducting Single-Photon Detection for Critical Applications (2026-06-01, score 5.0)
   - [cordis] Photon-Atom Non-linearities and Deterministic Applications via arrays (2023-11-01, score 4.74)
 
-### TELEDYNE E2V SEMICONDUCTORS SAS — 2 signals, aggregate score 5.8
-
-- **Sources:** cordis
-- **Why clustered:** +1.0 clustered: 2 distinct projects
-- **Contributing signals:**
-  - [cordis] Octo ReconfIgurable cONverter (2024-04-01, score 4.8)
-  - [cordis] TECHNOLOGY FOR EUROPEAN INDEPENDENCE IN SPACE IMAGE SENSOR (2025-01-01, score 4.8)
-
 ## 🧾 Patent-phase priorities — where a patent search would add most
 
 > This sector is IP-heavy, and the patents phase is not built yet. These are the findings a patent search (EPO OPS / Google Patents) would tell us most about: mainly who owns the core IP (company or university), and whether filings follow the grants. Device, process and packaging work ranks above chip design, where IP is often kept as trade secret. CPC classes are the ones to query.
@@ -388,7 +297,7 @@
 | High (3.35) | FICONTEC SERVICE GMBH | photonic integration, neuromorphic and novel memory | no UK register match: the assignee name on any filing will pin down the legal entity; research partner (FUNDACIO INSTITUT CATALA DE NANOCIENCIA I NANOTECNOLOGIA (ES)): joint or partner-owned filings would show who holds the IP; 2 funded projects: compare filing dates with grant dates for momentum | G02B6/12, G02F1, H01S5, H10H, G06N3/063 |
 | High (3.35) | MENLO SYSTEMS GMBH | photonic integration | no UK register match: the assignee name on any filing will pin down the legal entity; research partner (UNIVERSITEIT GENT (BE)): joint or partner-owned filings would show who holds the IP; 2 funded projects: compare filing dates with grant dates for momentum | G02B6/12, G02F1, H01S5, H10H |
 | High (3.35) | SOLINIDE PHOTONICS AB | photonic integration, chip design and architecture | no UK register match: the assignee name on any filing will pin down the legal entity; research partner (UNIVERSITEIT GENT (BE)): joint or partner-owned filings would show who holds the IP; 2 funded projects: compare filing dates with grant dates for momentum | G02B6/12, G02F1, H01S5, H10H, G06F30 |
-| High (3.34) | LUXTELLIGENCE SA | wide-bandgap power devices, photonic integration | no UK register match: the assignee name on any filing will pin down the legal entity; research partner (KARLSRUHER INSTITUT FUER TECHNOLOGIE (DE)): joint or partner-owned filings would show who holds the IP; 4 funded projects: compare filing dates with grant dates for momentum | H10D, H01L21/02, H02M, G02B6/12, G02F1 |
+| High (3.34) | LUXTELLIGENCE SA | photonic integration | no UK register match: the assignee name on any filing will pin down the legal entity; research partner (KARLSRUHER INSTITUT FUER TECHNOLOGIE (DE)): joint or partner-owned filings would show who holds the IP; 4 funded projects: compare filing dates with grant dates for momentum | G02B6/12, G02F1, H01S5, H10H |
 | High (3.34) | ENLIGHTRA SARL | photonic integration, packaging and heterogeneous integration | no UK register match: the assignee name on any filing will pin down the legal entity; research partner (STICHTING RADBOUD UNIVERSITEIT (NL)): joint or partner-owned filings would show who holds the IP; 3 funded projects: compare filing dates with grant dates for momentum | G02B6/12, G02F1, H01S5, H10H, H01L23 |
 
 ### University-led projects with no company yet
@@ -398,11 +307,11 @@
 | # | Lead institution | Project | Technology area | CPC to query |
 |---|---|---|---|---|
 | 1 | University of Warwick | Innovations in SiC Power MOSFET Gate technology through the use of ALD oxides | wide-bandgap power devices | H10D, H01L21/02, H02M |
-| 2 | University of Bristol | Transforming Net Zero with Ultrawide Bandgap Semiconductor Device Technology (RE | wide-bandgap power devices | H10D, H01L21/02, H02M |
-| 3 | CARDIFF UNIVERSITY | Cardiff University and Compound Semiconductor Centre KTP 25_26 R1 | epitaxy and materials growth | C30B, C23C16, H01L21/02 |
-| 4 | EDGE HILL UNIVERSITY | SYNAPSE-PQ: The Sovereign Semantic Synapse: A Post-Quantum Neuromorphic Fabric f | neuromorphic and novel memory | G06N3/063, H10B, H10N |
-| 5 | QUEEN'S UNIVERSITY BELFAST | gran | photonic integration, packaging and heterogeneous integration | G02B6/12, G02F1, H01S5, H10H, H01L23 |
-| 6 | Keele University | SPIQuE: Semiconductor Photonics with InP Quantum Emitters | photonic integration | G02B6/12, G02F1, H01S5, H10H |
+| 2 | CARDIFF UNIVERSITY | OPTIME-PA: Optimal MMIC Design of E-Band Power Amplifiers for Satcom using Dedic | wide-bandgap power devices | H10D, H01L21/02, H02M |
+| 3 | University of Bristol | Transforming Net Zero with Ultrawide Bandgap Semiconductor Device Technology (RE | wide-bandgap power devices | H10D, H01L21/02, H02M |
+| 4 | CARDIFF UNIVERSITY | Cardiff University and Compound Semiconductor Centre KTP 25_26 R1 | epitaxy and materials growth | C30B, C23C16, H01L21/02 |
+| 5 | EDGE HILL UNIVERSITY | SYNAPSE-PQ: The Sovereign Semantic Synapse: A Post-Quantum Neuromorphic Fabric f | neuromorphic and novel memory | G06N3/063, H10B, H10N |
+| 6 | QUEEN'S UNIVERSITY BELFAST | gran | photonic integration, packaging and heterogeneous integration | G02B6/12, G02F1, H01S5, H10H, H01L23 |
 
 ## Full ranked list
 
@@ -441,73 +350,73 @@
 | 31 | Photonic Integrated Circuit Bootcamp | grant | ANCHORED IN LTD., BAY PHOTONICS LTD, UNIVERSITY OF | 2023-08-31 | 8.15 |
 | 32 | Next Generation Silicon-Carbide MOSFETs for Electrification and Renewable Energies | grant | FARADAYVOLT LTD | 2023-05-31 | 8.12 |
 | 33 | Integrated Event-Based SoC: Revolutionizing Sensor and AI Processor Performance with Low-L | grant | RIGPA LTD | 2023-05-31 | 8.12 |
-| 34 | 🆕 START-SEMI (Skills, Talent, And Re-education Training for Semiconductors) | grant | SWANSEA UNIVERSITY, University of Warwick, UNIVERS | 2023-07-31 | 8.1 |
+| 34 | START-SEMI (Skills, Talent, And Re-education Training for Semiconductors) | grant | SWANSEA UNIVERSITY, University of Warwick, UNIVERS | 2023-07-31 | 8.1 |
 | 35 | Generation of entAngLement for quAntum seCure mulTIparty Computation | grant | KI3 PHOTONICS TECHNOLOGIES INC., GALAXY INNOVATION | 2023-09-30 | 8.09 |
 | 36 | Quantum Academy Learning Series (QuALS) | grant | NASCENT SEMICONDUCTOR LIMITED, DURHAM UNIVERSITY | 2023-07-31 | 8.04 |
 | 37 | GENerate in Europe a Sustainable Industry for Semiconductor (GENESIS) | grant | MOLYMEM LIMITED, THERMO ONIX LIMITED, UNIVERSITY O | 2025-04-30 | 8.0 |
 | 38 | Silicon Nitride for Quantum Computing (SiNQ) | grant | WAVE PHOTONICS LTD, OXFORD IONICS LIMITED, UNIVERS | 2023-08-31 | 8.0 |
 | 39 | Apoha: Cross-cutting technology to support adoption of synthetic biology food systems | grant | APOHA LIMITED | 2023-08-31 | 8.0 |
-| 40 | 🆕 PECVD for LEO | grant | SPACE FORGE LIMITED | 2023-07-31 | 7.9 |
+| 40 | PECVD for LEO | grant | SPACE FORGE LIMITED | 2023-07-31 | 7.9 |
 | 41 | (INTERPOSE-UK) Advanced INTegratEd ciRcuit interPOsers for SEmiconductor packaging in UK | grant | BAE SYSTEMS (OPERATIONS) LIMITED, UNIVERSITY OF SO | 2024-06-30 | 7.8 |
-| 42 | 🆕 Validation of Process to Increase Life of Semiconductor Equipment & Improve Process Yields | grant | AESIN LIMITED | 2023-05-31 | 7.7 |
-| 43 | 🆕 Semiconductor Higher Technical Skills Academy Wales: Recruitment, Retention & Upskilling | grant | IUNGO SOLUTIONS LIMITED, WJEC CBAC LIMITED | 2023-08-31 | 7.7 |
-| 44 | 🆕 NASP NeuroVoice: Development of Brain-Mimicking Chip for Improved Hearing and Speaking Exp | grant | POLYN TECHNOLOGY LIMITED | 2023-04-30 | 7.6 |
+| 42 | Validation of Process to Increase Life of Semiconductor Equipment & Improve Process Yields | grant | AESIN LIMITED | 2023-05-31 | 7.7 |
+| 43 | Semiconductor Higher Technical Skills Academy Wales: Recruitment, Retention & Upskilling | grant | IUNGO SOLUTIONS LIMITED, WJEC CBAC LIMITED | 2023-08-31 | 7.7 |
+| 44 | NASP NeuroVoice: Development of Brain-Mimicking Chip for Improved Hearing and Speaking Exp | grant | POLYN TECHNOLOGY LIMITED | 2023-04-30 | 7.6 |
 | 45 | StarCom Optical Inter-Satellite Link. | grant | MBRYONICS LIMITED (IE), ATLANTIC SPACE LIMITED (IE | 2024-05-01 | 7.5 |
-| 46 | 🆕 Time-resolved spectroscopic and microscopic measurements of multiple quantum well (MQW) on | grant | PORO TECHNOLOGIES LTD, NPL MANAGEMENT LIMITED | 2023-03-01 | 7.41 |
+| 46 | Time-resolved spectroscopic and microscopic measurements of multiple quantum well (MQW) on | grant | PORO TECHNOLOGIES LTD, NPL MANAGEMENT LIMITED | 2023-03-01 | 7.41 |
 | 47 | SOURCE - Semiconductor Open Access System-in-Package Scale-up Feasibility | grant | ALTER TECHNOLOGY TUV NORD UK LIMITED, RYDON TECHNO | 2023-07-31 | 7.34 |
-| 48 | 🆕 A 120GHz Miniaturised Radar Sensor | grant | MMIC-LAB UK LTD | 2023-02-01 | 7.32 |
+| 48 | A 120GHz Miniaturised Radar Sensor | grant | MMIC-LAB UK LTD | 2023-02-01 | 7.32 |
 | 49 | SiC -ECM | grant | PECM SYSTEMS LTD, FARADAY MOTION CONTROLS LIMITED, | 2024-03-31 | 7.3 |
 | 50 | Enhancement of Power Devices with 3C-SiC | grant | ICEMOS TECHNOLOGY LIMITED, University of Warwick | 2024-05-31 | 7.3 |
 | 51 | Optical Insertion Loss Measurement for PIC Coupling | grant | SENKO ADVANCED COMPONENTS (EURO) LIMITED, NPL MANA | 2024-04-30 | 7.3 |
 | 52 | HIKARU | grant | RESOLUTE PHOTONICS LTD, SENKO ADVANCED COMPONENTS  | 2025-05-31 | 7.3 |
 | 53 | Gravity sensing for rail construction demonstration | grant | SILICON MICROGRAVITY LIMITED | 2024-01-01 | 7.3 |
 | 54 | VERDE | grant | RAM INNOVATIONS LTD, QUANTUM POWER TRANSFORMATION  | 2024-09-30 | 7.3 |
-| 55 | 🆕 POWERDRIVE: Novel POWER moDule aRchItecture for cost effeciVE PEMD manufacture | grant | DYCOTEC MATERIALS LTD, COMPOUND SEMICONDUCTOR APPL | 2023-03-31 | 7.21 |
-| 56 | 🆕 Energy-efficient Third Generation Bipolar Technology (ENERGY-3GBT) | grant | DYCOTEC MATERIALS LTD, SIEMENS PUBLIC LIMITED COMP | 2022-06-30 | 7.15 |
-| 57 | 🆕 Liquid Brain: Neuromorphic sensing and computing platform for high-throughput screening of | grant | APOHA LIMITED | 2022-12-01 | 7.12 |
+| 55 | POWERDRIVE: Novel POWER moDule aRchItecture for cost effeciVE PEMD manufacture | grant | DYCOTEC MATERIALS LTD, COMPOUND SEMICONDUCTOR APPL | 2023-03-31 | 7.21 |
+| 56 | Energy-efficient Third Generation Bipolar Technology (ENERGY-3GBT) | grant | DYCOTEC MATERIALS LTD, SIEMENS PUBLIC LIMITED COMP | 2022-06-30 | 7.15 |
+| 57 | Liquid Brain: Neuromorphic sensing and computing platform for high-throughput screening of | grant | APOHA LIMITED | 2022-12-01 | 7.12 |
 | 58 | PRONET: Production Resource Optimisation of SiC fibre for Net Zero Efficiency Targets | grant | TISICS LIMITED, CENTRE FOR PROCESS INNOVATION LIMI | 2023-09-30 | 7.09 |
 | 59 | Frequency-agile lasers for photonic sensing | grant | DEEPLIGHT SA (CH), ECOLE POLYTECHNIQUE FEDERALE DE | 2023-10-01 | 7.04 |
-| 60 | 🆕 Wafer production for more efficient LEDs | grant | KUBOS SEMICONDUCTORS LTD | 2022-11-01 | 7.03 |
-| 61 | 🆕 Photonic breadboards: next generation components for net-zero photonics research | grant | LIGHT TRACE PHOTONICS LTD | 2022-11-01 | 7.03 |
+| 60 | Wafer production for more efficient LEDs | grant | KUBOS SEMICONDUCTORS LTD | 2022-11-01 | 7.03 |
+| 61 | Photonic breadboards: next generation components for net-zero photonics research | grant | LIGHT TRACE PHOTONICS LTD | 2022-11-01 | 7.03 |
 | 62 | OPTIME-PA: Optimal MMIC Design of E-Band Power Amplifiers for Satcom using Dedicated Measu | grant | FILTRONIC BROADBAND LIMITED, CARDIFF UNIVERSITY | 2023-08-31 | 7.0 |
 | 63 | STARLight: 300mm Silicon Technology for Applications Relying on Light with Photonics Devic | grant | ANSYS UK LIMITED | 2025-05-31 | 7.0 |
-| 64 | 🆕 Adaptive microcombs for innovative connectivity in datacenter applications and optical clo | grant | UNIVERSITEIT GENT (BE), HAMAMATSU PHOTONICS A/S (D | 2024-08-01 | 7.0 |
-| 65 | 🆕 Low Cost and SWAP High Density Packaging for Future RADAR | grant | FILTRONIC BROADBAND LIMITED | 2023-07-31 | 6.9 |
-| 66 | 🆕 ExpLoring Lithium tantalate on Insulator PhoTonic Integrated Circuits | grant | ECOLE POLYTECHNIQUE FEDERALE DE LAUSANNE (CH), KAR | 2025-02-01 | 6.8 |
-| 67 | 🆕 Neuromorphic Quantum-Inspired Optimization and Simulation | grant | STICHTING RADBOUD UNIVERSITEIT (NL), IBM RESEARCH  | 2026-03-01 | 6.8 |
-| 68 | 🆕 Photonic Integrated Circuit Packaging ACademy (PICPAC) | grant | BAY PHOTONICS LTD, DAVIES & BELL LTD, SOUTH DEVON  | 2023-07-31 | 6.6 |
-| 69 | 🆕 Heterogeneously integrated Multi- material Photonic Chiplets for Neuromorphic Photonic Tra | grant | AKHETONICS GMBH (DE), ARISTOTELIO PANEPISTIMIO THE | 2024-10-01 | 6.5 |
-| 70 | 🆕 A cutting-edge digital dispensing system for next-gen electronics manufacturing | grant | REOPHOTONICS LTD (IL) | 2024-10-01 | 6.5 |
-| 71 | 🆕 Self-Sustained Photonic Systems through Autonomous Loss Harvesting | grant | SIEC BADAWCZA LUKASIEWICZ - INSTYTUT MIKROELEKTRON | 2026-03-01 | 6.5 |
-| 72 | 🆕 Lead-free Perovskite Memristors for Energy Efficient Sensing and Computing | grant | AKADEMIA GORNICZO-HUTNICZA IM. STANISLAWA STASZICA | 2026-12-01 | 6.5 |
-| 73 | 🆕 Project FCDC | grant | VIRITECH LTD, THE MANUFACTURING TECHNOLOGY CENTRE  | 2023-05-31 | 6.4 |
-| 74 | 🆕 Validating the sensing and electronic properties of 2-Dimensional (2D) materials | grant | DZP TECHNOLOGIES LIMITED, NPL MANAGEMENT LIMITED | 2025-06-30 | 6.3 |
-| 75 | 🆕 GREEN AGILE SEMICONDUCTOR PRODUCTION | grant | KYUNGHEE UNIVERSITY-INDUSTRY COOPERATION FOUNDATIO | 2024-01-01 | 6.3 |
-| 76 | 🆕 Fourier-Domain TRx solutions enabling widespread realisation of 6G | grant | INCIRT GMBH (DE), YEDITEPE UNIVERSITY VAKIF (TR),  | 2024-01-01 | 6.3 |
-| 77 | 🆕 Neuromorphic Polariton Accelerator | grant | UNIWERSYTET WARSZAWSKI (PL), BRIGHT SOLUTIONS SRL  | 2024-02-01 | 6.3 |
-| 78 | 🆕 Frequency-agile integrated photonic light sources across the visible and near-infrared spe | grant | TOP-GAN SP ZOO (PL), DEEPLIGHT SA (CH), ECOLE POLY | 2024-10-01 | 6.3 |
-| 79 | 🆕 Disordered metasurfaces with ultimate information capacity for near-infrared spectroscopy | grant | WILLIAM MARSH RICE UNIVERSITY (US), CARL ZEISS AG  | 2025-05-01 | 6.3 |
-| 80 | 🆕 HIGH-EFFICIENCY HIGH-POWER LASER BEAMING IN-SPACE SYSTEMS BASED ON SIC | grant | FRIEDRICH-ALEXANDER-UNIVERSITAET ERLANGEN-NUERNBER | 2024-10-01 | 6.3 |
-| 81 | 🆕 EUROPEAN SPACE-GRADE OPTICAL TRANSCEIVERS FOR HIGH SPEED INTRA-SATELLITE INTERCONNECTS AND | grant | ADVEOTEC SAS (FR), IHP GMBH - LEIBNIZ INSTITUTE FO | 2025-03-01 | 6.3 |
-| 82 | 🆕 Cavity-Integrated Electro-Optics: Measuring, Converting and Manipulating Microwaves with L | grant | INSTITUTE OF SCIENCE AND TECHNOLOGY AUSTRIA (AT),  | 2025-02-01 | 6.3 |
-| 83 | 🆕 Next-generation semiconductor technologies | grant | TUOTEKEHITYS OY TAMLINK (FI), AUMOVIO TECHNOLOGIES | 2026-05-01 | 6.3 |
-| 84 | 🆕 Hybrid-responsive mEm-devices for neuROinspired computiNg | grant | CONSEJO NACIONAL DE INVESTIGACIONES CIENTIFICAS Y  | 2026-09-01 | 6.3 |
-| 85 | 🆕 Photonic Integrated Mode-Locked Laser | grant | REFLEKRON OY (FI), EDWATEC S.A. (CH), ECOLE POLYTE | 2026-05-01 | 6.3 |
-| 86 | 🆕 Speckle-free Photonics Integrated Circuit based Light Engine Using Superluminescent Diodes | grant | DISPELIX OY (FI), CARL ZEISS VISION INTERNATIONAL  | 2026-07-01 | 6.3 |
-| 87 | 🆕 Critical Onboard Space Microprocessors for Independent Capabilities on 7 nm | grant | Xiphera oy (FI), NANOXPLORE DESIGN SERVICES (FR),  | 2026-06-01 | 6.3 |
-| 88 | 🆕 2D Materials to boost ferroelectric integrated photonic | grant | RIGAS TEHNISKA UNIVERSITATE (LV), LUMIPHASE AG (CH | 2026-09-01 | 6.3 |
-| 89 | 🆕 Microcomb Photonic Engine | grant | DUBLIN CITY UNIVERSITY (IE), X-CELEPRINT LIMITED ( | 2023-12-01 | 6.29 |
-| 90 | 🆕 Multiswtichable Two-dimensional Covalent Organic Framework-based Optoelectronics | grant | GRAPHENEA SA (ES), UNIVERSITE DE STRASBOURG (FR) | 2023-11-01 | 6.19 |
-| 91 | 🆕 Multi-lane, high-power Photonic Integrated Circuit-based Erbium-Doped Amplifier | grant | LIGENTEC FRANCE (FR), EDWATEC S.A. (CH), ECOLE POL | 2023-06-01 | 6.12 |
-| 92 | 🆕 Transforming Net Zero with Ultrawide Bandgap Semiconductor Device Technology (REWIRE) | grant | University of Bristol | 2024-03-31 | 6.1 |
-| 93 | 🆕 Graphene-based All-Optical Technology Platform for Secure Internet of Things | grant | AKHETONICS GMBH (DE), IHP GMBH - LEIBNIZ INSTITUTE | 2023-10-01 | 6.1 |
-| 94 | 🆕 Engineering of new 2D materials phases not existing in Nature | grant | UNIVERSITEIT LEIDEN (NL), EUROPEAN SYNCHROTRON RAD | 2023-10-01 | 6.1 |
-| 95 | 🆕 Evidencing and enabling the market for silicon carbide technology. | grant | ADVANCED FURNACE TECHNOLOGY LTD. | 2022-11-01 | 6.03 |
-| 96 | 🆕 High-Density Lithium Niobate Photonic Integrated Circuits | grant | VLC PHOTONICS SL (ES), ECOLE POLYTECHNIQUE FEDERAL | 2023-05-01 | 6.01 |
-| 97 | 🆕 n-ary spintronics-based edge computing co-processor for artificial intelligence | grant | INTERACTIVE FULLY ELECTRICAL VEHICLES SRL (IT), VR | 2024-02-01 | 6.0 |
-| 98 | 🆕 Photonic Integrated Circuits For Access System in Telecom | grant | PICADVANCED, SA (PT) | 2024-03-01 | 6.0 |
-| 99 | 🆕 Coherent Comb for Co-Packaged Optics | grant | PILOT PHOTONICS LTD (IE) | 2024-04-01 | 6.0 |
-| 100 | 🆕 Anticounterfeiting solution based on integrated circuits implementing high-entropy physica | grant | QUANTAVIS SRL (IT) | 2024-07-01 | 6.0 |
+| 64 | Adaptive microcombs for innovative connectivity in datacenter applications and optical clo | grant | UNIVERSITEIT GENT (BE), HAMAMATSU PHOTONICS A/S (D | 2024-08-01 | 7.0 |
+| 65 | Low Cost and SWAP High Density Packaging for Future RADAR | grant | FILTRONIC BROADBAND LIMITED | 2023-07-31 | 6.9 |
+| 66 | ExpLoring Lithium tantalate on Insulator PhoTonic Integrated Circuits | grant | ECOLE POLYTECHNIQUE FEDERALE DE LAUSANNE (CH), KAR | 2025-02-01 | 6.8 |
+| 67 | Neuromorphic Quantum-Inspired Optimization and Simulation | grant | STICHTING RADBOUD UNIVERSITEIT (NL), IBM RESEARCH  | 2026-03-01 | 6.8 |
+| 68 | Photonic Integrated Circuit Packaging ACademy (PICPAC) | grant | BAY PHOTONICS LTD, DAVIES & BELL LTD, SOUTH DEVON  | 2023-07-31 | 6.6 |
+| 69 | Heterogeneously integrated Multi- material Photonic Chiplets for Neuromorphic Photonic Tra | grant | AKHETONICS GMBH (DE), ARISTOTELIO PANEPISTIMIO THE | 2024-10-01 | 6.5 |
+| 70 | A cutting-edge digital dispensing system for next-gen electronics manufacturing | grant | REOPHOTONICS LTD (IL) | 2024-10-01 | 6.5 |
+| 71 | Self-Sustained Photonic Systems through Autonomous Loss Harvesting | grant | SIEC BADAWCZA LUKASIEWICZ - INSTYTUT MIKROELEKTRON | 2026-03-01 | 6.5 |
+| 72 | Lead-free Perovskite Memristors for Energy Efficient Sensing and Computing | grant | AKADEMIA GORNICZO-HUTNICZA IM. STANISLAWA STASZICA | 2026-12-01 | 6.5 |
+| 73 | Validating the sensing and electronic properties of 2-Dimensional (2D) materials | grant | DZP TECHNOLOGIES LIMITED, NPL MANAGEMENT LIMITED | 2025-06-30 | 6.3 |
+| 74 | Fourier-Domain TRx solutions enabling widespread realisation of 6G | grant | INCIRT GMBH (DE), YEDITEPE UNIVERSITY VAKIF (TR),  | 2024-01-01 | 6.3 |
+| 75 | Neuromorphic Polariton Accelerator | grant | UNIWERSYTET WARSZAWSKI (PL), BRIGHT SOLUTIONS SRL  | 2024-02-01 | 6.3 |
+| 76 | Frequency-agile integrated photonic light sources across the visible and near-infrared spe | grant | TOP-GAN SP ZOO (PL), DEEPLIGHT SA (CH), ECOLE POLY | 2024-10-01 | 6.3 |
+| 77 | Disordered metasurfaces with ultimate information capacity for near-infrared spectroscopy | grant | WILLIAM MARSH RICE UNIVERSITY (US), CARL ZEISS AG  | 2025-05-01 | 6.3 |
+| 78 | HIGH-EFFICIENCY HIGH-POWER LASER BEAMING IN-SPACE SYSTEMS BASED ON SIC | grant | FRIEDRICH-ALEXANDER-UNIVERSITAET ERLANGEN-NUERNBER | 2024-10-01 | 6.3 |
+| 79 | EUROPEAN SPACE-GRADE OPTICAL TRANSCEIVERS FOR HIGH SPEED INTRA-SATELLITE INTERCONNECTS AND | grant | ADVEOTEC SAS (FR), IHP GMBH - LEIBNIZ INSTITUTE FO | 2025-03-01 | 6.3 |
+| 80 | Cavity-Integrated Electro-Optics: Measuring, Converting and Manipulating Microwaves with L | grant | INSTITUTE OF SCIENCE AND TECHNOLOGY AUSTRIA (AT),  | 2025-02-01 | 6.3 |
+| 81 | Next-generation semiconductor technologies | grant | TUOTEKEHITYS OY TAMLINK (FI), AUMOVIO TECHNOLOGIES | 2026-05-01 | 6.3 |
+| 82 | Hybrid-responsive mEm-devices for neuROinspired computiNg | grant | CONSEJO NACIONAL DE INVESTIGACIONES CIENTIFICAS Y  | 2026-09-01 | 6.3 |
+| 83 | Photonic Integrated Mode-Locked Laser | grant | REFLEKRON OY (FI), EDWATEC S.A. (CH), ECOLE POLYTE | 2026-05-01 | 6.3 |
+| 84 | Speckle-free Photonics Integrated Circuit based Light Engine Using Superluminescent Diodes | grant | DISPELIX OY (FI), CARL ZEISS VISION INTERNATIONAL  | 2026-07-01 | 6.3 |
+| 85 | Critical Onboard Space Microprocessors for Independent Capabilities on 7 nm | grant | Xiphera oy (FI), NANOXPLORE DESIGN SERVICES (FR),  | 2026-06-01 | 6.3 |
+| 86 | 2D Materials to boost ferroelectric integrated photonic | grant | RIGAS TEHNISKA UNIVERSITATE (LV), LUMIPHASE AG (CH | 2026-09-01 | 6.3 |
+| 87 | Microcomb Photonic Engine | grant | DUBLIN CITY UNIVERSITY (IE), X-CELEPRINT LIMITED ( | 2023-12-01 | 6.29 |
+| 88 | Multiswtichable Two-dimensional Covalent Organic Framework-based Optoelectronics | grant | GRAPHENEA SA (ES), UNIVERSITE DE STRASBOURG (FR) | 2023-11-01 | 6.19 |
+| 89 | Multi-lane, high-power Photonic Integrated Circuit-based Erbium-Doped Amplifier | grant | LIGENTEC FRANCE (FR), EDWATEC S.A. (CH), ECOLE POL | 2023-06-01 | 6.12 |
+| 90 | Transforming Net Zero with Ultrawide Bandgap Semiconductor Device Technology (REWIRE) | grant | University of Bristol | 2024-03-31 | 6.1 |
+| 91 | Graphene-based All-Optical Technology Platform for Secure Internet of Things | grant | AKHETONICS GMBH (DE), IHP GMBH - LEIBNIZ INSTITUTE | 2023-10-01 | 6.1 |
+| 92 | Engineering of new 2D materials phases not existing in Nature | grant | UNIVERSITEIT LEIDEN (NL), EUROPEAN SYNCHROTRON RAD | 2023-10-01 | 6.1 |
+| 93 | Evidencing and enabling the market for silicon carbide technology. | grant | ADVANCED FURNACE TECHNOLOGY LTD. | 2022-11-01 | 6.03 |
+| 94 | High-Density Lithium Niobate Photonic Integrated Circuits | grant | VLC PHOTONICS SL (ES), ECOLE POLYTECHNIQUE FEDERAL | 2023-05-01 | 6.01 |
+| 95 | n-ary spintronics-based edge computing co-processor for artificial intelligence | grant | INTERACTIVE FULLY ELECTRICAL VEHICLES SRL (IT), VR | 2024-02-01 | 6.0 |
+| 96 | Photonic Integrated Circuits For Access System in Telecom | grant | PICADVANCED, SA (PT) | 2024-03-01 | 6.0 |
+| 97 | Coherent Comb for Co-Packaged Optics | grant | PILOT PHOTONICS LTD (IE) | 2024-04-01 | 6.0 |
+| 98 | Anticounterfeiting solution based on integrated circuits implementing high-entropy physica | grant | QUANTAVIS SRL (IT) | 2024-07-01 | 6.0 |
+| 99 | 🆕 Twinning to develop ELTE's research and innovation capacity in quantum reservoir computing | grant | LINKOPINGS UNIVERSITET (SE), INTELLIGENTSIA CONSUL | 2024-09-01 | 6.0 |
+| 100 | 🆕 MOde LOcKing for Advanced Sensing and Imaging) | grant | IBSEN PHOTONICS AS (DK), SUPERLIGHT PHOTONICS BV ( | 2024-08-01 | 6.0 |
 
 ## Detail
 
@@ -921,7 +830,7 @@ Flagged on: domain match: power semiconductor, sic mosfet; funder: Innovate UK; 
 
 Flagged on: domain match: chiplet, neuromorphic; funder: Innovate UK; priority funder.
 
-### [34] START-SEMI (Skills, Talent, And Re-education Training for Semiconductors) 🆕
+### [34] START-SEMI (Skills, Talent, And Re-education Training for Semiconductors)
 
 - **Type:** grant
 - **Organisation(s):** SWANSEA UNIVERSITY, University of Warwick, UNIVERSITY OF LEEDS, IMERSIFI LIMITED, CS CONNECTED LIMITED
@@ -998,7 +907,7 @@ Flagged on: domain match: photonic integrated circuit; funder: Innovate UK; prio
 
 Flagged on: domain match: neuromorphic; funder: Innovate UK; priority funder.
 
-### [40] PECVD for LEO 🆕
+### [40] PECVD for LEO
 
 - **Type:** grant
 - **Organisation(s):** SPACE FORGE LIMITED
@@ -1024,7 +933,7 @@ Flagged on: domain match: compound semiconductor; funder: Innovate UK; priority 
 
 Flagged on: domain match: heterogeneous integration, semiconductor packaging; funder: Innovate UK; priority funder.
 
-### [42] Validation of Process to Increase Life of Semiconductor Equipment & Improve Process Yields Through Surface Conditioning 🆕
+### [42] Validation of Process to Increase Life of Semiconductor Equipment & Improve Process Yields Through Surface Conditioning
 
 - **Type:** grant
 - **Organisation(s):** AESIN LIMITED
@@ -1036,7 +945,7 @@ Flagged on: domain match: heterogeneous integration, semiconductor packaging; fu
 
 Flagged on: domain match: compound semiconductor; funder: Innovate UK; priority funder.
 
-### [43] Semiconductor Higher Technical Skills Academy Wales: Recruitment, Retention & Upskilling 🆕
+### [43] Semiconductor Higher Technical Skills Academy Wales: Recruitment, Retention & Upskilling
 
 - **Type:** grant
 - **Organisation(s):** IUNGO SOLUTIONS LIMITED, WJEC CBAC LIMITED
@@ -1049,7 +958,7 @@ Flagged on: domain match: compound semiconductor; funder: Innovate UK; priority 
 
 Flagged on: domain match: compound semiconductor; funder: ISCF; grant category: Collaborative R&D.
 
-### [44] NASP NeuroVoice: Development of Brain-Mimicking Chip for Improved Hearing and Speaking Experience for Millions of Users 🆕
+### [44] NASP NeuroVoice: Development of Brain-Mimicking Chip for Improved Hearing and Speaking Experience for Millions of Users
 
 - **Type:** grant
 - **Organisation(s):** POLYN TECHNOLOGY LIMITED
@@ -1072,7 +981,7 @@ Flagged on: domain match: neuromorphic; funder: Innovate UK; priority funder.
 
 Flagged on: domain match: chiplet, co-packaged optics, photonic integrated circuit, silicon photonics; topic proximity: 4 matched term(s) (+2.00), strong-term match (+1.00); recency factor 1.00 (age 946d).
 
-### [46] Time-resolved spectroscopic and microscopic measurements of multiple quantum well (MQW) on porous GaN wafer 🆕
+### [46] Time-resolved spectroscopic and microscopic measurements of multiple quantum well (MQW) on porous GaN wafer
 
 - **Type:** grant
 - **Organisation(s):** PORO TECHNOLOGIES LTD, NPL MANAGEMENT LIMITED
@@ -1096,7 +1005,7 @@ Flagged on: domain match: gallium nitride; funder: Innovate UK; priority funder.
 
 Flagged on: domain match: advanced packaging, heterogeneous integration; funder: Innovate UK; priority funder.
 
-### [48] A 120GHz Miniaturised Radar Sensor 🆕
+### [48] A 120GHz Miniaturised Radar Sensor
 
 - **Type:** grant
 - **Organisation(s):** MMIC-LAB UK LTD
@@ -1183,7 +1092,7 @@ Flagged on: domain match: mems, micro-electro-mechanical, radar, sensing; funder
 
 Flagged on: domain match: gan transistor, semiconductor, automotive; funder: Innovate UK; priority funder.
 
-### [55] POWERDRIVE: Novel POWER moDule aRchItecture for cost effeciVE PEMD manufacture 🆕
+### [55] POWERDRIVE: Novel POWER moDule aRchItecture for cost effeciVE PEMD manufacture
 
 - **Type:** grant
 - **Organisation(s):** DYCOTEC MATERIALS LTD, COMPOUND SEMICONDUCTOR APPLICATIONS CATAPULT LIMITED
@@ -1195,7 +1104,7 @@ Flagged on: domain match: gan transistor, semiconductor, automotive; funder: Inn
 
 Flagged on: domain match: compound semiconductor; funder: ISCF; grant category: Feasibility Studies.
 
-### [56] Energy-efficient Third Generation Bipolar Technology (ENERGY-3GBT) 🆕
+### [56] Energy-efficient Third Generation Bipolar Technology (ENERGY-3GBT)
 
 - **Type:** grant
 - **Organisation(s):** DYCOTEC MATERIALS LTD, SIEMENS PUBLIC LIMITED COMPANY, SEMEFAB LIMITED, SILICON CONTACT LTD, THE MANUFACTURING TECHNOLOGY CENTRE LIMITED
@@ -1209,7 +1118,7 @@ Flagged on: domain match: compound semiconductor; funder: ISCF; grant category: 
 
 Flagged on: domain match: gallium nitride, power semiconductor, silicon carbide; funder: Innovate UK; priority funder.
 
-### [57] Liquid Brain: Neuromorphic sensing and computing platform for high-throughput screening of antibody developability 🆕
+### [57] Liquid Brain: Neuromorphic sensing and computing platform for high-throughput screening of antibody developability
 
 - **Type:** grant
 - **Organisation(s):** APOHA LIMITED
@@ -1244,7 +1153,7 @@ Flagged on: domain match: silicon carbide; funder: Innovate UK; priority funder.
 
 Flagged on: domain match: integrated photonics, photonic integrated circuit, silicon photonics; target country present: CH, FR; topic proximity: 3 matched term(s) (+1.50), strong-term match (+1.00).
 
-### [60] Wafer production for more efficient LEDs 🆕
+### [60] Wafer production for more efficient LEDs
 
 - **Type:** grant
 - **Organisation(s):** KUBOS SEMICONDUCTORS LTD
@@ -1256,7 +1165,7 @@ Flagged on: domain match: integrated photonics, photonic integrated circuit, sil
 
 Flagged on: domain match: gallium nitride; funder: Innovate UK; priority funder.
 
-### [61] Photonic breadboards: next generation components for net-zero photonics research 🆕
+### [61] Photonic breadboards: next generation components for net-zero photonics research
 
 - **Type:** grant
 - **Organisation(s):** LIGHT TRACE PHOTONICS LTD
@@ -1292,7 +1201,7 @@ Flagged on: domain match: compound semiconductor; funder: Innovate UK; priority 
 
 Flagged on: domain match: silicon photonics; funder: Horizon Europe Guarantee; grant category: Collaborative R&D.
 
-### [64] Adaptive microcombs for innovative connectivity in datacenter applications and optical clocks 🆕
+### [64] Adaptive microcombs for innovative connectivity in datacenter applications and optical clocks
 
 - **Type:** grant
 - **Organisation(s):** UNIVERSITEIT GENT (BE), HAMAMATSU PHOTONICS A/S (DK), MENLO SYSTEMS GMBH (DE), MELLANOX TECHNOLOGIES LTD - MLNX (IL), Solinide Photonics AB (SE), R INNOVATION AB (SE), CHALMERS TEKNISKA HOGSKOLA AKTIEBOLAG (SE)
@@ -1303,7 +1212,7 @@ Flagged on: domain match: silicon photonics; funder: Horizon Europe Guarantee; g
 
 Flagged on: domain match: co-packaged optics, integrated photonics, silicon photonics; topic proximity: 3 matched term(s) (+1.50), strong-term match (+1.00); recency factor 1.00 (age 854d).
 
-### [65] Low Cost and SWAP High Density Packaging for Future RADAR 🆕
+### [65] Low Cost and SWAP High Density Packaging for Future RADAR
 
 - **Type:** grant
 - **Organisation(s):** FILTRONIC BROADBAND LIMITED
@@ -1315,7 +1224,7 @@ Flagged on: domain match: co-packaged optics, integrated photonics, silicon phot
 
 Flagged on: domain match: compound semiconductor; funder: Innovate UK; priority funder.
 
-### [66] ExpLoring Lithium tantalate on Insulator PhoTonic Integrated Circuits 🆕
+### [66] ExpLoring Lithium tantalate on Insulator PhoTonic Integrated Circuits
 
 - **Type:** grant
 - **Organisation(s):** ECOLE POLYTECHNIQUE FEDERALE DE LAUSANNE (CH), KARLSRUHER INSTITUT FUER TECHNOLOGIE (DE), ETHNIKO IDRYMA EREVNON (EL), THALES (FR), LUXTELLIGENCE SA (CH), CONSORZIO NAZIONALE INTERUNIVERSITARIO PER LE TELECOMUNICAZIONI (CNIT) (IT), NORGES TEKNISK-NATURVITENSKAPELIGE UNIVERSITET NTNU (NO)
@@ -1326,7 +1235,7 @@ Flagged on: domain match: compound semiconductor; funder: Innovate UK; priority 
 
 Flagged on: domain match: integrated photonics, photonic integrated circuit; target country present: CH, FR; topic proximity: 2 matched term(s) (+1.00), strong-term match (+1.00).
 
-### [67] Neuromorphic Quantum-Inspired Optimization and Simulation 🆕
+### [67] Neuromorphic Quantum-Inspired Optimization and Simulation
 
 - **Type:** grant
 - **Organisation(s):** STICHTING RADBOUD UNIVERSITEIT (NL), IBM RESEARCH GMBH (CH), UNIVERSITEIT TWENTE (NL), RUPRECHT-KARLS-UNIVERSITAET HEIDELBERG (DE), ENLIGHTRA SARL (CH), THE CHANCELLOR, MASTERS AND SCHOLARS OF THE UNIVERSITY OF OXFORD (UK)
@@ -1337,7 +1246,7 @@ Flagged on: domain match: integrated photonics, photonic integrated circuit; tar
 
 Flagged on: domain match: integrated photonics, neuromorphic; target country present: CH; topic proximity: 2 matched term(s) (+1.00), strong-term match (+1.00).
 
-### [68] Photonic Integrated Circuit Packaging ACademy (PICPAC) 🆕
+### [68] Photonic Integrated Circuit Packaging ACademy (PICPAC)
 
 - **Type:** grant
 - **Organisation(s):** BAY PHOTONICS LTD, DAVIES & BELL LTD, SOUTH DEVON COLLEGE
@@ -1350,7 +1259,7 @@ Flagged on: domain match: integrated photonics, neuromorphic; target country pre
 
 Flagged on: domain match: photonic integrated circuit; funder: ISCF; grant category: Collaborative R&D.
 
-### [69] Heterogeneously integrated Multi- material Photonic Chiplets for Neuromorphic Photonic Transfer Learning AI Engines 🆕
+### [69] Heterogeneously integrated Multi- material Photonic Chiplets for Neuromorphic Photonic Transfer Learning AI Engines
 
 - **Type:** grant
 - **Organisation(s):** AKHETONICS GMBH (DE), ARISTOTELIO PANEPISTIMIO THESSALONIKIS (EL), INTERUNIVERSITAIR MICRO-ELECTRONICA CENTRUM (BE), KOREA ADVANCED INSTITUTE OF SCIENCE AND TECHNOLOGY (KR), Daegu Gyeongbuk Institute of Science & Technology (KR)
@@ -1361,7 +1270,7 @@ Flagged on: domain match: photonic integrated circuit; funder: ISCF; grant categ
 
 Flagged on: domain match: chiplet, neuromorphic; topic proximity: 2 matched term(s) (+1.00), strong-term match (+1.00); recency factor 1.00 (age 793d).
 
-### [70] A cutting-edge digital dispensing system for next-gen electronics manufacturing 🆕
+### [70] A cutting-edge digital dispensing system for next-gen electronics manufacturing
 
 - **Type:** grant
 - **Organisation(s):** REOPHOTONICS LTD (IL)
@@ -1372,7 +1281,7 @@ Flagged on: domain match: chiplet, neuromorphic; topic proximity: 2 matched term
 
 Flagged on: domain match: chip design, semiconductor packaging; topic proximity: 2 matched term(s) (+1.00), strong-term match (+1.00); recency factor 1.00 (age 793d).
 
-### [71] Self-Sustained Photonic Systems through Autonomous Loss Harvesting 🆕
+### [71] Self-Sustained Photonic Systems through Autonomous Loss Harvesting
 
 - **Type:** grant
 - **Organisation(s):** SIEC BADAWCZA LUKASIEWICZ - INSTYTUT MIKROELEKTRONIKI I FOTONIKI (PL), FUNDACION CENTRO TECNOLOXICO DE TELECOMUNICACIONS DE GALICIA (ES), UNIVERSIDAD DE SANTIAGO DE COMPOSTELA (ES), F6S NETWORK IRELAND LIMITED (IE), ENERGHIUS S.L. (ES), INTERNATIONAL IBERIAN NANOTECHNOLOGY LABORATORY (PT)
@@ -1383,7 +1292,7 @@ Flagged on: domain match: chip design, semiconductor packaging; topic proximity:
 
 Flagged on: domain match: integrated photonics, neuromorphic; topic proximity: 2 matched term(s) (+1.00), strong-term match (+1.00); recency factor 1.00 (age 277d).
 
-### [72] Lead-free Perovskite Memristors for Energy Efficient Sensing and Computing 🆕
+### [72] Lead-free Perovskite Memristors for Energy Efficient Sensing and Computing
 
 - **Type:** grant
 - **Organisation(s):** AKADEMIA GORNICZO-HUTNICZA IM. STANISLAWA STASZICA W KRAKOWIE (PL), CSIR-NATIONAL INSTITUTE FOR INTERDISCIPLINARY SCIENCE AND TECHNOLOGY (IN), UNIVERSITY OF SOUTHAMPTON (UK), OPENAZIENDA SRL (IT)
@@ -1394,20 +1303,7 @@ Flagged on: domain match: integrated photonics, neuromorphic; topic proximity: 2
 
 Flagged on: domain match: memristor, neuromorphic; topic proximity: 2 matched term(s) (+1.00), strong-term match (+1.00); recency factor 1.00 (age 2d).
 
-### [73] Project FCDC 🆕
-
-- **Type:** grant
-- **Organisation(s):** VIRITECH LTD, THE MANUFACTURING TECHNOLOGY CENTRE LIMITED
-- **People:** Jenny Picariello
-- **Date:** 2023-05-31
-- **Company register:** VIRITECH LTD (13063420) · **liquidation** · inc. 2020-12 (6.0y, maturing) · SIC 29310/71122 · London, WC2N · controlled by Mr Timothy David Lyons [25-50% votes] · 1 active officer(s): LYONS, Timothy David
-- **Company register:** THE MANUFACTURING TECHNOLOGY CENTRE LIMITED (06815480) · inc. 2009-02 (17.8y, established) · SIC 72190 · Coventry, CV7 · controlled by The University Of Birmingham [25-50% votes]; Loughborough University [25-50% votes]; The University Of Nottingham [25-50% votes] 🎓 university-linked · 12 active officer(s): THOMPSON, Nicole Dominique, CONWAY, Paul, Prof., ENGEL, Natascha
-- **Score:** 6.4 (domain match: silicon carbide; funder: ISCF; grant category: Collaborative R&D; topic proximity: 1 matched term(s) (+0.50), strong-term match (+1.00); recency factor 0.83 (age 1282d); company organisation present (+2.50); commercial/spin-out grant track ('Collaborative R&D') (+2.00); established company, 17.8y since incorporation (-1.00))
-- **Link:** https://gtr.ukri.org/projects?ref=10061826
-
-Flagged on: domain match: silicon carbide; funder: ISCF; grant category: Collaborative R&D.
-
-### [74] Validating the sensing and electronic properties of 2-Dimensional (2D) materials 🆕
+### [73] Validating the sensing and electronic properties of 2-Dimensional (2D) materials
 
 - **Type:** grant
 - **Organisation(s):** DZP TECHNOLOGIES LIMITED, NPL MANAGEMENT LIMITED
@@ -1419,18 +1315,7 @@ Flagged on: domain match: silicon carbide; funder: ISCF; grant category: Collabo
 
 Flagged on: domain match: 2d material, sensing; funder: Innovate UK; priority funder.
 
-### [75] GREEN AGILE SEMICONDUCTOR PRODUCTION 🆕
-
-- **Type:** grant
-- **Organisation(s):** KYUNGHEE UNIVERSITY-INDUSTRY COOPERATION FOUNDATION (KR), FRAUNHOFER GESELLSCHAFT ZUR FORDERUNG DER ANGEWANDTEN FORSCHUNG EV (DE), COMMISSARIAT A L ENERGIE ATOMIQUE ET AUX ENERGIES ALTERNATIVES (FR), PRAGMATIC SEMICONDUCTOR LIMITED (UK), KATHOLIEKE UNIVERSITEIT LEUVEN (BE), UNIVERSITY COLLEGE CORK -  NATIONAL UNIVERSITY OF IRELAND, CORK (IE)
-- **People:** unnamed
-- **Date:** 2024-01-01
-- **Score:** 6.3 (domain match: risc-v; target country present: FR; topic proximity: 1 matched term(s) (+0.50), strong-term match (+1.00); recency factor 1.00 (age 1067d); company organisation present (+2.50); target-country tie-breaker (+0.30))
-- **Link:** https://cordis.europa.eu/project/id/101134936
-
-Flagged on: domain match: risc-v; target country present: FR; topic proximity: 1 matched term(s) (+0.50), strong-term match (+1.00).
-
-### [76] Fourier-Domain TRx solutions enabling widespread realisation of 6G 🆕
+### [74] Fourier-Domain TRx solutions enabling widespread realisation of 6G
 
 - **Type:** grant
 - **Organisation(s):** INCIRT GMBH (DE), YEDITEPE UNIVERSITY VAKIF (TR), SCIPROM SARL (CH), SIVERS WIRELESS AB (SE), RHEINISCH-WESTFAELISCHE TECHNISCHE HOCHSCHULE AACHEN (DE), ARGO IMIAGOGOI ANONYMI ETAIREIA (EL)
@@ -1441,7 +1326,7 @@ Flagged on: domain match: risc-v; target country present: FR; topic proximity: 1
 
 Flagged on: domain match: advanced packaging; target country present: CH; topic proximity: 1 matched term(s) (+0.50), strong-term match (+1.00).
 
-### [77] Neuromorphic Polariton Accelerator 🆕
+### [75] Neuromorphic Polariton Accelerator
 
 - **Type:** grant
 - **Organisation(s):** UNIWERSYTET WARSZAWSKI (PL), BRIGHT SOLUTIONS SRL (IT), NANYANG TECHNOLOGICAL UNIVERSITY (SG), CONSIGLIO NAZIONALE DELLE RICERCHE (IT), INSTYTUT WYSOKICH CISNIEN POLSKIEJ AKADEMII NAUK (PL), OSPEDALE SAN RAFFAELE SRL (IT), CENTRUM FIZYKI TEORETYCZNEJ POLSKIEJ AKADEMII NAUK (PL), CENTRE NATIONAL DE LA RECHERCHE SCIENTIFIQUE CNRS (FR)
@@ -1452,7 +1337,7 @@ Flagged on: domain match: advanced packaging; target country present: CH; topic 
 
 Flagged on: domain match: neuromorphic; target country present: FR; topic proximity: 1 matched term(s) (+0.50), strong-term match (+1.00).
 
-### [78] Frequency-agile integrated photonic light sources across the visible and near-infrared spectrum 🆕
+### [76] Frequency-agile integrated photonic light sources across the visible and near-infrared spectrum
 
 - **Type:** grant
 - **Organisation(s):** TOP-GAN SP ZOO (PL), DEEPLIGHT SA (CH), ECOLE POLYTECHNIQUE FEDERALE DE LAUSANNE (CH), ISTITUTO NAZIONALE DI RICERCA METROLOGICA (IT), KARLSRUHER INSTITUT FUER TECHNOLOGIE (DE), INSTYTUT WYSOKICH CISNIEN POLSKIEJ AKADEMII NAUK (PL), THALES (FR), VANGUARD AUTOMATION GMBH (DE)
@@ -1463,7 +1348,7 @@ Flagged on: domain match: neuromorphic; target country present: FR; topic proxim
 
 Flagged on: domain match: silicon photonics; target country present: CH, FR; topic proximity: 1 matched term(s) (+0.50), strong-term match (+1.00).
 
-### [79] Disordered metasurfaces with ultimate information capacity for near-infrared spectroscopy 🆕
+### [77] Disordered metasurfaces with ultimate information capacity for near-infrared spectroscopy
 
 - **Type:** grant
 - **Organisation(s):** WILLIAM MARSH RICE UNIVERSITY (US), CARL ZEISS AG (DE), MASSACHUSETTS INSTITUTE OF TECHNOLOGY (US), CENTRE NATIONAL DE LA RECHERCHE SCIENTIFIQUE CNRS (FR)
@@ -1474,7 +1359,7 @@ Flagged on: domain match: silicon photonics; target country present: CH, FR; top
 
 Flagged on: domain match: silicon photonics; target country present: FR; topic proximity: 1 matched term(s) (+0.50), strong-term match (+1.00).
 
-### [80] HIGH-EFFICIENCY HIGH-POWER LASER BEAMING IN-SPACE SYSTEMS BASED ON SIC 🆕
+### [78] HIGH-EFFICIENCY HIGH-POWER LASER BEAMING IN-SPACE SYSTEMS BASED ON SIC
 
 - **Type:** grant
 - **Organisation(s):** FRIEDRICH-ALEXANDER-UNIVERSITAET ERLANGEN-NUERNBERG (DE), UNIVERSIDAD DE JAEN (ES), UNIVERSIDAD DE SANTIAGO DE COMPOSTELA (ES), MOVERIM SRL (BE), DANMARKS TEKNISKE UNIVERSITET (DK), UNIVERSIDADE DO PORTO (PT), ALMINICA AB (SE), SENSIC GMBH (CH)
@@ -1485,7 +1370,7 @@ Flagged on: domain match: silicon photonics; target country present: FR; topic p
 
 Flagged on: domain match: silicon carbide; target country present: CH; topic proximity: 1 matched term(s) (+0.50), strong-term match (+1.00).
 
-### [81] EUROPEAN SPACE-GRADE OPTICAL TRANSCEIVERS FOR HIGH SPEED INTRA-SATELLITE INTERCONNECTS AND FREE SPACE LASERCOM LINKS 🆕
+### [79] EUROPEAN SPACE-GRADE OPTICAL TRANSCEIVERS FOR HIGH SPEED INTRA-SATELLITE INTERCONNECTS AND FREE SPACE LASERCOM LINKS
 
 - **Type:** grant
 - **Organisation(s):** ADVEOTEC SAS (FR), IHP GMBH - LEIBNIZ INSTITUTE FOR HIGH PERFORMANCE MICROELECTRONICS (DE), ICON PHOTONICS (FR), TAIPRO ENGINEERING SA (BE), THALES ALENIA SPACE FRANCE SAS (FR), LEO SPACE PHOTONICS R&D MONOPROSOPIIKE (EL)
@@ -1496,7 +1381,7 @@ Flagged on: domain match: silicon carbide; target country present: CH; topic pro
 
 Flagged on: domain match: photonic integrated circuit; target country present: FR; topic proximity: 1 matched term(s) (+0.50), strong-term match (+1.00).
 
-### [82] Cavity-Integrated Electro-Optics: Measuring, Converting and Manipulating Microwaves with Light 🆕
+### [80] Cavity-Integrated Electro-Optics: Measuring, Converting and Manipulating Microwaves with Light
 
 - **Type:** grant
 - **Organisation(s):** INSTITUTE OF SCIENCE AND TECHNOLOGY AUSTRIA (AT), SILORIX GMBH (DE), IBM RESEARCH GMBH (CH), ECOLE POLYTECHNIQUE FEDERALE DE LAUSANNE (CH), KARLSRUHER INSTITUT FUER TECHNOLOGIE (DE), UNIVERZITA PALACKEHO V OLOMOUCI (CZ), LUXTELLIGENCE SA (CH), TECHNISCHE UNIVERSITEIT DELFT (NL)
@@ -1507,7 +1392,7 @@ Flagged on: domain match: photonic integrated circuit; target country present: F
 
 Flagged on: domain match: integrated photonics; target country present: CH; topic proximity: 1 matched term(s) (+0.50), strong-term match (+1.00).
 
-### [83] Next-generation semiconductor technologies 🆕
+### [81] Next-generation semiconductor technologies
 
 - **Type:** grant
 - **Organisation(s):** TUOTEKEHITYS OY TAMLINK (FI), AUMOVIO TECHNOLOGIES ROMANIA S.R.L. (RO), TAMPEREEN KAUPUNKISEUDUN ELINKEINOJA KEHITYSYHTIO BUSINESS TAMPERE OY (FI), TAMPEREEN KORKEAKOULUSAATIO SR (FI), SILICON AUSTRIA LABS GMBH (AT), INSTITUT SINANO ASSOCIATION (FR), SISUSEMI OY (FI), Solinide Photonics AB (SE)
@@ -1518,7 +1403,7 @@ Flagged on: domain match: integrated photonics; target country present: CH; topi
 
 Flagged on: domain match: chip design; target country present: FR; topic proximity: 1 matched term(s) (+0.50), strong-term match (+1.00).
 
-### [84] Hybrid-responsive mEm-devices for neuROinspired computiNg 🆕
+### [82] Hybrid-responsive mEm-devices for neuROinspired computiNg
 
 - **Type:** grant
 - **Organisation(s):** CONSEJO NACIONAL DE INVESTIGACIONES CIENTIFICAS Y TECNICAS (CONICET) (AR), IMchip BV (NL), POLITECNICO DI MILANO (IT), RIJKSUNIVERSITEIT GRONINGEN (NL), UNIVERSITE PARIS-SACLAY (FR), CENTRE NATIONAL DE LA RECHERCHE SCIENTIFIQUE CNRS (FR)
@@ -1529,7 +1414,7 @@ Flagged on: domain match: chip design; target country present: FR; topic proximi
 
 Flagged on: domain match: neuromorphic; target country present: FR; topic proximity: 1 matched term(s) (+0.50), strong-term match (+1.00).
 
-### [85] Photonic Integrated Mode-Locked Laser 🆕
+### [83] Photonic Integrated Mode-Locked Laser
 
 - **Type:** grant
 - **Organisation(s):** REFLEKRON OY (FI), EDWATEC S.A. (CH), ECOLE POLYTECHNIQUE FEDERALE DE LAUSANNE (CH), MENLO SYSTEMS GMBH (DE), CONSORZIO NAZIONALE INTERUNIVERSITARIO PER LE TELECOMUNICAZIONI (CNIT) (IT)
@@ -1540,7 +1425,7 @@ Flagged on: domain match: neuromorphic; target country present: FR; topic proxim
 
 Flagged on: domain match: photonic integrated circuit; target country present: CH; topic proximity: 1 matched term(s) (+0.50), strong-term match (+1.00).
 
-### [86] Speckle-free Photonics Integrated Circuit based Light Engine Using Superluminescent Diodes for Next-generation Augmented Reality Glasses 🆕
+### [84] Speckle-free Photonics Integrated Circuit based Light Engine Using Superluminescent Diodes for Next-generation Augmented Reality Glasses
 
 - **Type:** grant
 - **Organisation(s):** DISPELIX OY (FI), CARL ZEISS VISION INTERNATIONAL GMBH (DE), FUNDACION IBERCIVIS (ES), INSTYTUT WYSOKICH CISNIEN POLSKIEJ AKADEMII NAUK (PL), ALUVIA PHOTONICS B.V. (NL), UNIVERSITY COLLEGE CORK -  NATIONAL UNIVERSITY OF IRELAND, CORK (IE), CREAL SA (CH)
@@ -1551,7 +1436,7 @@ Flagged on: domain match: photonic integrated circuit; target country present: C
 
 Flagged on: domain match: photonic integrated circuit; target country present: CH; topic proximity: 1 matched term(s) (+0.50), strong-term match (+1.00).
 
-### [87] Critical Onboard Space Microprocessors for Independent Capabilities on 7 nm 🆕
+### [85] Critical Onboard Space Microprocessors for Independent Capabilities on 7 nm
 
 - **Type:** grant
 - **Organisation(s):** Xiphera oy (FI), NANOXPLORE DESIGN SERVICES (FR), THALES ALENIA SPACE ITALIA SPA (IT), FRONTGRADE GAISLER AB (SE), TTTECH COMPUTERTECHNIK AG (AT), THALES ALENIA SPACE ESPANA SA (ES), THALES ALENIA SPACE FRANCE SAS (FR), NANOXPLORE (FR)
@@ -1562,7 +1447,7 @@ Flagged on: domain match: photonic integrated circuit; target country present: C
 
 Flagged on: domain match: risc-v; target country present: FR; topic proximity: 1 matched term(s) (+0.50), strong-term match (+1.00).
 
-### [88] 2D Materials to boost ferroelectric integrated photonic 🆕
+### [86] 2D Materials to boost ferroelectric integrated photonic
 
 - **Type:** grant
 - **Organisation(s):** RIGAS TEHNISKA UNIVERSITATE (LV), LUMIPHASE AG (CH), PNO INNOVATION SL (ES), GRAPHENEA SEMICONDUCTOR SL (ES), UNIVERSITAT POLITECNICA DE VALENCIA (ES), ANNEALSYS SAS (FR), KATHOLIEKE UNIVERSITEIT LEUVEN (BE)
@@ -1573,7 +1458,7 @@ Flagged on: domain match: risc-v; target country present: FR; topic proximity: 1
 
 Flagged on: domain match: integrated photonics; target country present: CH, FR; topic proximity: 1 matched term(s) (+0.50), strong-term match (+1.00).
 
-### [89] Microcomb Photonic Engine 🆕
+### [87] Microcomb Photonic Engine
 
 - **Type:** grant
 - **Organisation(s):** DUBLIN CITY UNIVERSITY (IE), X-CELEPRINT LIMITED (IE), ENLIGHTRA SARL (CH), CENTRE NATIONAL DE LA RECHERCHE SCIENTIFIQUE CNRS (FR), DEUTSCHES ELEKTRONEN-SYNCHROTRON DESY (DE), EBLANA PHOTONICS LIMITED (IE)
@@ -1584,7 +1469,7 @@ Flagged on: domain match: integrated photonics; target country present: CH, FR; 
 
 Flagged on: domain match: heterogeneous integration; target country present: CH, FR; topic proximity: 1 matched term(s) (+0.50), strong-term match (+1.00).
 
-### [90] Multiswtichable Two-dimensional Covalent Organic Framework-based Optoelectronics 🆕
+### [88] Multiswtichable Two-dimensional Covalent Organic Framework-based Optoelectronics
 
 - **Type:** grant
 - **Organisation(s):** GRAPHENEA SA (ES), UNIVERSITE DE STRASBOURG (FR)
@@ -1595,7 +1480,7 @@ Flagged on: domain match: heterogeneous integration; target country present: CH,
 
 Flagged on: domain match: neuromorphic; target country present: FR; topic proximity: 1 matched term(s) (+0.50), strong-term match (+1.00).
 
-### [91] Multi-lane, high-power Photonic Integrated Circuit-based Erbium-Doped Amplifier 🆕
+### [89] Multi-lane, high-power Photonic Integrated Circuit-based Erbium-Doped Amplifier
 
 - **Type:** grant
 - **Organisation(s):** LIGENTEC FRANCE (FR), EDWATEC S.A. (CH), ECOLE POLYTECHNIQUE FEDERALE DE LAUSANNE (CH), SCUOLA SUPERIORE DI STUDI UNIVERSITARI E DI PERFEZIONAMENTO S ANNA (IT), KARLSRUHER INSTITUT FUER TECHNOLOGIE (DE), LUXTELLIGENCE SA (CH)
@@ -1606,7 +1491,7 @@ Flagged on: domain match: neuromorphic; target country present: FR; topic proxim
 
 Flagged on: domain match: integrated photonics, photonic integrated circuit; target country present: CH, FR; topic proximity: 2 matched term(s) (+1.00), strong-term match (+1.00).
 
-### [92] Transforming Net Zero with Ultrawide Bandgap Semiconductor Device Technology (REWIRE) 🆕
+### [90] Transforming Net Zero with Ultrawide Bandgap Semiconductor Device Technology (REWIRE)
 
 - **Type:** grant
 - **Organisation(s):** University of Bristol
@@ -1617,7 +1502,7 @@ Flagged on: domain match: integrated photonics, photonic integrated circuit; tar
 
 Flagged on: domain match: compound semiconductor, gallium nitride, gallium oxide, silicon carbide; funder: EPSRC; priority funder.
 
-### [93] Graphene-based All-Optical Technology Platform for Secure Internet of Things 🆕
+### [91] Graphene-based All-Optical Technology Platform for Secure Internet of Things
 
 - **Type:** grant
 - **Organisation(s):** AKHETONICS GMBH (DE), IHP GMBH - LEIBNIZ INSTITUTE FOR HIGH PERFORMANCE MICROELECTRONICS (DE), ARISTOTELIO PANEPISTIMIO THESSALONIKIS (EL), FRAUNHOFER GESELLSCHAFT ZUR FORDERUNG DER ANGEWANDTEN FORSCHUNG EV (DE), INTERUNIVERSITAIR MICRO-ELECTRONICA CENTRUM (BE), HEWLETT PACKARD ENTERPRISE BELGIUM (BE), ENLIGHTRA SARL (CH), EURA AG (DE)
@@ -1628,7 +1513,7 @@ Flagged on: domain match: compound semiconductor, gallium nitride, gallium oxide
 
 Flagged on: domain match: neuromorphic; target country present: CH; topic proximity: 1 matched term(s) (+0.50), strong-term match (+1.00).
 
-### [94] Engineering of new 2D materials phases not existing in Nature 🆕
+### [92] Engineering of new 2D materials phases not existing in Nature
 
 - **Type:** grant
 - **Organisation(s):** UNIVERSITEIT LEIDEN (NL), EUROPEAN SYNCHROTRON RADIATION FACILITY (FR), GESELLSCHAFT FUR ANGEWANDTE MIKRO UND OPTOELEKTRONIK MIT BESCHRANKTERHAFTUNG AMO GMBH (DE), NATIONAL CENTER FOR SCIENTIFIC RESEARCH ""DEMOKRITOS"""" (EL), MAX-PLANCK-GESELLSCHAFT ZUR FORDERUNG DER WISSENSCHAFTEN EV (DE), LEIDEN PROBE MICROSCOPY BV (NL), PANEPISTIMIO PATRON (EL)
@@ -1639,7 +1524,7 @@ Flagged on: domain match: neuromorphic; target country present: CH; topic proxim
 
 Flagged on: domain match: memristor; target country present: FR; topic proximity: 1 matched term(s) (+0.50), strong-term match (+1.00).
 
-### [95] Evidencing and enabling the market for silicon carbide technology. 🆕
+### [93] Evidencing and enabling the market for silicon carbide technology.
 
 - **Type:** grant
 - **Organisation(s):** ADVANCED FURNACE TECHNOLOGY LTD.
@@ -1651,7 +1536,7 @@ Flagged on: domain match: memristor; target country present: FR; topic proximity
 
 Flagged on: domain match: silicon carbide; funder: Innovate UK; priority funder.
 
-### [96] High-Density Lithium Niobate Photonic Integrated Circuits 🆕
+### [94] High-Density Lithium Niobate Photonic Integrated Circuits
 
 - **Type:** grant
 - **Organisation(s):** VLC PHOTONICS SL (ES), ECOLE POLYTECHNIQUE FEDERALE DE LAUSANNE (CH), KARLSRUHER INSTITUT FUER TECHNOLOGIE (DE), NOKIA NETWORKS FRANCE (FR), LUXTELLIGENCE SA (CH)
@@ -1662,7 +1547,7 @@ Flagged on: domain match: silicon carbide; funder: Innovate UK; priority funder.
 
 Flagged on: domain match: photonic integrated circuit, silicon photonics; target country present: CH, FR; topic proximity: 2 matched term(s) (+1.00), strong-term match (+1.00).
 
-### [97] n-ary spintronics-based edge computing co-processor for artificial intelligence 🆕
+### [95] n-ary spintronics-based edge computing co-processor for artificial intelligence
 
 - **Type:** grant
 - **Organisation(s):** INTERACTIVE FULLY ELECTRICAL VEHICLES SRL (IT), VRIJE UNIVERSITEIT BRUSSEL (BE), UNIVERSITE CATHOLIQUE DE LOUVAIN (BE), BAR ILAN UNIVERSITY (IL), INESC MICROSISTEMAS E NANOTECNOLOGIAS - INSTITUTO DE ENGENHARIA DE SISTEMAS E COMPUTADORES PARA OS MICROSISTEMAS E AS NANOTECNOLOGIAS (PT), SPINEDGE LTD (IL), AMIRES SRO (CZ)
@@ -1673,7 +1558,7 @@ Flagged on: domain match: photonic integrated circuit, silicon photonics; target
 
 Flagged on: domain match: neuromorphic; topic proximity: 1 matched term(s) (+0.50), strong-term match (+1.00); recency factor 1.00 (age 1036d).
 
-### [98] Photonic Integrated Circuits For Access System in Telecom 🆕
+### [96] Photonic Integrated Circuits For Access System in Telecom
 
 - **Type:** grant
 - **Organisation(s):** PICADVANCED, SA (PT)
@@ -1684,7 +1569,7 @@ Flagged on: domain match: neuromorphic; topic proximity: 1 matched term(s) (+0.5
 
 Flagged on: domain match: photonic integrated circuit; topic proximity: 1 matched term(s) (+0.50), strong-term match (+1.00); recency factor 1.00 (age 1007d).
 
-### [99] Coherent Comb for Co-Packaged Optics 🆕
+### [97] Coherent Comb for Co-Packaged Optics
 
 - **Type:** grant
 - **Organisation(s):** PILOT PHOTONICS LTD (IE)
@@ -1695,7 +1580,7 @@ Flagged on: domain match: photonic integrated circuit; topic proximity: 1 matche
 
 Flagged on: domain match: co-packaged optics; topic proximity: 1 matched term(s) (+0.50), strong-term match (+1.00); recency factor 1.00 (age 976d).
 
-### [100] Anticounterfeiting solution based on integrated circuits implementing high-entropy physical unclonable functions 🆕
+### [98] Anticounterfeiting solution based on integrated circuits implementing high-entropy physical unclonable functions
 
 - **Type:** grant
 - **Organisation(s):** QUANTAVIS SRL (IT)
@@ -1706,5 +1591,27 @@ Flagged on: domain match: co-packaged optics; topic proximity: 1 matched term(s)
 
 Flagged on: domain match: chip design; topic proximity: 1 matched term(s) (+0.50), strong-term match (+1.00); recency factor 1.00 (age 885d).
 
+### [99] Twinning to develop ELTE's research and innovation capacity in quantum reservoir computing 🆕
+
+- **Type:** grant
+- **Organisation(s):** LINKOPINGS UNIVERSITET (SE), INTELLIGENTSIA CONSULTANTS SARL (LU), AALTO KORKEAKOULUSAATIO SR (FI), JUSTINMIND SL (ES), EOTVOS LORAND TUDOMANYEGYETEM (HU), LOUGHBOROUGH UNIVERSITY (UK)
+- **People:** unnamed
+- **Date:** 2024-09-01
+- **Score:** 6.0 (domain match: silicon carbide; topic proximity: 1 matched term(s) (+0.50), strong-term match (+1.00); recency factor 1.00 (age 823d); company organisation present (+2.50))
+- **Link:** https://cordis.europa.eu/project/id/101156088
+
+Flagged on: domain match: silicon carbide; topic proximity: 1 matched term(s) (+0.50), strong-term match (+1.00); recency factor 1.00 (age 823d).
+
+### [100] MOde LOcKing for Advanced Sensing and Imaging) 🆕
+
+- **Type:** grant
+- **Organisation(s):** IBSEN PHOTONICS AS (DK), SUPERLIGHT PHOTONICS BV (NL), UNIVERSITEIT GENT (BE), FORSCHUNGSVERBUND BERLIN EV (DE), INTEGRATED LASER PHOTONICS BV (NL)
+- **People:** unnamed
+- **Date:** 2024-08-01
+- **Score:** 6.0 (domain match: heterogeneous integration; topic proximity: 1 matched term(s) (+0.50), strong-term match (+1.00); recency factor 1.00 (age 854d); company organisation present (+2.50))
+- **Link:** https://cordis.europa.eu/project/id/101159440
+
+Flagged on: domain match: heterogeneous integration; topic proximity: 1 matched term(s) (+0.50), strong-term match (+1.00); recency factor 1.00 (age 854d).
+
 ---
-_Generated 2026-12-03T14:36:27. Data: UKRI Gateway to Research + CORDIS (EU Horizon Europe). Cross-source clustering (Phase 4) now live; patents and incorporations land in later phases._
+_Generated 2026-12-03T14:41:16. Data: UKRI Gateway to Research + CORDIS (EU Horizon Europe). Cross-source clustering (Phase 4) now live; patents and incorporations land in later phases._

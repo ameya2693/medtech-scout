@@ -6903,5 +6903,754 @@
    ],
    "active_officer_count": 2
   }
+ },
+ "07423954": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "07423954",
+   "name": "PRAGMATIC SEMICONDUCTOR LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2010-10-29",
+   "sic_codes": [
+    "26110"
+   ],
+   "place": "Cambridge, CB4",
+   "has_charges": false,
+   "psc": [],
+   "officers": [
+    {
+     "name": "MILLER, Andrew",
+     "role": "secretary",
+     "appointed": "2026-04-29"
+    },
+    {
+     "name": "HERWECK, Peter",
+     "role": "director",
+     "appointed": "2025-10-01"
+    },
+    {
+     "name": "ISHERWOOD, John Mark",
+     "role": "director",
+     "appointed": "2026-04-29"
+    },
+    {
+     "name": "JOHNSON, Mercedes",
+     "role": "director",
+     "appointed": "2026-11-06"
+    },
+    {
+     "name": "MCCUE, Stephen Gerard",
+     "role": "director",
+     "appointed": "2025-03-24"
+    },
+    {
+     "name": "MOORE, David John",
+     "role": "director",
+     "appointed": "2023-04-12"
+    }
+   ],
+   "active_officer_count": 9
+  }
+ },
+ "SC338855": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "SC338855",
+   "name": "VIPER RF LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2008-03-04",
+   "sic_codes": [
+    "26110"
+   ],
+   "place": "Aberdeen, AB15",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Mr Simon Sui Man Chan",
+     "type": "individual",
+     "control": "25-50% shares, 25-50% votes, appoints directors"
+    },
+    {
+     "name": "Mr James George Edward Mayock",
+     "type": "individual",
+     "control": "25-50% shares, 25-50% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "CHAN, Simon Sui Man",
+     "role": "secretary",
+     "appointed": "2008-04-30"
+    },
+    {
+     "name": "MAYOCK, James George Edward",
+     "role": "director",
+     "appointed": "2008-04-30"
+    }
+   ],
+   "active_officer_count": 2
+  }
+ },
+ "02557590": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "02557590",
+   "name": "ARM LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "1990-11-12",
+   "sic_codes": [
+    "82990"
+   ],
+   "place": "Cambridgeshire, CB1",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Arm Holdings Plc",
+     "type": "company",
+     "control": "75-100% shares, 75-100% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "COLLINS, Spencer John",
+     "role": "secretary",
+     "appointed": "2022-03-11"
+    },
+    {
+     "name": "CHILD, Jason Elliott",
+     "role": "director",
+     "appointed": "2023-08-22"
+    },
+    {
+     "name": "EATON, Charlotte Claire",
+     "role": "director",
+     "appointed": "2024-11-15"
+    },
+    {
+     "name": "GRISENTHWAITE, Richard Roy",
+     "role": "director",
+     "appointed": "2023-08-22"
+    }
+   ],
+   "active_officer_count": 4
+  }
+ },
+ "04567874": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "04567874",
+   "name": "CODEPLAY SOFTWARE LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2002-10-21",
+   "sic_codes": [
+    "62011",
+    "62012",
+    "62020"
+   ],
+   "place": "Greater Manchester, M3 5",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Intel Research And Development Uk Limited",
+     "type": "company",
+     "control": "75-100% shares, 75-100% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "MOORE, Candice",
+     "role": "secretary",
+     "appointed": "2025-10-21"
+    },
+    {
+     "name": "SCHNEIDERMAN, Jeffrey Ross",
+     "role": "director",
+     "appointed": "2023-09-13"
+    },
+    {
+     "name": "SITARAMAN, Ramachandran",
+     "role": "director",
+     "appointed": "2024-11-26"
+    }
+   ],
+   "active_officer_count": 3
+  }
+ },
+ "11338643": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "11338643",
+   "name": "RESOLUTE PHOTONICS (UK) LTD",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2018-05-01",
+   "sic_codes": [
+    "74909"
+   ],
+   "place": "London, EC2R",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Dr Richard Pitwon",
+     "type": "individual",
+     "control": "50-75% shares, 50-75% votes"
+    },
+    {
+     "name": "Ms Anna Hughes",
+     "type": "individual",
+     "control": "25-50% shares, 25-50% votes"
+    }
+   ],
+   "officers": [
+    {
+     "name": "HUGHES, Anna",
+     "role": "director",
+     "appointed": "2018-05-01"
+    },
+    {
+     "name": "PITWON, Richard, Dr",
+     "role": "director",
+     "appointed": "2018-05-01"
+    }
+   ],
+   "active_officer_count": 2
+  }
+ },
+ "02923252": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "02923252",
+   "name": "TOKYO ELECTRON EUROPE LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "1994-04-27",
+   "sic_codes": [
+    "33200",
+    "46140",
+    "71129"
+   ],
+   "place": "Fleming Way Crawley, RH10",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Tokyo Electron Limited",
+     "type": "company",
+     "control": "75-100% shares, 75-100% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "IRSHAD, Jawwad",
+     "role": "secretary",
+     "appointed": "2023-07-27"
+    },
+    {
+     "name": "BROUGH, David Copland",
+     "role": "director",
+     "appointed": "2001-10-01"
+    },
+    {
+     "name": "KELLY, Christopher Rayner",
+     "role": "director",
+     "appointed": "2023-07-27"
+    },
+    {
+     "name": "LUSSIER, William",
+     "role": "director",
+     "appointed": "2024-02-01"
+    },
+    {
+     "name": "NAGAKUBO, Tatsuya",
+     "role": "director",
+     "appointed": "2011-07-01"
+    },
+    {
+     "name": "SASAGAWA, Ken",
+     "role": "director",
+     "appointed": "2026-07-01"
+    }
+   ],
+   "active_officer_count": 7
+  }
+ },
+ "SC569032": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "SC569032",
+   "name": "CLAS-SIC WAFER FAB LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2017-06-19",
+   "sic_codes": [
+    "26110"
+   ],
+   "place": "Lochgelly, KY5",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Carl James Johnson",
+     "type": "individual",
+     "control": "75-100% shares, 75-100% votes"
+    }
+   ],
+   "officers": [
+    {
+     "name": "BROOKHART, Joseph Daniel",
+     "role": "director",
+     "appointed": "2017-06-19"
+    },
+    {
+     "name": "JOHNSON, Carl James",
+     "role": "director",
+     "appointed": "2017-06-19"
+    },
+    {
+     "name": "PENDURTHI, Ranjit",
+     "role": "director",
+     "appointed": "2024-11-26"
+    },
+    {
+     "name": "WALLS, Jennifer Dawn",
+     "role": "director",
+     "appointed": "2024-01-01"
+    },
+    {
+     "name": "WEST, William Lewis",
+     "role": "director",
+     "appointed": "2023-07-14"
+    }
+   ],
+   "active_officer_count": 5
+  }
+ },
+ "10430656": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "10430656",
+   "name": "CAMBRIDGE GAN DEVICES LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2016-10-17",
+   "sic_codes": [
+    "26110",
+    "72190"
+   ],
+   "place": "Cambridge, CB4",
+   "has_charges": false,
+   "psc": [],
+   "officers": [
+    {
+     "name": "BRETZ, Christopher",
+     "role": "director",
+     "appointed": "2024-12-23"
+    },
+    {
+     "name": "HUTTON, Peter Ronald",
+     "role": "director",
+     "appointed": "2019-09-01"
+    },
+    {
+     "name": "LANE, Ian Michael, Mr.",
+     "role": "director",
+     "appointed": "2022-08-03"
+    },
+    {
+     "name": "LONGOBARDI, Giorgia, Dr",
+     "role": "director",
+     "appointed": "2016-10-17"
+    },
+    {
+     "name": "NECCO, Fabio",
+     "role": "director",
+     "appointed": "2026-04-02"
+    },
+    {
+     "name": "RONAYNE, Kate",
+     "role": "director",
+     "appointed": "2026-09-30"
+    }
+   ],
+   "active_officer_count": 8
+  }
+ },
+ "05766973": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "05766973",
+   "name": "RANPLAN WIRELESS NETWORK DESIGN LTD",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2006-04-03",
+   "sic_codes": [
+    "62012"
+   ],
+   "place": "Cambridge, CB23",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Ranplan Holdings Ltd",
+     "type": "company",
+     "control": "75-100% shares, 75-100% votes"
+    }
+   ],
+   "officers": [
+    {
+     "name": "WELLS, George Christer Stephen",
+     "role": "director",
+     "appointed": "2020-02-04"
+    },
+    {
+     "name": "WU, Joyce Yuhua",
+     "role": "director",
+     "appointed": "2006-04-03"
+    }
+   ],
+   "active_officer_count": 2
+  }
+ },
+ "SC555652": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "SC555652",
+   "name": "MODUS RESEARCH AND INNOVATION LIMITED",
+   "status": "active",
+   "type": "private-limited-guarant-nsc",
+   "incorporated": "2017-01-25",
+   "sic_codes": [
+    "74909"
+   ],
+   "place": "Dundee, DD2",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Dr Neil Andrew Stewart",
+     "type": "individual",
+     "control": "significant influence or control"
+    }
+   ],
+   "officers": [
+    {
+     "name": "GLAYSHER, Bridget Ruth, Dr",
+     "role": "secretary",
+     "appointed": "2026-08-01"
+    },
+    {
+     "name": "STEWART, Neil Andrew, Dr",
+     "role": "director",
+     "appointed": "2020-01-01"
+    }
+   ],
+   "active_officer_count": 2
+  }
+ },
+ "04322550": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "04322550",
+   "name": "INETIC LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2001-11-14",
+   "sic_codes": [
+    "27110"
+   ],
+   "place": "Manchester, M3 4",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Mr Ging Hoon Tan",
+     "type": "individual",
+     "control": "50-75% shares"
+    }
+   ],
+   "officers": [
+    {
+     "name": "BALLARD, Benjamin John",
+     "role": "director",
+     "appointed": "2011-04-21"
+    },
+    {
+     "name": "HOON TAN, Ging",
+     "role": "director",
+     "appointed": "2020-08-28"
+    },
+    {
+     "name": "JAYASOMA, Sujitha Mayura, Dr",
+     "role": "director",
+     "appointed": "2024-01-05"
+    },
+    {
+     "name": "KONTER, Albertus Gerhardus Jozef",
+     "role": "director",
+     "appointed": "2020-08-28"
+    }
+   ],
+   "active_officer_count": 4
+  }
+ },
+ "09575301": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "09575301",
+   "name": "BIOS HEALTH LTD",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2015-05-05",
+   "sic_codes": [
+    "72110"
+   ],
+   "place": "Cambridge, CB2",
+   "has_charges": false,
+   "psc": [],
+   "officers": [
+    {
+     "name": "GUPTA, Krishna Kumar",
+     "role": "director",
+     "appointed": "2024-12-05"
+    },
+    {
+     "name": "CAMBRIDGE APPLIED RESEARCH",
+     "role": "corporate-director",
+     "appointed": "2015-05-05"
+    }
+   ],
+   "active_officer_count": 2
+  }
+ },
+ "03782938": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "03782938",
+   "name": "INFINEON TECHNOLOGIES UK LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "1999-06-04",
+   "sic_codes": [
+    "46180",
+    "72190"
+   ],
+   "place": "Hunts Ground Road Stoke Gifford, BS34",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Infineon Technologies Ag",
+     "type": "company",
+     "control": "75-100% shares, 75-100% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "THOMAS, Michelle Claire",
+     "role": "secretary",
+     "appointed": "2017-05-01"
+    },
+    {
+     "name": "COCHRAN, Darren",
+     "role": "director",
+     "appointed": "2021-07-14"
+    },
+    {
+     "name": "MENDE, Thomas",
+     "role": "director",
+     "appointed": "2024-03-14"
+    },
+    {
+     "name": "MOSER, Edwin",
+     "role": "director",
+     "appointed": "2026-04-01"
+    },
+    {
+     "name": "SOUFI AMLASHI, Negar",
+     "role": "director",
+     "appointed": "2026-04-27"
+    },
+    {
+     "name": "THOMAS, Austin",
+     "role": "director",
+     "appointed": "2008-12-02"
+    }
+   ],
+   "active_officer_count": 7
+  }
+ },
+ "10498672": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "10498672",
+   "name": "HELIO DISPLAY MATERIALS LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2016-11-28",
+   "sic_codes": [
+    "72190"
+   ],
+   "place": "Plymouth, PL6",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Haylo Labs Limited",
+     "type": "company",
+     "control": "75-100% shares, 75-100% votes, appoints directors"
+    },
+    {
+     "name": "Mr David Hayes",
+     "type": "individual",
+     "control": "50-75% shares, 50-75% votes"
+    }
+   ],
+   "officers": [
+    {
+     "name": "HAYES, David",
+     "role": "director",
+     "appointed": "2024-01-11"
+    },
+    {
+     "name": "SMITH, Richard Alexander Buchan",
+     "role": "director",
+     "appointed": "2026-07-17"
+    }
+   ],
+   "active_officer_count": 2
+  }
+ },
+ "14120836": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "14120836",
+   "name": "CLARITY SENSORS LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2022-05-20",
+   "sic_codes": [
+    "72190"
+   ],
+   "place": "Cambridge, CB1",
+   "has_charges": false,
+   "psc": [],
+   "officers": [
+    {
+     "name": "EVANS, Stuart Mclellan",
+     "role": "director",
+     "appointed": "2022-05-20"
+    },
+    {
+     "name": "SALWAY, Hayden Andrew James, Dr",
+     "role": "director",
+     "appointed": "2024-12-01"
+    },
+    {
+     "name": "STRANKS, Sam, Professor",
+     "role": "director",
+     "appointed": "2022-05-20"
+    }
+   ],
+   "active_officer_count": 3
+  }
+ },
+ "01492809": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "01492809",
+   "name": "ENVIRONMENTAL MEASUREMENTS LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "1980-04-23",
+   "sic_codes": [
+    "26511"
+   ],
+   "place": "North Shields, NE29",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Mr Patrick Enda O'Connell",
+     "type": "individual",
+     "control": "50-75% shares, 50-75% votes, appoints directors"
+    },
+    {
+     "name": "Mr Mark Dutton",
+     "type": "individual",
+     "control": "significant influence or control"
+    }
+   ],
+   "officers": [
+    {
+     "name": "DUTTON, Mark",
+     "role": "secretary",
+     "appointed": "2012-09-01"
+    },
+    {
+     "name": "ARMSTRONG, John",
+     "role": "director",
+     "appointed": "2026-06-10"
+    },
+    {
+     "name": "OCONNELL, Patrick Enda, Professor",
+     "role": "director",
+     "appointed": ""
+    },
+    {
+     "name": "SWIFT, Fiona",
+     "role": "director",
+     "appointed": "2021-04-12"
+    }
+   ],
+   "active_officer_count": 4
+  }
+ },
+ "12579596": {
+  "fetched": "2026-12-03",
+  "data": {
+   "number": "12579596",
+   "name": "QUANTUM DICE LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2020-04-30",
+   "sic_codes": [
+    "26110",
+    "61900",
+    "71129",
+    "72190"
+   ],
+   "place": "Oxford, OX2",
+   "has_charges": false,
+   "psc": [],
+   "officers": [
+    {
+     "name": "ABOUSHELBAYA, Ramy",
+     "role": "director",
+     "appointed": "2020-04-30"
+    },
+    {
+     "name": "COLLYER, Janet Edith Nkabidwa",
+     "role": "director",
+     "appointed": "2022-03-01"
+    },
+    {
+     "name": "POPPER, Ambroise Pierre",
+     "role": "director",
+     "appointed": "2025-10-16"
+    },
+    {
+     "name": "VON DER LEYEN, Marko Wolodymyr",
+     "role": "director",
+     "appointed": "2021-07-05"
+    },
+    {
+     "name": "ELAIA PARTNERS",
+     "role": "corporate-director",
+     "appointed": "2021-07-05"
+    },
+    {
+     "name": "IP2IPO SERVICES LIMITED",
+     "role": "corporate-director",
+     "appointed": "2021-07-05"
+    }
+   ],
+   "active_officer_count": 6
+  }
  }
 }
