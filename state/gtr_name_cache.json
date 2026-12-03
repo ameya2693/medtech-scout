@@ -5,7 +5,11 @@
       "has_regnum": false,
       "reg_number": ""
     },
-    "FC7E22A2-C040-41AD-A3E6-00C702D74F59": "University of Warwick",
+    "FC7E22A2-C040-41AD-A3E6-00C702D74F59": {
+      "name": "University of Warwick",
+      "has_regnum": false,
+      "reg_number": ""
+    },
     "42C112BF-D51F-46DC-8159-462AF572B9F4": {
       "name": "University of Liverpool",
       "has_regnum": false,
@@ -76,7 +80,11 @@
       "has_regnum": false,
       "reg_number": ""
     },
-    "53C33BDB-1E84-43CE-8661-4DDEFC8F0299": "UNIVERSITY OF BATH",
+    "53C33BDB-1E84-43CE-8661-4DDEFC8F0299": {
+      "name": "UNIVERSITY OF BATH",
+      "has_regnum": false,
+      "reg_number": ""
+    },
     "79D9C93E-D229-4900-A38B-0A30F535F17E": {
       "name": "NORTHUMBRIA UNIVERSITY",
       "has_regnum": false,
@@ -128,7 +136,11 @@
       "has_regnum": false,
       "reg_number": ""
     },
-    "08C6F432-3D77-4961-95F7-D9FCCDAEEFFB": "UNIVERSITY OF STRATHCLYDE",
+    "08C6F432-3D77-4961-95F7-D9FCCDAEEFFB": {
+      "name": "UNIVERSITY OF STRATHCLYDE",
+      "has_regnum": false,
+      "reg_number": ""
+    },
     "0C4E93CB-0227-4AFF-8823-F080425EB0F4": {
       "name": "UNIVERSITY OF GREENWICH",
       "has_regnum": false,
@@ -226,7 +238,11 @@
       "has_regnum": false,
       "reg_number": ""
     },
-    "1F172E66-784B-4DFF-A194-B0FCBB1C0CA0": "UNIVERSITY OF BIRMINGHAM",
+    "1F172E66-784B-4DFF-A194-B0FCBB1C0CA0": {
+      "name": "UNIVERSITY OF BIRMINGHAM",
+      "has_regnum": false,
+      "reg_number": ""
+    },
     "E3693130-0595-48DB-AEC0-78BA8D932947": {
       "name": "ASCUS ART & SCIENCE",
       "has_regnum": false,
@@ -306,7 +322,11 @@
       "has_regnum": false,
       "reg_number": ""
     },
-    "87CA4B51-D2E2-46E7-8F08-75D7A570A290": "MEDICINES DISCOVERY CATAPULT LIMITED",
+    "87CA4B51-D2E2-46E7-8F08-75D7A570A290": {
+      "name": "MEDICINES DISCOVERY CATAPULT LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
     "79BD63FF-E6AE-4E64-A2BC-913C61452B01": "HEALTH PROTECTION AGENCY MICROBIOLOGICAL SERVICES PORTON",
     "D00B5527-A0B5-4E73-95AB-B32198CA7C44": {
       "name": "THE NEWCASTLE UPON TYNE HOSPITALS NHS FOUNDATION TRUST",
@@ -399,8 +419,16 @@
       "has_regnum": false,
       "reg_number": ""
     },
-    "A582A3F3-3912-4FCA-B599-3E1E8432BFC7": "UNIVERSITY OF GLASGOW",
-    "B3D759FF-F1BF-4184-A582-944EA26ADDB7": "IMPERIAL COLLEGE OF SCIENCE, TECHNOLOGY AND MEDICINE",
+    "A582A3F3-3912-4FCA-B599-3E1E8432BFC7": {
+      "name": "UNIVERSITY OF GLASGOW",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "B3D759FF-F1BF-4184-A582-944EA26ADDB7": {
+      "name": "IMPERIAL COLLEGE OF SCIENCE, TECHNOLOGY AND MEDICINE",
+      "has_regnum": false,
+      "reg_number": ""
+    },
     "C19E588B-DB5B-4604-863F-5EC8880E338E": {
       "name": "VETERINARY ISOTHERMAL MOLECULAR DIAGNOSTICS",
       "has_regnum": false,
