@@ -21,6 +21,17 @@
    "name": "AAi Research Lab"
   }
  },
+ "abenor-labs": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://abenor.vercel.app/",
+   "created_at": "2026-08-02T14:31:55Z",
+   "description": "Software studio. Automations, websites, apps \u2014 built and handed over.",
+   "location": null,
+   "login": "Abenor-Labs",
+   "name": "Abenor"
+  }
+ },
  "accelerationconsortium": {
   "fetched": "2026-12-03",
   "profile": {
@@ -41,6 +52,17 @@
    "location": null,
    "login": "ACEsuit",
    "name": null
+  }
+ },
+ "ad-sdl": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.anl.gov/autonomous-discovery",
+   "created_at": "2021-06-01T16:11:31Z",
+   "description": "Software for automated scientific laboratories created at Argonne National Laboratory",
+   "location": "United States of America",
+   "login": "AD-SDL",
+   "name": "Self Driving Laboratories @ Argonne"
   }
  },
  "adaptyvbio": {
@@ -250,6 +272,28 @@
    "location": "Switzerland",
    "login": "AI4SCR",
    "name": "AI/ML for Biomedicine lab, CHUV/UNIL"
+  }
+ },
+ "aiandglobaldevelopmentlab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://aidevlab.org/",
+   "created_at": "2023-03-08T14:52:53Z",
+   "description": "The vision of the lab is to combine AI and earth observation to analyse the causes and consequences of human development ",
+   "location": "Sweden",
+   "login": "AIandGlobalDevelopmentLab",
+   "name": "AI and Global Development Lab"
+  }
+ },
+ "aicomputing101": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://aicomputing101.github.io",
+   "created_at": "2025-09-04T13:46:22Z",
+   "description": "a collaborative organization dedicated to exploring, building, and sharing foundational and advanced concepts in AI and Computational Systems.",
+   "location": "Canada",
+   "login": "AIComputing101",
+   "name": "AI Computing 101"
   }
  },
  "aidaslab": {
@@ -527,6 +571,17 @@
    "name": "Arc Research Institute"
   }
  },
+ "aresys-srl": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.aresys.it",
+   "created_at": "2020-03-17T08:45:27Z",
+   "description": "Advanced REmote-sensing SYStems",
+   "location": "Italy",
+   "login": "aresys-srl",
+   "name": "ARESYS S.r.l."
+  }
+ },
  "argonne-lcf": {
   "fetched": "2026-12-03",
   "profile": {
@@ -602,6 +657,17 @@
    "location": "Sweden",
    "login": "ASIG-X",
    "name": "Agile Sensing and Intelligence Group (ASIG)"
+  }
+ },
+ "asterisk-labs": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "asterisk.coop",
+   "created_at": "2024-09-16T11:22:10Z",
+   "description": "",
+   "location": "United Kingdom",
+   "login": "asterisk-labs",
+   "name": "asterisk labs"
   }
  },
  "astrazeneca": {
@@ -780,6 +846,17 @@
    "name": "AxisVela"
   }
  },
+ "bamresearch": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "www.bam.de",
+   "created_at": "2019-09-06T11:02:13Z",
+   "description": "German Federal scientific research institute for materials testing and research",
+   "location": "Berlin/Germany",
+   "login": "BAMresearch",
+   "name": "Bundesanstalt f\u00fcr Materialforschung und -pr\u00fcfung"
+  }
+ },
  "baratilab": {
   "fetched": "2026-12-03",
   "profile": {
@@ -879,6 +956,17 @@
    "name": "Bindra Lab"
   }
  },
+ "binucoe": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2025-06-30T13:37:21Z",
+   "description": null,
+   "location": null,
+   "login": "BINUCOE",
+   "name": null
+  }
+ },
  "bioaf": {
   "fetched": "2026-12-03",
   "profile": {
@@ -921,6 +1009,17 @@
    "location": null,
    "login": "BioinfoMachineLearning",
    "name": null
+  }
+ },
+ "bioinformatics-um6p": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://bioinformatics.um6p.ma/",
+   "created_at": "2023-12-13T11:33:49Z",
+   "description": "",
+   "location": "Morocco",
+   "login": "Bioinformatics-UM6P",
+   "name": "Bioinformatics Laboratory @ UM6P"
   }
  },
  "biomedia-mbzuai": {
@@ -1264,6 +1363,17 @@
    "name": "Celvox"
   }
  },
+ "ceos-org": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://ceos.org/",
+   "created_at": "2024-05-29T21:51:26Z",
+   "description": "CEOS ensures international coordination of civil space-based Earth observation programs and promotes exchange of data to optimize societal benefit.",
+   "location": null,
+   "login": "ceos-org",
+   "name": "Committee on Earth Observation Satellites"
+  }
+ },
  "chaobrain": {
   "fetched": "2026-12-03",
   "profile": {
@@ -1308,6 +1418,17 @@
    "name": null
   }
  },
+ "cheshire-labs": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.linkedin.com/company/cheshire-labs/",
+   "created_at": "2024-08-06T13:35:08Z",
+   "description": "Laboratory Automation Solutions",
+   "location": "United States of America",
+   "login": "Cheshire-Labs",
+   "name": "Cheshire Labs"
+  }
+ },
  "chitin-dev": {
   "fetched": "2026-12-03",
   "profile": {
@@ -1328,6 +1449,28 @@
    "location": "Korea, South",
    "login": "Chung-Research-Group",
    "name": "Chung Research Group"
+  }
+ },
+ "cirkiters": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2021-02-23T08:22:44Z",
+   "description": "",
+   "location": "Germany",
+   "login": "cirKITers",
+   "name": null
+  }
+ },
+ "clay-foundation": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2023-08-08T13:30:19Z",
+   "description": "Make with Clay",
+   "location": null,
+   "login": "Clay-foundation",
+   "name": "Clay"
   }
  },
  "cmpmech": {
@@ -1451,6 +1594,28 @@
    "name": "Computational Pathology Group"
   }
  },
+ "continuum-ai-corp": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "http://continuum01.ai",
+   "created_at": "2026-04-06T11:58:31Z",
+   "description": "Building Intelligence That Evolves",
+   "location": "United States of America",
+   "login": "Continuum-AI-Corp",
+   "name": "Continuum AI"
+  }
+ },
+ "corail-labs": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2026-11-04T15:23:37Z",
+   "description": null,
+   "location": null,
+   "login": "corail-labs",
+   "name": null
+  }
+ },
  "core-bioinformatics": {
   "fetched": "2026-12-03",
   "profile": {
@@ -1504,6 +1669,17 @@
    "location": null,
    "login": "CPCLab",
    "name": null
+  }
+ },
+ "criticality-cognitive-computation-lab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2024-05-27T23:05:59Z",
+   "description": null,
+   "location": null,
+   "login": "Criticality-Cognitive-Computation-Lab",
+   "name": "Criticality & Cognitive Computation Lab"
   }
  },
  "cryoem-cnio": {
@@ -1570,6 +1746,17 @@
    "location": "Switzerland",
    "login": "cyanea-bio",
    "name": "Cyanea"
+  }
+ },
+ "cybergis": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "http://cybergis.illinois.edu/",
+   "created_at": "2014-10-29T15:32:28Z",
+   "description": "",
+   "location": null,
+   "login": "cybergis",
+   "name": "CyberGIS Center"
   }
  },
  "cyberorigin2077": {
@@ -1737,6 +1924,28 @@
    "name": "Deliverome Project"
   }
  },
+ "depict-cv": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2025-11-10T02:54:34Z",
+   "description": "",
+   "location": null,
+   "login": "Depict-CV",
+   "name": "Depict-CV"
+  }
+ },
+ "developmentseed": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://developmentseed.org",
+   "created_at": "2009-06-05T20:29:17Z",
+   "description": "open data and tools for a changing planet",
+   "location": "United States of America",
+   "login": "developmentseed",
+   "name": "Development Seed"
+  }
+ },
  "dexforce": {
   "fetched": "2026-12-03",
   "profile": {
@@ -1757,6 +1966,17 @@
    "location": null,
    "login": "dexmal",
    "name": "Dexmal"
+  }
+ },
+ "dida-do": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "www.dida.do",
+   "created_at": "2019-12-08T16:43:41Z",
+   "description": "",
+   "location": "Berlin",
+   "login": "dida-do",
+   "name": "dida"
   }
  },
  "digbiolab": {
@@ -1803,6 +2023,17 @@
    "name": "Docking.org Team"
   }
  },
+ "dpird-dma": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2020-03-19T04:54:41Z",
+   "description": null,
+   "location": null,
+   "login": "DPIRD-DMA",
+   "name": null
+  }
+ },
  "drug-discovery-ai": {
   "fetched": "2026-12-03",
   "profile": {
@@ -1847,6 +2078,39 @@
    "name": "duartegroup"
   }
  },
+ "e-sensing": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://e-sensing.github.io/sitsbook/",
+   "created_at": "2015-05-29T19:39:37Z",
+   "description": "e-Sensing: Big Earth observation data analytics for land use and land cover change information",
+   "location": "INPE, S\u00e3o Jos\u00e9 dos Campos",
+   "login": "e-sensing",
+   "name": "e-sensing"
+  }
+ },
+ "earth-insights": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2024-01-08T14:49:55Z",
+   "description": "Earth Vision and Intelligent Sensing",
+   "location": "China",
+   "login": "earth-insights",
+   "name": null
+  }
+ },
+ "earthyscience": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.bgc-jena.mpg.de/en/bgi/home",
+   "created_at": "2016-09-22T07:26:31Z",
+   "description": "Department for Biogeochemical Integration. Max Planck Institute for Biogeochemistry, Jena Germany",
+   "location": "Jena, Germany",
+   "login": "EarthyScience",
+   "name": "EarthyScience"
+  }
+ },
  "eceo-epfl": {
   "fetched": "2026-12-03",
   "profile": {
@@ -1878,6 +2142,17 @@
    "location": null,
    "login": "Edinburgh-Chemistry-Teaching",
    "name": "UoE Chemistry Teaching"
+  }
+ },
+ "eigenorbit": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://eigenorbit.com/",
+   "created_at": "2026-10-05T13:55:05Z",
+   "description": "",
+   "location": "Luxembourg",
+   "login": "eigenorbit",
+   "name": "EigenOrbit"
   }
  },
  "ekumen-os": {
@@ -1913,6 +2188,17 @@
    "name": "Embodied AI Nexus"
   }
  },
+ "emdgroup": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.emdgroup.com/",
+   "created_at": "2017-05-16T09:24:39Z",
+   "description": "",
+   "location": "Germany",
+   "login": "emdgroup",
+   "name": "EMD Group"
+  }
+ },
  "emnavi": {
   "fetched": "2026-12-03",
   "profile": {
@@ -1933,6 +2219,17 @@
    "location": "United States of America",
    "login": "Emory-Melody",
    "name": "Emory Melody Lab"
+  }
+ },
+ "eoap": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://eoap.github.io/",
+   "created_at": "2022-06-21T11:58:58Z",
+   "description": "Best practices and examples to package Earth Observation applications",
+   "location": "Italy",
+   "login": "eoap",
+   "name": "Earth Observation Application Package"
   }
  },
  "eosin-platform": {
@@ -1999,6 +2296,17 @@
    "location": "Darmstadt, Germany",
    "login": "eumetsat",
    "name": "EUMETSAT"
+  }
+ },
+ "eventlab-team": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2025-09-08T00:31:19Z",
+   "description": "Event-LAB aims to unify event-based computer vision techniques, for simple easy to use benchmarks and evaluation.",
+   "location": null,
+   "login": "EventLAB-Team",
+   "name": null
   }
  },
  "evermind-ai": {
@@ -2089,6 +2397,17 @@
    "name": null
   }
  },
+ "farfromoffice": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2026-09-04T11:36:32Z",
+   "description": "",
+   "location": null,
+   "login": "farfromoffice",
+   "name": null
+  }
+ },
  "fastcrest": {
   "fetched": "2026-12-03",
   "profile": {
@@ -2133,6 +2452,17 @@
    "name": null
   }
  },
+ "flagos-ai": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://flagos.io",
+   "created_at": "2025-11-08T03:12:26Z",
+   "description": "A Unified, Open-Source AI System Software Stack",
+   "location": "China",
+   "login": "flagos-ai",
+   "name": "FlagOS"
+  }
+ },
  "flatironinstitute": {
   "fetched": "2026-12-03",
   "profile": {
@@ -2164,6 +2494,28 @@
    "location": null,
    "login": "frames-sg",
    "name": "Frames"
+  }
+ },
+ "fraunhofer-aisec": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.aisec.fraunhofer.de",
+   "created_at": "2015-03-25T14:55:37Z",
+   "description": "IT security research institute Fraunhofer AISEC (Applied and Integrated Security)",
+   "location": null,
+   "login": "Fraunhofer-AISEC",
+   "name": "Fraunhofer AISEC"
+  }
+ },
+ "frontierdevelopmentlab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2018-07-02T09:32:37Z",
+   "description": "For more projects, see: https://gitlab.com/frontierdevelopmentlab",
+   "location": null,
+   "login": "FrontierDevelopmentLab",
+   "name": "Frontier Development Lab"
   }
  },
  "fusedio": {
@@ -2285,6 +2637,17 @@
    "location": null,
    "login": "Geo-Twin",
    "name": null
+  }
+ },
+ "geoscienceaustralia": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "http://www.ga.gov.au/",
+   "created_at": "2013-06-15T10:29:42Z",
+   "description": "",
+   "location": "Canberra, Australia",
+   "login": "GeoscienceAustralia",
+   "name": "Geoscience Australia"
   }
  },
  "geospaitial-lab": {
@@ -2705,6 +3068,28 @@
    "name": "IEEE IES Industrial AI Lab"
   }
  },
+ "ignf": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.ign.fr",
+   "created_at": "2014-04-03T16:36:07Z",
+   "description": "Accompagne les politiques publiques en produisant des bases de donn\u00e9es d\u2019information g\u00e9ographique et des outils num\u00e9riques. @iTowns, @rok4, @micmacign ...",
+   "location": "Saint Mand\u00e9, France",
+   "login": "IGNF",
+   "name": "Institut National de l'Information G\u00e9ographique et Foresti\u00e8re"
+  }
+ },
+ "imdd-task": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2024-12-01T09:42:30Z",
+   "description": "Short-reach Optical Communication: A Real-world Task for Neuromorphic Hardware ",
+   "location": null,
+   "login": "imdd-task",
+   "name": "IM/DD Task"
+  }
+ },
  "imop-lab": {
   "fetched": "2026-12-03",
   "profile": {
@@ -2848,6 +3233,17 @@
    "name": "Intern Science"
   }
  },
+ "intertwin-eu": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.intertwin.eu/",
+   "created_at": "2023-01-30T17:15:32Z",
+   "description": "Co-designing and prototyping an interdisciplinary Digital Twin Engine for Science",
+   "location": "Netherlands",
+   "login": "interTwin-eu",
+   "name": "interTwin Community"
+  }
+ },
  "into-cps-association": {
   "fetched": "2026-12-03",
   "profile": {
@@ -2879,6 +3275,17 @@
    "location": "United States of America",
    "login": "iowarp",
    "name": "IOWarp"
+  }
+ },
+ "ipt-mmda": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://mmda.ipt.kpi.ua/",
+   "created_at": "2022-02-07T16:48:59Z",
+   "description": null,
+   "location": "Kyiv, Ukraine",
+   "login": "IPT-MMDA",
+   "name": "Department of Mathematical Modelling and Data Analysis "
   }
  },
  "isayevlab": {
@@ -3055,6 +3462,17 @@
    "location": "\u3012152-8550 \u6771\u4eac\u90fd\u76ee\u9ed2\u533a \u5927\u5ca1\u5c712-12-1 M6-13",
    "login": "Kitaolab",
    "name": "Kitao Laboratory at School of Life Science and Technology, Tokyo Institute of Technology"
+  }
+ },
+ "kite-ml": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://kiteml.com/",
+   "created_at": "2026-03-04T10:36:51Z",
+   "description": "IDE for Robotics",
+   "location": "United States of America",
+   "login": "kite-ml",
+   "name": "Kite"
   }
  },
  "kitwaremedical": {
@@ -3706,6 +4124,17 @@
    "name": "E.Z. Lab @ Princeton"
   }
  },
+ "ml4sustain": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://ml4sustain.github.io/",
+   "created_at": "2025-06-10T16:31:29Z",
+   "description": "A community bridging machine learning, remote sensing, and real-world impact to support the sustainable development goals.",
+   "location": "China",
+   "login": "ML4Sustain",
+   "name": "ML4Sustain"
+  }
+ },
  "mlacs-developers": {
   "fetched": "2026-12-03",
   "profile": {
@@ -3926,6 +4355,17 @@
    "name": "NASA"
   }
  },
+ "nasa-earthrise": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://science.nasa.gov/earth-science/earth-action/earthrise/",
+   "created_at": "2025-07-15T14:39:18Z",
+   "description": "Empowering state & local governments, federally-recognized Tribes, territories, and private sector to integrate satellite data into their decision-making.",
+   "location": null,
+   "login": "NASA-EarthRISE",
+   "name": "NASA EarthRISE"
+  }
+ },
  "nec-research": {
   "fetched": "2026-12-03",
   "profile": {
@@ -3946,6 +4386,28 @@
    "location": "Germany",
    "login": "Neural-Mechanics-Lab",
    "name": "NeuMechLab"
+  }
+ },
+ "neureonmindflux-research-lab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2025-06-30T22:43:20Z",
+   "description": "",
+   "location": null,
+   "login": "Neureonmindflux-Research-Lab",
+   "name": "Neureonmindflux Research Lab"
+  }
+ },
+ "neuromorphic-polito": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2019-05-13T13:56:50Z",
+   "description": "",
+   "location": "Turin",
+   "login": "neuromorphic-polito",
+   "name": "Neuromorphic Computing & Engineering Lab - EDA Group @ Politecnico di Torino"
   }
  },
  "newmatik": {
@@ -4045,6 +4507,17 @@
    "location": "United States of America",
    "login": "NovoMCP",
    "name": "NovoMCP"
+  }
+ },
+ "novonesis": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://novonesis.com",
+   "created_at": "2023-12-13T07:36:10Z",
+   "description": "The time for biosolutions is now.",
+   "location": "Denmark",
+   "login": "novonesis",
+   "name": "Novonesis"
   }
  },
  "nowledge-co": {
@@ -4201,6 +4674,17 @@
    "name": "Oncology Modeling Group"
   }
  },
+ "open-energy-transition": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://openenergytransition.org/",
+   "created_at": "2023-04-17T14:56:19Z",
+   "description": "Non-profit that accelerates the energy transition with open data and open source software solutions.",
+   "location": null,
+   "login": "open-energy-transition",
+   "name": "Open Energy Transition"
+  }
+ },
  "open-factory-initiative": {
   "fetched": "2026-12-03",
   "profile": {
@@ -4232,6 +4716,17 @@
    "location": null,
    "login": "Open-Industry-Project",
    "name": "Open Industry Project"
+  }
+ },
+ "open-neuromorphic": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "open-neuromorphic.org",
+   "created_at": "2022-12-10T10:32:35Z",
+   "description": "Open Neuromorphic (ONM) is a global community fostering education, research, and open-source collaboration in brain-inspired AI and hardware. ",
+   "location": null,
+   "login": "open-neuromorphic",
+   "name": "Open Neuromorphic"
   }
  },
  "open-self": {
@@ -4476,6 +4971,17 @@
    "name": null
   }
  },
+ "pasqal-io": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.pasqal.com/",
+   "created_at": "2019-08-05T08:22:36Z",
+   "description": "",
+   "location": null,
+   "login": "pasqal-io",
+   "name": "Pasqal"
+  }
+ },
  "pasteurlabs": {
   "fetched": "2026-12-03",
   "profile": {
@@ -4663,6 +5169,17 @@
    "name": "PINNeAPPle Labs"
   }
  },
+ "pioneer-research-labs": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.pioneer-labs.org/",
+   "created_at": "2024-09-04T15:46:02Z",
+   "description": "Our mission is to engineer microbes for Mars.",
+   "location": "United States of America",
+   "login": "Pioneer-Research-Labs",
+   "name": "Pioneer Labs"
+  }
+ },
  "pku-yuangroup": {
   "fetched": "2026-12-03",
   "profile": {
@@ -4839,6 +5356,17 @@
    "name": "Project Continuum"
   }
  },
+ "projectpythia": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "projectpythia.org",
+   "created_at": "2020-12-10T18:58:56Z",
+   "description": "Community learning resource for Python-based computing in the geosciences",
+   "location": "United States of America",
+   "login": "ProjectPythia",
+   "name": "Project Pythia"
+  }
+ },
  "proteingym": {
   "fetched": "2026-12-03",
   "profile": {
@@ -4872,6 +5400,17 @@
    "name": "ProtoTwin"
   }
  },
+ "prs-eth": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://prs.igp.ethz.ch",
+   "created_at": "2022-02-24T12:52:51Z",
+   "description": "",
+   "location": "ETH Zurich, Switzerland",
+   "login": "prs-eth",
+   "name": "Photogrammetry and Remote Sensing Lab"
+  }
+ },
  "pxa-labs": {
   "fetched": "2026-12-03",
   "profile": {
@@ -4903,6 +5442,17 @@
    "location": null,
    "login": "python-accelerator-middle-layer",
    "name": "Python Accelerator Middle Layer"
+  }
+ },
+ "qentora": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2024-09-07T07:26:58Z",
+   "description": "",
+   "location": null,
+   "login": "Qentora",
+   "name": "Qentora"
   }
  },
  "qfoldit": {
@@ -4947,6 +5497,39 @@
    "location": "Switzerland",
    "login": "quadbio",
    "name": "QuaDBio Lab"
+  }
+ },
+ "quair": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.quair.group/",
+   "created_at": "2023-10-13T12:22:22Z",
+   "description": "",
+   "location": null,
+   "login": "QuAIR",
+   "name": "Quantum AI Research Lab"
+  }
+ },
+ "quantinuum": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "http://www.quantinuum.com",
+   "created_at": "2015-11-06T12:30:50Z",
+   "description": "Quantum Software and Technologies",
+   "location": "Cambridge, UK",
+   "login": "Quantinuum",
+   "name": "Quantinuum Ltd"
+  }
+ },
+ "quantumx-fn": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://quantumx.foundation/",
+   "created_at": "2026-06-20T08:43:51Z",
+   "description": "Building the foundations of the post-quantum era.",
+   "location": "India",
+   "login": "Quantumx-fn",
+   "name": "Quantumx Foudnation"
   }
  },
  "qyusu": {
@@ -5068,6 +5651,17 @@
    "location": null,
    "login": "RelationRx",
    "name": "Relation Therapeutics"
+  }
+ },
+ "releap-vision": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2026-10-02T09:12:20Z",
+   "description": null,
+   "location": null,
+   "login": "releap-vision",
+   "name": null
   }
  },
  "rendeirolab": {
@@ -5411,6 +6005,17 @@
    "name": null
   }
  },
+ "sciencecorp": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://science.xyz",
+   "created_at": "2021-06-04T18:05:27Z",
+   "description": "",
+   "location": null,
+   "login": "sciencecorp",
+   "name": "Science Corporation"
+  }
+ },
  "scienceverse": {
   "fetched": "2026-12-03",
   "profile": {
@@ -5475,6 +6080,17 @@
    "location": "Brazil",
    "login": "seixas-research",
    "name": "Seixas Research"
+  }
+ },
+ "sen2cube-at": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://sen2cube.at",
+   "created_at": "2022-05-11T07:17:18Z",
+   "description": "",
+   "location": "Austria",
+   "login": "Sen2Cube-at",
+   "name": "Sen2Cube.at"
   }
  },
  "sensaas": {
@@ -5642,6 +6258,17 @@
    "name": "Technologie-Initiative SmartFactory KL e.V."
   }
  },
+ "smartfarminglab": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": null,
+   "created_at": "2022-03-29T06:50:40Z",
+   "description": "",
+   "location": null,
+   "login": "SmartFarmingLab",
+   "name": "Smart Farming Lab"
+  }
+ },
  "smtg-bham": {
   "fetched": "2026-12-03",
   "profile": {
@@ -5706,6 +6333,17 @@
    "location": null,
    "login": "Soltanilara",
    "name": "Soltani Laboratory for AI, Robotics and Automation "
+  }
+ },
+ "spatialnode": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "spatialnode.com",
+   "created_at": "2021-06-29T15:07:27Z",
+   "description": "Geospatial solutions for a changing world.",
+   "location": "United States of America",
+   "login": "Spatialnode",
+   "name": "Spatialnode "
   }
  },
  "spglib": {
@@ -5950,6 +6588,17 @@
    "name": "ATOM Lab"
   }
  },
+ "thu-esis": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "http://yuqibai.net",
+   "created_at": "2015-12-06T02:13:42Z",
+   "description": "Earth and Space Information Science Lab in the Department of Earth System Science, Tsinghua University.",
+   "location": null,
+   "login": "THU-ESIS",
+   "name": "Earth and Space Information Science Lab, Tsinghua University"
+  }
+ },
  "thunlp": {
   "fetched": "2026-12-03",
   "profile": {
@@ -6082,6 +6731,17 @@
    "name": "Multiscale Modeling of Fluid Materials"
   }
  },
+ "turingq": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://www.turingq.com/index.html",
+   "created_at": "2021-10-29T09:17:06Z",
+   "description": "Nothing Difficult",
+   "location": "China",
+   "login": "TuringQ",
+   "name": "TuringQ"
+  }
+ },
  "twinaligner": {
   "fetched": "2026-12-03",
   "profile": {
@@ -6190,6 +6850,17 @@
    "location": "Gaithersburg, Md. ",
    "login": "usnistgov",
    "name": "National Institute of Standards and Technology"
+  }
+ },
+ "uzh-rpg": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "rpg.ifi.uzh.ch",
+   "created_at": "2012-07-09T08:02:13Z",
+   "description": "",
+   "location": null,
+   "login": "uzh-rpg",
+   "name": "Robotics and Perception Group"
   }
  },
  "vachalab": {
@@ -6443,6 +7114,17 @@
    "location": null,
    "login": "Yale-BIDS-Chen-Lab",
    "name": null
+  }
+ },
+ "yokoya-lab-utokyo": {
+  "fetched": "2026-12-03",
+  "profile": {
+   "blog": "https://naotoyokoya.com/",
+   "created_at": "2026-07-17T03:55:11Z",
+   "description": "",
+   "location": "Japan",
+   "login": "Yokoya-Lab-UTokyo",
+   "name": "Yokoya Lab @ UTokyo"
   }
  },
  "ysocialtwin": {
