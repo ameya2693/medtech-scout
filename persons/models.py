@@ -50,6 +50,7 @@ class Person:
     in_region: bool = False         # institution matches the focus-region name list
     score: float = 0.0
     score_reasons: list[str] = field(default_factory=list)
+    patent_families: list[Any] = field(default_factory=list)   # persons.patents.Family, matched as inventor
 
     @property
     def pi_grants(self) -> list[PersonGrant]:

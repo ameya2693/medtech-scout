@@ -15,6 +15,7 @@ from state.store import STATE_DIR, _load_json, _save_json, load_name_cache
 PERSONS_CACHE_PATH = STATE_DIR / "persons_cache.json"
 PERSONS_SEEN_PATH = STATE_DIR / "persons_seen.json"
 PROBE_PATH = STATE_DIR / "persons_probe.json"
+PATENTS_SEEN_PATH = STATE_DIR / "patents_seen.json"
 
 
 def load_cache(own_path: Path = PERSONS_CACHE_PATH, scout_cache: dict | None = None) -> dict[str, dict[str, Any]]:
@@ -40,3 +41,12 @@ def load_seen(path: Path = PERSONS_SEEN_PATH) -> set[str]:
 
 def save_seen(ids: set[str], path: Path = PERSONS_SEEN_PATH) -> None:
     _save_json(path, {"seen_ids": sorted(ids)})
+
+
+def load_seen_families(path: Path = PATENTS_SEEN_PATH) -> set[str]:
+    return set(_load_json(path, {"seen_family_ids": []}).get("seen_family_ids", []))
+
+
+def save_seen_families(ids: set[str], path: Path = PATENTS_SEEN_PATH) -> None:
+    # Family IDs only: no inventor names are ever written to state.
+    _save_json(path, {"seen_family_ids": sorted(ids)})

@@ -35,7 +35,10 @@ from core.domain import gtr_search_terms
 from persons import pipeline, store
 from persons.extract import fetch_grants, grants_from_projects
 from persons.regions import parse_regions
+from persons import patents
+from persons.patents_report import build_patents_report
 from persons.report import build_report
+from sources import epo
 from sources import gtr
 
 DEFAULT_OUT_DIR = Path(__file__).resolve().parent / "reports"
@@ -148,6 +151,8 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     ap.add_argument("--dry-run", action="store_true", help="Don't update seen state or caches")
     ap.add_argument("--probe", action="store_true", help="Dump payload key names and exit")
     ap.add_argument("--fixture", type=Path, default=None, help="Offline run from a JSON fixture")
+    ap.add_argument("--patents", choices=["auto", "on", "off"], default="auto",
+                    help="EPO patent families: auto = only if EPO credentials are set")
     ap.add_argument("-v", "--verbose", action="store_true")
     args = ap.parse_args(argv)
     try:
@@ -185,7 +190,29 @@ def main(argv: list[str] | None = None) -> int:
             return 1
         cache = store.load_cache()
 
-    result = pipeline.run(grants, cache, region=args.region, limit=args.limit, **kwargs)
+    families, pstats = None, None
+    want = args.patents == "on" or (args.patents == "auto" and (epo.credentials_present() or args.fixture))
+    if want:
+        regions = parse_regions(args.region)
+        if args.fixture:
+            fx_docs = fx.get("epo_documents", [])
+            pubs = [p for p in (patents.parse_publication(d) for d in fx_docs) if p]
+            families = {k: f for k, f in patents.build_families(pubs).items()
+                        if f.institutions and patents.in_selected_regions(f, regions)}
+            pstats = patents.FetchStats(queries=0, publications=len(pubs),
+                                        with_cpc=sum(1 for p in pubs if p.cpc),
+                                        with_inventors=sum(1 for p in pubs if p.inventors),
+                                        with_priority_date=sum(1 for p in pubs if p.priority_date))
+        elif epo.credentials_present():
+            try:
+                families, pstats = patents.fetch_families(epo.EPOClient(), regions)
+            except Exception:
+                log.exception("EPO patent fetch failed -- continuing without patents")
+        else:
+            log.error("--patents on but EPO_CONSUMER_KEY / EPO_CONSUMER_SECRET are not set")
+            return 1
+
+    result = pipeline.run(grants, cache, region=args.region, limit=args.limit, families=families, **kwargs)
 
     seen_before = store.load_seen()
     shown_ids = {p.person_id for p in result.ranked}
@@ -200,7 +227,20 @@ def main(argv: list[str] | None = None) -> int:
     out.write_text(text, encoding="utf-8")
     log.info("Report written to %s", out)
 
+    new_fams: set[str] = set()
+    if families is not None:
+        seen_fams = store.load_seen_families()
+        new_fams = set(families) - seen_fams
+        names = {**cache.get("persons", {}), **result.new_names}
+        ptext = build_patents_report(families, pstats, new_ids=new_fams, person_names=names, region=args.region)
+        pout = (args.out.with_name(args.out.stem + "-patents.md") if args.out
+                else DEFAULT_OUT_DIR / f"patents-{date.today().isoformat()}.md")
+        pout.write_text(ptext, encoding="utf-8")
+        log.info("Patents report written to %s (%d families, %d new)", pout, len(families), len(new_fams))
+
     if not args.dry_run and not args.fixture:
+        if families is not None:
+            store.save_seen_families(store.load_seen_families() | set(families))
         store.save_own(result.new_orgs, result.new_names)
         store.save_seen(seen_before | shown_ids)
         log.info("State updated: %d people marked seen", len(seen_before | shown_ids))

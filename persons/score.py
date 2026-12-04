@@ -11,7 +11,9 @@ Design-doc signals available at step 1 (GtR only):
   3. repeat activity (proxy for commitment)             -> sustained-activity term
   4. no company yet                                     -> company-linked penalty
      (GtR lead-org evidence only; the Companies House officer/PSC check is step 4)
-Patent signals (1, 3) arrive with steps 2-3.
+  1. university-owned patent family, filed 6-36 months ago, person is an inventor -> patent value
+  3. repeat filings                                     -> further families
+A family co-filed with a company scores low and is flagged (IP may already be licensed).
 
 Every point carries a printed reason so the report can show its working.
 """
@@ -50,7 +52,33 @@ COMPANY_LINKED_PENALTY = -3.0
 LONG_HISTORY_GRANTS = 8         # proxy for the senior-PI-with-long-history pattern
 LONG_HISTORY_PENALTY = -1.0
 
+# Patents (EPO). Inventor on a university-only family is the strongest pre-company signal we have.
+PATENT_UNI_ONLY_VALUE = 2.0
+PATENT_WITH_COMPANY_VALUE = 0.5
+PATENT_STALE_FACTOR = 0.5       # earliest priority older than 36 months
+PATENT_UNDATED_FACTOR = 0.7
+PATENT_REPEAT_WEIGHT = 0.4      # per further family, up to PATENT_REPEAT_MAX
+PATENT_REPEAT_MAX = 2
+
 _STRONG = {t.lower() for t in STRONG_TERMS}
+
+
+def patent_value(f, today: date) -> tuple[float, str]:
+    value = PATENT_UNI_ONLY_VALUE if f.university_only else PATENT_WITH_COMPANY_VALUE
+    parts = ["university-only applicant" if f.university_only
+             else f"co-filed with {', '.join(f.company_coapplicants[:2])}"]
+    pr = f.earliest_priority
+    if pr is None:
+        value *= PATENT_UNDATED_FACTOR
+        parts.append("priority date unknown")
+    else:
+        age = (today - pr).days
+        if age > 3 * 365:
+            value *= PATENT_STALE_FACTOR
+            parts.append(f"filed {age // 30} months ago (older than 36, x{PATENT_STALE_FACTOR})")
+        else:
+            parts.append(f"filed {max(age, 0) // 30} months ago")
+    return value, "; ".join(parts)
 
 
 def _recency(start: Optional[date], today: date) -> tuple[float, str]:
@@ -113,6 +141,21 @@ def score_person(p: Person, *, today: Optional[date] = None) -> Person:
         bonus = REPEAT_WEIGHT * sum(extra)
         score += bonus
         reasons.append(f"sustained activity: {len(extra)} further relevant grant(s) (+{bonus:.2f})")
+
+    if p.patent_families:
+        pv = sorted(((patent_value(f, today), f) for f in p.patent_families), key=lambda x: x[0][0], reverse=True)
+        (pbest, pdetail), pf = pv[0]
+        score += pbest
+        reasons.append(f"inventor on patent family {pf.numbers[0] if pf.numbers else pf.family_id} "
+                       f"{pf.title[:60]!r} (+{pbest:.2f}): {pdetail}")
+        more = [v for (v, _), _ in pv[1:1 + PATENT_REPEAT_MAX]]
+        if more:
+            b = PATENT_REPEAT_WEIGHT * sum(more)
+            score += b
+            reasons.append(f"repeat filings: {len(more)} further patent family(ies) (+{b:.2f})")
+        if any(f.company_coapplicants for f in p.patent_families):
+            names = sorted({c for f in p.patent_families for c in f.company_coapplicants})[:3]
+            reasons.append(f"patent co-filed with a company ({', '.join(names)}): IP may already be licensed (check)")
 
     if any(pg.role == "PI" and not pg.lead_is_company for pg in p.grants):
         score += PI_AT_ACADEMIC_BONUS

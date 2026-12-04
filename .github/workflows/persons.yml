@@ -40,10 +40,15 @@ jobs:
 
       - name: Probe GtR payload shapes
         if: github.event.inputs.mode == 'probe'
-        run: python run_persons.py --probe -v
+        run: |
+          python run_persons.py --probe -v
+          python probes/render_json.py state/persons_probe.json
 
       - name: Run persons scout
         if: github.event.inputs.mode != 'probe'
+        env:
+          EPO_CONSUMER_KEY: ${{ secrets.EPO_CONSUMER_KEY }}
+          EPO_CONSUMER_SECRET: ${{ secrets.EPO_CONSUMER_SECRET }}
         run: python run_persons.py -v --region "${{ github.event.inputs.region || 'london-cambridge,edinburgh' }}"
 
       - name: Commit and push report + state

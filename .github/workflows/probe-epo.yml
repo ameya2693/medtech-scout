@@ -20,6 +20,9 @@ jobs:
           EPO_CONSUMER_KEY: ${{ secrets.EPO_CONSUMER_KEY }}
           EPO_CONSUMER_SECRET: ${{ secrets.EPO_CONSUMER_SECRET }}
         run: python probes/probe_epo.py
+      - name: Render readable markdown
+        if: always()
+        run: python probes/render_json.py probe_out/epo/summary.json
       - name: Commit probe output
         if: always()
         run: |

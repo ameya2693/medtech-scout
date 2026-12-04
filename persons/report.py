@@ -73,7 +73,9 @@ def build_report(
         "- Unit is a **person**, keyed on their GtR person ID (no name matching yet).\n"
         "- Higher = academic PI, recent translational funding, on-topic, no company evidence *in GtR*.\n"
         "- **Company check is not done yet**: a person shown here may still have a company. "
-        "The Companies House officer/PSC check is step 4. Patents join at steps 2-3.\n"
+        "The Companies House officer/PSC check is step 4.\n"
+        "- **Patents** (when EPO credentials are set): families where the person is a matched inventor "
+        "(same institution + surname/initial). See the separate patents report for all families.\n"
         "- Institution comes from the grant's lead organisation and is only known for PI roles.\n"
         "- Region filter is by institution name, so approximate."
         + (" People who appear only as Co-I are excluded under a region filter because their institution is unknown." if region != "all" else "")
@@ -94,14 +96,14 @@ def build_report(
     out.append("")
 
     out.append("## Ranked people\n")
-    out.append("| # | Person | Institution | Roles | Latest | Best track | Score |")
-    out.append("|---|--------|-------------|-------|--------|------------|-------|")
+    out.append("| # | Person | Institution | Roles | Latest | Best track | Patents | Score |")
+    out.append("|---|--------|-------------|-------|--------|------------|---------|-------|")
     for i, p in enumerate(ranked, 1):
         mark = "🆕 " if p.person_id in new_ids else ""
         latest = p.last_start.isoformat() if p.last_start else "—"
         out.append(
             f"| {i} | {mark}{_md(p.name or p.person_id)} | {_inst(p)} | {_roles(p)} | "
-            f"{latest} | {_best_track(p)} | {p.score:.2f} |"
+            f"{latest} | {_best_track(p)} | {len(p.patent_families) or '—'} | {p.score:.2f} |"
         )
     out.append("")
 
@@ -113,6 +115,13 @@ def build_report(
         out.extend(f"- {r}" for r in p.score_reasons)
         out.append("\n**Funding history**")
         out.extend(_history(p))
+        if p.patent_families:
+            out.append("\n**Patent families (as inventor)**")
+            for f in sorted(p.patent_families, key=lambda f: f.earliest_priority or date.min, reverse=True):
+                pr = f.earliest_priority.isoformat() if f.earliest_priority else "undated"
+                co = f" · co-applicant: {_md(', '.join(f.company_coapplicants))}" if f.company_coapplicants else ""
+                num = f.numbers[0] if f.numbers else f.family_id
+                out.append(f"- priority {pr} · [{num}]({f.url}) · {_md(f.title)[:90]} · {', '.join(f.jurisdictions)}{co}")
         out.append("")
 
     if company_linked:
