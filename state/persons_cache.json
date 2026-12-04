@@ -184,6 +184,16 @@
       "name": "MICROFLUIDX LTD",
       "has_regnum": false,
       "reg_number": ""
+    },
+    "DB7C188D-CF22-497A-9DE0-F2EBD3A241B8": {
+      "name": "COVENTRY UNIVERSITY",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "606EA694-769C-4EFA-9EF8-8FB2913CA890": {
+      "name": "Papua New Guinea Inst of Med Research",
+      "has_regnum": false,
+      "reg_number": ""
     }
   },
   "persons": {
@@ -229,6 +239,15 @@
     "EAE6FB94-AA5B-474A-BB8F-580AC6BA3249": "Maiwenn Kersaudy-Kerhoas",
     "E138DC18-8DE6-4952-85AA-71C47ABBA9FB": "Sofia Ferreira-Gonzalez",
     "52A928E5-2657-4128-B2D0-F67302E1C04F": "Till Bachmann",
-    "80A50D7B-32B0-43CE-98DE-554304A9E263": "Christine Tait-Burkard"
+    "80A50D7B-32B0-43CE-98DE-554304A9E263": "Christine Tait-Burkard",
+    "A92E1894-5E00-4DBE-B742-2159DAA5F2B4": "Tommaso Busolo",
+    "2C613752-A2F4-4663-B044-A2CCFFB64DE7": "Sara S. Ghoreishizadeh",
+    "0EC8D6D8-D966-4279-8C1E-1365CDD94207": "Yan Mei Goh",
+    "4A8356A9-1CF7-4C5A-97F0-F8668FD0DCBE": "Meenakshi Gautham",
+    "76D66E5B-87CA-41A4-A105-74591538FB3B": "Suzanna Francis",
+    "2AC7E406-3E84-4C3F-B195-14EC2FA03D09": "Chido Dziva Chikwari",
+    "703C2642-327A-43A9-AAD1-88FDD9D04CF8": "Azim Surani",
+    "AD0BE6B9-682D-4DB5-8410-00CD5790EC96": "Hazel Screen",
+    "EA58CE8F-5E45-4F89-8BAB-33166BC05A0A": "Aubrey Cunnington"
   }
 }
