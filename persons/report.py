@@ -16,7 +16,10 @@ def _md(text: str) -> str:
 
 
 def _inst(p: Person) -> str:
-    return _md("; ".join(p.institutions[:2])) or "unknown (Co-I only)"
+    base = _md("; ".join(p.institutions[:2]))
+    if not base:
+        return "unknown (Co-I only)"
+    return base + (" (employer)" if p.institution_source == "employer" else "")
 
 
 def _roles(p: Person) -> str:
@@ -42,6 +45,8 @@ def _history(p: Person) -> list[str]:
         title = _md(g.title)[:90]
         link = f"[{title}]({g.url})" if g.url else title
         lead = f" (lead: {_md(pg.lead_org_name)}{', company' if pg.lead_is_company else ''})" if pg.lead_org_name else ""
+        if pg.transferred_from:
+            lead += f" (moved from {_md(', '.join(pg.transferred_from))})"
         lines.append(f"- {when} · {g.funder or '—'} · {g.category or 'no category'} · {pg.role} · {link}{lead}")
     if len(ordered) > MAX_HISTORY_LINES:
         lines.append(f"- … and {len(ordered) - MAX_HISTORY_LINES} older")
@@ -52,6 +57,7 @@ def build_report(
     ranked: list[Person],
     company_linked: list[Person],
     *,
+    dormant: Optional[list[Person]] = None,
     new_ids: set[str],
     total_people: int,
     region: str,
@@ -76,7 +82,9 @@ def build_report(
         "The Companies House officer/PSC check is step 4.\n"
         "- **Patents** (when EPO credentials are set): families where the person is a matched inventor "
         "(same institution + surname/initial). See the separate patents report for all families.\n"
-        "- Institution comes from the grant's lead organisation and is only known for PI roles.\n"
+        "- Institution = the lead organisation of their PI grants, or for Co-Is their current GtR employer.\n"
+        "- The same person under several GtR IDs is merged only when name AND institution match; "
+        "a grant moved between institutions counts once.\n"
         "- Region filter is by institution name, so approximate."
         + (" People who appear only as Co-I are excluded under a region filter because their institution is unknown." if region != "all" else "")
         + "\n"
@@ -110,7 +118,8 @@ def build_report(
     out.append("## Detail\n")
     for i, p in enumerate(ranked, 1):
         out.append(f"### {i}. {p.name or p.person_id} — {_inst(p)}\n")
-        out.append(f"Score **{p.score:.2f}** · {_roles(p)} · company check: not yet done (step 4)\n")
+        merged = f" · merged GtR records: {len(p.merged_ids) + 1}" if p.merged_ids else ""
+        out.append(f"Score **{p.score:.2f}** · {_roles(p)} · company check: not yet done (step 4){merged}\n")
         out.append("**Why flagged**")
         out.extend(f"- {r}" for r in p.score_reasons)
         out.append("\n**Funding history**")
@@ -122,6 +131,12 @@ def build_report(
                 co = f" · co-applicant: {_md(', '.join(f.company_coapplicants))}" if f.company_coapplicants else ""
                 num = f.numbers[0] if f.numbers else f.family_id
                 out.append(f"- priority {pr} · [{num}]({f.url}) · {_md(f.title)[:90]} · {', '.join(f.jurisdictions)}{co}")
+        out.append("")
+
+    if dormant:
+        out.append(f"## Dormant ({len(dormant)}): on-topic, but no grant in 6 years and no recent patent\n")
+        out.append(", ".join(f"{_md(p.name or p.person_id)} ({_inst(p)})" for p in dormant[:80])
+                   + (f", and {len(dormant) - 80} more" if len(dormant) > 80 else ""))
         out.append("")
 
     if company_linked:

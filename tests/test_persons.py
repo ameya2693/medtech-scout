@@ -26,6 +26,14 @@ from persons.build import lead_is_company  # noqa: E402
 from persons.extract import extract_grant, extract_roles, grants_from_projects  # noqa: E402
 from persons.regions import in_london_cambridge  # noqa: E402
 
+
+def setUpModule():
+    # Offline: the employer lookup must never reach GtR from tests.
+    import persons.pipeline as _pl
+    _orig = _pl.apply_employers
+    _pl.apply_employers = lambda people, cache, regions, **kw: _orig(
+        people, cache, regions, **{**kw, "fetch_employer": kw.get("fetch_employer") or (lambda _id: "")})
+
 TODAY = date(2026, 11, 4)
 BASE = "http://gtr.ukri.org/gtr/api"
 
@@ -165,8 +173,11 @@ class PipelineTests(unittest.TestCase):
         old = grants_from_projects([project("9", "Microfluidic diagnostic", pi="P-A", start=ms(2015, 1))])
         fut = grants_from_projects([project("8", "Microfluidic diagnostic", pi="P-A", start=ms(2028, 1))])
         now = grants_from_projects([project("7", "Microfluidic diagnostic", pi="P-A", start=ms(2026, 1))])
-        score = lambda g: pipeline.run(g, cache(), today=TODAY, fetch_org=lambda _i: None,
-                                       fetch_name=lambda _t, _i: None).ranked[0].score
+        run = lambda g: pipeline.run(g, cache(), today=TODAY, fetch_org=lambda _i: None,
+                                     fetch_name=lambda _t, _i: None)
+        score = lambda g: (run(g).ranked or run(g).dormant)[0].score
+        self.assertEqual(run(old).ranked, [])                 # stale-only person is dormant, not ranked
+        self.assertEqual([p.person_id for p in run(old).dormant], ["P-A"])
         self.assertLess(score(old), score(fut))
         self.assertLess(score(fut), score(now))   # future-dated is capped, not treated as fresh
 
@@ -294,3 +305,54 @@ class CliTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Step1FixesTests(unittest.TestCase):
+    def test_grant_transfer_counts_once(self):
+        g = grants_from_projects([
+            project("1", "Microfluidic diagnostic for MRSA", pi="P-A", lead="ORG-IMP", start=ms(2025, 3)),
+            project("2", "Microfluidic diagnostic for MRSA", pi="P-A", lead="ORG-CAM", start=ms(2025, 11)),
+        ])
+        r = pipeline.run(g, cache(), today=TODAY, fetch_org=lambda _i: None, fetch_name=lambda _t, _i: None)
+        a = r.ranked[0]
+        self.assertEqual(len(a.grants), 1)
+        self.assertEqual(a.grants[0].lead_org_name, "University of Cambridge")
+        self.assertEqual(a.grants[0].transferred_from, ["Imperial College London"])
+        self.assertFalse(any("sustained activity" in x for x in a.score_reasons))
+
+    def test_duplicate_people_merge_only_with_shared_institution(self):
+        names = dict(NAMES, **{"P-X": "Maiwenn KERSAUDY-KERHOAS", "P-Y": "Maiwenn Kersaudy-Kerhoas",
+                              "P-Z": "Maiwenn Kersaudy-Kerhoas"})
+        c = {"organisations": dict(ORGS), "persons": names}
+        g = grants_from_projects([
+            project("1", "Microfluidic sepsis diagnostic", pi="P-X", lead="ORG-IMP", start=ms(2025, 1)),
+            project("2", "Lab-on-chip blood preparation", pi="P-Y", lead="ORG-IMP", start=ms(2024, 1)),
+            project("3", "Biosensor diagnostic", pi="P-Z", lead="ORG-LEEDS", start=ms(2024, 6)),
+        ])
+        r = pipeline.run(g, c, today=TODAY, fetch_org=lambda _i: None, fetch_name=lambda _t, _i: None)
+        mk = [p for p in r.ranked if _norm_name(p.name) == "maiwenn kersaudy kerhoas"]
+        self.assertEqual(len(mk), 2)                               # Leeds record stays separate
+        merged = next(p for p in mk if p.merged_ids)
+        self.assertEqual(len(merged.grants), 2)
+        self.assertEqual(len(merged.merged_ids), 1)
+
+    def test_coi_gets_employer_institution_and_company_employer_is_company_linked(self):
+        orgs = dict(ORGS, **{"ORG-EMP": {"name": "University of Edinburgh", "has_regnum": False, "reg_number": ""}})
+        c = {"organisations": orgs, "persons": dict(NAMES)}
+        g = grants_from_projects([project("1", "Microfluidic diagnostic", pi="P-A", cois=["P-B", "P-C"],
+                                          lead="ORG-IMP")])
+        emp = {"P-B": "ORG-EMP", "P-C": "ORG-CO"}
+        r = pipeline.run(g, c, region="london-cambridge,edinburgh", today=TODAY,
+                         fetch_org=lambda _i: None, fetch_name=lambda _t, _i: None,
+                         fetch_employer=lambda pid: emp.get(pid, ""))
+        b = next(p for p in r.ranked if p.person_id == "P-B")
+        self.assertEqual((b.institutions, b.institution_source), (["University of Edinburgh"], "employer"))
+        self.assertIn("P-C", [p.person_id for p in r.company_linked] + [p.person_id for p in r.ranked
+                      if p.company_linked])
+        self.assertNotIn("P-C", [p.person_id for p in r.ranked])
+        self.assertEqual(r.new_employers, {"P-B": "ORG-EMP", "P-C": "ORG-CO"})
+
+
+def _norm_name(n):
+    from persons.patents import _norm
+    return _norm(n)

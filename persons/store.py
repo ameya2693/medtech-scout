@@ -25,13 +25,16 @@ def load_cache(own_path: Path = PERSONS_CACHE_PATH, scout_cache: dict | None = N
     return {
         "organisations": {**base.get("organisations", {}), **own.get("organisations", {})},
         "persons": {**base.get("persons", {}), **own.get("persons", {})},
+        "employers": dict(own.get("employers", {})),     # person UUID -> organisation UUID only
     }
 
 
-def save_own(new_orgs: dict[str, Any], new_persons: dict[str, str], own_path: Path = PERSONS_CACHE_PATH) -> None:
+def save_own(new_orgs: dict[str, Any], new_persons: dict[str, str], own_path: Path = PERSONS_CACHE_PATH,
+             new_employers: dict[str, str] | None = None) -> None:
     own = _load_json(own_path, {"organisations": {}, "persons": {}})
     own.setdefault("organisations", {}).update(new_orgs)
     own.setdefault("persons", {}).update(new_persons)
+    own.setdefault("employers", {}).update(new_employers or {})
     _save_json(own_path, own)
 
 

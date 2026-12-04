@@ -180,7 +180,9 @@ def main(argv: list[str] | None = None) -> int:
         fx = json.loads(args.fixture.read_text(encoding="utf-8"))
         grants = grants_from_projects(fx["projects"])
         cache = {"organisations": dict(fx.get("organisations", {})), "persons": dict(fx.get("persons", {}))}
-        kwargs = {"fetch_org": lambda _id: None, "fetch_name": lambda _t, _id: None}
+        kwargs = {"fetch_org": lambda _id: None, "fetch_name": lambda _t, _id: None,
+                  "fetch_employer": lambda _id: ""}
+        cache["employers"] = dict(fx.get("employers", {}))
         log.info("Offline fixture: %d grants", len(grants))
     else:
         try:
@@ -219,7 +221,7 @@ def main(argv: list[str] | None = None) -> int:
     new_ids = shown_ids - seen_before
 
     text = build_report(
-        result.ranked, result.company_linked,
+        result.ranked, result.company_linked, dormant=result.dormant,
         new_ids=new_ids, total_people=result.total_people, region=args.region,
     )
     out = args.out or (DEFAULT_OUT_DIR / f"persons-{date.today().isoformat()}.md")
@@ -241,7 +243,7 @@ def main(argv: list[str] | None = None) -> int:
     if not args.dry_run and not args.fixture:
         if families is not None:
             store.save_seen_families(store.load_seen_families() | set(families))
-        store.save_own(result.new_orgs, result.new_names)
+        store.save_own(result.new_orgs, result.new_names, new_employers=result.new_employers)
         store.save_seen(seen_before | shown_ids)
         log.info("State updated: %d people marked seen", len(seen_before | shown_ids))
 

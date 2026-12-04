@@ -6,7 +6,7 @@ from collections import Counter
 from datetime import date
 from typing import Any, Optional
 
-from persons.patents import INSTITUTIONS, PATENT_CPC, PRIORITY_SWEET_SPOT, Family, FetchStats
+from persons.patents import CORE_AREAS, INSTITUTIONS, PATENT_CPC, PRIORITY_SWEET_SPOT, Family, FetchStats
 
 INST_LABEL = {
     "imperial": "Imperial", "ucl": "UCL", "kcl": "King's", "qmul": "Queen Mary",
@@ -36,7 +36,10 @@ def build_patents_report(
     fams = sorted(families.values(), key=lambda f: (f.latest_publication or date.min), reverse=True)
     uni_only = [f for f in fams if f.university_only]
     lo, hi = PRIORITY_SWEET_SPOT
-    sweet = [f for f in uni_only if f.earliest_priority and lo <= (today - f.earliest_priority).days <= hi]
+    core_uni = [f for f in uni_only if f.area in CORE_AREAS]
+    sweet = [f for f in core_uni if f.earliest_priority and lo <= (today - f.earliest_priority).days <= hi]
+    spinouts = [f for f in fams if f.small_coapplicants]
+    licensed = [f for f in fams if f.large_coapplicants and not f.small_coapplicants]
     linked = [f for f in fams if f.matched_people]
 
     o: list[str] = []
@@ -44,7 +47,8 @@ def build_patents_report(
     o.append(f"Source: EPO Open Patent Services · Region filter: **{region}** · "
              f"CPC: {', '.join(PATENT_CPC)} · published in the last 24 months\n")
     o.append(f"**Families:** {len(fams)} · **university-only applicants:** {len(uni_only)} · "
-             f"**filed 6–36 months ago, university-only:** {len(sweet)} · "
+             f"**device/diagnostic, university-only, filed 6–36 months ago:** {len(sweet)} · "
+             f"**possible spin-outs:** {len(spinouts)} · "
              f"**linked to a GtR PI:** {len(linked)} · **new since last run:** {len(new_ids & set(families))}\n")
 
     o.append("## How to read this\n")
@@ -54,6 +58,11 @@ def build_patents_report(
         "A company co-applicant usually means an industry partner or licensee already exists.\n"
         "- Priority date = first filing. Applications publish ~18 months after it, so nothing filed "
         "in the last ~18 months can appear yet.\n"
+        "- **Area** comes from the classification codes: device (A61B/M/F/N, B01L), diagnostic "
+        "(body-fluid assays, nucleic-acid detection, sensors), biomarker / therapeutic, therapeutic, other. "
+        "Only device and diagnostic families are in the top table.\n"
+        "- **Possible spin-out** = co-filed with a small company (not an established corporate): the "
+        "company may be the university's spin-out and itself an early-stage lead.\n"
         "- **Linked PI** = an inventor matched to a person in the GtR report: same institution AND "
         "surname + first initial. Never on name alone. Other inventors are counted, not named.\n"
     )
@@ -83,8 +92,8 @@ def build_patents_report(
         if not rows:
             o.append("None.\n")
             return
-        o.append("| | Priority | Published | Institution | Title | Countries | Inventors | Linked PI | Co-applicant |")
-        o.append("|---|---|---|---|---|---|---|---|---|")
+        o.append("| | Priority | Published | Institution | Area | Title | Countries | Inventors | Linked PI | Co-applicant |")
+        o.append("|---|---|---|---|---|---|---|---|---|---|")
         for f in rows:
             mark = "🆕" if f.family_id in new_ids else ""
             pr = f.earliest_priority.isoformat() if f.earliest_priority else "—"
@@ -93,11 +102,13 @@ def build_patents_report(
             inst = ", ".join(INST_LABEL.get(k, k) for k in f.institutions)
             pis = ", ".join(person_names.get(pid, pid) for pid, _ in f.matched_people) or "—"
             co = _md(", ".join(f.company_coapplicants[:2])) or "—"
-            o.append(f"| {mark} | {pr} | {pub} | {inst} | [{_md(f.title)[:80]}]({f.url}) ({num}) | "
+            o.append(f"| {mark} | {pr} | {pub} | {inst} | {f.area} | [{_md(f.title)[:80]}]({f.url}) ({num}) | "
                      f"{', '.join(f.jurisdictions)} | {len(f.inventors)} | {_md(pis)} | {co} |")
         o.append("")
 
-    table([f for f in uni_only if f in sweet], "University-only, filed 6–36 months ago (best pre-company window)")
-    table([f for f in uni_only if f not in sweet], "University-only, other dates")
-    table([f for f in fams if not f.university_only], "Co-filed with a company")
+    table(sweet, "Device / diagnostic, university-only, filed 6–36 months ago (best pre-company window)")
+    table(spinouts, "Possible spin-outs: co-filed with a small company")
+    table([f for f in core_uni if f not in sweet], "Device / diagnostic, university-only, other dates")
+    table([f for f in uni_only if f.area not in CORE_AREAS], "University-only, biomarker / therapeutic / other")
+    table(licensed, "Co-filed with an established corporate (likely licensed)")
     return "\n".join(o)

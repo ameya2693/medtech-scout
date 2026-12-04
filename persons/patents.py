@@ -21,7 +21,7 @@ from dataclasses import dataclass, field
 from datetime import date, timedelta
 from typing import Any, Iterable, Optional
 
-from core.domain import CPC_CLASSES, _ACADEMIC_MARKER_RE
+from core.domain import CPC_CLASSES, _ACADEMIC_MARKER_RE, is_large_corporate
 
 logger = logging.getLogger(__name__)
 
@@ -64,9 +64,35 @@ _TTO_RE = re.compile(
     r"imperial college innovations|ucl business|cambridge enterprise|cancer research tech|"
     r"genome research|medical research council|\bukri\b|nhs|health service|"
     r"oxford university innovation|university|college|institute|instituut|institut|hospital|"
-    r"trust|universit|school of|foundation|charit",
+    r"trust|universit|school of|foundation|charit|fundaci|fondazione|stiftung|max[- ]planck|"
+    r"gesellschaft zur|medical cent|assistance publique|istituto|recerca|recherche|inserm|cnrs|"
+    r"trustees|regents|consiglio|consejo|klinik|ospedale|karolinska|\bchu\b|ministry|council",
     re.I,
 )
+
+# Area by CPC prefix. Device first, then diagnostics; therapeutic-led families are kept but down-weighted.
+_DEVICE_CPC = ("A61B", "A61M", "A61F", "A61N", "A61H", "A61G", "B01L")
+_DIAG_CPC = ("G01N33/48", "G01N33/49", "G01N33/5", "G01N33/6", "G01N33/7", "G01N33/8", "G01N33/9",
+             "G01N27", "G01N21", "C12Q1/68", "C12Q1/69", "C12Q1/70", "G16H50")
+_THERA_CPC = ("A61K", "A61P", "C07K", "C07D", "C07H", "C12N")
+AREA_FACTOR = {"device": 1.0, "diagnostic": 1.0, "biomarker / therapeutic": 0.6,
+               "therapeutic": 0.4, "other": 0.3}
+CORE_AREAS = {"device", "diagnostic"}
+
+
+def cpc_area(codes: list[str]) -> str:
+    dev = any(c.startswith(_DEVICE_CPC) for c in codes)
+    diag = any(c.startswith(_DIAG_CPC) for c in codes)
+    thera = any(c.startswith(_THERA_CPC) for c in codes)
+    if dev:
+        return "device"
+    if diag and not thera:
+        return "diagnostic"
+    if diag and thera:
+        return "biomarker / therapeutic"
+    if thera:
+        return "therapeutic"
+    return "other"
 
 PUBLICATION_WINDOW_DAYS = 2 * 365
 PRIORITY_SWEET_SPOT = (180, 3 * 365)   # design doc: family filed 6-36 months ago
@@ -107,6 +133,8 @@ class Family:
     cpc: list[str] = field(default_factory=list)
     institutions: list[str] = field(default_factory=list)       # institution keys
     company_coapplicants: list[str] = field(default_factory=list)
+    large_coapplicants: list[str] = field(default_factory=list)    # established corporates: IP likely licensed
+    small_coapplicants: list[str] = field(default_factory=list)    # small companies: possibly a spin-out already
     matched_people: list[tuple[str, str]] = field(default_factory=list)   # (person_id, basis)
 
     @property
@@ -126,6 +154,10 @@ class Family:
     @property
     def jurisdictions(self) -> list[str]:
         return sorted({re.match(r"[A-Z]{2}", n).group(0) for n in self.numbers if re.match(r"[A-Z]{2}", n)})
+
+    @property
+    def area(self) -> str:
+        return cpc_area(self.cpc)
 
     @property
     def university_only(self) -> bool:
@@ -266,10 +298,12 @@ def build_families(pubs: Iterable[Publication]) -> dict[str, Family]:
     return fams
 
 
-def _looks_like_person(name: str) -> bool:
-    # Individual applicants (US practice: inventors as applicants) - no org markers, 2-4 tokens.
-    return not _TTO_RE.search(name) and not re.search(r"\b(ltd|limited|inc|gmbh|llc|plc|sa|ag|bv|corp|co)\b\.?", name, re.I) \
-        and 1 < len(name.replace(",", " ").split()) <= 4
+def _is_inventor(name: str, inventors: list[str]) -> bool:
+    # Individual applicants (US practice: inventors listed as applicants). Only treated as a
+    # person when the name actually matches one of the family's inventors - a bare two-word
+    # company name such as 'TOTALENERGIES ONETECH' must stay a company.
+    toks = set(_tokens(name))
+    return bool(toks) and any(set(_tokens(i)) == toks for i in inventors)
 
 
 def classify_applicants(f: Family) -> None:
@@ -279,13 +313,15 @@ def classify_applicants(f: Family) -> None:
         if key:
             insts.append(key)
         elif _TTO_RE.search(a) or _ACADEMIC_MARKER_RE.search(a):
-            continue                      # another university / charity / hospital
-        elif _looks_like_person(a):
+            continue                      # another university / charity / hospital / research body
+        elif _is_inventor(a, f.inventors):
             continue
         else:
             companies.append(a)
     f.institutions = list(dict.fromkeys(insts))
     f.company_coapplicants = list(dict.fromkeys(companies))
+    f.large_coapplicants = [c for c in f.company_coapplicants if is_large_corporate(c)]
+    f.small_coapplicants = [c for c in f.company_coapplicants if c not in f.large_coapplicants]
 
 
 # ---------------------------------------------------------------- name matching

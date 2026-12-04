@@ -24,6 +24,14 @@ from persons.models import Person  # noqa: E402
 from persons.score import score_person  # noqa: E402
 from sources import epo  # noqa: E402
 
+
+def setUpModule():
+    # Offline: the employer lookup must never reach GtR from tests.
+    import persons.pipeline as _pl
+    _orig = _pl.apply_employers
+    _pl.apply_employers = lambda people, cache, regions, **kw: _orig(
+        people, cache, regions, **{**kw, "fetch_employer": kw.get("fetch_employer") or (lambda _id: "")})
+
 TODAY = date(2026, 12, 4)
 
 
@@ -177,7 +185,7 @@ class ScoreTests(unittest.TestCase):
         two = self._person([fams["F1"], fams["F3"]])
         self.assertGreater(two.score, uni)
         self.assertTrue(any("repeat filings" in r for r in two.score_reasons))
-        self.assertTrue(any("may already be licensed" in r for r in self._person([fams["F2"]]).score_reasons))
+        self.assertTrue(any("possibly a spin-out" in r for r in self._person([fams["F2"]]).score_reasons))
 
 
 class FakeResp:
@@ -258,3 +266,35 @@ class EndToEndTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class RelevanceAndApplicantTests(unittest.TestCase):
+    def test_area_from_cpc(self):
+        a = patents.cpc_area
+        self.assertEqual(a(["A61M5/142", "A61K9/00"]), "device")            # device wins
+        self.assertEqual(a(["G01N33/5438"]), "diagnostic")
+        self.assertEqual(a(["C12Q1/6886", "A61P35/00"]), "biomarker / therapeutic")
+        self.assertEqual(a(["A61K39/395", "C07K16/28"]), "therapeutic")
+        self.assertEqual(a(["F28D15/02"]), "other")
+
+    def test_non_profits_are_not_companies_and_corporates_are_split_from_small_companies(self):
+        d = doc("WO2026000009A1", "F9", "Neural probe", applicants=[
+            "Imperial College Innovations Limited", "Beth Israel Deaconess Medical Center, Inc.",
+            "MAX-PLANCK-GESELLSCHAFT ZUR FÖRDERUNG DER WISSENSCHAFTEN E.V.",
+            "Fundació Institució Catalana de Recerca I Estudis Avançats",
+            "GLAXOSMITHKLINE INTELLECTUAL PROPERTY DEVELOPMENT LIMITED", "Neuroharmonics Ltd",
+            "TOTALENERGIES ONETECH", "Smith, John"], inventors=["Smith, John"])
+        f = patents.build_families([patents.parse_publication(d)])["F9"]
+        self.assertEqual(f.large_coapplicants, ["GLAXOSMITHKLINE INTELLECTUAL PROPERTY DEVELOPMENT LIMITED"])
+        self.assertEqual(sorted(f.small_coapplicants), ["Neuroharmonics Ltd", "TOTALENERGIES ONETECH"])
+        # 'Smith, John' is an inventor-applicant, not a company
+
+    def test_therapeutic_patent_scores_below_device_patent(self):
+        dev = doc("GB2600010A1", "D", "Infusion pump", applicants=["Heriot-Watt University"],
+                  inventors=["A, B"], cpc=(("A", "61", "M", "5", "142"),))
+        thera = doc("GB2600011A1", "T", "Antibody", applicants=["Heriot-Watt University"],
+                    inventors=["A, B"], cpc=(("A", "61", "K", "39", "395"),))
+        fams = patents.build_families([patents.parse_publication(x) for x in (dev, thera)])
+        s = ScoreTests()._person
+        self.assertGreater(s([fams["D"]]).score, s([fams["T"]]).score)
+        self.assertTrue(any("area therapeutic" in r for r in s([fams["T"]]).score_reasons))

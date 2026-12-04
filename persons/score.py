@@ -64,9 +64,14 @@ _STRONG = {t.lower() for t in STRONG_TERMS}
 
 
 def patent_value(f, today: date) -> tuple[float, str]:
+    from persons.patents import AREA_FACTOR
     value = PATENT_UNI_ONLY_VALUE if f.university_only else PATENT_WITH_COMPANY_VALUE
     parts = ["university-only applicant" if f.university_only
              else f"co-filed with {', '.join(f.company_coapplicants[:2])}"]
+    factor = AREA_FACTOR.get(f.area, 0.3)
+    if factor != 1.0:
+        value *= factor
+        parts.append(f"area {f.area} (x{factor})")
     pr = f.earliest_priority
     if pr is None:
         value *= PATENT_UNDATED_FACTOR
@@ -153,9 +158,13 @@ def score_person(p: Person, *, today: Optional[date] = None) -> Person:
             b = PATENT_REPEAT_WEIGHT * sum(more)
             score += b
             reasons.append(f"repeat filings: {len(more)} further patent family(ies) (+{b:.2f})")
-        if any(f.company_coapplicants for f in p.patent_families):
-            names = sorted({c for f in p.patent_families for c in f.company_coapplicants})[:3]
-            reasons.append(f"patent co-filed with a company ({', '.join(names)}): IP may already be licensed (check)")
+        small = sorted({c for f in p.patent_families for c in f.small_coapplicants})[:3]
+        large = sorted({c for f in p.patent_families for c in f.large_coapplicants})[:3]
+        if small:
+            reasons.append(f"patent co-filed with a small company ({', '.join(small)}): possibly a spin-out "
+                           "this person already founded (check)")
+        if large:
+            reasons.append(f"patent co-filed with {', '.join(large)}: IP likely licensed to a corporate")
 
     if any(pg.role == "PI" and not pg.lead_is_company for pg in p.grants):
         score += PI_AT_ACADEMIC_BONUS
@@ -178,6 +187,11 @@ def score_person(p: Person, *, today: Optional[date] = None) -> Person:
         reasons.append(
             f"{len(p.grants)} domain grants: long, established history ({LONG_HISTORY_PENALTY:+.2f})"
         )
+
+    # Dormant: nothing in the grant recency window and no patent in the publication window.
+    p.dormant = not p.patent_families and all(_recency(pg.grant.start, today)[0] == 0.0 for pg in p.grants)
+    if p.dormant:
+        reasons.append("dormant: no grant started in the last 6 years and no recent patent")
 
     p.score = round(score, 2)
     p.score_reasons = reasons

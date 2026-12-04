@@ -34,6 +34,7 @@ class PersonGrant:
     role: str                       # "PI" | "Co-I"
     lead_org_name: str = ""
     lead_is_company: bool = False
+    transferred_from: list[str] = field(default_factory=list)   # same grant moved between institutions
 
 
 @dataclass
@@ -51,6 +52,9 @@ class Person:
     score: float = 0.0
     score_reasons: list[str] = field(default_factory=list)
     patent_families: list[Any] = field(default_factory=list)   # persons.patents.Family, matched as inventor
+    institution_source: str = "pi-grant"     # "pi-grant" | "employer" (GtR EMPLOYED link) | ""
+    merged_ids: list[str] = field(default_factory=list)        # other GtR person IDs merged into this one
+    dormant: bool = False                    # no grant in the recency window and no recent patent
 
     @property
     def pi_grants(self) -> list[PersonGrant]:
