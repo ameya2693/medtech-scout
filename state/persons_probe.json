@@ -1,155 +1,817 @@
 {
-  "term": "microfluidic diagnostic",
-  "project_shapes": [
+  "n_projects": 542,
+  "per_funder": {
+    "Innovate UK": {
+      "projects": 169,
+      "PM_PER": 144
+    },
+    "EPSRC": {
+      "projects": 163,
+      "PI_PER": 72,
+      "COI_PER": 45
+    },
+    "BBSRC": {
+      "projects": 68,
+      "PI_PER": 43,
+      "COI_PER": 29
+    },
+    "MRC": {
+      "projects": 34,
+      "PI_PER": 25,
+      "COI_PER": 16
+    },
+    "Horizon Europe Guarantee": {
+      "projects": 21,
+      "PM_PER": 21
+    },
+    "COVID": {
+      "projects": 19,
+      "PI_PER": 4,
+      "COI_PER": 4
+    },
+    "NERC": {
+      "projects": 18,
+      "PI_PER": 13,
+      "COI_PER": 8
+    },
+    "ISCF": {
+      "projects": 14,
+      "PI_PER": 4,
+      "COI_PER": 2,
+      "PM_PER": 9
+    },
+    "ESRC": {
+      "projects": 11,
+      "PI_PER": 5,
+      "COI_PER": 4
+    },
+    "STFC": {
+      "projects": 5,
+      "PI_PER": 5,
+      "COI_PER": 5
+    },
+    "GCRF": {
+      "projects": 3,
+      "PI_PER": 3,
+      "COI_PER": 2
+    },
+    "Other NPIF": {
+      "projects": 3
+    },
+    "ISPF": {
+      "projects": 3,
+      "PI_PER": 3,
+      "COI_PER": 3
+    },
+    "AHRC": {
+      "projects": 3,
+      "PI_PER": 1,
+      "COI_PER": 1
+    },
+    "UKRI FLF": {
+      "projects": 2,
+      "PI_PER": 2,
+      "COI_PER": 1
+    },
+    "Newton Fund": {
+      "projects": 2,
+      "PI_PER": 2,
+      "COI_PER": 2
+    },
+    "SPF": {
+      "projects": 1,
+      "PM_PER": 1
+    },
+    "ATI": {
+      "projects": 1,
+      "PM_PER": 1
+    },
+    "UKRI Inn.Scholar": {
+      "projects": 1,
+      "PM_PER": 1
+    },
+    "TMF": {
+      "projects": 1,
+      "PM_PER": 1
+    }
+  },
+  "categories_by_funder": {
+    "EPSRC": {
+      "Studentship": 91,
+      "Research Grant": 67,
+      "Fellowship": 4,
+      "Research and Innovation": 1
+    },
+    "Innovate UK": {
+      "Collaborative R&D": 68,
+      "Feasibility Studies": 46,
+      "Grant for R&D": 16,
+      "Small Business Research Initiative": 8,
+      "Vouchers": 7,
+      "Study": 6,
+      "GRD Proof of Concept": 4,
+      "Knowledge Transfer Partnership": 3
+    },
+    "COVID": {
+      "Studentship": 15,
+      "Research Grant": 4
+    },
+    "BBSRC": {
+      "Research Grant": 41,
+      "Studentship": 25,
+      "Fellowship": 1,
+      "Research and Innovation": 1
+    },
+    "MRC": {
+      "Research Grant": 20,
+      "Studentship": 9,
+      "Fellowship": 4,
+      "University Unit": 1
+    },
+    "STFC": {
+      "Research Grant": 4,
+      "Research and Innovation": 1
+    },
+    "NERC": {
+      "Research Grant": 13,
+      "Studentship": 5
+    },
+    "UKRI FLF": {
+      "Fellowship": 2
+    },
+    "Horizon Europe Guarantee": {
+      "EU-Funded": 21
+    },
+    "GCRF": {
+      "Research Grant": 2,
+      "Partnership and Contribution": 1
+    },
+    "Other NPIF": {
+      "Studentship": 3
+    },
+    "ISCF": {
+      "Collaborative R&D": 6,
+      "Research Grant": 4,
+      "CR&D Bilateral": 1,
+      "Investment Accelerator": 1,
+      "Small Business Research Initiative": 1,
+      "Feasibility Studies": 1
+    },
+    "SPF": {
+      "Collaborative R&D": 1
+    },
+    "ESRC": {
+      "Studentship": 6,
+      "Research Grant": 5
+    },
+    "ISPF": {
+      "Research Grant": 2,
+      "Research and Innovation": 1
+    },
+    "ATI": {
+      "BEIS-Funded Programmes": 1
+    },
+    "Newton Fund": {
+      "Research Grant": 2
+    },
+    "AHRC": {
+      "Studentship": 2,
+      "Research Grant": 1
+    },
+    "UKRI Inn.Scholar": {
+      "Study": 1
+    },
+    "TMF": {
+      "Grant for R&D": 1
+    }
+  },
+  "link_rel_sets": [
     {
-      "links": {
-        "link": [
-          "dict"
-        ]
-      },
-      "ext": "NoneType",
-      "id": "str",
-      "outcomeid": "NoneType",
-      "href": "str",
-      "created": "int",
-      "updated": "NoneType",
-      "identifiers": {
-        "identifier": [
-          "dict"
-        ]
-      },
-      "title": "str",
-      "status": "str",
-      "grantCategory": "str",
-      "leadFunder": "str",
-      "leadOrganisationDepartment": "str",
-      "abstractText": "str",
-      "techAbstractText": "NoneType",
-      "potentialImpact": "NoneType",
-      "healthCategories": {
-        "healthCategory": []
-      },
-      "researchActivities": {
-        "researchActivity": []
-      },
-      "researchSubjects": {
-        "researchSubject": []
-      },
-      "researchTopics": {
-        "researchTopic": [
-          "dict"
-        ]
-      },
-      "rcukProgrammes": {
-        "rcukProgramme": []
-      },
-      "start": "NoneType",
-      "end": "NoneType",
-      "participantValues": "NoneType"
+      "funder": "Innovate UK",
+      "rels": [
+        "FUND",
+        "LEAD_ORG",
+        "PARTICIPANT_ORG",
+        "PM_PER"
+      ],
+      "count": 144
     },
     {
-      "links": {
-        "link": [
-          "dict"
-        ]
-      },
-      "ext": "NoneType",
-      "id": "str",
-      "outcomeid": "NoneType",
-      "href": "str",
-      "created": "int",
-      "updated": "NoneType",
-      "identifiers": {
-        "identifier": [
-          "dict"
-        ]
-      },
-      "title": "str",
-      "status": "str",
-      "grantCategory": "str",
-      "leadFunder": "str",
-      "leadOrganisationDepartment": "NoneType",
-      "abstractText": "str",
-      "techAbstractText": "NoneType",
-      "potentialImpact": "NoneType",
-      "healthCategories": {
-        "healthCategory": []
-      },
-      "researchActivities": {
-        "researchActivity": []
-      },
-      "researchSubjects": {
-        "researchSubject": []
-      },
-      "researchTopics": {
-        "researchTopic": [
-          "dict"
-        ]
-      },
-      "rcukProgrammes": {
-        "rcukProgramme": []
-      },
-      "start": "NoneType",
-      "end": "NoneType",
-      "participantValues": {
-        "participant": [
-          "dict"
-        ]
+      "funder": "EPSRC",
+      "rels": [
+        "FUND",
+        "LEAD_ORG"
+      ],
+      "count": 54
+    },
+    {
+      "funder": "Innovate UK",
+      "rels": [
+        "FUND",
+        "LEAD_ORG",
+        "PARTICIPANT_ORG"
+      ],
+      "count": 25
+    },
+    {
+      "funder": "EPSRC",
+      "rels": [
+        "FUND",
+        "LEAD_ORG",
+        "STUDENT_PP_ORG"
+      ],
+      "count": 21
+    },
+    {
+      "funder": "Horizon Europe Guarantee",
+      "rels": [
+        "FUND",
+        "LEAD_ORG",
+        "PARTICIPANT_ORG",
+        "PM_PER"
+      ],
+      "count": 21
+    },
+    {
+      "funder": "BBSRC",
+      "rels": [
+        "FUND",
+        "LEAD_ORG"
+      ],
+      "count": 9
+    },
+    {
+      "funder": "ISCF",
+      "rels": [
+        "FUND",
+        "LEAD_ORG",
+        "PARTICIPANT_ORG",
+        "PM_PER"
+      ],
+      "count": 9
+    },
+    {
+      "funder": "BBSRC",
+      "rels": [
+        "FUND",
+        "LEAD_ORG",
+        "STUDENT_PP_ORG"
+      ],
+      "count": 7
+    },
+    {
+      "funder": "MRC",
+      "rels": [
+        "FUND",
+        "LEAD_ORG",
+        "STUDENTSHIP_FROM"
+      ],
+      "count": 5
+    },
+    {
+      "funder": "ESRC",
+      "rels": [
+        "FUND",
+        "LEAD_ORG"
+      ],
+      "count": 4
+    },
+    {
+      "funder": "NERC",
+      "rels": [
+        "FUND",
+        "LEAD_ORG"
+      ],
+      "count": 3
+    },
+    {
+      "funder": "COVID",
+      "rels": [
+        "FUND",
+        "LEAD_ORG"
+      ],
+      "count": 3
+    },
+    {
+      "funder": "Other NPIF",
+      "rels": [
+        "FUND",
+        "LEAD_ORG"
+      ],
+      "count": 3
+    },
+    {
+      "funder": "COVID",
+      "rels": [
+        "FUND",
+        "LEAD_ORG",
+        "STUDENT_PP_ORG"
+      ],
+      "count": 3
+    },
+    {
+      "funder": "EPSRC",
+      "rels": [
+        "COI_PER",
+        "FUND",
+        "LEAD_ORG",
+        "PI_PER",
+        "PP_ORG"
+      ],
+      "count": 3
+    },
+    {
+      "funder": "EPSRC",
+      "rels": [
+        "COI_PER",
+        "FUND",
+        "LEAD_ORG",
+        "PI_PER",
+        "PUBLICATION"
+      ],
+      "count": 3
+    },
+    {
+      "funder": "EPSRC",
+      "rels": [
+        "FUND",
+        "LEAD_ORG",
+        "PUBLICATION"
+      ],
+      "count": 2
+    },
+    {
+      "funder": "EPSRC",
+      "rels": [
+        "FUND",
+        "KEY_FINDING",
+        "LEAD_ORG",
+        "PUBLICATION"
+      ],
+      "count": 2
+    },
+    {
+      "funder": "EPSRC",
+      "rels": [
+        "FUND",
+        "KEY_FINDING",
+        "LEAD_ORG"
+      ],
+      "count": 2
+    },
+    {
+      "funder": "EPSRC",
+      "rels": [
+        "FUND",
+        "IMPACT_SUMMARY",
+        "KEY_FINDING",
+        "LEAD_ORG"
+      ],
+      "count": 2
+    },
+    {
+      "funder": "EPSRC",
+      "rels": [
+        "FUND",
+        "FURTHER_FUNDING",
+        "IMPACT_SUMMARY",
+        "KEY_FINDING",
+        "LEAD_ORG",
+        "PI_PER",
+        "PUBLICATION"
+      ],
+      "count": 2
+    },
+    {
+      "funder": "COVID",
+      "rels": [
+        "FUND",
+        "KEY_FINDING",
+        "LEAD_ORG",
+        "PUBLICATION"
+      ],
+      "count": 2
+    },
+    {
+      "funder": "MRC",
+      "rels": [
+        "COI_PER",
+        "FUND",
+        "LEAD_ORG",
+        "PI_PER"
+      ],
+      "count": 2
+    },
+    {
+      "funder": "MRC",
+      "rels": [
+        "FUND",
+        "LEAD_ORG",
+        "STUDENTSHIP_FROM",
+        "STUDENT_PP_ORG"
+      ],
+      "count": 2
+    },
+    {
+      "funder": "BBSRC",
+      "rels": [
+        "FUND",
+        "KEY_FINDING",
+        "LEAD_ORG",
+        "PI_PER",
+        "PUBLICATION"
+      ],
+      "count": 2
+    }
+  ],
+  "person_samples": [
+    {
+      "from_link": "PM_PER",
+      "funder_group": "Innovate UK",
+      "person_link_rels": [
+        "EMPLOYED",
+        "PM_PER"
+      ],
+      "shape": {
+        "links": {
+          "link": [
+            {
+              "href": "str",
+              "rel": "str",
+              "start": "NoneType",
+              "end": "NoneType",
+              "otherAttributes": {}
+            }
+          ]
+        },
+        "ext": "NoneType",
+        "id": "str",
+        "outcomeid": "NoneType",
+        "href": "str",
+        "created": "int",
+        "updated": "NoneType",
+        "firstName": "str",
+        "otherNames": "str",
+        "surname": "str",
+        "email": "NoneType",
+        "orcidId": "NoneType"
       }
     },
     {
-      "links": {
-        "link": [
-          "dict"
-        ]
-      },
-      "ext": "NoneType",
-      "id": "str",
-      "outcomeid": "NoneType",
-      "href": "str",
-      "created": "int",
-      "updated": "NoneType",
-      "identifiers": {
-        "identifier": [
-          "dict"
-        ]
-      },
-      "title": "str",
-      "status": "str",
-      "grantCategory": "str",
-      "leadFunder": "str",
-      "leadOrganisationDepartment": "str",
-      "abstractText": "str",
-      "techAbstractText": "NoneType",
-      "potentialImpact": "NoneType",
-      "healthCategories": {
-        "healthCategory": []
-      },
-      "researchActivities": {
-        "researchActivity": []
-      },
-      "researchSubjects": {
-        "researchSubject": []
-      },
-      "researchTopics": {
-        "researchTopic": [
-          "dict"
-        ]
-      },
-      "rcukProgrammes": {
-        "rcukProgramme": []
-      },
-      "start": "NoneType",
-      "end": "NoneType",
-      "participantValues": "NoneType"
+      "from_link": "PI_PER",
+      "funder_group": "other",
+      "person_link_rels": [
+        "COI_PER",
+        "EMPLOYED",
+        "ORCID_ID",
+        "PI_PER"
+      ],
+      "shape": {
+        "links": {
+          "link": [
+            {
+              "href": "str",
+              "rel": "str",
+              "start": "NoneType",
+              "end": "NoneType",
+              "otherAttributes": {}
+            }
+          ]
+        },
+        "ext": "NoneType",
+        "id": "str",
+        "outcomeid": "NoneType",
+        "href": "str",
+        "created": "int",
+        "updated": "NoneType",
+        "firstName": "str",
+        "otherNames": "str",
+        "surname": "str",
+        "email": "NoneType",
+        "orcidId": "str"
+      }
+    },
+    {
+      "from_link": "PI_PER",
+      "funder_group": "other",
+      "person_link_rels": [
+        "COI_PER",
+        "EMPLOYED",
+        "PI_PER"
+      ],
+      "shape": {
+        "links": {
+          "link": [
+            {
+              "href": "str",
+              "rel": "str",
+              "start": "NoneType",
+              "end": "NoneType",
+              "otherAttributes": {}
+            }
+          ]
+        },
+        "ext": "NoneType",
+        "id": "str",
+        "outcomeid": "NoneType",
+        "href": "str",
+        "created": "int",
+        "updated": "NoneType",
+        "firstName": "str",
+        "otherNames": "str",
+        "surname": "str",
+        "email": "NoneType",
+        "orcidId": "NoneType"
+      }
+    },
+    {
+      "from_link": "PM_PER",
+      "funder_group": "Innovate UK",
+      "person_link_rels": [
+        "EMPLOYED",
+        "PM_PER"
+      ],
+      "shape": {
+        "links": {
+          "link": [
+            {
+              "href": "str",
+              "rel": "str",
+              "start": "NoneType",
+              "end": "NoneType",
+              "otherAttributes": {}
+            }
+          ]
+        },
+        "ext": "NoneType",
+        "id": "str",
+        "outcomeid": "NoneType",
+        "href": "str",
+        "created": "int",
+        "updated": "NoneType",
+        "firstName": "str",
+        "otherNames": "str",
+        "surname": "str",
+        "email": "NoneType",
+        "orcidId": "NoneType"
+      }
+    },
+    {
+      "from_link": "COI_PER",
+      "funder_group": "other",
+      "person_link_rels": [
+        "COI_PER",
+        "EMPLOYED"
+      ],
+      "shape": {
+        "links": {
+          "link": [
+            {
+              "href": "str",
+              "rel": "str",
+              "start": "NoneType",
+              "end": "NoneType",
+              "otherAttributes": {}
+            }
+          ]
+        },
+        "ext": "NoneType",
+        "id": "str",
+        "outcomeid": "NoneType",
+        "href": "str",
+        "created": "int",
+        "updated": "NoneType",
+        "firstName": "str",
+        "otherNames": "str",
+        "surname": "str",
+        "email": "NoneType",
+        "orcidId": "NoneType"
+      }
+    },
+    {
+      "from_link": "COI_PER",
+      "funder_group": "other",
+      "person_link_rels": [
+        "COI_PER",
+        "EMPLOYED",
+        "PI_PER"
+      ],
+      "shape": {
+        "links": {
+          "link": [
+            {
+              "href": "str",
+              "rel": "str",
+              "start": "NoneType",
+              "end": "NoneType",
+              "otherAttributes": {}
+            }
+          ]
+        },
+        "ext": "NoneType",
+        "id": "str",
+        "outcomeid": "NoneType",
+        "href": "str",
+        "created": "int",
+        "updated": "NoneType",
+        "firstName": "str",
+        "otherNames": "str",
+        "surname": "str",
+        "email": "NoneType",
+        "orcidId": "NoneType"
+      }
+    },
+    {
+      "from_link": "PM_PER",
+      "funder_group": "other",
+      "person_link_rels": [
+        "EMPLOYED",
+        "PM_PER"
+      ],
+      "shape": {
+        "links": {
+          "link": [
+            {
+              "href": "str",
+              "rel": "str",
+              "start": "NoneType",
+              "end": "NoneType",
+              "otherAttributes": {}
+            }
+          ]
+        },
+        "ext": "NoneType",
+        "id": "str",
+        "outcomeid": "NoneType",
+        "href": "str",
+        "created": "int",
+        "updated": "NoneType",
+        "firstName": "str",
+        "otherNames": "str",
+        "surname": "str",
+        "email": "NoneType",
+        "orcidId": "NoneType"
+      }
+    },
+    {
+      "from_link": "PM_PER",
+      "funder_group": "other",
+      "person_link_rels": [
+        "EMPLOYED",
+        "PM_PER"
+      ],
+      "shape": {
+        "links": {
+          "link": [
+            {
+              "href": "str",
+              "rel": "str",
+              "start": "NoneType",
+              "end": "NoneType",
+              "otherAttributes": {}
+            }
+          ]
+        },
+        "ext": "NoneType",
+        "id": "str",
+        "outcomeid": "NoneType",
+        "href": "str",
+        "created": "int",
+        "updated": "NoneType",
+        "firstName": "str",
+        "otherNames": "str",
+        "surname": "str",
+        "email": "NoneType",
+        "orcidId": "NoneType"
+      }
     }
   ],
-  "person_shapes": [],
-  "link_rels_seen": [
-    "FUND",
-    "LEAD_ORG",
-    "PARTICIPANT_ORG",
-    "PM_PER",
-    "STUDENT_PP_ORG"
-  ]
+  "project_shape_innovate_uk": {
+    "links": {
+      "link": [
+        {
+          "href": "str",
+          "rel": "str",
+          "start": "NoneType",
+          "end": "NoneType",
+          "otherAttributes": {}
+        }
+      ]
+    },
+    "ext": "NoneType",
+    "id": "str",
+    "outcomeid": "NoneType",
+    "href": "str",
+    "created": "int",
+    "updated": "NoneType",
+    "identifiers": {
+      "identifier": [
+        {
+          "value": "str",
+          "type": "str"
+        }
+      ]
+    },
+    "title": "str",
+    "status": "str",
+    "grantCategory": "str",
+    "leadFunder": "str",
+    "leadOrganisationDepartment": "NoneType",
+    "abstractText": "str",
+    "techAbstractText": "NoneType",
+    "potentialImpact": "NoneType",
+    "healthCategories": {
+      "healthCategory": []
+    },
+    "researchActivities": {
+      "researchActivity": []
+    },
+    "researchSubjects": {
+      "researchSubject": []
+    },
+    "researchTopics": {
+      "researchTopic": [
+        {
+          "id": "str",
+          "text": "str",
+          "percentage": "NoneType"
+        }
+      ]
+    },
+    "rcukProgrammes": {
+      "rcukProgramme": []
+    },
+    "start": "NoneType",
+    "end": "NoneType",
+    "participantValues": {
+      "participant": [
+        {
+          "organisationId": "str",
+          "organisationName": "str",
+          "role": "str",
+          "projectCost": "float",
+          "grantOffer": "float"
+        }
+      ]
+    }
+  },
+  "project_shape_other": {
+    "links": {
+      "link": [
+        {
+          "href": "str",
+          "rel": "str",
+          "start": "NoneType",
+          "end": "NoneType",
+          "otherAttributes": {}
+        }
+      ]
+    },
+    "ext": "NoneType",
+    "id": "str",
+    "outcomeid": "NoneType",
+    "href": "str",
+    "created": "int",
+    "updated": "NoneType",
+    "identifiers": {
+      "identifier": [
+        {
+          "value": "str",
+          "type": "str"
+        }
+      ]
+    },
+    "title": "str",
+    "status": "str",
+    "grantCategory": "str",
+    "leadFunder": "str",
+    "leadOrganisationDepartment": "str",
+    "abstractText": "str",
+    "techAbstractText": "NoneType",
+    "potentialImpact": "NoneType",
+    "healthCategories": {
+      "healthCategory": []
+    },
+    "researchActivities": {
+      "researchActivity": []
+    },
+    "researchSubjects": {
+      "researchSubject": []
+    },
+    "researchTopics": {
+      "researchTopic": [
+        {
+          "id": "str",
+          "text": "str",
+          "percentage": "NoneType"
+        }
+      ]
+    },
+    "rcukProgrammes": {
+      "rcukProgramme": []
+    },
+    "start": "NoneType",
+    "end": "NoneType",
+    "participantValues": "NoneType"
+  }
 }
