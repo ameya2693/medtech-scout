@@ -3327,6 +3327,142 @@
   "TAKE ROOT BIO": {
    "fetched": "2026-12-07",
    "number": "14041579"
+  },
+  "HEXAGONFAB": {
+   "fetched": "2026-12-07",
+   "number": "11106423"
+  },
+  "SPHERE FLUIDICS": {
+   "fetched": "2026-12-07",
+   "number": null
+  },
+  "UNRAVEL HEALTH": {
+   "fetched": "2026-12-07",
+   "number": "15536729"
+  },
+  "WLNESS SCIENCE": {
+   "fetched": "2026-12-07",
+   "number": "12944590"
+  },
+  "EARLY HEALTH": {
+   "fetched": "2026-12-07",
+   "number": "14551793"
+  },
+  "LIFE SCIENCE GROUP": {
+   "fetched": "2026-12-07",
+   "number": "06606016"
+  },
+  "VALLEY DIAGNOSTICS": {
+   "fetched": "2026-12-07",
+   "number": "14392400"
+  },
+  "HIGHFIELD DIAGNOSTICS": {
+   "fetched": "2026-12-07",
+   "number": "11071121"
+  },
+  "PROTEM SERVICES": {
+   "fetched": "2026-12-07",
+   "number": "03633992"
+  },
+  "POM HEALTH": {
+   "fetched": "2026-12-07",
+   "number": "15416856"
+  },
+  "MIDX": {
+   "fetched": "2026-12-07",
+   "number": "15348694"
+  },
+  "AINGEL": {
+   "fetched": "2026-12-07",
+   "number": "14749115"
+  },
+  "PROAXSIS": {
+   "fetched": "2026-12-07",
+   "number": "NI619901"
+  },
+  "OXFORD PRODUCT DESIGN": {
+   "fetched": "2026-12-07",
+   "number": "08367000"
+  },
+  "PHENOPOLIS": {
+   "fetched": "2026-12-07",
+   "number": "11541164"
+  },
+  "PEPTIMATRIX": {
+   "fetched": "2026-12-07",
+   "number": "14771849"
+  },
+  "BIOXHALE": {
+   "fetched": "2026-12-07",
+   "number": "13411507"
+  },
+  "RESILIENCE ADVISORS": {
+   "fetched": "2026-12-07",
+   "number": "09670486"
+  },
+  "LABCORP EARLY DEVELOPMENT LABORATORIES": {
+   "fetched": "2026-12-07",
+   "number": "01171833"
+  },
+  "EVORALIS": {
+   "fetched": "2026-12-07",
+   "number": "13415224"
+  },
+  "CAMBRIDGE ENTREPRISE": {
+   "fetched": "2026-12-07",
+   "number": null
+  },
+  "DROPTECH": {
+   "fetched": "2026-12-07",
+   "number": "07247500"
+  },
+  "NANOVERY": {
+   "fetched": "2026-12-07",
+   "number": "11695725"
+  },
+  "CAREERS RESEARCH AND ADVISORY CENTRE CRAC": {
+   "fetched": "2026-12-07",
+   "number": "00825036"
+  },
+  "TEXTURE JET": {
+   "fetched": "2026-12-07",
+   "number": "11930684"
+  },
+  "INVIBIO": {
+   "fetched": "2026-12-07",
+   "number": "04088050"
+  },
+  "COCHLEAR RESEARCH AND DEVELOPMENT": {
+   "fetched": "2026-12-07",
+   "number": "04781208"
+  },
+  "SPARTA BIODISCOVERY": {
+   "fetched": "2026-12-07",
+   "number": "13952962"
+  },
+  "METADEQ": {
+   "fetched": "2026-12-07",
+   "number": "12358915"
+  },
+  "ORBIT21 CONSULTING": {
+   "fetched": "2026-12-07",
+   "number": null
+  },
+  "NUNABIO": {
+   "fetched": "2026-12-07",
+   "number": "08093593"
+  },
+  "SIEMENS PROCESS SYSTEMS ENGINEERING": {
+   "fetched": "2026-12-07",
+   "number": "03307708"
+  },
+  "SITRYX THERAPEUTICS": {
+   "fetched": "2026-12-07",
+   "number": "10366466"
+  },
+  "MAC CLINICAL RESEARCH 1": {
+   "fetched": "2026-12-07",
+   "number": "04902190"
   }
  },
  "14552565": {
@@ -30874,6 +31010,1412 @@
     }
    ],
    "active_officer_count": 1
+  }
+ },
+ "11106423": {
+  "fetched": "2026-12-07",
+  "data": {
+   "number": "11106423",
+   "name": "HEXAGONFAB LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2017-12-11",
+   "sic_codes": [
+    "26110",
+    "71122",
+    "72190"
+   ],
+   "place": "Cambridge, CB3",
+   "has_charges": false,
+   "psc": [],
+   "officers": [
+    {
+     "name": "GORDON, Dale",
+     "role": "director",
+     "appointed": "2026-03-18"
+    },
+    {
+     "name": "HARDICK, Oliver Johan Floris, Dr",
+     "role": "director",
+     "appointed": "2024-10-28"
+    },
+    {
+     "name": "JONES, Anne",
+     "role": "director",
+     "appointed": "2024-10-28"
+    },
+    {
+     "name": "MAJOR, Chris",
+     "role": "director",
+     "appointed": "2024-10-28"
+    },
+    {
+     "name": "RAJAH, Luke Elliott",
+     "role": "director",
+     "appointed": "2024-10-28"
+    },
+    {
+     "name": "WANG, Ruizhi",
+     "role": "director",
+     "appointed": "2018-05-21"
+    }
+   ],
+   "active_officer_count": 6
+  }
+ },
+ "15536729": {
+  "fetched": "2026-12-07",
+  "data": {
+   "number": "15536729",
+   "name": "UNRAVEL HEALTH LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2024-03-02",
+   "sic_codes": [
+    "74909",
+    "86900"
+   ],
+   "place": "London, EC1V",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Mrs Veronika Bridgman",
+     "type": "individual",
+     "control": "25-50% shares, 25-50% votes, appoints directors"
+    },
+    {
+     "name": "Miss Liza Levy",
+     "type": "individual",
+     "control": "25-50% shares, 25-50% votes, appoints directors"
+    },
+    {
+     "name": "Dr Alexandra Ego Oti",
+     "type": "individual",
+     "control": "25-50% shares, 25-50% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "BRIDGMAN, Veronika",
+     "role": "director",
+     "appointed": "2024-03-02"
+    },
+    {
+     "name": "LEVY, Liza",
+     "role": "director",
+     "appointed": "2024-03-02"
+    },
+    {
+     "name": "OTI, Alexandra Ego, Dr",
+     "role": "director",
+     "appointed": "2024-03-02"
+    },
+    {
+     "name": "WRIGHTWOOD INVESTMENTS LTD",
+     "role": "corporate-director",
+     "appointed": "2026-10-14"
+    }
+   ],
+   "active_officer_count": 4
+  }
+ },
+ "12944590": {
+  "fetched": "2026-12-07",
+  "data": {
+   "number": "12944590",
+   "name": "WLNESS SCIENCE LTD",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2020-10-12",
+   "sic_codes": [
+    "72110",
+    "86900"
+   ],
+   "place": "London, W1W",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Miss Louise Karolina Lofqvist",
+     "type": "individual",
+     "control": "50-75% shares, 50-75% votes, appoints directors"
+    },
+    {
+     "name": "Ms Jasmine Leontina Tagesson",
+     "type": "individual",
+     "control": "appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "LOFQVIST, Louise Karolina",
+     "role": "director",
+     "appointed": "2020-10-12"
+    },
+    {
+     "name": "MERO, Inka",
+     "role": "director",
+     "appointed": "2025-12-15"
+    },
+    {
+     "name": "TAGESSON, Jasmine Leontina",
+     "role": "director",
+     "appointed": "2020-10-12"
+    }
+   ],
+   "active_officer_count": 3
+  }
+ },
+ "14551793": {
+  "fetched": "2026-12-07",
+  "data": {
+   "number": "14551793",
+   "name": "EARLY HEALTH LTD",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2022-12-20",
+   "sic_codes": [
+    "72110"
+   ],
+   "place": "London, N1 9",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Mr David-John Collins",
+     "type": "individual",
+     "control": "25-50% shares, 25-50% votes"
+    },
+    {
+     "name": "Heatherwick Studio Limited",
+     "type": "company",
+     "control": "25-50% shares, 25-50% votes"
+    }
+   ],
+   "officers": [
+    {
+     "name": "OAKWOOD CORPORATE SECRETARY LIMITED",
+     "role": "corporate-secretary",
+     "appointed": "2022-12-20"
+    },
+    {
+     "name": "COLLINS, David-John",
+     "role": "director",
+     "appointed": "2022-12-20"
+    },
+    {
+     "name": "HEATHERWICK, Thomas Alexander",
+     "role": "director",
+     "appointed": "2022-12-20"
+    }
+   ],
+   "active_officer_count": 3
+  }
+ },
+ "06606016": {
+  "fetched": "2026-12-07",
+  "data": {
+   "number": "06606016",
+   "name": "LIFE SCIENCE GROUP LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2008-05-29",
+   "sic_codes": [
+    "20590",
+    "21100",
+    "72110",
+    "96090"
+   ],
+   "place": "Radlett, WD7",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Mrs Jennifer Ann Murray",
+     "type": "individual",
+     "control": "75-100% shares, 75-100% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "MURRAY, Jennifer Ann",
+     "role": "director",
+     "appointed": "2008-05-29"
+    },
+    {
+     "name": "NORMAN, William John",
+     "role": "director",
+     "appointed": "2013-09-01"
+    }
+   ],
+   "active_officer_count": 2
+  }
+ },
+ "14392400": {
+  "fetched": "2026-12-07",
+  "data": {
+   "number": "14392400",
+   "name": "VALLEY DIAGNOSTICS LIMITED",
+   "status": "liquidation",
+   "type": "ltd",
+   "incorporated": "2022-10-03",
+   "sic_codes": [
+    "86900"
+   ],
+   "place": "Cardiff, CF10",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Dr David John Rooke",
+     "type": "individual",
+     "control": "25-50% shares, 25-50% votes, appoints directors"
+    },
+    {
+     "name": "Mr David Taylor",
+     "type": "individual",
+     "control": "25-50% shares, 25-50% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "TAYLOR, David",
+     "role": "director",
+     "appointed": "2022-12-07"
+    }
+   ],
+   "active_officer_count": 1
+  }
+ },
+ "11071121": {
+  "fetched": "2026-12-07",
+  "data": {
+   "number": "11071121",
+   "name": "HIGHFIELD DIAGNOSTICS LTD",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2017-11-20",
+   "sic_codes": [
+    "32500"
+   ],
+   "place": "Southampton, SO15",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Dr Ioannis Nikolaos Katis",
+     "type": "individual",
+     "control": "significant influence or control"
+    },
+    {
+     "name": "Dr Collin Lawrence Sones",
+     "type": "individual",
+     "control": "significant influence or control"
+    },
+    {
+     "name": "Professor Robert William Eason",
+     "type": "individual",
+     "control": "significant influence or control"
+    },
+    {
+     "name": "Mr Peijun He",
+     "type": "individual",
+     "control": "significant influence or control"
+    }
+   ],
+   "officers": [
+    {
+     "name": "EASON, Robert William, Professor",
+     "role": "director",
+     "appointed": "2017-11-20"
+    },
+    {
+     "name": "ZHU, Zhiyuan",
+     "role": "director",
+     "appointed": "2021-04-15"
+    }
+   ],
+   "active_officer_count": 2
+  }
+ },
+ "03633992": {
+  "fetched": "2026-12-07",
+  "data": {
+   "number": "03633992",
+   "name": "PROTEM SERVICES LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "1998-09-17",
+   "sic_codes": [
+    "70100"
+   ],
+   "place": "Horsham, RH12",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Dr David John Rooke",
+     "type": "individual",
+     "control": "25-50% shares"
+    }
+   ],
+   "officers": [
+    {
+     "name": "PLINSTON, Claire Helen Louise",
+     "role": "secretary",
+     "appointed": "1998-09-17"
+    },
+    {
+     "name": "ROOKE, Ann",
+     "role": "director",
+     "appointed": "1998-09-17"
+    },
+    {
+     "name": "ROOKE, David John, Dr",
+     "role": "director",
+     "appointed": "1998-09-17"
+    }
+   ],
+   "active_officer_count": 3
+  }
+ },
+ "15416856": {
+  "fetched": "2026-12-07",
+  "data": {
+   "number": "15416856",
+   "name": "POM HEALTH LIMITED",
+   "status": "dissolved",
+   "type": "ltd",
+   "incorporated": "2024-01-16",
+   "sic_codes": [
+    "72110"
+   ],
+   "place": "London, EC1V",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Dr Stefan Tudor Ilie",
+     "type": "individual",
+     "control": "25-50% shares, 25-50% votes"
+    },
+    {
+     "name": "Miss Mariajose Argote",
+     "type": "individual",
+     "control": "25-50% shares, 25-50% votes"
+    }
+   ],
+   "officers": [
+    {
+     "name": "ARGOTE, Mariajose",
+     "role": "director",
+     "appointed": "2024-01-16"
+    },
+    {
+     "name": "ILIE, Stefan Tudor, Dr",
+     "role": "director",
+     "appointed": "2024-01-16"
+    }
+   ],
+   "active_officer_count": 2
+  }
+ },
+ "15348694": {
+  "fetched": "2026-12-07",
+  "data": {
+   "number": "15348694",
+   "name": "MIDX LTD",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2023-12-13",
+   "sic_codes": [
+    "72190"
+   ],
+   "place": "Nottingham, NG7",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "The University Of Nottingham",
+     "type": "company",
+     "control": "25-50% shares"
+    }
+   ],
+   "officers": [
+    {
+     "name": "JEFFREYS, Hayden William",
+     "role": "director",
+     "appointed": "2026-10-01"
+    },
+    {
+     "name": "LUCANTO, Simone, Dr",
+     "role": "director",
+     "appointed": "2024-06-17"
+    },
+    {
+     "name": "SHELMERDINE, Rachel Sarah, Dr",
+     "role": "director",
+     "appointed": "2026-10-01"
+    }
+   ],
+   "active_officer_count": 3
+  }
+ },
+ "14749115": {
+  "fetched": "2026-12-07",
+  "data": {
+   "number": "14749115",
+   "name": "AINGEL LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2023-03-22",
+   "sic_codes": [
+    "74909"
+   ],
+   "place": "London, N21",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Mr. Altan Riza Koraltan",
+     "type": "individual",
+     "control": "75-100% shares, 75-100% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "KORALTAN, Altan Riza, Mr.",
+     "role": "director",
+     "appointed": "2023-03-22"
+    }
+   ],
+   "active_officer_count": 1
+  }
+ },
+ "NI619901": {
+  "fetched": "2026-12-07",
+  "data": {
+   "number": "NI619901",
+   "name": "PROAXSIS LTD",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2013-08-16",
+   "sic_codes": [
+    "72110",
+    "74909",
+    "86900"
+   ],
+   "place": "Antrim, BT41",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Netscientific Uk Limited",
+     "type": "company",
+     "control": "75-100% shares"
+    }
+   ],
+   "officers": [
+    {
+     "name": "MYINT, Steven Hla, Professor",
+     "role": "director",
+     "appointed": "2023-11-10"
+    },
+    {
+     "name": "EMV DIRECTOR SERVICES LIMITED",
+     "role": "corporate-director",
+     "appointed": "2023-03-02"
+    }
+   ],
+   "active_officer_count": 2
+  }
+ },
+ "08367000": {
+  "fetched": "2026-12-07",
+  "data": {
+   "number": "08367000",
+   "name": "OXFORD PRODUCT DESIGN LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2013-01-21",
+   "sic_codes": [
+    "71122",
+    "71129",
+    "72110",
+    "74100"
+   ],
+   "place": "Harwell, OX11",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Opd Holdings Limited",
+     "type": "company",
+     "control": "75-100% shares, 75-100% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "WILKINSON, Clare Susan",
+     "role": "director",
+     "appointed": "2013-01-21"
+    },
+    {
+     "name": "WILKINSON, Rupert Craig",
+     "role": "director",
+     "appointed": "2013-01-21"
+    }
+   ],
+   "active_officer_count": 2
+  }
+ },
+ "11541164": {
+  "fetched": "2026-12-07",
+  "data": {
+   "number": "11541164",
+   "name": "PHENOPOLIS LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2018-08-29",
+   "sic_codes": [
+    "62012",
+    "72110",
+    "86101",
+    "86220"
+   ],
+   "place": "London, SW17",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Mr Muhammad Ismail Azhar Moghul",
+     "type": "individual",
+     "control": "25-50% shares, 25-50% votes"
+    }
+   ],
+   "officers": [
+    {
+     "name": "MOGHUL, Muhammad Ismail Azhar",
+     "role": "director",
+     "appointed": "2019-02-22"
+    }
+   ],
+   "active_officer_count": 1
+  }
+ },
+ "12704209": {
+  "fetched": "2026-12-07",
+  "data": {
+   "number": "12704209",
+   "name": "QUAISR LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2020-06-29",
+   "sic_codes": [
+    "62012",
+    "82990"
+   ],
+   "place": "Gerrards Cross, SL9",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Lachlan Mason",
+     "type": "individual",
+     "control": "25-50% shares, 25-50% votes"
+    },
+    {
+     "name": "Indranil Pan",
+     "type": "individual",
+     "control": "25-50% shares, 25-50% votes"
+    }
+   ],
+   "officers": [
+    {
+     "name": "MASON, Lachlan",
+     "role": "director",
+     "appointed": "2020-06-29"
+    },
+    {
+     "name": "MATAR, Omar Kamal, Dr",
+     "role": "director",
+     "appointed": "2020-06-29"
+    },
+    {
+     "name": "PAN, Indranil",
+     "role": "director",
+     "appointed": "2020-06-29"
+    }
+   ],
+   "active_officer_count": 3
+  }
+ },
+ "14771849": {
+  "fetched": "2026-12-07",
+  "data": {
+   "number": "14771849",
+   "name": "PEPTIMATRIX LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2023-03-31",
+   "sic_codes": [
+    "72110"
+   ],
+   "place": "Nottingham, NG7",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Dr Johnathan William Curd",
+     "type": "individual",
+     "control": "significant influence or control"
+    }
+   ],
+   "officers": [
+    {
+     "name": "CURD, Johnathan William, Dr",
+     "role": "director",
+     "appointed": "2023-03-31"
+    },
+    {
+     "name": "MERRY, Catherine Louise Ruby, Professor",
+     "role": "director",
+     "appointed": "2023-07-10"
+    },
+    {
+     "name": "ROPER, Clive Steven, Dr",
+     "role": "director",
+     "appointed": "2023-07-10"
+    }
+   ],
+   "active_officer_count": 3
+  }
+ },
+ "13411507": {
+  "fetched": "2026-12-07",
+  "data": {
+   "number": "13411507",
+   "name": "BIOXHALE LTD",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2021-05-20",
+   "sic_codes": [
+    "71122",
+    "74909"
+   ],
+   "place": "Leicester, LE2",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Dr Dahlia Salman",
+     "type": "individual",
+     "control": "25-50% shares, 25-50% votes"
+    },
+    {
+     "name": "Charles Lawrence Paul Thomas",
+     "type": "individual",
+     "control": "25-50% shares, 25-50% votes"
+    },
+    {
+     "name": "Mr Christopher Edward Brightling",
+     "type": "individual",
+     "control": "25-50% shares, 25-50% votes"
+    }
+   ],
+   "officers": [
+    {
+     "name": "BRIGHTLING, Christopher Edward",
+     "role": "director",
+     "appointed": "2025-11-20"
+    },
+    {
+     "name": "LITTLE, Stephen",
+     "role": "director",
+     "appointed": "2025-11-20"
+    },
+    {
+     "name": "SALMAN, Dahlia, Dr",
+     "role": "director",
+     "appointed": "2021-05-20"
+    },
+    {
+     "name": "THOMAS, Charles Lawrence Paul",
+     "role": "director",
+     "appointed": "2023-03-01"
+    }
+   ],
+   "active_officer_count": 4
+  }
+ },
+ "09670486": {
+  "fetched": "2026-12-07",
+  "data": {
+   "number": "09670486",
+   "name": "RESILIENCE ADVISORS LTD",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2015-07-03",
+   "sic_codes": [
+    "74909"
+   ],
+   "place": "Dartmouth, TQ6",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Mr Benjamin James Hall",
+     "type": "individual",
+     "control": "25-50% shares"
+    },
+    {
+     "name": "Mrs Sheree Hall",
+     "type": "individual",
+     "control": "25-50% shares, 25-50% votes"
+    },
+    {
+     "name": "Mr Jonathan Geoffrey Hall",
+     "type": "individual",
+     "control": "25-50% shares, 25-50% votes"
+    }
+   ],
+   "officers": [
+    {
+     "name": "HALL, Benjamin James",
+     "role": "director",
+     "appointed": "2024-06-17"
+    },
+    {
+     "name": "HALL, Jonathan Geoffrey",
+     "role": "director",
+     "appointed": "2015-07-03"
+    },
+    {
+     "name": "HALL, Sheree",
+     "role": "director",
+     "appointed": "2016-11-01"
+    }
+   ],
+   "active_officer_count": 3
+  }
+ },
+ "01171833": {
+  "fetched": "2026-12-07",
+  "data": {
+   "number": "01171833",
+   "name": "LABCORP EARLY DEVELOPMENT LABORATORIES LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "1974-05-28",
+   "sic_codes": [
+    "72110"
+   ],
+   "place": "Harrogate, HG3",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Clearstone Holdings (International) Limited",
+     "type": "company",
+     "control": "75-100% shares, 75-100% votes"
+    }
+   ],
+   "officers": [
+    {
+     "name": "HAINSWORTH, Robert James",
+     "role": "director",
+     "appointed": "2025-04-15"
+    },
+    {
+     "name": "KREMER, Thomas",
+     "role": "director",
+     "appointed": "2023-06-30"
+    },
+    {
+     "name": "KYLE, Kathryn Wright",
+     "role": "director",
+     "appointed": "2025-04-15"
+    }
+   ],
+   "active_officer_count": 3
+  }
+ },
+ "13415224": {
+  "fetched": "2026-12-07",
+  "data": {
+   "number": "13415224",
+   "name": "EVORALIS LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2021-05-24",
+   "sic_codes": [
+    "72110"
+   ],
+   "place": "Witney, OX29",
+   "has_charges": false,
+   "psc": [],
+   "officers": [
+    {
+     "name": "ECK, Juergen, Dr",
+     "role": "director",
+     "appointed": "2024-07-30"
+    },
+    {
+     "name": "GUEST, Justin",
+     "role": "director",
+     "appointed": "2024-07-30"
+    },
+    {
+     "name": "HOLSTEIN, Josephin Marie, Dr.",
+     "role": "director",
+     "appointed": "2023-08-01"
+    },
+    {
+     "name": "RANGEL PEREIRA, Mariana, Dr",
+     "role": "director",
+     "appointed": "2023-08-01"
+    },
+    {
+     "name": "WADROP, Kristan James",
+     "role": "director",
+     "appointed": "2024-07-30"
+    }
+   ],
+   "active_officer_count": 5
+  }
+ },
+ "07247500": {
+  "fetched": "2026-12-07",
+  "data": {
+   "number": "07247500",
+   "name": "DROP-TECH LTD",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2010-05-10",
+   "sic_codes": [
+    "72190"
+   ],
+   "place": "Cambridge, CB4",
+   "has_charges": false,
+   "psc": [],
+   "officers": [
+    {
+     "name": "GIELEN, Fabrice Matthieu, Dr",
+     "role": "director",
+     "appointed": "2013-10-29"
+    },
+    {
+     "name": "VAN VLIET, Liisa Darnell, Dr",
+     "role": "director",
+     "appointed": "2010-05-10"
+    }
+   ],
+   "active_officer_count": 2
+  }
+ },
+ "11695725": {
+  "fetched": "2026-12-07",
+  "data": {
+   "number": "11695725",
+   "name": "NANOVERY LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2018-11-26",
+   "sic_codes": [
+    "72110",
+    "72190"
+   ],
+   "place": "Newcastle Upon Tyne, NE4",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Innovation Gp Limited",
+     "type": "company",
+     "control": "25-50% votes"
+    }
+   ],
+   "officers": [
+    {
+     "name": "GALLOWAY, Roma Emily",
+     "role": "secretary",
+     "appointed": "2022-07-22"
+    },
+    {
+     "name": "FOULGER, Julian St John",
+     "role": "director",
+     "appointed": "2021-03-01"
+    },
+    {
+     "name": "GIBSON, Edward James",
+     "role": "director",
+     "appointed": "2021-04-01"
+    },
+    {
+     "name": "KOZYRA, Jerzy, Dr",
+     "role": "director",
+     "appointed": "2018-11-26"
+    }
+   ],
+   "active_officer_count": 4
+  }
+ },
+ "00825036": {
+  "fetched": "2026-12-07",
+  "data": {
+   "number": "00825036",
+   "name": "CAREERS RESEARCH AND ADVISORY CENTRE (CRAC) LIMITED(THE)",
+   "status": "active",
+   "type": "private-limited-guarant-nsc",
+   "incorporated": "1964-10-29",
+   "sic_codes": [
+    "85422"
+   ],
+   "place": "Cambridge, CB5",
+   "has_charges": false,
+   "psc": [],
+   "officers": [
+    {
+     "name": "SWARBRICK, Clare",
+     "role": "secretary",
+     "appointed": "2024-06-01"
+    },
+    {
+     "name": "CHOUDHURY, Shewly Khanam, Dr",
+     "role": "director",
+     "appointed": "2025-06-13"
+    },
+    {
+     "name": "HAGSALL, Alexander, Dr",
+     "role": "director",
+     "appointed": "2025-06-01"
+    },
+    {
+     "name": "LAMBERT-FORSYTH, Rachel Melanie Claire",
+     "role": "director",
+     "appointed": "2024-06-01"
+    },
+    {
+     "name": "MCNICHOL-FARDON, Charlotte Lilian",
+     "role": "director",
+     "appointed": "2026-06-12"
+    },
+    {
+     "name": "OSWELL, David John, Professor",
+     "role": "director",
+     "appointed": "2020-03-17"
+    }
+   ],
+   "active_officer_count": 9
+  }
+ },
+ "11930684": {
+  "fetched": "2026-12-07",
+  "data": {
+   "number": "11930684",
+   "name": "TEXTURE JET LTD",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2019-04-08",
+   "sic_codes": [
+    "28490",
+    "71121",
+    "71122",
+    "71129"
+   ],
+   "place": "Ripley, DE5",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Meif Esem Equity Lp (Acting By Its General Partner, Foresight Impact Midlands Engine Gp Llp)",
+     "type": "company",
+     "control": "voting rights 25 to 50 percent as firm, significant influence or control"
+    },
+    {
+     "name": "University Of Nottingham",
+     "type": "company",
+     "control": "25-50% shares, 25-50% votes"
+    },
+    {
+     "name": "Dr Jonathon Mitchell-Smith",
+     "type": "individual",
+     "control": "significant influence or control"
+    },
+    {
+     "name": "Professor Adam Thomas Clare",
+     "type": "individual",
+     "control": "significant influence or control"
+    }
+   ],
+   "officers": [
+    {
+     "name": "ASHFAK, Irfan",
+     "role": "director",
+     "appointed": "2026-03-31"
+    },
+    {
+     "name": "CLARE, Adam Thomas, Professor",
+     "role": "director",
+     "appointed": "2019-04-08"
+    },
+    {
+     "name": "LE NOURY, Peter John",
+     "role": "director",
+     "appointed": "2021-11-29"
+    },
+    {
+     "name": "MITCHELL-SMITH, Jonathon, Dr",
+     "role": "director",
+     "appointed": "2019-04-08"
+    },
+    {
+     "name": "SMITH, Lisa Noelle, Dr",
+     "role": "director",
+     "appointed": "2026-03-31"
+    }
+   ],
+   "active_officer_count": 5
+  }
+ },
+ "04088050": {
+  "fetched": "2026-12-07",
+  "data": {
+   "number": "04088050",
+   "name": "INVIBIO LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2000-10-11",
+   "sic_codes": [
+    "20160"
+   ],
+   "place": "Cleveleys, FY5",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Victrex Plc",
+     "type": "company",
+     "control": "75-100% shares"
+    }
+   ],
+   "officers": [
+    {
+     "name": "GHOSH, Suranjan",
+     "role": "director",
+     "appointed": "2026-07-31"
+    },
+    {
+     "name": "ROUTH, James Mathew",
+     "role": "director",
+     "appointed": "2026-01-01"
+    }
+   ],
+   "active_officer_count": 2
+  }
+ },
+ "04781208": {
+  "fetched": "2026-12-07",
+  "data": {
+   "number": "04781208",
+   "name": "COCHLEAR RESEARCH AND DEVELOPMENT LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2003-05-29",
+   "sic_codes": [
+    "86900"
+   ],
+   "place": "Addlestone, KT15",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Cochlear Europe Limited",
+     "type": "company",
+     "control": "75-100% shares, 75-100% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "BISHOP, Anthony Sean",
+     "role": "director",
+     "appointed": "2025-01-01"
+    },
+    {
+     "name": "FRASER, Grant William",
+     "role": "director",
+     "appointed": "2026-04-10"
+    },
+    {
+     "name": "THOM, Sarah",
+     "role": "director",
+     "appointed": "2025-01-01"
+    }
+   ],
+   "active_officer_count": 3
+  }
+ },
+ "13952962": {
+  "fetched": "2026-12-07",
+  "data": {
+   "number": "13952962",
+   "name": "SPARTA BIODISCOVERY LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2022-03-03",
+   "sic_codes": [
+    "72110"
+   ],
+   "place": "London, W12",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Sartorius Aktiengesellschaft",
+     "type": "company",
+     "control": "25-50% shares, 25-50% votes"
+    }
+   ],
+   "officers": [
+    {
+     "name": "WILLIAMS, John",
+     "role": "secretary",
+     "appointed": "2022-03-03"
+    },
+    {
+     "name": "BINNINGER, Steven Christopher",
+     "role": "director",
+     "appointed": "2023-08-29"
+    },
+    {
+     "name": "PENDERS, Jelle, Dr",
+     "role": "director",
+     "appointed": "2022-03-03"
+    },
+    {
+     "name": "SMITH, David Alastair Maclaughlin, Dr",
+     "role": "director",
+     "appointed": "2022-07-31"
+    },
+    {
+     "name": "STEVENS, Molly Morag, Prof",
+     "role": "director",
+     "appointed": "2022-07-31"
+    }
+   ],
+   "active_officer_count": 5
+  }
+ },
+ "12358915": {
+  "fetched": "2026-12-07",
+  "data": {
+   "number": "12358915",
+   "name": "METADEQ LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2019-12-11",
+   "sic_codes": [
+    "74909"
+   ],
+   "place": "London, SW6",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Dr Giorgio Castagneto Gissey",
+     "type": "individual",
+     "control": "25-50% shares, 25-50% votes"
+    },
+    {
+     "name": "Professor Marco Castagneto",
+     "type": "individual",
+     "control": "25-50% shares, 25-50% votes"
+    }
+   ],
+   "officers": [
+    {
+     "name": "CASTAGNETO, Marco, Professor",
+     "role": "secretary",
+     "appointed": "2019-12-13"
+    },
+    {
+     "name": "CASTAGNETO GISSEY, Giorgio, Dr",
+     "role": "director",
+     "appointed": "2019-12-11"
+    },
+    {
+     "name": "LE ROUX, Carel, Professor",
+     "role": "director",
+     "appointed": "2019-12-13"
+    },
+    {
+     "name": "NIKODEM, David Peter",
+     "role": "director",
+     "appointed": "2023-01-02"
+    },
+    {
+     "name": "VERHEEM, Nicolaas",
+     "role": "director",
+     "appointed": "2019-12-13"
+    }
+   ],
+   "active_officer_count": 5
+  }
+ },
+ "08093593": {
+  "fetched": "2026-12-07",
+  "data": {
+   "number": "08093593",
+   "name": "NUNABIO LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2012-06-06",
+   "sic_codes": [
+    "72110",
+    "72190",
+    "74909"
+   ],
+   "place": "Newcastle Upon Tyne, NE1",
+   "has_charges": false,
+   "psc": [],
+   "officers": [
+    {
+     "name": "MUCKLE SECRETARY LIMITED",
+     "role": "corporate-secretary",
+     "appointed": "2023-03-28"
+    },
+    {
+     "name": "CROCKER, Glenn, Dr",
+     "role": "director",
+     "appointed": "2024-03-14"
+    },
+    {
+     "name": "HEDLEY, Joseph Henry, Dr",
+     "role": "director",
+     "appointed": "2021-03-02"
+    },
+    {
+     "name": "MCCRONE, Thomas Stewart",
+     "role": "director",
+     "appointed": "2026-11-09"
+    },
+    {
+     "name": "MOODIE, Iain Alasdair Keith",
+     "role": "director",
+     "appointed": "2025-11-19"
+    },
+    {
+     "name": "ROBERTS, Rebecca Jane",
+     "role": "director",
+     "appointed": "2025-08-20"
+    }
+   ],
+   "active_officer_count": 6
+  }
+ },
+ "03307708": {
+  "fetched": "2026-12-07",
+  "data": {
+   "number": "03307708",
+   "name": "SIEMENS PROCESS SYSTEMS ENGINEERING LIMITED",
+   "status": "dissolved",
+   "type": "ltd",
+   "incorporated": "1997-01-27",
+   "sic_codes": [
+    "62090"
+   ],
+   "place": "Farnborough, GU14",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Siemens Holdings Plc",
+     "type": "company",
+     "control": "75-100% shares, 75-100% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "MATTHEWS, John",
+     "role": "secretary",
+     "appointed": "2019-10-25"
+    },
+    {
+     "name": "GICZI, Matthias",
+     "role": "director",
+     "appointed": "2021-10-01"
+    },
+    {
+     "name": "HOUGHTON, Michael Anthony",
+     "role": "director",
+     "appointed": "2019-10-25"
+    },
+    {
+     "name": "PANTELIDES, Constantinos Christou, Professor",
+     "role": "director",
+     "appointed": "1997-07-31"
+    }
+   ],
+   "active_officer_count": 4
+  }
+ },
+ "10366466": {
+  "fetched": "2026-12-07",
+  "data": {
+   "number": "10366466",
+   "name": "SITRYX THERAPEUTICS LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2016-09-08",
+   "sic_codes": [
+    "72110"
+   ],
+   "place": "Oxford, OX4",
+   "has_charges": false,
+   "psc": [],
+   "officers": [
+    {
+     "name": "ALDRICH, Richard",
+     "role": "director",
+     "appointed": "2018-01-23"
+    },
+    {
+     "name": "BHAMAN, Maina",
+     "role": "director",
+     "appointed": "2018-03-15"
+    },
+    {
+     "name": "BINGHAM, Catherine Elizabeth, Dame",
+     "role": "director",
+     "appointed": "2017-02-01"
+    },
+    {
+     "name": "DEJONGH, Sanne",
+     "role": "director",
+     "appointed": "2023-09-18"
+    },
+    {
+     "name": "GRIGGS, Jeremy, Dr",
+     "role": "director",
+     "appointed": "2026-03-24"
+    },
+    {
+     "name": "KILTY, Iain Charles",
+     "role": "director",
+     "appointed": "2024-10-01"
+    }
+   ],
+   "active_officer_count": 10
+  }
+ },
+ "04902190": {
+  "fetched": "2026-12-07",
+  "data": {
+   "number": "04902190",
+   "name": "MAC CLINICAL RESEARCH 1 LTD",
+   "status": "dissolved",
+   "type": "ltd",
+   "incorporated": "2003-09-17",
+   "sic_codes": [
+    "72200"
+   ],
+   "place": "Burnley, BB12",
+   "has_charges": true,
+   "psc": [],
+   "officers": [
+    {
+     "name": "DALE, Catherine",
+     "role": "secretary",
+     "appointed": "2013-12-01"
+    },
+    {
+     "name": "DALE, Mark Christopher, Dr",
+     "role": "director",
+     "appointed": "2003-10-10"
+    },
+    {
+     "name": "HIGHAM, Stephen John, Dr",
+     "role": "director",
+     "appointed": "2008-01-01"
+    }
+   ],
+   "active_officer_count": 3
   }
  }
 }

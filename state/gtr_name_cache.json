@@ -4863,6 +4863,71 @@
       "name": "RAFT SOLUTIONS LIMITED",
       "has_regnum": false,
       "reg_number": ""
+    },
+    "C8767B21-C9FE-4D9C-A9B3-63C6F8C09BAE": {
+      "name": "NEWTON GATEWAY TO MATHEMATICS, ISAAC NEWTON INSTITUTE, UNIVERSITY OF CAMBRIDGE",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "A7AC1C9D-D54A-412B-99FB-CB3CA650E05F": {
+      "name": "SPHERE FLUIDICS LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "C3500ABA-D8DA-495C-A8B1-26EECCE5F406": {
+      "name": "LIFE SCIENCE GROUP LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "7F97696E-11C1-44C3-B05F-200DA948D348": {
+      "name": "MUHDO HEALTH LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "9B9385E2-DBCD-477E-ADD0-A8D7E9ECF6D0": {
+      "name": "PROAXSIS LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "D0C1C7B2-9899-4373-B3B0-EE926CB7B2A9": {
+      "name": "UNRAVEL HEALTH LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "F7ECEA24-FDDF-4948-84EE-8D284B7F2FFF": {
+      "name": "VALLEY DIAGNOSTICS LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "BC58D1B4-E6A6-4CDF-BC49-066DA67DAE21": {
+      "name": "WLNESS SCIENCE LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "5FBC93C2-1287-4451-A18B-47A236B183A7": {
+      "name": "PROTEM SERVICES LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "31EBA257-4A7D-4D40-892F-01825869A3BD": {
+      "name": "HIGHFIELD DIAGNOSTICS LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "B3BDF992-3688-43C6-A86B-668927392AD1": {
+      "name": "OXFORD PRODUCT DESIGN LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "92D0600F-FC4E-4276-A131-C4209AE91DC3": {
+      "name": "NATIONAL INSTITUTE FOR HEALTH AND CARE EXCELLENCE",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "DEDC0996-8313-4F17-AC89-53F6CB53E617": {
+      "name": "MIDX LTD",
+      "has_regnum": false,
+      "reg_number": ""
     }
   },
   "persons": {
@@ -6125,6 +6190,31 @@
     "6B50BA86-F011-4E9A-8F59-51DB0226B87B": "Suraya Abdul",
     "9DCED83F-CC47-4E01-8AFF-D81AA22658E6": "Yubiao Niu",
     "40EABCAE-97E4-4B97-B7A4-AF889AD58A18": "Gareth Turner",
-    "549AA61D-E620-4DBD-9F1C-C26C61187F4C": "Alister Lancaster"
+    "549AA61D-E620-4DBD-9F1C-C26C61187F4C": "Alister Lancaster",
+    "F6925BBC-2091-4766-AEB3-5C5DC604EC7C": "Rob Treanor",
+    "216FDB99-C045-47F9-A10D-C9DE9F8578B1": "Hans Hoppe",
+    "FD5334D7-0835-4773-A946-F2467950EAFC": "Michael Jenkins",
+    "55F2C560-D717-43DA-B7C0-8F4CE54F1675": "Jennifer Murray",
+    "C017BFA2-A67A-456F-939A-A2E358F3C352": "John Connelly",
+    "CD9526A7-5640-4AEF-8276-376F2AB127EF": "Jasmine Tagesson",
+    "5EB1052D-A438-49DB-A5ED-D7536A3E8799": "Anita Ghag",
+    "335ECBE7-E10D-431A-AEB2-1AA0AC821E38": "Samantha Licence",
+    "AD0BE6B9-682D-4DB5-8410-00CD5790EC96": "Hazel Screen",
+    "CB7FF400-C8B2-4720-96E7-5B494ACF151D": "Joan Geoghegan",
+    "35D14CC3-3053-4384-9839-2B6525068EB2": "Andrew Dove",
+    "F5B13968-1121-43F3-9DAD-7AF00109BE5C": "Anne Corbett",
+    "D5015B55-0C6E-4C21-92B8-B41F0AD2EC73": "Stefan Krause",
+    "2A6CCE0A-438C-4071-9D74-6DBC1DB1137F": "Fern Melinda Elsdon-Baker",
+    "0E032D26-3A7C-4E64-A777-C420E03BD0D9": "Aleksandra Cavoski",
+    "37CB3044-908A-4D3C-A1C5-6923ABCA336B": "Clare Wilkinson",
+    "26F7E418-896B-4A04-A675-5F20CEE7E505": "Sumit Kalsi",
+    "11B52891-A022-4F02-807F-1FC3978FF56B": "Xavier Griffin",
+    "287A3009-E720-41C6-9D90-DCD25AE82352": "Samia Nefti-Meziani",
+    "B47EAC8E-5E5D-4146-9195-0CD2F1BE3515": "Ian Thomson",
+    "B340743C-FC3F-4212-B175-A0051A8B29F8": "Richard Layton",
+    "63EB1DCD-9B16-4E31-B6C5-44E4491D37C0": "Louise Ryan Murphy",
+    "24E30471-4179-4756-97A0-891506EC5F4D": "Liza Levy",
+    "C1D59ABA-4B55-467D-BE1E-E71B46B38B57": "Shaun Robertson",
+    "F430D03F-0BCE-46B9-92F7-1E8F2953FFA6": "Dag Aarsland"
   }
 }
