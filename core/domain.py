@@ -603,6 +603,9 @@ if _WORD_BOUNDARIES:
         t.lower(): (_term_regex(t), re.compile(ctx, re.I))
         for t, ctx in _PROFILE.get("guarded_platform_terms", {}).items()
     }
+VENEER_DECISIVE = set(_PROFILE.get("veneer_decisive_labels", []))
+VENTURE_MAX_AGE_YEARS = _PROFILE.get("venture_max_age_years")
+SUBSECTOR_MIN_IN_REPORT = int(_PROFILE.get("subsector_min_in_report", 0))
 _VENEER = {
     label: re.compile(pattern, re.I) for label, pattern in _PROFILE.get("veneer_patterns", {}).items()
 }

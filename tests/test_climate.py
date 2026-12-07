@@ -89,11 +89,15 @@ class ClimateMatching(unittest.TestCase):
             "               raw={'matched_terms': terms})\n"
             "    return ok, score_signal(s, today=date(2026, 12, 3))\n"
             "ok1, plain = sig('Biochar carbon removal pilot')\n"
-            "ok2, veneer = sig('Biochar carbon removal pilot with carbon credits and ESG reporting')\n"
-            "print(json.dumps([ok1, ok2, plain.score, veneer.score, veneer.score_reasons[-1]]))"
+            "ok2, veneer = sig('Biochar carbon removal pilot with carbon credits, ESG reporting and a net zero pledge')\n"
+            "ok3, single = sig('Biochar carbon removal pilot with carbon credits')\n"
+            "ok4, policy = sig('Biochar carbon removal local industrial decarbonisation plan for the region')\n"
+            "print(json.dumps([ok1, ok2, plain.score, veneer.score, veneer.score_reasons[-1], single.score, policy.score]))"
         )
         self.assertTrue(res[0] and res[1])
-        self.assertLess(res[3], res[2])
+        self.assertLess(res[3], res[2])          # two veneer labels together: penalised
+        self.assertEqual(res[5], res[2])         # one stray label on a strong match: not penalised
+        self.assertLess(res[6], res[2] - 1.0)    # policy / plan wording: always penalised
         self.assertIn("greenwashing-style wording", " ".join(str(x) for x in res[4:]))
 
     def test_loose_only_match_is_penalised_and_loose_terms_not_counted(self):
@@ -177,6 +181,36 @@ class ClimateSubsectors(unittest.TestCase):
             "import json; from core.subsector import classify; print(json.dumps(classify('Offshore wind farm cable monitoring', '', [])[0]))"
         )
         self.assertEqual(res, "wind_marine")
+
+
+class ClimateReportShaping(unittest.TestCase):
+    def test_subsector_quota_and_old_venture_pruning(self):
+        res = climate(
+            "import json\n"
+            "from datetime import date\n"
+            "from core.models import Signal, SignalType, Venture\n"
+            "from core.subsector import apply_report_quota, assign_subsectors, prune_old_ventures\n"
+            "def mk(i, title, score, terms, org='X%d Ltd'):\n"
+            "    s = Signal(source='gtr', signal_type=SignalType.GRANT, title=title, signal_date=date(2025,1,1),\n"
+            "               organisations=[org % i if '%d' in org else org], raw={'matched_terms': terms})\n"
+            "    s.score = score; return s\n"
+            "sigs = [mk(i, f'Green hydrogen electrolyser {i}', 20 - i, ['hydrogen', 'electrolyser']) for i in range(10)]\n"
+            "sigs += [mk(100 + i, f'Smart grid demand response {i}', 5 - i, ['smart grid']) for i in range(3)]\n"
+            "sigs.sort(key=lambda s: s.score, reverse=True)\n"
+            "assign_subsectors(sigs)\n"
+            "top = apply_report_quota(sigs, 6, 2)\n"
+            "grid = sum(1 for s in top if 'grid' in s.title.lower())\n"
+            "old = Signal(source='gtr', signal_type=SignalType.GRANT, title='t', organisations=['OLD CO LTD'],\n"
+            "             raw={'company_info': {'1': {'name': 'OLD CO LTD', 'incorporated': '1990-01-01'}}})\n"
+            "new = Signal(source='gtr', signal_type=SignalType.GRANT, title='t2', organisations=['NEW CO LTD'],\n"
+            "             raw={'company_info': {'1': {'name': 'NEW CO LTD', 'incorporated': '2021-01-01'}}})\n"
+            "kept = prune_old_ventures([Venture(name='OLD CO LTD', signals=[old], score=1, score_reasons=[]),\n"
+            "                           Venture(name='NEW CO LTD', signals=[new], score=1, score_reasons=[])], [old, new])\n"
+            "print(json.dumps([len(top), grid, [v.name for v in kept]]))"
+        )
+        self.assertEqual(res[0], 6)
+        self.assertEqual(res[1], 2)              # grid signals pulled in despite lower scores
+        self.assertEqual(res[2], ["NEW CO LTD"])  # 35-year-old company dropped from clusters
 
 
 class DomainSeparation(unittest.TestCase):

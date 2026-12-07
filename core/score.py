@@ -33,6 +33,7 @@ from datetime import date
 from core.domain import (
     PRIORITY_FUNDERS, STRONG_TERMS, WEAK_TERMS, any_company_org, evidence_tier, explicit_company_orgs,
     grant_category_track,
+    VENEER_DECISIVE,
     veneer_hits,
 )
 from core.models import Signal, SignalType
@@ -81,6 +82,7 @@ MULTI_INVESTIGATOR_BONUS = 0.3
 
 # --- Loose-language penalties (climate profile; both are no-ops for other profiles) ------
 LOOSE_LANGUAGE_PENALTY = -1.0   # match rests on boilerplate ("sustainable", "net zero", "climate"...) alone
+VENEER_POLICY_PENALTY = -2.0   # plans / strategies / policy wording (decisive veneer label)
 VENEER_PENALTY = -1.0           # firm technical match, but the text also uses ESG/offset/marketing wording
 
 _STRONG_TERMS_LOWER = {t.lower() for t in STRONG_TERMS}
@@ -197,8 +199,18 @@ def score_signal(signal: Signal, *, today: date | None = None) -> Signal:
         reasons.append(f"match rests on loose climate wording only ({LOOSE_LANGUAGE_PENALTY:+.2f})")
     veneer = veneer_hits(f"{signal.title} {signal.summary}")
     if veneer:
-        score += VENEER_PENALTY
-        reasons.append(f"greenwashing-style wording: {'; '.join(veneer)} ({VENEER_PENALTY:+.2f})")
+        decisive = [v for v in veneer if v in VENEER_DECISIVE]
+        # A strong technical term (electrolyser, direct air capture...) outweighs a single stray
+        # ESG/marketing phrase; policy wording and several labels together still cost points.
+        if decisive:
+            penalty = VENEER_POLICY_PENALTY
+        elif tier == "strong" and len(veneer) < 2:
+            penalty = 0.0
+        else:
+            penalty = VENEER_PENALTY
+        if penalty:
+            score += penalty
+            reasons.append(f"greenwashing-style wording: {'; '.join(veneer)} ({penalty:+.2f})")
 
     # Funder name and target-country presence: now minor tie-breakers only
     # (previously the dominant factors -- see module docstring for why that

@@ -175,6 +175,17 @@ CLIMATE_PROFILE: dict = {
             r"decarboni[sz]ation (plan|strategy|roadmap)s? for"
         ),
     },
+    # A veneer label that always costs points, even on a strong technical match (policy and plans are
+    # not technology). Any other label only costs points when the match is not backed by a STRONG
+    # term, or when two or more labels hit together.
+    "veneer_decisive_labels": ["plans and strategies (policy, not technology)"],
+    # Clustered ventures whose Companies House record is this old are dropped from the cluster
+    # section: a 20-35 year old subsidiary or farm repeating on consortium grants is not an early venture.
+    "venture_max_age_years": 15,
+    # Each sub-sector with candidates gets at least this many report slots, taken from the candidate
+    # pool, so hydrogen and storage cannot crowd out grid, solar, heat and wind.
+    "subsector_min_in_report": 6,
+    "title_stoplist": [r"\bPFAS\b"],
     # ------------------------------------------------------------ organisation stoplists
     # Never a "company" for the company bonus or cluster anchoring. Long, distinctive names go in
     # extra_academic_markers (case-insensitive substrings, the shared profile convention). Short
@@ -189,7 +200,7 @@ CLIMATE_PROFILE: dict = {
         "combined authority", "local authority", "greater london authority", "department for",
         "science and technology facilities", "diamond light source", "facilities council",
         "tuv sud", "tuv nord", "european marine energy centre", "manufacturing technology centre",
-        "agri-tech centre",
+        "agri-tech centre", "international lead association", "housing association",
     ],
     "research_bodies": [
         "NIAB", "SRUC", "ADAS", "AHDB", "CABI", "UKAEA", "TNO", "SINTEF", "DLR", "ENEA", "CEA",
@@ -211,7 +222,8 @@ CLIMATE_PROFILE: dict = {
         "AIRBUS", "BOEING", "SAFRAN", "BAE SYSTEMS", "ABB", "SCHNEIDER ELECTRIC", "HITACHI",
         "MITSUBISHI", "LG ENERGY", "SAMSUNG", "PANASONIC", "CATL", "BASF", "SYNGENTA", "CORTEVA",
         "JOHN DEERE", "CNH", "SNAM", "HORIBA", "INDUSTRIE DE NORA", "WALES & WEST UTILITIES", "EXOLUM",
-        "SOUTHERN ELECTRIC", "SEVERN TRENT", "UNITED UTILITIES", "THAMES WATER", "ANGLIAN WATER", "KUBOTA", "NESTLE", "UNILEVER", "TESCO", "SAINSBURY", "COCA-COLA",
+        "SOUTHERN ELECTRIC", "WSP", "DFDS", "PHOTOCENTRIC", "E.ON", "EON UK", "STAR REFRIGERATION", "LUCIDEON",
+        "FORTH PORTS", "ASSOCIATED BRITISH PORTS", "BABCOCK", "AMERESCO", "CEFETRA", "SEVERN TRENT", "UNITED UTILITIES", "THAMES WATER", "ANGLIAN WATER", "KUBOTA", "NESTLE", "UNILEVER", "TESCO", "SAINSBURY", "COCA-COLA",
         "PEPSICO", "CARGILL", "YARA", "NUTRIEN", "DANONE", "BUNGE", "LINDE", "AIR LIQUIDE", "AIR PRODUCTS",
     ],
     # --------------------------------------------------------------- report sub-sectors
@@ -239,7 +251,7 @@ CLIMATE_PROFILE: dict = {
             "label": "Carbon capture and removal",
             "terms": [
                 r"direct air capture", r"carbon (capture|dioxide removal|removal|mineralis\w+|mineraliz\w+|"
-                r"utilis\w+|utiliz\w+)", r"co2 capture", r"biochar", r"enhanced weathering", r"beccs",
+                r"utilis\w+|utiliz\w+)", r"co2 capture", r"(carbon|co2|pollution)\W+(\w+\W+){0,3}capture", r"biochar", r"enhanced weathering", r"beccs",
                 r"ccus", r"sorbent", r"negative emissions",
             ],
         },
@@ -281,7 +293,8 @@ CLIMATE_PROFILE: dict = {
         },
         "circular": {
             "label": "Circular economy and recycling",
-            "terms": [r"recycl\w+", r"chemical recycling", r"lithium recovery", r"second life", r"circular economy"],
+            "weight": 0.5,   # generic: should only win when nothing more specific hits
+            "terms": [r"recycl\w+", r"chemical recycling", r"lithium recovery", r"second life"],
         },
     },
     "other_subsector_label": "Other climate",

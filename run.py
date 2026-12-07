@@ -43,7 +43,8 @@ from core.cluster import build_ventures, company_key
 from core.domain import COMPANY_LED_LIST, DOMAIN_LABEL, DOMAIN_NAME, DOMAIN_TITLE, WATCHLIST_PATH, lead_org_is_company
 from core.ip_priority import patent_priorities
 from core.score import score_signals
-from core.subsector import assign_subsectors
+from core.subsector import apply_report_quota, assign_subsectors, prune_old_ventures
+from core.domain import SUBSECTOR_MIN_IN_REPORT
 from report import company_led
 from report.markdown import _watchlist_section, ai_native_section, build_filtered_report, build_report
 from sources import companies_house
@@ -197,6 +198,7 @@ def main(argv: list[str] | None = None) -> int:
             logger.exception("Hugging Face corroboration failed; continuing without it")
     scored = candidates[: args.limit]
     assign_subsectors(candidates)   # no-op for profiles without sub-sectors
+    scored = apply_report_quota(candidates, args.limit, SUBSECTOR_MIN_IN_REPORT)
 
     logger.info("Clustering candidates into ventures (Phase 4)...")
     # Cluster over the full candidate pool, not just the final top --limit --
@@ -226,8 +228,9 @@ def main(argv: list[str] | None = None) -> int:
         if changed:
             logger.info("Register adjustments changed %d scores; re-ranking and re-clustering", changed)
             candidates = sorted(candidates, key=lambda s: s.score, reverse=True)
-            scored = candidates[: args.limit]
+            scored = apply_report_quota(candidates, args.limit, SUBSECTOR_MIN_IN_REPORT)
             ventures = build_ventures(candidates)
+        ventures = prune_old_ventures(ventures, candidates)
     except Exception as exc:  # noqa: BLE001 - enrichment must never break a run
         logger.warning("Companies House enrichment failed, continuing without it: %s", exc)
 
