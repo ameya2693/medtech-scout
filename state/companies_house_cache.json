@@ -3299,6 +3299,34 @@
   "HIVE HYDROGEN": {
    "fetched": "2026-12-03",
    "number": "13893336"
+  },
+  "DE COURCY ALEXANDER": {
+   "fetched": "2026-12-07",
+   "number": "09270794"
+  },
+  "WE ARE NIUM": {
+   "fetched": "2026-12-07",
+   "number": null
+  },
+  "COGNITION HYPER ENERGY": {
+   "fetched": "2026-12-07",
+   "number": "15783922"
+  },
+  "STOPFORD": {
+   "fetched": "2026-12-07",
+   "number": "13095761"
+  },
+  "HANSON QUARRY PRODUCTS EUROPE": {
+   "fetched": "2026-12-07",
+   "number": "00300002"
+  },
+  "RAFT SOLUTIONS": {
+   "fetched": "2026-12-07",
+   "number": "07347104"
+  },
+  "TAKE ROOT BIO": {
+   "fetched": "2026-12-07",
+   "number": "14041579"
   }
  },
  "14552565": {
@@ -30466,6 +30494,386 @@
     }
    ],
    "active_officer_count": 4
+  }
+ },
+ "09270794": {
+  "fetched": "2026-12-07",
+  "data": {
+   "number": "09270794",
+   "name": "DE COURCY ALEXANDER LTD",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2014-10-20",
+   "sic_codes": [
+    "70229",
+    "71121",
+    "72190",
+    "72200"
+   ],
+   "place": "London, EC4M",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Mr Simon John De Courcy Graham",
+     "type": "individual",
+     "control": "75-100% shares"
+    }
+   ],
+   "officers": [
+    {
+     "name": "GRAHAM, Simon John De Courcy",
+     "role": "director",
+     "appointed": "2014-10-20"
+    }
+   ],
+   "active_officer_count": 1
+  }
+ },
+ "15783922": {
+  "fetched": "2026-12-07",
+  "data": {
+   "number": "15783922",
+   "name": "COGNITION HYPER ENERGY LTD",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2024-06-17",
+   "sic_codes": [
+    "74901"
+   ],
+   "place": "Oxted, RH8",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Cognition Clean Energy Limited",
+     "type": "company",
+     "control": "50-75% shares, 50-75% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "GODDARD, Jonathan Peter",
+     "role": "director",
+     "appointed": "2024-06-17"
+    },
+    {
+     "name": "HOSKING, Richard Andrew",
+     "role": "director",
+     "appointed": "2024-06-17"
+    },
+    {
+     "name": "IBRAHIM, Ibrahim",
+     "role": "director",
+     "appointed": "2024-10-07"
+    },
+    {
+     "name": "PI\u00d1EIRO, Victor",
+     "role": "director",
+     "appointed": "2024-10-07"
+    },
+    {
+     "name": "SKOMSVOLD, \u00c5ge",
+     "role": "director",
+     "appointed": "2024-10-07"
+    }
+   ],
+   "active_officer_count": 5
+  }
+ },
+ "SC586613": {
+  "fetched": "2026-12-07",
+  "data": {
+   "number": "SC586613",
+   "name": "ZEM FUEL SYSTEMS LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2018-01-24",
+   "sic_codes": [
+    "72190",
+    "96090"
+   ],
+   "place": "St. Andrews, KY16",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Mr Robin Stuart Mcgregor",
+     "type": "individual",
+     "control": "significant influence or control"
+    },
+    {
+     "name": "Mr Derek Alexander Watson",
+     "type": "individual",
+     "control": "significant influence or control"
+    },
+    {
+     "name": "Mr James Hay Gibson",
+     "type": "individual",
+     "control": "significant influence or control"
+    },
+    {
+     "name": "St Andrews Innovation Limited",
+     "type": "company",
+     "control": "25-50% shares"
+    },
+    {
+     "name": "Mr John Thomas Sirr Irvine",
+     "type": "individual",
+     "control": "25-50% shares, 25-50% votes"
+    }
+   ],
+   "officers": [
+    {
+     "name": "MCGREGOR, Robin Stuart",
+     "role": "secretary",
+     "appointed": "2025-11-20"
+    },
+    {
+     "name": "GIBSON, James Hay",
+     "role": "director",
+     "appointed": "2026-02-20"
+    },
+    {
+     "name": "IRVINE, John Thomas Sirr",
+     "role": "director",
+     "appointed": "2018-01-24"
+    },
+    {
+     "name": "WATSON, Derek Alexander",
+     "role": "director",
+     "appointed": "2026-02-20"
+    }
+   ],
+   "active_officer_count": 4
+  }
+ },
+ "14301037": {
+  "fetched": "2026-12-07",
+  "data": {
+   "number": "14301037",
+   "name": "GERRIS TECHNOLOGIES LTD",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2022-08-17",
+   "sic_codes": [
+    "70229",
+    "71122",
+    "72190"
+   ],
+   "place": "London, WC1N",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Mr Massimo Verme",
+     "type": "individual",
+     "control": "75-100% shares, 75-100% votes"
+    }
+   ],
+   "officers": [
+    {
+     "name": "VERME, Massimo",
+     "role": "secretary",
+     "appointed": "2022-08-17"
+    },
+    {
+     "name": "ARNOLD, Colin",
+     "role": "director",
+     "appointed": "2026-01-01"
+    }
+   ],
+   "active_officer_count": 2
+  }
+ },
+ "03166948": {
+  "fetched": "2026-12-07",
+  "data": {
+   "number": "03166948",
+   "name": "ADELAN LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "1996-03-01",
+   "sic_codes": [
+    "32990",
+    "72190"
+   ],
+   "place": "Atherstone, CV9",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Dr Michaela Kendall",
+     "type": "individual",
+     "control": "25-50% shares, 25-50% votes"
+    }
+   ],
+   "officers": [
+    {
+     "name": "KENDALL, Michaela, Dr",
+     "role": "director",
+     "appointed": "2018-06-01"
+    }
+   ],
+   "active_officer_count": 1
+  }
+ },
+ "13095761": {
+  "fetched": "2026-12-07",
+  "data": {
+   "number": "13095761",
+   "name": "STOPFORD LTD",
+   "status": "dissolved",
+   "type": "ltd",
+   "incorporated": "2020-12-22",
+   "sic_codes": [
+    "68209"
+   ],
+   "place": "Gillingham, ME7",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Miss Sarah Golding",
+     "type": "individual",
+     "control": "75-100% shares, 75-100% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "GOLDING, Sarah",
+     "role": "director",
+     "appointed": "2020-12-22"
+    }
+   ],
+   "active_officer_count": 1
+  }
+ },
+ "00300002": {
+  "fetched": "2026-12-07",
+  "data": {
+   "number": "00300002",
+   "name": "HANSON QUARRY PRODUCTS EUROPE LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "1935-04-23",
+   "sic_codes": [
+    "08110",
+    "08990",
+    "23630",
+    "64203"
+   ],
+   "place": "Maidenhead, SL6",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Uds (No 10)",
+     "type": "company",
+     "control": "75-100% shares, 75-100% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "ROGERS, Wendy Fiona",
+     "role": "secretary",
+     "appointed": "2016-03-10"
+    },
+    {
+     "name": "BARLOW, Matthew David",
+     "role": "director",
+     "appointed": "2017-09-11"
+    },
+    {
+     "name": "DAY, Gareth James",
+     "role": "director",
+     "appointed": "2019-02-18"
+    },
+    {
+     "name": "GRETTON, Edward Alexander",
+     "role": "director",
+     "appointed": "2008-06-02"
+    },
+    {
+     "name": "MORRISH, Jonathan Peter, Mr.",
+     "role": "director",
+     "appointed": "2020-02-01"
+    },
+    {
+     "name": "NAPIER, Gordon Alexander",
+     "role": "director",
+     "appointed": "2023-09-04"
+    }
+   ],
+   "active_officer_count": 9
+  }
+ },
+ "07347104": {
+  "fetched": "2026-12-07",
+  "data": {
+   "number": "07347104",
+   "name": "RAFT SOLUTIONS LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2010-08-16",
+   "sic_codes": [
+    "01629",
+    "72190",
+    "75000"
+   ],
+   "place": "Ripon, HG4",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Raft Holdings Limited",
+     "type": "company",
+     "control": "75-100% shares, 75-100% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "SCOTT, Harriet Elizabeth",
+     "role": "secretary",
+     "appointed": "2018-04-13"
+    },
+    {
+     "name": "GOODING, Michael John",
+     "role": "director",
+     "appointed": "2017-06-01"
+    },
+    {
+     "name": "STATHAM, Jonathan Mark",
+     "role": "director",
+     "appointed": "2010-08-16"
+    }
+   ],
+   "active_officer_count": 3
+  }
+ },
+ "14041579": {
+  "fetched": "2026-12-07",
+  "data": {
+   "number": "14041579",
+   "name": "TAKE ROOT BIO LIMITED",
+   "status": "active",
+   "type": "private-limited-guarant-nsc",
+   "incorporated": "2022-04-12",
+   "sic_codes": [
+    "01500",
+    "43999",
+    "70100",
+    "72110"
+   ],
+   "place": "Darlington, DL3",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Mr Kirk Douglas Siderman-Wolter",
+     "type": "individual",
+     "control": "75-100% shares, 75-100% votes"
+    }
+   ],
+   "officers": [
+    {
+     "name": "WOLTER, Kirk Douglas Siderman",
+     "role": "secretary",
+     "appointed": "2022-04-12"
+    }
+   ],
+   "active_officer_count": 1
   }
  }
 }

@@ -4818,6 +4818,51 @@
       "name": "ABUNDANCE INVESTMENT LTD",
       "has_regnum": false,
       "reg_number": ""
+    },
+    "354D7D58-6A3C-4C65-AEC3-926E5A42C897": {
+      "name": "STOPFORD LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "C963816D-E111-425B-B78D-941E8C405699": {
+      "name": "HANSON QUARRY PRODUCTS EUROPE LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "32D59465-8082-43F8-BDEB-FA73A24914F6": {
+      "name": "KEELE UNIVERSITY",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "E2AA81DD-8945-4A0E-BED1-9B2CE91C31F9": {
+      "name": "WE ARE NIUM LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "2DC687FD-E465-4B37-8E85-CBAB2CF2C04A": {
+      "name": "COGNITION HYPER ENERGY LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "8A3C9D3E-EB2A-4863-ADC0-ABC7D5184DB5": {
+      "name": "DE COURCY ALEXANDER LTD",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "79008C39-DEE3-4128-97B0-F647B29BC22F": {
+      "name": "COOL FARM ALLIANCE COMMUNITY INTEREST COMPANY",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "A9E2212F-A19D-4671-8DAD-31CCF8616A90": {
+      "name": "TAKE ROOT BIO LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
+    },
+    "B5D150AE-24AF-4E70-9844-FA50988C2E2A": {
+      "name": "RAFT SOLUTIONS LIMITED",
+      "has_regnum": false,
+      "reg_number": ""
     }
   },
   "persons": {
@@ -6075,6 +6120,11 @@
     "43C4300B-C46D-4D93-A8CB-AE8CFA20516A": "Shaun Gibbons",
     "90EBFFB7-10C5-4EBF-B1EC-282930383864": "Christian Marston",
     "482A5E38-8534-46E9-A211-26FED0B60EDF": "Harriet Higgins",
-    "F9ACAC1D-D8F7-44EF-9C13-EE2D770ECDCC": "Odhran Crolly"
+    "F9ACAC1D-D8F7-44EF-9C13-EE2D770ECDCC": "Odhran Crolly",
+    "8F83ED47-CCA9-4643-9AF1-E14321865B88": "Kirk Siderman",
+    "6B50BA86-F011-4E9A-8F59-51DB0226B87B": "Suraya Abdul",
+    "9DCED83F-CC47-4E01-8AFF-D81AA22658E6": "Yubiao Niu",
+    "40EABCAE-97E4-4B97-B7A4-AF889AD58A18": "Gareth Turner",
+    "549AA61D-E620-4DBD-9F1C-C26C61187F4C": "Alister Lancaster"
   }
 }
