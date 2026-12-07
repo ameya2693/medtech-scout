@@ -1,11 +1,9 @@
 name: Climate Venture Scout
 
 on:
-  # The weekly schedule is deliberately OFF until the first runs have been reviewed by eye
-  # (steps 4-6 of the scout playbook checklist). To enable, uncomment. 12:00 UTC on Mondays
-  # keeps it clear of the other bots (medtech 07:00, persons 08:00, semis 09:00, quantum 10:30).
-  # schedule:
-  #   - cron: '0 12 * * 1'
+  # Weekly on Tuesdays at 09:00 UTC, a day away from every other bot (all of which run on Mondays).
+  schedule:
+    - cron: '0 9 * * 2'
   workflow_dispatch: {}
   push:
     branches: [main]
