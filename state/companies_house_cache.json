@@ -3467,6 +3467,10 @@
   "DAINOMICS": {
    "fetched": "2026-12-15",
    "number": "12587645"
+  },
+  "GIGASYS SOLUTIONS": {
+   "fetched": "2026-12-15",
+   "number": "SC624434"
   }
  },
  "14552565": {
@@ -36472,6 +36476,36 @@
      "name": "HOPPE, Hans-Juergen, Dr",
      "role": "director",
      "appointed": "2020-05-05"
+    }
+   ],
+   "active_officer_count": 1
+  }
+ },
+ "SC624434": {
+  "fetched": "2026-12-15",
+  "data": {
+   "number": "SC624434",
+   "name": "GIGASYS SOLUTIONS LTD",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2019-03-14",
+   "sic_codes": [
+    "61200"
+   ],
+   "place": "Glasgow, G2 1",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Dr Mir Ghoraishi",
+     "type": "individual",
+     "control": "75-100% shares"
+    }
+   ],
+   "officers": [
+    {
+     "name": "GHORAISHI, Mir, Dr",
+     "role": "director",
+     "appointed": "2019-03-14"
     }
    ],
    "active_officer_count": 1
