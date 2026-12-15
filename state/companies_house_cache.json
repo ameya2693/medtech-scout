@@ -3463,6 +3463,10 @@
   "MAC CLINICAL RESEARCH 1": {
    "fetched": "2026-12-07",
    "number": "04902190"
+  },
+  "DAINOMICS": {
+   "fetched": "2026-12-15",
+   "number": "12587645"
   }
  },
  "14552565": {
@@ -36440,6 +36444,37 @@
     }
    ],
    "active_officer_count": 4
+  }
+ },
+ "12587645": {
+  "fetched": "2026-12-15",
+  "data": {
+   "number": "12587645",
+   "name": "DAINOMICS LTD",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2020-05-05",
+   "sic_codes": [
+    "70229",
+    "72110"
+   ],
+   "place": "London, WC2H",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Dr Hans-Juergen Hoppe",
+     "type": "individual",
+     "control": "75-100% shares, 75-100% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "HOPPE, Hans-Juergen, Dr",
+     "role": "director",
+     "appointed": "2020-05-05"
+    }
+   ],
+   "active_officer_count": 1
   }
  }
 }
