@@ -36510,5 +36510,218 @@
    ],
    "active_officer_count": 1
   }
+ },
+ "06717269": {
+  "fetched": "2026-12-15",
+  "data": {
+   "number": "06717269",
+   "name": "BABCOCK INTEGRATED TECHNOLOGY LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2008-10-07",
+   "sic_codes": [
+    "28220",
+    "28990",
+    "33200",
+    "71129"
+   ],
+   "place": "London, W1U",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Babcock Marine Holdings (Uk) Limited",
+     "type": "company",
+     "control": "75-100% shares, 75-100% votes"
+    }
+   ],
+   "officers": [
+    {
+     "name": "BABCOCK CORPORATE SECRETARIES LIMITED",
+     "role": "corporate-secretary",
+     "appointed": "2013-02-25"
+    },
+    {
+     "name": "ABBOTT, Matthew Thomas",
+     "role": "director",
+     "appointed": "2024-11-28"
+    },
+    {
+     "name": "ATKINSON, Louise Catherine",
+     "role": "director",
+     "appointed": "2026-07-13"
+    },
+    {
+     "name": "BEALEY, Matthew Edward",
+     "role": "director",
+     "appointed": "2023-08-18"
+    },
+    {
+     "name": "CRAIG, Phillip James",
+     "role": "director",
+     "appointed": "2026-07-13"
+    },
+    {
+     "name": "PAINTER, Rubina Saifuddin",
+     "role": "director",
+     "appointed": "2024-03-26"
+    }
+   ],
+   "active_officer_count": 6
+  }
+ },
+ "11626251": {
+  "fetched": "2026-12-15",
+  "data": {
+   "number": "11626251",
+   "name": "CYSTEL LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2018-10-16",
+   "sic_codes": [
+    "62020",
+    "62090"
+   ],
+   "place": "Newcastle Upon Tyne, NE1",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Dr Meera Sarma",
+     "type": "individual",
+     "control": "75-100% shares"
+    }
+   ],
+   "officers": [
+    {
+     "name": "SARMA, Meera, Dr",
+     "role": "director",
+     "appointed": "2018-10-16"
+    }
+   ],
+   "active_officer_count": 1
+  }
+ },
+ "15009795": {
+  "fetched": "2026-12-15",
+  "data": {
+   "number": "15009795",
+   "name": "QUENTANGLE QUANTUM SYSTEMS LTD",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2023-07-18",
+   "sic_codes": [
+    "62020",
+    "62090"
+   ],
+   "place": "London, WC2H",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Mr Vinod Thamilarasan",
+     "type": "individual",
+     "control": "25-50% shares, 25-50% votes"
+    },
+    {
+     "name": "Mr Rajagopal Nagarajan",
+     "type": "individual",
+     "control": "25-50% shares, 25-50% votes"
+    }
+   ],
+   "officers": [
+    {
+     "name": "NAGARAJAN, Rajagopal",
+     "role": "director",
+     "appointed": "2023-07-18"
+    },
+    {
+     "name": "THAMILARASAN, Vinod",
+     "role": "director",
+     "appointed": "2023-07-18"
+    }
+   ],
+   "active_officer_count": 2
+  }
+ },
+ "13555208": {
+  "fetched": "2026-12-15",
+  "data": {
+   "number": "13555208",
+   "name": "NODEQ LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2021-08-09",
+   "sic_codes": [
+    "61900",
+    "62012",
+    "71122",
+    "72190"
+   ],
+   "place": "London, WC2H",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Prof Stefano Pirandola",
+     "type": "individual",
+     "control": "75-100% shares, 75-100% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "PIRANDOLA, Stefano, Prof",
+     "role": "director",
+     "appointed": "2021-08-09"
+    }
+   ],
+   "active_officer_count": 1
+  }
+ },
+ "SC445554": {
+  "fetched": "2026-12-15",
+  "data": {
+   "number": "SC445554",
+   "name": "SKYLARK LASERS LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2013-03-20",
+   "sic_codes": [
+    "82990"
+   ],
+   "place": "Edinburgh, EH4",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Scottish Enterprise",
+     "type": "legal-person",
+     "control": "25-50% shares, 25-50% votes"
+    }
+   ],
+   "officers": [
+    {
+     "name": "MBM SECRETARIAL SERVICES LIMITED",
+     "role": "corporate-secretary",
+     "appointed": "2013-03-20"
+    },
+    {
+     "name": "HANSON, Mark Iain",
+     "role": "director",
+     "appointed": "2023-05-15"
+    },
+    {
+     "name": "MADIN, Christopher John",
+     "role": "director",
+     "appointed": "2025-06-02"
+    },
+    {
+     "name": "MCLELLAN, Ewan Lindsey",
+     "role": "director",
+     "appointed": "2020-02-12"
+    },
+    {
+     "name": "MORTON, David Ewan",
+     "role": "director",
+     "appointed": "2021-10-01"
+    }
+   ],
+   "active_officer_count": 5
+  }
  }
 }
