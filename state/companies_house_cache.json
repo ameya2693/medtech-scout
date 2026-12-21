@@ -3487,6 +3487,54 @@
   "CIRCADIAN THERAPEUTICS": {
    "fetched": "2026-12-21",
    "number": "10283353"
+  },
+  "DIGIPRODPASS": {
+   "fetched": "2026-12-21",
+   "number": "15350416"
+  },
+  "WELDING ALLOYS": {
+   "fetched": "2026-12-21",
+   "number": "00793416"
+  },
+  "KYKLOS": {
+   "fetched": "2026-12-21",
+   "number": "15518989"
+  },
+  "GEOWYND": {
+   "fetched": "2026-12-21",
+   "number": "12842044"
+  },
+  "GLOBAL DIGITAL SYSTEMS": {
+   "fetched": "2026-12-21",
+   "number": "01459108"
+  },
+  "ECOWISE EKODENGE": {
+   "fetched": "2026-12-21",
+   "number": "10536593"
+  },
+  "TECHTAKEBACK": {
+   "fetched": "2026-12-21",
+   "number": "10670889"
+  },
+  "REPIC": {
+   "fetched": "2026-12-21",
+   "number": "05016750"
+  },
+  "STRYKER DESIGN": {
+   "fetched": "2026-12-21",
+   "number": "10646767"
+  },
+  "TQC": {
+   "fetched": "2026-12-21",
+   "number": "01959944"
+  },
+  "YOKOGAWA UNITED KINGDOM": {
+   "fetched": "2026-12-21",
+   "number": "02042994"
+  },
+  "SODAAUTO UK": {
+   "fetched": "2026-12-21",
+   "number": "14698049"
   }
  },
  "14552565": {
@@ -36912,6 +36960,489 @@
     }
    ],
    "active_officer_count": 14
+  }
+ },
+ "15350416": {
+  "fetched": "2026-12-21",
+  "data": {
+   "number": "15350416",
+   "name": "DIGIPRODPASS LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2023-12-14",
+   "sic_codes": [
+    "62020",
+    "62090"
+   ],
+   "place": "Manchester, M15",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Mrs Tamanna Tasnim Khan",
+     "type": "individual",
+     "control": "25-50% shares, 25-50% votes, appoints directors"
+    },
+    {
+     "name": "Mr Abu Salek Md Fahim Chowdhury",
+     "type": "individual",
+     "control": "25-50% shares, 25-50% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "CHOWDHURY, Abu Salek Md Fahim",
+     "role": "director",
+     "appointed": "2023-12-14"
+    },
+    {
+     "name": "KHAN, Tamanna Tasnim",
+     "role": "director",
+     "appointed": "2023-12-14"
+    }
+   ],
+   "active_officer_count": 2
+  }
+ },
+ "00793416": {
+  "fetched": "2026-12-21",
+  "data": {
+   "number": "00793416",
+   "name": "WELDING ALLOYS LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "1964-02-26",
+   "sic_codes": [
+    "25930",
+    "25990",
+    "27900"
+   ],
+   "place": "Rotherham, S63",
+   "has_charges": false,
+   "psc": [],
+   "officers": [
+    {
+     "name": "GRANT, Simon Gavin",
+     "role": "director",
+     "appointed": "2025-03-18"
+    },
+    {
+     "name": "LUSTER, Jeffrey William",
+     "role": "director",
+     "appointed": "2025-03-18"
+    },
+    {
+     "name": "MCGREGOR, Martin Peter",
+     "role": "director",
+     "appointed": "2024-09-30"
+    },
+    {
+     "name": "STEKLY, Dominic Charles",
+     "role": "director",
+     "appointed": "2012-10-25"
+    }
+   ],
+   "active_officer_count": 4
+  }
+ },
+ "15518989": {
+  "fetched": "2026-12-21",
+  "data": {
+   "number": "15518989",
+   "name": "KYKLOS LTD",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2024-02-24",
+   "sic_codes": [
+    "72190"
+   ],
+   "place": "Eastbourne, BN21",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Dr Athanasios Lamprakis",
+     "type": "individual",
+     "control": "50-75% shares"
+    }
+   ],
+   "officers": [
+    {
+     "name": "LAMPRAKIS, Athanasios, Dr",
+     "role": "director",
+     "appointed": "2024-12-01"
+    }
+   ],
+   "active_officer_count": 1
+  }
+ },
+ "12842044": {
+  "fetched": "2026-12-21",
+  "data": {
+   "number": "12842044",
+   "name": "GEOWYND LTD",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2020-08-27",
+   "sic_codes": [
+    "71122"
+   ],
+   "place": "London, W1K",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Geoteqnics Ltd",
+     "type": "company",
+     "control": "25-50% shares, 25-50% votes"
+    }
+   ],
+   "officers": [
+    {
+     "name": "PLUNKETT, Oliver",
+     "role": "director",
+     "appointed": "2021-08-04"
+    }
+   ],
+   "active_officer_count": 1
+  }
+ },
+ "01459108": {
+  "fetched": "2026-12-21",
+  "data": {
+   "number": "01459108",
+   "name": "GLOBAL DIGITAL SYSTEMS LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "1979-11-05",
+   "sic_codes": [
+    "28990"
+   ],
+   "place": "London, SE1",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Judges Scientific Plc",
+     "type": "company",
+     "control": "75-100% shares"
+    }
+   ],
+   "officers": [
+    {
+     "name": "REECE, Glynn Carl",
+     "role": "secretary",
+     "appointed": "2018-10-01"
+    },
+    {
+     "name": "AYLING, Ian",
+     "role": "director",
+     "appointed": "2025-07-21"
+    },
+    {
+     "name": "DODD, Clayton Hunter George",
+     "role": "director",
+     "appointed": "2014-01-01"
+    },
+    {
+     "name": "DUNNE, John",
+     "role": "director",
+     "appointed": "2026-04-01"
+    },
+    {
+     "name": "GREEN, Nicola",
+     "role": "director",
+     "appointed": "2026-10-18"
+    },
+    {
+     "name": "ORMSBY, Bradley Leonard",
+     "role": "director",
+     "appointed": "2015-03-04"
+    }
+   ],
+   "active_officer_count": 8
+  }
+ },
+ "10536593": {
+  "fetched": "2026-12-21",
+  "data": {
+   "number": "10536593",
+   "name": "ECOWISE EKODENGE LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2016-12-22",
+   "sic_codes": [
+    "71122"
+   ],
+   "place": "London, W6 7",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Emre Yontem",
+     "type": "individual",
+     "control": "75-100% shares, 75-100% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "KOPPELAAR, Rembrandt Hendrik Ernst Marnix, Dr.",
+     "role": "director",
+     "appointed": "2026-03-01"
+    },
+    {
+     "name": "YONTEM, Emre",
+     "role": "director",
+     "appointed": "2016-12-22"
+    }
+   ],
+   "active_officer_count": 2
+  }
+ },
+ "10670889": {
+  "fetched": "2026-12-21",
+  "data": {
+   "number": "10670889",
+   "name": "TECH-TAKEBACK LTD",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2017-03-15",
+   "sic_codes": [
+    "38210",
+    "39000"
+   ],
+   "place": "Haywards Heath, RH17",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Mr Andrew Keith Burdon",
+     "type": "individual",
+     "control": "25-50% shares, 25-50% votes"
+    },
+    {
+     "name": "Mrs Julie Marion Greenfield",
+     "type": "individual",
+     "control": "25-50% shares, 25-50% votes"
+    },
+    {
+     "name": "Dr David William James Greenfield",
+     "type": "individual",
+     "control": "25-50% shares, 25-50% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "GREENFIELD, David William James, Dr",
+     "role": "director",
+     "appointed": "2017-03-15"
+    }
+   ],
+   "active_officer_count": 1
+  }
+ },
+ "05016750": {
+  "fetched": "2026-12-21",
+  "data": {
+   "number": "05016750",
+   "name": "REPIC LIMITED",
+   "status": "active",
+   "type": "private-limited-guarant-nsc",
+   "incorporated": "2004-01-15",
+   "sic_codes": [
+    "94990"
+   ],
+   "place": "Waterfold Bury, BL9",
+   "has_charges": false,
+   "psc": [],
+   "officers": [
+    {
+     "name": "BOKHARI, Abrar Hussain",
+     "role": "director",
+     "appointed": "2018-05-22"
+    },
+    {
+     "name": "HARVEY, Tony",
+     "role": "director",
+     "appointed": "2026-05-07"
+    },
+    {
+     "name": "MILNE, Graeme John",
+     "role": "director",
+     "appointed": "2020-08-17"
+    },
+    {
+     "name": "MULLEN, Andrew",
+     "role": "director",
+     "appointed": "2018-05-22"
+    },
+    {
+     "name": "NAPIER, Laura Jayne",
+     "role": "director",
+     "appointed": "2024-10-11"
+    },
+    {
+     "name": "O'SULLIVAN, Joseph Francis",
+     "role": "director",
+     "appointed": "2018-05-22"
+    }
+   ],
+   "active_officer_count": 7
+  }
+ },
+ "10646767": {
+  "fetched": "2026-12-21",
+  "data": {
+   "number": "10646767",
+   "name": "STRYKER DESIGN LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2017-03-02",
+   "sic_codes": [
+    "82990"
+   ],
+   "place": "Oxford, OX2",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Mr Neil Stuart Mcadam",
+     "type": "individual",
+     "control": "50-75% shares, 50-75% votes"
+    },
+    {
+     "name": "Mr David Andrew Gale",
+     "type": "individual",
+     "control": "75-100% shares"
+    }
+   ],
+   "officers": [
+    {
+     "name": "COURTNEY, Alistair",
+     "role": "director",
+     "appointed": "2017-03-02"
+    },
+    {
+     "name": "GALE, David Andrew",
+     "role": "director",
+     "appointed": "2017-03-02"
+    },
+    {
+     "name": "MCADAM, Neil Stuart",
+     "role": "director",
+     "appointed": "2019-09-19"
+    }
+   ],
+   "active_officer_count": 3
+  }
+ },
+ "01959944": {
+  "fetched": "2026-12-21",
+  "data": {
+   "number": "01959944",
+   "name": "TQC LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "1985-11-15",
+   "sic_codes": [
+    "28990"
+   ],
+   "place": "Nottingham, NG3",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Tqc Group Ltd",
+     "type": "company",
+     "control": "75-100% shares, 75-100% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "MURRAY, Gavin",
+     "role": "secretary",
+     "appointed": "2012-12-07"
+    },
+    {
+     "name": "JONES, Mark Charles",
+     "role": "director",
+     "appointed": "1997-11-01"
+    },
+    {
+     "name": "TONGE, Phillip Gerard",
+     "role": "director",
+     "appointed": "2006-06-01"
+    }
+   ],
+   "active_officer_count": 3
+  }
+ },
+ "02042994": {
+  "fetched": "2026-12-21",
+  "data": {
+   "number": "02042994",
+   "name": "YOKOGAWA UNITED KINGDOM LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "1986-08-01",
+   "sic_codes": [
+    "26512",
+    "71129"
+   ],
+   "place": "Runcorn, WA7",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Yokogawa Electric Corporation",
+     "type": "company",
+     "control": "75-100% shares, 75-100% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "MURREY, Ben Derek",
+     "role": "secretary",
+     "appointed": "2019-04-01"
+    },
+    {
+     "name": "BLENKINSOP, Conrad",
+     "role": "director",
+     "appointed": "2026-04-27"
+    },
+    {
+     "name": "HAGIHARA, Seita",
+     "role": "director",
+     "appointed": "2024-01-01"
+    },
+    {
+     "name": "HUANG, Han",
+     "role": "director",
+     "appointed": "2025-08-29"
+    }
+   ],
+   "active_officer_count": 4
+  }
+ },
+ "14698049": {
+  "fetched": "2026-12-21",
+  "data": {
+   "number": "14698049",
+   "name": "SODA.AUTO UK LTD",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2023-03-01",
+   "sic_codes": [
+    "62012"
+   ],
+   "place": "Bicester, OX25",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Mr. Sergey Malygin",
+     "type": "individual",
+     "control": "75-100% shares"
+    }
+   ],
+   "officers": [
+    {
+     "name": "BRIGGS, Matthew",
+     "role": "director",
+     "appointed": "2023-03-01"
+    }
+   ],
+   "active_officer_count": 1
   }
  }
 }
