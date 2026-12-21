@@ -3471,6 +3471,22 @@
   "GIGASYS SOLUTIONS": {
    "fetched": "2026-12-15",
    "number": "SC624434"
+  },
+  "INFORMATION CATALYST FOR ENTERPRISE": {
+   "fetched": "2026-12-21",
+   "number": "07582660"
+  },
+  "PD NEUROTECHNOLOGY": {
+   "fetched": "2026-12-21",
+   "number": "09801981"
+  },
+  "NUCLERA NUCLEICS": {
+   "fetched": "2026-12-21",
+   "number": null
+  },
+  "CIRCADIAN THERAPEUTICS": {
+   "fetched": "2026-12-21",
+   "number": "10283353"
   }
  },
  "14552565": {
@@ -36719,6 +36735,122 @@
      "name": "MORTON, David Ewan",
      "role": "director",
      "appointed": "2021-10-01"
+    }
+   ],
+   "active_officer_count": 5
+  }
+ },
+ "07582660": {
+  "fetched": "2026-12-21",
+  "data": {
+   "number": "07582660",
+   "name": "INFORMATION CATALYST FOR ENTERPRISE LTD",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2011-03-29",
+   "sic_codes": [
+    "62012",
+    "62020"
+   ],
+   "place": "Rhyl, LL18",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Mr Stuart Campbell",
+     "type": "individual",
+     "control": "75-100% shares, 75-100% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "CAMPBELL, Stuart",
+     "role": "director",
+     "appointed": "2011-03-29"
+    }
+   ],
+   "active_officer_count": 1
+  }
+ },
+ "09801981": {
+  "fetched": "2026-12-21",
+  "data": {
+   "number": "09801981",
+   "name": "PD NEUROTECHNOLOGY LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2015-09-30",
+   "sic_codes": [
+    "74909"
+   ],
+   "place": "London, EC4N",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Dimitris Fotiadis",
+     "type": "individual",
+     "control": "25-50% shares, 25-50% votes"
+    }
+   ],
+   "officers": [
+    {
+     "name": "MOSCHOS, Nikolaos",
+     "role": "secretary",
+     "appointed": "2015-09-30"
+    },
+    {
+     "name": "LAYTONS SECRETARIES LIMITED",
+     "role": "corporate-secretary",
+     "appointed": "2019-06-19"
+    }
+   ],
+   "active_officer_count": 2
+  }
+ },
+ "10283353": {
+  "fetched": "2026-12-21",
+  "data": {
+   "number": "10283353",
+   "name": "CIRCADIAN THERAPEUTICS LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2016-07-18",
+   "sic_codes": [
+    "86900"
+   ],
+   "place": "Oxford, OX2",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Oxford Science Enterprises Plc",
+     "type": "company",
+     "control": "75-100% shares, 75-100% votes"
+    }
+   ],
+   "officers": [
+    {
+     "name": "DIXON-CLEGG, Nicholas George",
+     "role": "director",
+     "appointed": "2021-08-05"
+    },
+    {
+     "name": "FOSTER, Russell",
+     "role": "director",
+     "appointed": "2016-07-18"
+    },
+    {
+     "name": "JONES, Julia Frances",
+     "role": "director",
+     "appointed": "2022-04-26"
+    },
+    {
+     "name": "SNAPE, Michael Frederick, Dr",
+     "role": "director",
+     "appointed": "2019-02-05"
+    },
+    {
+     "name": "VASUDEVAN, Sridhar, Dr",
+     "role": "director",
+     "appointed": "2026-07-18"
     }
    ],
    "active_officer_count": 5
