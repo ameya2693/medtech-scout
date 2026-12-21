@@ -36855,5 +36855,63 @@
    ],
    "active_officer_count": 5
   }
+ },
+ "02904587": {
+  "fetched": "2026-12-21",
+  "data": {
+   "number": "02904587",
+   "name": "NETWORK RAIL INFRASTRUCTURE LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "1994-02-28",
+   "sic_codes": [
+    "41100",
+    "49100",
+    "49200",
+    "68100"
+   ],
+   "place": "London, SE1",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Network Rail Holdco Limited",
+     "type": "company",
+     "control": "75-100% shares, 75-100% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "BEADLES, Susan Margaret",
+     "role": "secretary",
+     "appointed": "2022-08-25"
+    },
+    {
+     "name": "AMLA, Ismail",
+     "role": "director",
+     "appointed": "2021-04-01"
+    },
+    {
+     "name": "BATTERSBY, Carolyn Louise",
+     "role": "director",
+     "appointed": "2024-11-29"
+    },
+    {
+     "name": "BAYLEY, James Mark",
+     "role": "director",
+     "appointed": "2020-05-11"
+    },
+    {
+     "name": "GEORGE, Richard Thomas Glandon",
+     "role": "director",
+     "appointed": "2026-02-02"
+    },
+    {
+     "name": "HARVEY, Stuart Anthony James",
+     "role": "director",
+     "appointed": "2024-06-24"
+    }
+   ],
+   "active_officer_count": 14
+  }
  }
 }
