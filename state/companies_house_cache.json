@@ -3535,6 +3535,90 @@
   "SODAAUTO UK": {
    "fetched": "2026-12-21",
    "number": "14698049"
+  },
+  "INTELLIGENT PLANT": {
+   "fetched": "2026-12-22",
+   "number": "SC299081"
+  },
+  "BUREAU VERITAS SOLUTIONS MARINE OFFSHORE": {
+   "fetched": "2026-12-22",
+   "number": "SC380777"
+  },
+  "INDEXIMATE": {
+   "fetched": "2026-12-22",
+   "number": "14507390"
+  },
+  "TERRABOTICS": {
+   "fetched": "2026-12-22",
+   "number": "08721598"
+  },
+  "SPIRAXSARCO": {
+   "fetched": "2026-12-22",
+   "number": "00509018"
+  },
+  "QUADRISE INTERNATIONAL": {
+   "fetched": "2026-12-22",
+   "number": "05587832"
+  },
+  "NGEN ENERGY SOLUTIONS": {
+   "fetched": "2026-12-22",
+   "number": "14825574"
+  },
+  "TOYOTA GB": {
+   "fetched": "2026-12-22",
+   "number": null
+  },
+  "GEOPURA": {
+   "fetched": "2026-12-22",
+   "number": "11855286"
+  },
+  "HYKIT": {
+   "fetched": "2026-12-22",
+   "number": "15700886"
+  },
+  "HYDRAB POWER": {
+   "fetched": "2026-12-22",
+   "number": "12668175"
+  },
+  "HYGEN ENERGY HOLDINGS": {
+   "fetched": "2026-12-22",
+   "number": "14043001"
+  },
+  "BAMFORD BUS COMPANY LIMITED TRADING AS WRIGHTBUS": {
+   "fetched": "2026-12-22",
+   "number": null
+  },
+  "INTELLIGENT ENERGY": {
+   "fetched": "2026-12-22",
+   "number": "03958217"
+  },
+  "RYZE POWER": {
+   "fetched": "2026-12-22",
+   "number": "13415440"
+  },
+  "ZETI": {
+   "fetched": "2026-12-22",
+   "number": "12602918"
+  },
+  "NORTHERN GAS NETWORKS": {
+   "fetched": "2026-12-22",
+   "number": "05167070"
+  },
+  "LINA ENERGY": {
+   "fetched": "2026-12-22",
+   "number": "10906840"
+  },
+  "HPOWER": {
+   "fetched": "2026-12-22",
+   "number": "05668788"
+  },
+  "ORBITAL MARINE POWER": {
+   "fetched": "2026-12-22",
+   "number": "SC235066"
+  },
+  "WATERCYCLE TECHNOLOGIES": {
+   "fetched": "2026-12-22",
+   "number": "10771817"
   }
  },
  "14552565": {
@@ -37443,6 +37527,1257 @@
     }
    ],
    "active_officer_count": 1
+  }
+ },
+ "11108246": {
+  "fetched": "2026-12-22",
+  "data": {
+   "number": "11108246",
+   "name": "SUPER-SHARP SPACE SYSTEMS LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2017-12-12",
+   "sic_codes": [
+    "74909"
+   ],
+   "place": "Cambridge, CB25",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Satlantis Microsats, S.A",
+     "type": "company",
+     "control": "50-75% shares, 50-75% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "GARNIER, Mark Robert Timothy",
+     "role": "director",
+     "appointed": "2023-10-01"
+    },
+    {
+     "name": "GOMEZ-JENKINS, Marco Antonio",
+     "role": "director",
+     "appointed": "2020-07-01"
+    },
+    {
+     "name": "GUZMAN LLORENTE, Rafael",
+     "role": "director",
+     "appointed": "2023-03-28"
+    },
+    {
+     "name": "HAWKER, George Andrew",
+     "role": "director",
+     "appointed": "2020-07-01"
+    },
+    {
+     "name": "HERNANI BURZACO, Juan Tomas",
+     "role": "director",
+     "appointed": "2023-03-28"
+    },
+    {
+     "name": "MARES ARBAIZA, Ignacio",
+     "role": "director",
+     "appointed": "2023-03-28"
+    }
+   ],
+   "active_officer_count": 9
+  }
+ },
+ "SC299081": {
+  "fetched": "2026-12-22",
+  "data": {
+   "number": "SC299081",
+   "name": "INTELLIGENT PLANT LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2006-03-17",
+   "sic_codes": [
+    "62090"
+   ],
+   "place": "Aberdeen, AB10",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Mr Steven Charles Aitken",
+     "type": "individual",
+     "control": "50-75% shares, 50-75% votes"
+    }
+   ],
+   "officers": [
+    {
+     "name": "AITKEN, Lisa",
+     "role": "secretary",
+     "appointed": "2006-03-17"
+    },
+    {
+     "name": "STRONACHS SECRETARIES LIMITED",
+     "role": "corporate-secretary",
+     "appointed": "2017-10-01"
+    },
+    {
+     "name": "AITKEN, Steven Charles",
+     "role": "director",
+     "appointed": "2006-03-17"
+    }
+   ],
+   "active_officer_count": 3
+  }
+ },
+ "SC380777": {
+  "fetched": "2026-12-22",
+  "data": {
+   "number": "SC380777",
+   "name": "BUREAU VERITAS SOLUTIONS MARINE & OFFSHORE LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2010-06-21",
+   "sic_codes": [
+    "74909"
+   ],
+   "place": "Aberdeen, AB15",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Bureau Veritas International Sas",
+     "type": "company",
+     "control": "75-100% shares, 75-100% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "PINSENT MASONS SECRETARIAL LIMITED",
+     "role": "corporate-secretary",
+     "appointed": "2019-07-02"
+    },
+    {
+     "name": "SAAD, Ziad",
+     "role": "director",
+     "appointed": "2022-05-06"
+    }
+   ],
+   "active_officer_count": 2
+  }
+ },
+ "14507390": {
+  "fetched": "2026-12-22",
+  "data": {
+   "number": "14507390",
+   "name": "INDEXIMATE LTD",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2022-11-25",
+   "sic_codes": [
+    "62012"
+   ],
+   "place": "Birmingham, B4 7",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Mr Paul Clarkson",
+     "type": "individual",
+     "control": "25-50% shares, 25-50% votes"
+    },
+    {
+     "name": "Dr Christopher Minto",
+     "type": "individual",
+     "control": "25-50% shares, 25-50% votes"
+    },
+    {
+     "name": "Dr Alastair Bryan Godfrey",
+     "type": "individual",
+     "control": "25-50% shares, 25-50% votes"
+    }
+   ],
+   "officers": [
+    {
+     "name": "CLARKSON, Paul",
+     "role": "director",
+     "appointed": "2023-05-23"
+    },
+    {
+     "name": "GODFREY, Alastair Bryan, Dr",
+     "role": "director",
+     "appointed": "2022-11-25"
+    },
+    {
+     "name": "MINTO, Christopher, Dr",
+     "role": "director",
+     "appointed": "2022-11-25"
+    }
+   ],
+   "active_officer_count": 3
+  }
+ },
+ "04345086": {
+  "fetched": "2026-12-22",
+  "data": {
+   "number": "04345086",
+   "name": "EUROPEAN THERMODYNAMICS LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2001-12-24",
+   "sic_codes": [
+    "46520"
+   ],
+   "place": "Nuneaton, CV11",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Mr Nicholas Rex Porter",
+     "type": "individual",
+     "control": "25-50% shares"
+    },
+    {
+     "name": "Mr Kevin Simpson",
+     "type": "individual",
+     "control": "25-50% shares"
+    }
+   ],
+   "officers": [
+    {
+     "name": "STIRLEY, Philip",
+     "role": "secretary",
+     "appointed": "2002-12-13"
+    },
+    {
+     "name": "PORTER, Nicholas Rex",
+     "role": "director",
+     "appointed": "2002-06-20"
+    },
+    {
+     "name": "SIMPSON, Kevin",
+     "role": "director",
+     "appointed": "2002-02-22"
+    }
+   ],
+   "active_officer_count": 3
+  }
+ },
+ "NI612857": {
+  "fetched": "2026-12-22",
+  "data": {
+   "number": "NI612857",
+   "name": "MOF TECHNOLOGIES LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2012-05-23",
+   "sic_codes": [
+    "20590"
+   ],
+   "place": "Newtownabbey, BT36",
+   "has_charges": false,
+   "psc": [],
+   "officers": [
+    {
+     "name": "MONAGHAN, Kevin",
+     "role": "secretary",
+     "appointed": "2023-07-25"
+    },
+    {
+     "name": "CASABAN JULIAN, Jose, Dr",
+     "role": "director",
+     "appointed": "2022-10-04"
+    },
+    {
+     "name": "CHALLIS, Andrew David",
+     "role": "director",
+     "appointed": "2022-10-04"
+    },
+    {
+     "name": "HAMILL, Conor, Dr",
+     "role": "director",
+     "appointed": "2021-04-01"
+    },
+    {
+     "name": "MECH, Dennis Giovanni",
+     "role": "director",
+     "appointed": "2024-05-07"
+    },
+    {
+     "name": "MOUSSAVI, Artin",
+     "role": "director",
+     "appointed": "2026-07-07"
+    }
+   ],
+   "active_officer_count": 8
+  }
+ },
+ "09214364": {
+  "fetched": "2026-12-22",
+  "data": {
+   "number": "09214364",
+   "name": "ADAPTAVATE LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2014-09-11",
+   "sic_codes": [
+    "74100"
+   ],
+   "place": "Bristol, BS16",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Mr Thomas Robinson",
+     "type": "individual",
+     "control": "25-50% shares, 25-50% votes"
+    }
+   ],
+   "officers": [
+    {
+     "name": "BARKER, Richard Charles",
+     "role": "director",
+     "appointed": "2022-04-06"
+    },
+    {
+     "name": "IVE, Jeffrey James",
+     "role": "director",
+     "appointed": "2019-03-21"
+    },
+    {
+     "name": "ROBINSON, Thomas",
+     "role": "director",
+     "appointed": "2014-09-11"
+    },
+    {
+     "name": "VOLANTHEN, Mark, Dr",
+     "role": "director",
+     "appointed": "2022-04-06"
+    },
+    {
+     "name": "WILLIAMSON, Andrew Brian",
+     "role": "director",
+     "appointed": "2023-01-01"
+    }
+   ],
+   "active_officer_count": 5
+  }
+ },
+ "08721598": {
+  "fetched": "2026-12-22",
+  "data": {
+   "number": "08721598",
+   "name": "TERRABOTICS LTD",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2013-10-07",
+   "sic_codes": [
+    "62012"
+   ],
+   "place": "London, WC2H",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Mr Gareth Morgan",
+     "type": "individual",
+     "control": "75-100% shares, 75-100% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "MORGAN, Gareth",
+     "role": "director",
+     "appointed": "2014-10-21"
+    }
+   ],
+   "active_officer_count": 1
+  }
+ },
+ "00509018": {
+  "fetched": "2026-12-22",
+  "data": {
+   "number": "00509018",
+   "name": "SPIRAX-SARCO LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "1952-06-19",
+   "sic_codes": [
+    "28120",
+    "28930",
+    "33200",
+    "71121"
+   ],
+   "place": "Cheltenham, GL53",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Spirax Group Plc",
+     "type": "company",
+     "control": "75-100% shares, 75-100% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "DELUCE, James",
+     "role": "director",
+     "appointed": "2026-05-07"
+    },
+    {
+     "name": "DIKKER HUPKES-GERNAAT, Marrit",
+     "role": "director",
+     "appointed": "2025-04-11"
+    },
+    {
+     "name": "SMITHSON, Daniel Marc",
+     "role": "director",
+     "appointed": "2022-03-03"
+    }
+   ],
+   "active_officer_count": 3
+  }
+ },
+ "05587832": {
+  "fetched": "2026-12-22",
+  "data": {
+   "number": "05587832",
+   "name": "QUADRISE INTERNATIONAL LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2005-10-10",
+   "sic_codes": [
+    "74909"
+   ],
+   "place": "London, W1W",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Quadrise Plc",
+     "type": "company",
+     "control": "75-100% shares, 75-100% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "MSP CORPORATE SERVICES LIMITED",
+     "role": "corporate-secretary",
+     "appointed": "2019-09-04"
+    },
+    {
+     "name": "MILES, Jason Victor",
+     "role": "director",
+     "appointed": "2010-10-15"
+    },
+    {
+     "name": "MORRISON, Andrew John Gowdy",
+     "role": "director",
+     "appointed": "2022-06-07"
+    }
+   ],
+   "active_officer_count": 3
+  }
+ },
+ "14825574": {
+  "fetched": "2026-12-22",
+  "data": {
+   "number": "14825574",
+   "name": "N-GEN ENERGY SOLUTIONS LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2023-04-25",
+   "sic_codes": [
+    "70100"
+   ],
+   "place": "London, SE1",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Ck William Uk Holdings Limited",
+     "type": "company",
+     "control": "75-100% shares, 75-100% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "NOROSE COMPANY SECRETARIAL SERVICES LIMITED",
+     "role": "corporate-secretary",
+     "appointed": "2023-04-25"
+    },
+    {
+     "name": "CHAN, Loi Shun",
+     "role": "director",
+     "appointed": "2023-04-25"
+    },
+    {
+     "name": "CHOW, Kong Ting",
+     "role": "director",
+     "appointed": "2023-04-25"
+    },
+    {
+     "name": "HO, Edmond Wai Leung, Dr",
+     "role": "director",
+     "appointed": "2023-04-25"
+    },
+    {
+     "name": "HORSLEY, Mark John",
+     "role": "director",
+     "appointed": "2023-04-25"
+    },
+    {
+     "name": "HUNTER, Andrew John",
+     "role": "director",
+     "appointed": "2023-04-25"
+    }
+   ],
+   "active_officer_count": 11
+  }
+ },
+ "11855286": {
+  "fetched": "2026-12-22",
+  "data": {
+   "number": "11855286",
+   "name": "GEOPURA LTD",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2019-03-01",
+   "sic_codes": [
+    "35210",
+    "52219"
+   ],
+   "place": "Nottingham, NG5",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Ballard Power Systems Uk Limited",
+     "type": "company",
+     "control": "75-100% shares, 75-100% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "PEARSON, Jim",
+     "role": "secretary",
+     "appointed": "2026-08-28"
+    },
+    {
+     "name": "CUNNINGHAM, Andrew",
+     "role": "director",
+     "appointed": "2019-03-01"
+    },
+    {
+     "name": "HARRINGTON, Richard Irwin, Lord",
+     "role": "director",
+     "appointed": "2026-02-25"
+    },
+    {
+     "name": "IGBALODE, Kate",
+     "role": "director",
+     "appointed": "2026-08-28"
+    },
+    {
+     "name": "NEESE, Marty Tucker",
+     "role": "director",
+     "appointed": "2026-08-28"
+    }
+   ],
+   "active_officer_count": 5
+  }
+ },
+ "15700886": {
+  "fetched": "2026-12-22",
+  "data": {
+   "number": "15700886",
+   "name": "HYKIT LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2024-05-02",
+   "sic_codes": [
+    "28990"
+   ],
+   "place": "Bicester, OX26",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "J.C.B.Research",
+     "type": "company",
+     "control": "25-50% shares, 25-50% votes"
+    },
+    {
+     "name": "Hycap Midstream Company 2 Limited",
+     "type": "company",
+     "control": "50-75% shares, 50-75% votes"
+    }
+   ],
+   "officers": [
+    {
+     "name": "BAMFORD, Joseph Cyril Edward",
+     "role": "director",
+     "appointed": "2024-11-25"
+    },
+    {
+     "name": "HARDMAN, Steven Neville",
+     "role": "director",
+     "appointed": "2026-03-23"
+    },
+    {
+     "name": "MADDEN, Ben Andrew",
+     "role": "director",
+     "appointed": "2024-08-28"
+    },
+    {
+     "name": "WOMERSLEY, Robert",
+     "role": "director",
+     "appointed": "2025-01-08"
+    },
+    {
+     "name": "WOODS, James Daniel",
+     "role": "director",
+     "appointed": "2025-01-13"
+    }
+   ],
+   "active_officer_count": 5
+  }
+ },
+ "12668175": {
+  "fetched": "2026-12-22",
+  "data": {
+   "number": "12668175",
+   "name": "HYDRAB POWER LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2020-06-13",
+   "sic_codes": [
+    "82990"
+   ],
+   "place": "Oxford, OX1",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Joseph Cyril Edward Bamford",
+     "type": "individual",
+     "control": "75-100% shares, 75-100% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "BAMFORD, Joseph Cyril Edward",
+     "role": "director",
+     "appointed": "2020-06-13"
+    },
+    {
+     "name": "JENNINGS, Paul Ronald",
+     "role": "director",
+     "appointed": "2026-05-01"
+    }
+   ],
+   "active_officer_count": 2
+  }
+ },
+ "14043001": {
+  "fetched": "2026-12-22",
+  "data": {
+   "number": "14043001",
+   "name": "HYGEN ENERGY HOLDINGS LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2022-04-12",
+   "sic_codes": [
+    "64209"
+   ],
+   "place": "Oxford, OX1",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Hycap Hydrogen Production Company 2 Uk Limited",
+     "type": "company",
+     "control": "25-50% shares, 25-50% votes"
+    },
+    {
+     "name": "Hydrab Power Limited",
+     "type": "company",
+     "control": "50-75% shares, 50-75% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "BAKIR, Madiha",
+     "role": "director",
+     "appointed": "2023-12-05"
+    },
+    {
+     "name": "BAMFORD, Joseph Cyril Edward",
+     "role": "director",
+     "appointed": "2022-04-12"
+    },
+    {
+     "name": "HARDMAN, Steven Neville",
+     "role": "director",
+     "appointed": "2026-03-20"
+    },
+    {
+     "name": "MADDEN, Ben Andrew",
+     "role": "director",
+     "appointed": "2026-03-20"
+    },
+    {
+     "name": "WOODS, James Daniel",
+     "role": "director",
+     "appointed": "2026-03-20"
+    }
+   ],
+   "active_officer_count": 5
+  }
+ },
+ "03958217": {
+  "fetched": "2026-12-22",
+  "data": {
+   "number": "03958217",
+   "name": "INTELLIGENT ENERGY LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2000-03-28",
+   "sic_codes": [
+    "28290",
+    "72190"
+   ],
+   "place": "Loughborough, LE11",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Meditor Capital Management Limited",
+     "type": "company",
+     "control": "significant influence or control"
+    }
+   ],
+   "officers": [
+    {
+     "name": "DUDFIELD, Christopher David",
+     "role": "director",
+     "appointed": "2021-07-01"
+    },
+    {
+     "name": "WAITE, Julia",
+     "role": "director",
+     "appointed": "2023-10-17"
+    },
+    {
+     "name": "WOOLHOUSE, David Ian",
+     "role": "director",
+     "appointed": "2018-10-15"
+    }
+   ],
+   "active_officer_count": 3
+  }
+ },
+ "13415440": {
+  "fetched": "2026-12-22",
+  "data": {
+   "number": "13415440",
+   "name": "RYZE POWER LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2021-05-24",
+   "sic_codes": [
+    "82990"
+   ],
+   "place": "Oxford, OX1",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Ryze Power Group Limited",
+     "type": "company",
+     "control": "75-100% shares, 75-100% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "BAMFORD, Joseph Cyril Edward",
+     "role": "director",
+     "appointed": "2021-05-24"
+    },
+    {
+     "name": "HARDMAN, Steven Neville",
+     "role": "director",
+     "appointed": "2026-03-20"
+    },
+    {
+     "name": "STUART, John Lawson",
+     "role": "director",
+     "appointed": "2026-09-11"
+    },
+    {
+     "name": "WOODS, James Daniel",
+     "role": "director",
+     "appointed": "2026-03-19"
+    }
+   ],
+   "active_officer_count": 4
+  }
+ },
+ "12602918": {
+  "fetched": "2026-12-22",
+  "data": {
+   "number": "12602918",
+   "name": "ZETI LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2020-05-14",
+   "sic_codes": [
+    "62012",
+    "64999"
+   ],
+   "place": "London, EC1V",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Mr Daniel Saunders",
+     "type": "individual",
+     "control": "25-50% shares, 25-50% votes"
+    }
+   ],
+   "officers": [
+    {
+     "name": "CANNON, Adrian",
+     "role": "director",
+     "appointed": "2024-08-01"
+    },
+    {
+     "name": "MALCOLM, Peter Bryan",
+     "role": "director",
+     "appointed": "2021-08-12"
+    },
+    {
+     "name": "MORGAN, Alan William",
+     "role": "director",
+     "appointed": "2024-07-19"
+    },
+    {
+     "name": "RICHARDSON, Ernest Arthur",
+     "role": "director",
+     "appointed": "2021-05-01"
+    },
+    {
+     "name": "SAUNDERS, Daniel",
+     "role": "director",
+     "appointed": "2020-05-14"
+    },
+    {
+     "name": "WOODS, James Daniel",
+     "role": "director",
+     "appointed": "2026-05-05"
+    }
+   ],
+   "active_officer_count": 6
+  }
+ },
+ "05167070": {
+  "fetched": "2026-12-22",
+  "data": {
+   "number": "05167070",
+   "name": "NORTHERN GAS NETWORKS LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2004-06-30",
+   "sic_codes": [
+    "49500"
+   ],
+   "place": "Colton Leeds, LS15",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Northen Gas Networks Holdings Limited",
+     "type": "company",
+     "control": "75-100% shares, 75-100% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "O'CONNELL, Alex",
+     "role": "secretary",
+     "appointed": "2019-03-01"
+    },
+    {
+     "name": "BURNHAM, John Richard",
+     "role": "director",
+     "appointed": "2014-04-01"
+    },
+    {
+     "name": "CHAN, Loi Shun",
+     "role": "director",
+     "appointed": "2012-08-13"
+    },
+    {
+     "name": "HORSLEY, Mark John",
+     "role": "director",
+     "appointed": "2011-01-04"
+    },
+    {
+     "name": "HUNTER, Andrew John",
+     "role": "director",
+     "appointed": "2006-12-01"
+    },
+    {
+     "name": "KAM, Hing Lam",
+     "role": "director",
+     "appointed": "2005-05-31"
+    }
+   ],
+   "active_officer_count": 12
+  }
+ },
+ "10906840": {
+  "fetched": "2026-12-22",
+  "data": {
+   "number": "10906840",
+   "name": "LINA ENERGY LTD",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2017-08-09",
+   "sic_codes": [
+    "27200",
+    "35130"
+   ],
+   "place": "Lancaster, LA1",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Mr Xuechao Wang",
+     "type": "individual",
+     "control": "50-75% shares, 50-75% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "CHEN, Shun",
+     "role": "director",
+     "appointed": "2026-07-01"
+    },
+    {
+     "name": "DAWSON, Richard, Dr",
+     "role": "director",
+     "appointed": "2017-08-09"
+    },
+    {
+     "name": "HAN, Lingli",
+     "role": "director",
+     "appointed": "2026-07-01"
+    },
+    {
+     "name": "SABHARWAL, Arvind Paul",
+     "role": "director",
+     "appointed": "2023-05-04"
+    },
+    {
+     "name": "TOPE, William John",
+     "role": "director",
+     "appointed": "2022-07-11"
+    },
+    {
+     "name": "WANG, Xuechao",
+     "role": "director",
+     "appointed": "2026-07-01"
+    }
+   ],
+   "active_officer_count": 7
+  }
+ },
+ "05668788": {
+  "fetched": "2026-12-22",
+  "data": {
+   "number": "05668788",
+   "name": "H-POWER PLC",
+   "status": "active",
+   "type": "plc",
+   "incorporated": "2006-01-09",
+   "sic_codes": [
+    "72190"
+   ],
+   "place": "Cranleigh, GU6",
+   "has_charges": false,
+   "psc": [],
+   "officers": [
+    {
+     "name": "KEANE, Brendan James",
+     "role": "secretary",
+     "appointed": "2023-10-09"
+    },
+    {
+     "name": "AGNEW, Gerald Daniel, Dr",
+     "role": "director",
+     "appointed": "2019-09-09"
+    },
+    {
+     "name": "BIDDULPH, Monika, Dr",
+     "role": "director",
+     "appointed": "2021-12-03"
+    },
+    {
+     "name": "BOSTOCK, Karl Robert",
+     "role": "director",
+     "appointed": "2025-01-20"
+    },
+    {
+     "name": "BULLARD, Gary Bruce",
+     "role": "director",
+     "appointed": "2021-04-15"
+    },
+    {
+     "name": "NEALE, Duncan John",
+     "role": "director",
+     "appointed": "2023-08-01"
+    }
+   ],
+   "active_officer_count": 7
+  }
+ },
+ "SC235066": {
+  "fetched": "2026-12-22",
+  "data": {
+   "number": "SC235066",
+   "name": "ORBITAL MARINE POWER LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2002-08-07",
+   "sic_codes": [
+    "82990"
+   ],
+   "place": "Kirkwall, KW15",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Scottish Enterprise",
+     "type": "legal-person",
+     "control": "25-50% shares, 25-50% votes"
+    }
+   ],
+   "officers": [
+    {
+     "name": "BRODIES SECRETARIAL SERVICES LIMITED",
+     "role": "corporate-secretary",
+     "appointed": "2017-09-07"
+    },
+    {
+     "name": "BONNAR, Ronald",
+     "role": "director",
+     "appointed": "2026-02-12"
+    },
+    {
+     "name": "DE BRITO COSTA DUFF, Luana",
+     "role": "director",
+     "appointed": "2022-01-14"
+    },
+    {
+     "name": "DOUGLAS, Ian David",
+     "role": "director",
+     "appointed": "2026-09-01"
+    },
+    {
+     "name": "GEORGE, Sian Lee, Dr",
+     "role": "director",
+     "appointed": "2016-02-02"
+    },
+    {
+     "name": "HAAG, Matthias",
+     "role": "director",
+     "appointed": "2018-09-21"
+    }
+   ],
+   "active_officer_count": 9
+  }
+ },
+ "10771817": {
+  "fetched": "2026-12-22",
+  "data": {
+   "number": "10771817",
+   "name": "WATERCYCLE TECHNOLOGIES LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2017-05-15",
+   "sic_codes": [
+    "72190"
+   ],
+   "place": "Manchester, M13",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Mr Sebastian Leaper",
+     "type": "individual",
+     "control": "50-75% shares, 50-75% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "ABDELKARIM, Ahmed",
+     "role": "director",
+     "appointed": "2022-03-23"
+    },
+    {
+     "name": "COOPER, Richard Baron",
+     "role": "director",
+     "appointed": "2024-11-14"
+    },
+    {
+     "name": "DUDLEY, Paul James",
+     "role": "director",
+     "appointed": "2022-03-23"
+    },
+    {
+     "name": "KEMP, Philip Andrew",
+     "role": "director",
+     "appointed": "2025-01-15"
+    },
+    {
+     "name": "LEAPER, Sebastian James",
+     "role": "director",
+     "appointed": "2017-05-15"
+    }
+   ],
+   "active_officer_count": 5
+  }
+ },
+ "SC222485": {
+  "fetched": "2026-12-22",
+  "data": {
+   "number": "SC222485",
+   "name": "SUPPLY DESIGN LIMITED",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2001-08-23",
+   "sic_codes": [
+    "62020",
+    "72190"
+   ],
+   "place": "Fife, KY12",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Mr Craig Alexander Britton",
+     "type": "individual",
+     "control": "75-100% shares, 75-100% votes"
+    }
+   ],
+   "officers": [
+    {
+     "name": "BRITTON, Jennifer Claire",
+     "role": "secretary",
+     "appointed": "2001-08-23"
+    },
+    {
+     "name": "BRAND, Marc",
+     "role": "director",
+     "appointed": "2017-10-01"
+    },
+    {
+     "name": "BRITTON, Craig Alexander",
+     "role": "director",
+     "appointed": "2001-08-23"
+    },
+    {
+     "name": "WATSON, Andrew John",
+     "role": "director",
+     "appointed": "2017-09-06"
+    }
+   ],
+   "active_officer_count": 4
+  }
+ },
+ "SC751021": {
+  "fetched": "2026-12-22",
+  "data": {
+   "number": "SC751021",
+   "name": "CGEN ENGINEERING LTD",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2022-11-21",
+   "sic_codes": [
+    "27110"
+   ],
+   "place": "Edinburgh, EH10",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Mr Michael Edward Galbraith",
+     "type": "individual",
+     "control": "25-50% shares, 25-50% votes, appoints directors"
+    },
+    {
+     "name": "Professor Markus Anton Mueller",
+     "type": "individual",
+     "control": "25-50% shares, 25-50% votes, appoints directors"
+    },
+    {
+     "name": "Dr Joseph William Burchell",
+     "type": "individual",
+     "control": "25-50% shares, 25-50% votes, appoints directors"
+    }
+   ],
+   "officers": [
+    {
+     "name": "BURCHELL, Joseph William, Dr",
+     "role": "director",
+     "appointed": "2022-11-21"
+    },
+    {
+     "name": "GALBRAITH, Michael Edward",
+     "role": "director",
+     "appointed": "2024-09-12"
+    },
+    {
+     "name": "MUELLER, Markus Anton, Professor",
+     "role": "director",
+     "appointed": "2024-09-12"
+    }
+   ],
+   "active_officer_count": 3
+  }
+ },
+ "SC461469": {
+  "fetched": "2026-12-22",
+  "data": {
+   "number": "SC461469",
+   "name": "MOCEAN ENERGY LTD",
+   "status": "active",
+   "type": "ltd",
+   "incorporated": "2013-10-14",
+   "sic_codes": [
+    "72190"
+   ],
+   "place": "Edinburgh, EH4",
+   "has_charges": false,
+   "psc": [
+    {
+     "name": "Mr James Cameron Mcnatt",
+     "type": "individual",
+     "control": "25-50% shares"
+    },
+    {
+     "name": "Dr Christopher Heinz Retzler",
+     "type": "individual",
+     "control": "25-50% shares, 25-50% votes"
+    }
+   ],
+   "officers": [
+    {
+     "name": "MBM SECRETARIAL SERVICES LIMITED",
+     "role": "corporate-secretary",
+     "appointed": "2021-08-03"
+    },
+    {
+     "name": "MCNATT, James Cameron",
+     "role": "director",
+     "appointed": "2016-09-05"
+    },
+    {
+     "name": "RETZLER, Christopher Heinz, Dr",
+     "role": "director",
+     "appointed": "2015-07-16"
+    },
+    {
+     "name": "ROSS, Lynne",
+     "role": "director",
+     "appointed": "2022-09-01"
+    },
+    {
+     "name": "SINCLAIR, Iain William",
+     "role": "director",
+     "appointed": "2021-09-01"
+    },
+    {
+     "name": "SKILLINGSTAD, Torger",
+     "role": "director",
+     "appointed": "2022-09-01"
+    }
+   ],
+   "active_officer_count": 6
   }
  }
 }
